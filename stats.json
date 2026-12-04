@@ -1,12 +1,12 @@
 {
-  "total": 1389,
+  "total": 1388,
   "sources_ok": 6,
   "sources_total": 6,
   "required_failed": [],
   "funil": {
     "ipsum_ips_publicos": 184367,
     "trusted": 285,
-    "qualificados_pela_politica": 2114,
+    "qualificados_pela_politica": 2113,
     "regras": [
       {
         "ipsum_min": 6,
@@ -16,7 +16,7 @@
       {
         "ipsum_min": 5,
         "fresh_min": 1,
-        "ips": 1879
+        "ips": 1878
       },
       {
         "ipsum_min": 3,
@@ -24,16 +24,16 @@
         "ips": 472
       }
     ],
-    "evidencia_total": 2285,
+    "evidencia_total": 2284,
     "removidos_por_exclusao": 896,
-    "apos_exclusao": 1389,
+    "apos_exclusao": 1388,
     "persistencia": {
       "modo": "bootstrap",
       "retidos_1a_vez": 0
     },
     "manual": 0,
     "removidos_por_allowlist": 0,
-    "final": 1389
+    "final": 1388
   },
   "exclusao_por_lista": {
     "infrawatch-scanning": 266,
@@ -352,13 +352,13 @@
       "raw": 184367,
       "valid": 184367,
       "dropped_non_public": 0,
-      "age_hours": 12.5
+      "age_hours": 12.6
     },
     "blocklist-de-all": {
       "role": "fresh",
       "status": "ok",
-      "raw": 23349,
-      "valid": 23347,
+      "raw": 23360,
+      "valid": 23358,
       "dropped_non_public": 2,
       "skipped_cidr": 0
     },
