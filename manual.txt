@@ -1,0 +1,3 @@
+# IPs a incluir SEMPRE em ips.txt (alem das fontes automaticas). Um por linha.
+# Comentarios com #. Aceita IPv4/IPv6 e CIDR ate /24 (IPv4) ou /120 (IPv6), que e expandido.
+# IPs privados/reservados sao ignorados. A allowlist.txt tem prioridade sobre este ficheiro.

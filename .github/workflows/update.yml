@@ -1,0 +1,44 @@
+name: Atualizar ips.txt
+
+on:
+  schedule:
+    # 4x por dia (03:17, 09:17, 15:17, 21:17 UTC). O IPsum atualiza por volta das 02:00 UTC,
+    # a ET ~02:40 UTC e blocklist.de/CINS a cada 30-60 min. Minuto 17 evita a hora cheia,
+    # quando o GitHub Actions tem mais atraso/carga.
+    - cron: "17 3,9,15,21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-ips
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Testes
+        run: python3 -m unittest -v tests/test_aggregate.py
+
+      - name: Gerar ips.txt
+        # Falha (exit 1) se as salvaguardas dispararem; nesse caso o ips.txt anterior fica intacto.
+        run: python3 aggregate.py
+
+      - name: Commit se houver alteracoes
+        run: |
+          if git diff --quiet -- ips.txt stats.json; then
+            echo "Sem alteracoes."
+            exit 0
+          fi
+          TOTAL=$(grep -cvE '^[[:space:]]*(#|$)' ips.txt || true)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ips.txt stats.json
+          git commit -m "chore: atualiza ips.txt (${TOTAL} IPs) $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase
+          git push

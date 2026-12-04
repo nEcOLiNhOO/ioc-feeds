@@ -1,0 +1,15 @@
+# IPs/CIDRs que NUNCA devem entrar em ips.txt (tem prioridade sobre tudo, inclusive manual.txt).
+# Um por linha. Comentarios com #. Aceita IPv4/IPv6 e CIDR (ex: 203.0.113.0/24).
+#
+# IMPORTANTE: os Indicators da Check Point bloqueiam de forma stateless (inclui trafego de retorno),
+# por isso adicione aqui os IPs publicos da sua organizacao, parceiros, VPNs, DNS, etc.
+
+# Resolvers DNS publicos (rede de seguranca)
+1.1.1.1
+1.0.0.1
+8.8.8.8
+8.8.4.4
+9.9.9.9
+149.112.112.112
+208.67.222.222
+208.67.220.220
