@@ -1,6 +1,6 @@
-# Lista de IPs maliciosos para Check Point Threat Prevention Indicators
+# Lista de IPs maliciosos (IOCs) agregada de fontes públicas
 # Fontes: feodo-tracker, ipsum-level4, blocklist-de-strongips, cins-army, et-compromised, blocklist-de-all
-# Última atualização: 2026-12-04 10:30:10 UTC
+# Última atualização: 2026-12-04 10:35:27 UTC
 # Total: 7769 IPs
 1.13.156.111
 1.15.74.33

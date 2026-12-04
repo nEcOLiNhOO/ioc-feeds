@@ -1,18 +1,18 @@
-# checkpoint-ioc-feed — lista de IPs maliciosos para a Check Point
+# ioc-feeds — lista de IPs maliciosos (IOCs)
 
 ## Objetivo
 
-Este repositório disponibiliza uma lista **agregada, validada e atualizada automaticamente** de IPs maliciosos (IOCs), pronta a integrar **diretamente** num gateway Check Point como **IoC Feed** em Threat Prevention → Indicators, a partir do URL raw do GitHub.
+Este repositório disponibiliza uma lista **agregada, validada e atualizada automaticamente** de IPs maliciosos (IOCs), no formato mais simples possível: um **cabeçalho de comentários** (linhas a começar por `#`) e, a seguir, **um IP por linha**. Destina-se a ser integrada em firewalls, SIEM, IDS/IPS ou outras ferramentas que consigam consumir um URL ou um ficheiro de texto com IPs.
 
-O intuito é juntar várias fontes públicas de confiança, filtrar IPs inválidos ou reservados, reduzir falsos positivos (fontes “trusted” entram sempre; as restantes só entram se aparecerem em pelo menos duas listas) e gerar um ficheiro simples: um **cabeçalho de comentários** (linhas a começar por `#`) e, a seguir, **um IP por linha**. Pode excluir endereços em [`allowlist.txt`](allowlist.txt) (já inclui resolvers DNS públicos; adicione os IPs da sua organização) e acrescentar IPs à mão em [`manual.txt`](manual.txt).
+O intuito é juntar várias fontes públicas de confiança, filtrar IPs inválidos ou reservados e reduzir falsos positivos: as fontes **trusted** entram sempre; as restantes (**vote**) só entram se o IP aparecer em pelo menos duas dessas listas. Pode excluir endereços em [`allowlist.txt`](allowlist.txt) (já inclui resolvers DNS públicos; adicione os IPs da sua organização) e acrescentar IPs à mão em [`manual.txt`](manual.txt).
 
-> **Aviso:** a lista é fornecida “como está”, sem garantias, e o seu uso é da responsabilidade de quem a aplicar. Os feeds de reputação têm falsos positivos. Comece em modo **Detect**, valide nos logs e só depois passe a **Prevent**. Convém rever a allowlist: estes Indicators bloqueiam também o tráfego de retorno.
+> **Aviso:** a lista é fornecida “como está”, sem garantias, e o seu uso é da responsabilidade de quem a aplicar. Os feeds de reputação têm falsos positivos. Comece em modo de monitorização/deteção (quando o produto o permitir), valide os logs e só depois passe a bloquear. Revise a allowlist antes de aplicar em produção.
 
 - Ficheiro final: [`ips.txt`](ips.txt)
-- URL para a Check Point:
+- URL raw (para importar na ferramenta):
 
   ```
-  https://raw.githubusercontent.com/nEcOLiNhOO/checkpoint-ioc-feed/main/ips.txt
+  https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips.txt
   ```
 
 - Atualizado pelo GitHub Actions 4x por dia (03:17, 09:17, 15:17 e 21:17 UTC), ver [`.github/workflows/update.yml`](.github/workflows/update.yml). Só há commit quando os IPs mudam (a linha da data no cabeçalho é ignorada na comparação).
@@ -66,6 +66,12 @@ Nota: o ficheiro final é uma compilação de dados de terceiros; respeite os te
 | Talos IP blacklist | HTTP 403 (acesso bloqueado). |
 | Tor exit nodes | Não são necessariamente maliciosos (muitos falsos positivos). |
 
+## Como usar
+
+O `ips.txt` pode ser apontado diretamente (URL HTTPS) ou descarregado periodicamente. As linhas que começam por `#` são comentários e devem ser ignoradas; o resto são IPs, um por linha. Muitos produtos aceitam este formato (listas de bloqueio, *external block lists*, feeds de inteligência, etc.). Confirme no seu equipamento se o comentário `#` é suportado e se a lista é aplicada de forma stateful ou não (em alguns casos, bloquear um IP pode afetar também o tráfego de retorno).
+
+Abaixo está a configuração detalhada para Check Point; noutros produtos o princípio é o mesmo: URL raw + ignorar linhas `#` + tipo IP.
+
 ## Configurar na Check Point (SmartConsole)
 
 Baseado na documentação oficial: [sk132193](https://support.checkpoint.com/results/sk/sk132193) e [Importing External Custom Intelligence Feeds in SmartConsole (R82.20)](https://sc1.checkpoint.com/documents/R82.20/WebAdminGuides/EN/CP_R82.20_ThreatPrevention_AdminGuide/Content/Topics-TPG/Importing-External-Custom-Intelligence-Feeds-in-SmartConsole.htm). Suportado a partir do R80.30; IPv6 a partir do R81.
@@ -75,7 +81,7 @@ Baseado na documentação oficial: [sk132193](https://support.checkpoint.com/res
 3. **New → New IoC Feed**.
 4. **Nome** do objeto (ex.: `ioc-feed-github`).
 5. **Action**: começar por **Detect** (só log); depois **Prevent**.
-6. **Feed URL**: `https://raw.githubusercontent.com/nEcOLiNhOO/checkpoint-ioc-feed/main/ips.txt` (com `https://`).
+6. **Feed URL**: `https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips.txt` (com `https://`).
 7. **Feed Parsing → Format: Custom CSV** e configurar para um ficheiro de uma coluna:
    - **Value** = coluna **1** (`value:1`);
    - **Type** = **IP** (valor por defeito para todos os registos, `type:ip`);
@@ -85,7 +91,7 @@ Baseado na documentação oficial: [sk132193](https://support.checkpoint.com/res
    Equivale ao comando oficial por CLI (a sk132193 descreve `--comment` para ignorar linhas com esse prefixo):
    ```
    ioc_feeds add --feed_name ioc_feed_github --transport https \
-     --resource "https://raw.githubusercontent.com/nEcOLiNhOO/checkpoint-ioc-feed/main/ips.txt" \
+     --resource "https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips.txt" \
      --format [value:1,type:ip] --comment "#"
    ```
 8. Expandir **Advanced** (sem autenticação nem proxy, a menos que o gateway precise de proxy → *Use gateway proxy for connection*).
@@ -125,7 +131,7 @@ Apenas biblioteca standard do Python 3.10+.
 ## Ficheiros
 
 ```
-ips.txt            cabeçalho # + 1 IP por linha  <- consumida pela Check Point
+ips.txt            cabeçalho # + 1 IP por linha  <- consumida por firewalls/SIEM/etc.
 stats.json         contagens por fonte da última execução
 sources.json       fontes, papel (trusted/vote) e mínimos
 allowlist.txt      IPs/CIDRs a excluir sempre

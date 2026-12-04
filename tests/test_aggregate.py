@@ -93,7 +93,7 @@ class Header(unittest.TestCase):
         text = a.render_ips_file(["1.2.3.4", "5.6.7.8"], self.cfg(), now)
         lines = text.splitlines()
         self.assertTrue(all(lines[i].startswith("#") for i in range(4)))
-        self.assertEqual(lines[0], "# Lista de IPs maliciosos para Check Point Threat Prevention Indicators")
+        self.assertEqual(lines[0], "# Lista de IPs maliciosos (IOCs) agregada de fontes públicas")
         self.assertEqual(lines[1], "# Fontes: alpha, beta")
         self.assertEqual(lines[2], "# Última atualização: 2026-12-04 10:30:00 UTC")
         self.assertEqual(lines[3], "# Total: 2 IPs")

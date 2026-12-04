@@ -244,7 +244,7 @@ def format_header(ips: list[str], sources_cfg: dict, now: datetime.datetime | No
         src["name"] for src in sources_cfg.get("sources", []) if src.get("enabled", True) is not False
     )
     return (
-        "# Lista de IPs maliciosos para Check Point Threat Prevention Indicators\n"
+        "# Lista de IPs maliciosos (IOCs) agregada de fontes públicas\n"
         f"# Fontes: {names}\n"
         f"{TS_PREFIX} {ts}\n"
         f"# Total: {len(ips)} IPs\n"
