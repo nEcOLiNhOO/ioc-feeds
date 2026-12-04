@@ -25,9 +25,27 @@ jobs:
       - name: Testes
         run: python3 -m unittest -v tests/test_aggregate.py
 
+      - name: Restaurar estado da persistencia (cache)
+        # state/pending.txt: IPs que passaram a validacao na execucao anterior. Sem cache (1.a vez
+        # ou expirada) o script arranca em modo "bootstrap" (sem exigir persistencia).
+        uses: actions/cache/restore@v6
+        with:
+          path: state
+          key: ioc-state-${{ github.run_id }}
+          restore-keys: ioc-state-
+
       - name: Gerar ips.txt
-        # Falha (exit 1) se as salvaguardas dispararem; nesse caso o ips.txt anterior fica intacto.
+        # Falha (exit 1) se as salvaguardas dispararem ou se nao for possivel obter as listas de
+        # exclusao; nesse caso o ips.txt anterior fica intacto.
+        env:
+          GITHUB_TOKEN: ${{ github.token }}   # so para listar os ficheiros do repo MISP (limite de API)
         run: python3 aggregate.py
+
+      - name: Guardar estado da persistencia (cache)
+        uses: actions/cache/save@v6
+        with:
+          path: state
+          key: ioc-state-${{ github.run_id }}
 
       - name: Commit se houver alteracoes
         run: |

@@ -1,6 +1,22 @@
 {
-  "_comment": "role=trusted: o IP entra sempre. role=vote: o IP so entra se aparecer em pelo menos 'min_votes' fontes 'vote' distintas. min_entries: se a fonte devolver menos do que isto, considera-se falha/lista corrompida e ignora-se.",
-  "min_votes": 2,
+  "_comment": "role: trusted=entra sempre (apos exclusoes); scored=lista IPsum com nivel (n.o de listas); fresh=feed direto usado so como confirmacao 'ao vivo' (NAO soma votos: ja esta contido no IPsum). policy.rules: o IP qualifica se satisfizer QUALQUER regra (ipsum_min = nivel IPsum minimo; fresh_min = n.o minimo de feeds 'fresh' onde o IP tem de estar agora).",
+  "policy": {
+    "rules": [
+      {
+        "ipsum_min": 6,
+        "fresh_min": 0
+      },
+      {
+        "ipsum_min": 5,
+        "fresh_min": 1
+      },
+      {
+        "ipsum_min": 3,
+        "fresh_min": 2
+      }
+    ],
+    "require_previous_run": true
+  },
   "sources": [
     {
       "name": "feodo-tracker",
@@ -11,14 +27,6 @@
       "homepage": "https://feodotracker.abuse.ch/blocklist/"
     },
     {
-      "name": "ipsum-level4",
-      "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/levels/4.txt",
-      "role": "trusted",
-      "min_entries": 1000,
-      "license": "Unlicense (dominio publico)",
-      "homepage": "https://github.com/stamparm/ipsum"
-    },
-    {
       "name": "blocklist-de-strongips",
       "url": "https://lists.blocklist.de/lists/strongips.txt",
       "role": "trusted",
@@ -27,9 +35,28 @@
       "homepage": "https://www.blocklist.de/en/export.html"
     },
     {
+      "name": "ipsum",
+      "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt",
+      "role": "scored",
+      "required": true,
+      "min_entries": 50000,
+      "max_age_hours": 72,
+      "age_header_regex": "Last update:\\s*(.+)",
+      "license": "Unlicense (dominio publico)",
+      "homepage": "https://github.com/stamparm/ipsum"
+    },
+    {
+      "name": "blocklist-de-all",
+      "url": "https://lists.blocklist.de/lists/all.txt",
+      "role": "fresh",
+      "min_entries": 5000,
+      "license": "Uso livre, \"as is\" (sem licenca formal)",
+      "homepage": "https://www.blocklist.de/en/export.html"
+    },
+    {
       "name": "cins-army",
       "url": "https://cinsscore.com/list/ci-badguys.txt",
-      "role": "vote",
+      "role": "fresh",
       "min_entries": 5000,
       "license": "Uso livre pela comunidade (sem licenca formal)",
       "homepage": "https://cinsscore.com/"
@@ -37,18 +64,205 @@
     {
       "name": "et-compromised",
       "url": "https://rules.emergingthreats.net/blockrules/compromised-ips.txt",
-      "role": "vote",
+      "role": "fresh",
       "min_entries": 100,
       "license": "Proofpoint ET Open (BSD)",
       "homepage": "https://rules.emergingthreats.net/blockrules/"
-    },
-    {
-      "name": "blocklist-de-all",
-      "url": "https://lists.blocklist.de/lists/all.txt",
-      "role": "vote",
-      "min_entries": 5000,
-      "license": "Uso livre, \"as is\" (sem licenca formal)",
-      "homepage": "https://www.blocklist.de/en/export.html"
     }
-  ]
+  ],
+  "exclusions": {
+    "_comment": "MISP warninglists (CC0): listas de infraestrutura benigna que NUNCA deve ser bloqueada. 'exclude' remove o IP; 'info' so reporta sobreposicao (cloud/VPN/Tor: maquinas comprometidas sao ameacas reais). Falha a obter uma lista de exclusao (exceto 404) aborta a execucao e mantem o ips.txt anterior.",
+    "misp": {
+      "base_url": "https://raw.githubusercontent.com/MISP/misp-warninglists/main/lists/{name}/list.json",
+      "discover_url": "https://api.github.com/repos/MISP/misp-warninglists/contents/lists",
+      "discover_patterns": [
+        "(scanning|scanner)$"
+      ],
+      "exclude": {
+        "scanners_e_pesquisa": [
+          "a10networks-scanning",
+          "academyforinternetresearch-scanning",
+          "adscore-scanning",
+          "alphastrike-research-nt-scanning",
+          "alphastrike-scanning",
+          "binaryedge-scanning",
+          "bitsight-scanning",
+          "bufferover-nt-scanning",
+          "bufferoverrun-scanning",
+          "censys-scanning",
+          "check-host-net",
+          "circl-security-scanning",
+          "circl-ssh-scanning",
+          "coalition-signals-intelligence-nt-scanning",
+          "criminalip-scanning",
+          "crowdstrikefalconsurface-scanning",
+          "cybcube-scanning",
+          "cybergreen-nt-scanning",
+          "cybergreen-scanning",
+          "cyberok-scanning",
+          "cyberresilience-nt-scanning",
+          "cyberresilience-scanning",
+          "cypex-nt-scanning",
+          "cypex-scanning",
+          "dataplane-scanning",
+          "deepfield-scanning",
+          "detectify-scanning",
+          "driftnet",
+          "edgewatch-scanning",
+          "eset-scanning",
+          "f6-nt-scanning",
+          "fofa-scanning",
+          "googlebot",
+          "groupib-scanning",
+          "hackertarget-scanning",
+          "hadrian-scanning",
+          "hunter-scanning",
+          "infrawatch-scanning",
+          "internet-census-nt-scanning",
+          "internetcleanup-scanner",
+          "internetmeasurementresearch-scanning",
+          "internetmetrics-scanning",
+          "internetresearchproject-scanning",
+          "internettl-scanning",
+          "intrinsec-nt-scanning",
+          "intrinsec-scanning",
+          "intruder-scanning",
+          "ipinfo-nt-scanning",
+          "ipinfo-scanning",
+          "ipip-nt-scanning",
+          "ipip-scanning",
+          "ki3-scanning",
+          "knoq-scanning",
+          "leakix-scanning",
+          "mandiantasm-scanning",
+          "modat-nt-scanning",
+          "modat-scanner",
+          "netlas-scanning",
+          "netscout-scanning",
+          "netsecscan-nt-scanning",
+          "netsecscan-scanning",
+          "odin-scanning",
+          "onlyscans-scanning",
+          "onyphe-nt-scanning",
+          "onyphe-scanner",
+          "openai-gptbot",
+          "palo-alto-networks-cortex-cloud",
+          "palo-alto-networks-cortex-xpanse",
+          "pocnroll-scanning",
+          "probethenet-nt-scanning",
+          "probethenet-scanning",
+          "quake-scanning",
+          "rapid7-nt-scanning",
+          "rapid7-scanning",
+          "recordedfuture-scanning",
+          "recyber-scanning",
+          "research-scanner-nt-scanning",
+          "researchscanner-scanning",
+          "rootevidence-scanning",
+          "securityresearch-scanning",
+          "shadowforce-nt-scanning",
+          "shadowforce-scanning",
+          "shadowserver",
+          "shadowserver-nt-scanning",
+          "shodan-nt-scanning",
+          "shodan-scanning",
+          "skipa-nt-scanning",
+          "stretchoid-nt-scanning",
+          "stretchoid-scanning",
+          "tenable-cloud-ipv4",
+          "tenable-cloud-ipv6",
+          "tenableasm-scanning",
+          "umich-cse-connection-attempts",
+          "university-scanning",
+          "visionheight-scanning",
+          "xmco-scanning",
+          "zern-scanning",
+          "zoomeye-scanning"
+        ],
+        "cdn_anycast": [
+          "akamai",
+          "bunny-net",
+          "cachefly",
+          "cdn77",
+          "cloudflare",
+          "fastly",
+          "gcore",
+          "imperva",
+          "stackpath",
+          "sucuri"
+        ],
+        "dns_publico": [
+          "public-dns-v4",
+          "public-dns-v6"
+        ],
+        "servicos_de_vendors": [
+          "apple",
+          "apple-ipv4",
+          "apple-ipv6",
+          "google-gmail-sending-ips",
+          "google-vpn",
+          "icloud-private-relay",
+          "microsoft-office365-cn",
+          "microsoft-office365-ip",
+          "salesforce",
+          "telegram-ips",
+          "wikimedia",
+          "zscaler"
+        ],
+        "infra_e_sinkholes": [
+          "crl-ip",
+          "parking-domain",
+          "sinkholes",
+          "umbrella-blockpage-v4",
+          "umbrella-blockpage-v6"
+        ]
+      },
+      "info": [
+        "amazon-aws",
+        "microsoft-azure",
+        "microsoft-azure-china",
+        "microsoft-azure-germany",
+        "microsoft-azure-us-gov",
+        "google-gcp",
+        "digitalocean",
+        "linode",
+        "vultr",
+        "hetzner",
+        "ovh-cluster",
+        "oracle-oci",
+        "alibaba-cloud",
+        "tencent-cloud",
+        "huawei-cloud",
+        "ibm-cloud",
+        "scaleway",
+        "leaseweb",
+        "godaddy",
+        "rackspace",
+        "coreweave",
+        "datacenter-ipv4",
+        "datacenter-ipv6",
+        "vpn-ipv4",
+        "vpn-ipv6",
+        "tor-exit-nodes",
+        "github"
+      ]
+    },
+    "json_keys": [
+      {
+        "name": "github-core",
+        "url": "https://api.github.com/meta",
+        "keys": [
+          "hooks",
+          "web",
+          "shared_ingress",
+          "api",
+          "git",
+          "packages",
+          "pages",
+          "importer"
+        ],
+        "why": "infraestrutura do proprio GitHub (esta lista e servida por raw.githubusercontent.com)"
+      }
+    ]
+  }
 }
