@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04 15:09:16 UTC",
+  "gerado_em": "2026-12-04 15:14:53 UTC",
   "nivel_por_omissao": "balanced",
   "total": 3536,
   "sources_ok": 6,
@@ -35,7 +35,7 @@
         }
       ],
       "persistencia": {
-        "modo": "bootstrap",
+        "modo": "ativa-full",
         "retidos_1a_vez": 0
       },
       "qualificados": 2284,
@@ -49,11 +49,11 @@
       "confirmados": 618,
       "confirmados_pct": 44.7,
       "rotacao": {
-        "adicionados": null,
-        "removidos": null
+        "adicionados": 0,
+        "removidos": 0
       },
       "tempo_de_vida_h": {
-        "media_atuais": 0.0,
+        "media_atuais": 0.1,
         "media_removidos": null,
         "removidos_total": 0
       }
@@ -79,7 +79,7 @@
         }
       ],
       "persistencia": {
-        "modo": "bootstrap",
+        "modo": "ativa-lite",
         "retidos_1a_vez": 0
       },
       "qualificados": 5627,
@@ -93,11 +93,11 @@
       "confirmados": 618,
       "confirmados_pct": 17.5,
       "rotacao": {
-        "adicionados": null,
-        "removidos": null
+        "adicionados": 0,
+        "removidos": 0
       },
       "tempo_de_vida_h": {
-        "media_atuais": 0.0,
+        "media_atuais": 0.1,
         "media_removidos": null,
         "removidos_total": 0
       }
@@ -123,7 +123,7 @@
         }
       ],
       "persistencia": {
-        "modo": "bootstrap",
+        "modo": "desativada",
         "retidos_1a_vez": 0
       },
       "qualificados": 11634,
@@ -137,11 +137,11 @@
       "confirmados": 629,
       "confirmados_pct": 8.5,
       "rotacao": {
-        "adicionados": null,
-        "removidos": null
+        "adicionados": 0,
+        "removidos": 0
       },
       "tempo_de_vida_h": {
-        "media_atuais": 0.0,
+        "media_atuais": 0.1,
         "media_removidos": null,
         "removidos_total": 0
       }
@@ -437,11 +437,11 @@
   ],
   "ptr": {
     "ativo": true,
-    "consultas": 6701,
-    "falhadas": 415,
+    "consultas": 5,
+    "falhadas": 410,
     "adiadas_por_limite": 0,
-    "em_cache": 0,
-    "sem_resolucao": 415,
+    "em_cache": 6701,
+    "sem_resolucao": 410,
     "detetados": 17,
     "exemplos": [
       {
@@ -561,7 +561,7 @@
       "raw": 184367,
       "valid": 184367,
       "dropped_non_public": 0,
-      "age_hours": 13.1
+      "age_hours": 13.2
     },
     "blocklist-de-all": {
       "role": "fresh",
