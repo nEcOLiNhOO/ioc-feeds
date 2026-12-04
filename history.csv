@@ -1,2 +1,3 @@
 timestamp_utc,strict_total,strict_adicionados,strict_removidos,strict_removidos_validacao,strict_expirados,strict_benignos_pre_pct,strict_idade_media_h,balanced_total,balanced_adicionados,balanced_removidos,balanced_removidos_validacao,balanced_expirados,balanced_benignos_pre_pct,balanced_idade_media_h,aggressive_total,aggressive_adicionados,aggressive_removidos,aggressive_removidos_validacao,aggressive_expirados,aggressive_benignos_pre_pct,aggressive_idade_media_h,ptr_scanners_detetados
 2026-12-04 15:27:11 UTC,1384,0,0,0,0,39.2,0.3,3537,1,0,0,0,37.0,0.3,7398,13,0,0,0,36.5,0.3,17
+2026-12-04 15:28:52 UTC,1384,0,0,0,0,39.2,0.3,3542,5,0,0,0,37.0,0.3,7398,0,0,0,0,36.5,0.3,17

@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-04 15:27:11 UTC",
+  "gerado_em": "2026-12-04 15:28:52 UTC",
   "nivel_por_omissao": "balanced",
-  "total": 3537,
+  "total": 3542,
   "sources_ok": 6,
   "sources_total": 6,
   "required_failed": [],
@@ -89,7 +89,7 @@
         "modo": "ativa-lite",
         "execucoes_minimas": 2,
         "tolerancia_execucoes": 12,
-        "retidos_1a_vez": 5
+        "retidos_1a_vez": 0
       },
       "qualificados": 5620,
       "benignos_antes_da_exclusao": 2080,
@@ -102,11 +102,11 @@
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
-      "total": 3537,
+      "total": 3542,
       "confirmados": 610,
       "confirmados_pct": 17.2,
       "rotacao": {
-        "adicionados": 1,
+        "adicionados": 5,
         "removidos": 0
       },
       "remocoes_por_motivo": {},
@@ -157,7 +157,7 @@
       "confirmados": 622,
       "confirmados_pct": 8.4,
       "rotacao": {
-        "adicionados": 13,
+        "adicionados": 0,
         "removidos": 0
       },
       "remocoes_por_motivo": {},
@@ -466,11 +466,11 @@
   ],
   "ptr": {
     "ativo": true,
-    "consultas": 13,
-    "falhadas": 410,
+    "consultas": 0,
+    "falhadas": 0,
     "adiadas_por_limite": 0,
-    "em_espera_apos_falha": 0,
-    "em_cache": 6706,
+    "em_espera_apos_falha": 410,
+    "em_cache": 6719,
     "sem_resolucao": 410,
     "detetados": 17,
     "exemplos": [
@@ -591,7 +591,7 @@
       "raw": 184367,
       "valid": 184367,
       "dropped_non_public": 0,
-      "age_hours": 13.4
+      "age_hours": 13.5
     },
     "blocklist-de-all": {
       "role": "fresh",
@@ -619,9 +619,9 @@
     }
   },
   "http_cache": {
-    "rede": 162,
-    "cache": 0,
-    "nao_modificado": 0,
+    "rede": 0,
+    "cache": 157,
+    "nao_modificado": 5,
     "obsoleta": 0
   }
 }
