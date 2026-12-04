@@ -1,5 +1,5 @@
 {
-  "_comment": "role: trusted=entra sempre (apos exclusoes); scored=lista IPsum com nivel (n.o de listas); fresh=feed direto usado so como confirmacao 'ao vivo' (NAO soma votos: ja esta contido no IPsum). tiers: cada nivel gera um ficheiro; o IP qualifica se satisfizer QUALQUER regra (ipsum_min = nivel IPsum minimo; fresh_min = n.o minimo de feeds 'fresh' onde o IP tem de estar agora). persistence: full = IP novo espera 1 execucao (so trusted isento); lite = idem, mas trusted e IPs confirmados por >=2 feeds ao vivo entram logo; none = sem espera.",
+  "_comment": "role: trusted=entra sempre (apos exclusoes); scored=lista IPsum com nivel (n.o de listas); fresh=feed direto usado so como confirmacao 'ao vivo' (NAO soma votos: ja esta contido no IPsum). tiers: cada nivel gera um ficheiro; o IP qualifica se satisfizer QUALQUER regra (ipsum_min = nivel IPsum minimo; fresh_min = n.o minimo de feeds 'fresh' onde o IP tem de estar agora). persistence/min_runs: full = IP novo tem de qualificar em min_runs execucoes seguidas (so trusted isento); lite = idem, mas trusted e IPs confirmados por >=2 feeds ao vivo entram logo; none = sem espera. grace_runs: execucoes seguidas sem evidencia atual antes de um IP listado expirar (histerese); exclusao/PTR/falso-positivo removem de imediato. cooldown: horas em que um IP removido nao volta a entrar, exceto com evidencia forte (override). http_cache: TTL por URL e pedidos condicionais.",
   "tiers": [
     {
       "name": "strict",
@@ -19,7 +19,9 @@
           "ipsum_min": 3,
           "fresh_min": 2
         }
-      ]
+      ],
+      "min_runs": 3,
+      "grace_runs": 6
     },
     {
       "name": "balanced",
@@ -40,7 +42,9 @@
           "ipsum_min": 3,
           "fresh_min": 2
         }
-      ]
+      ],
+      "min_runs": 2,
+      "grace_runs": 12
     },
     {
       "name": "aggressive",
@@ -60,16 +64,48 @@
           "ipsum_min": 2,
           "fresh_min": 2
         }
-      ]
+      ],
+      "grace_runs": 12
     }
   ],
+  "cooldown": {
+    "hours": {
+      "expirou": 24,
+      "exclusao": 72,
+      "ptr": 168
+    },
+    "override": {
+      "ipsum_min": 6,
+      "fresh_min": 2
+    }
+  },
+  "http_cache": {
+    "max_stale_hours": 168,
+    "default_ttl_minutes": 0,
+    "rules": [
+      {
+        "match": "misp-warninglists",
+        "ttl_minutes": 1440
+      },
+      {
+        "match": "api.github.com",
+        "ttl_minutes": 1440
+      },
+      {
+        "match": "stamparm/ipsum",
+        "ttl_minutes": 240
+      }
+    ]
+  },
   "ptr_exclusion": {
     "enabled": true,
     "doh_url": "https://cloudflare-dns.com/dns-query?name={name}&type=PTR",
     "workers": 16,
-    "max_seconds": 900,
-    "max_lookups": 12000,
-    "pattern": "(?:^|[.\\-])(?:census|scanner|scanners|portscanner|scan|scans|probe|probes|crawl|crawler|research-scanner)(?:[.\\-0-9]|$)|shodan|censys|shadowserver|binaryedge|onyphe|leakix|stretchoid|alphastrike|netsystemsresearch|project-?sonar|rapid7|qualys|nessus|tenable|socradar|cyberresilience|onlyscans|internet-?measurement|googlebot|baiduspider|qrator"
+    "max_seconds": 600,
+    "max_lookups": 4000,
+    "pattern": "(?:^|[.\\-])(?:census|scanner|scanners|portscanner|scan|scans|probe|probes|crawl|crawler|research-scanner)(?:[.\\-0-9]|$)|shodan|censys|shadowserver|binaryedge|onyphe|leakix|stretchoid|alphastrike|netsystemsresearch|project-?sonar|rapid7|qualys|nessus|tenable|socradar|cyberresilience|onlyscans|internet-?measurement|googlebot|baiduspider|qrator",
+    "ttl_days": 14,
+    "fail_backoff_hours": 24
   },
   "sources": [
     {

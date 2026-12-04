@@ -1,0 +1,25 @@
+name: Reportar falso positivo
+description: Um IP (ou bloco) legítimo consta das listas. Sai de imediato e não volta a entrar.
+title: "Falso positivo: "
+labels: ["false-positive"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Indique os IPs/CIDRs legítimos que não devem constar das listas. Só são aceites IPs públicos, IPv4 até /24 e IPv6 até /48.
+        As issues abertas pelo dono do repositório são processadas automaticamente; as restantes são revistas manualmente.
+  - type: textarea
+    id: ips
+    attributes:
+      label: IP ou CIDR
+      description: Um por linha (máximo 20).
+      placeholder: "203.0.113.45"
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto
+      description: O que é este IP (cliente, parceiro, SaaS...) e como sabe que é legítimo? Em que lista(s) o viu?
+    validations:
+      required: false

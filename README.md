@@ -12,8 +12,8 @@ O objetivo é **equilibrar fiabilidade e proteção**. Nenhuma lista pública te
 
 | Ficheiro | Nível | Regras de evidência (qualquer uma) | Persistência | IPs (04/12/2026) | Quando usar |
 |---|---|---|---|---|---|
-| [`ips-strict.txt`](ips-strict.txt) | **estrito** | IPsum ≥ 6 · IPsum ≥ 5 + 1 feed ao vivo · IPsum ≥ 3 + 2 feeds ao vivo | total (IP novo espera ~6 h) | ~1 400 | Bloqueio automático no perímetro onde um FP custa caro |
-| [`ips.txt`](ips.txt) | **equilibrado** (recomendado) | IPsum ≥ 6 · **IPsum ≥ 4 + 1 feed ao vivo** · IPsum ≥ 3 + 2 feeds ao vivo | leve (IP novo espera ~6 h, exceto se confirmado por ≥ 2 feeds) | ~3 500 | Por omissão: bloqueio com *Prevent* depois de validar em *Detect* |
+| [`ips-strict.txt`](ips-strict.txt) | **estrito** | IPsum ≥ 6 · IPsum ≥ 5 + 1 feed ao vivo · IPsum ≥ 3 + 2 feeds ao vivo | total (IP novo só entra após 3 execuções horárias seguidas) | ~1 400 | Bloqueio automático no perímetro onde um FP custa caro |
+| [`ips.txt`](ips.txt) | **equilibrado** (recomendado) | IPsum ≥ 6 · **IPsum ≥ 4 + 1 feed ao vivo** · IPsum ≥ 3 + 2 feeds ao vivo | leve (2 execuções horárias seguidas, exceto se confirmado por ≥ 2 feeds) | ~3 500 | Por omissão: bloqueio com *Prevent* depois de validar em *Detect* |
 | [`ips-aggressive.txt`](ips-aggressive.txt) | **agressivo** | IPsum ≥ 5 · IPsum ≥ 3 + 1 feed ao vivo · IPsum ≥ 2 + 2 feeds ao vivo | nenhuma | ~7 400 | Deteção/log, SIEM, ou bloqueio só de tráfego de entrada |
 
 As três são **aninhadas** (estrito ⊂ equilibrado ⊂ agressivo, a menos da persistência) e têm exatamente o mesmo formato. Em todas se aplicam as mesmas exclusões de infraestrutura benigna. URLs raw:
@@ -24,7 +24,7 @@ https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-strict.txt      
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-aggressive.txt   (agressivo)
 ```
 
-- Atualizadas pelo GitHub Actions 4x por dia (03:17, 09:17, 15:17 e 21:17 UTC), ver [`.github/workflows/update.yml`](.github/workflows/update.yml). Cada execução regista também uma linha em [`history.csv`](history.csv) (monitorização), por isso há um commit por execução; os ficheiros de IPs só mudam quando os IPs mudam (a linha da data no cabeçalho é ignorada na comparação).
+- **Atualizadas de hora a hora** pelo GitHub Actions (minuto :23 de cada hora), ver [`.github/workflows/update.yml`](.github/workflows/update.yml). Uma execução demora ~1–2 min (as listas de exclusão e o PTR vêm de cache). Só há commit quando os IPs mudam (a linha da data no cabeçalho é ignorada na comparação); `stats.json`, `history.csv` e `removals.csv` vão no mesmo commit e, se os IPs não mudarem, uma vez por dia (~03:23 UTC), para não gerar 24 commits/dia só de estatísticas. O histórico completo (1 linha por hora) vive na cache do Actions e é copiado para o `history.csv`.
 - [`stats.json`](stats.json) mostra o funil de validação, as taxas de FP e a rotação de cada nível na última execução.
 
 ## Calibração com dados reais
@@ -54,7 +54,7 @@ Para escolher o nível por omissão, o script [`tools/calibrate.py`](tools/calib
 2. **Com a exclusão ligada, os proxies de FP residual são ≈ constantes** e muito baixos: 0 IPs na infraestrutura dos 1 000 sites do topo em todas as políticas, e 0,3–0,4 % com PTR típico de scanner (em geral Shodan/Censys/outros não listados nas warninglists). Esses são agora **excluídos automaticamente por PTR** (ver abaixo). Ou seja, subir de 1,4 k para 7,4 k IPs **não fez aumentar o FP visível** por estes proxies.
 3. **A confirmação independente não cresce com o volume**: ~620 IPs têm ≥ 2 feeds ou trusted; todo o resto depende de 1 feed ao vivo (ou de nenhum). Quanto mais largo o nível, maior a parte que assenta só em consenso do IPsum. É esta a razão de manter 3 níveis em vez de um só.
 4. **Políticas sem feed ao vivo** (IPsum ≥ 3, ≥ 4 ou ≥ 5 isolados) acrescentam 400–2 000 IPs que só existem no snapshot diário do IPsum, sem confirmação recente: são os candidatos mais fracos (dinâmicos já reatribuídos) e por isso só o nível agressivo aceita a regra 5 isolada.
-5. **Persistência**: em ~4,5 h entram 1–2 % de IPs novos (feeds ao vivo mudam de hora a hora; o IPsum é diário). A persistência custa pouco (atrasa ~1–2 % dos IPs ~6 h) e filtra picos transitórios; no equilibrado fica "leve" (IPs confirmados por ≥ 2 feeds entram logo).
+5. **Persistência**: em ~4,5 h entram 1–2 % de IPs novos (feeds ao vivo mudam de hora a hora; o IPsum é diário). A persistência custa pouco (atrasa ~1–2 % dos IPs algumas horas) e filtra picos transitórios; no equilibrado fica "leve" (IPs confirmados por ≥ 2 feeds entram logo).
 
 **Escolha do nível por omissão: equilibrado (IPsum ≥ 4 + 1 feed ao vivo).** É o maior volume onde cada IP tem simultaneamente (a) ≥ 4 listas independentes a concordar no snapshot diário **e** (b) presença atual num feed ao vivo, e onde os FP residuais medidos se mantêm no mesmo valor baixo do estrito. Passa de 1 388 para ~3 550 IPs (×2,6). O agressivo duplica de novo a cobertura com a regra 3 + 1 feed, que tem o mesmo FP visível mas menor suporte independente (nível 3), pelo que fica como opção para deteção ou para quem aceita mais risco.
 
@@ -80,7 +80,7 @@ Cada execução aplica este funil a **cada nível** (contagens reais de 04/12/20
 | 1. Política de evidência + trusted | Regras do nível (tabela acima) + Feodo e blocklist.de `strongips` (sempre) | 2 285 | 5 634 | 11 669 |
 | 2. Exclusão de infraestrutura benigna | Scanners de investigação, CDNs/anycast, DNS público, serviços de vendors, sinkholes, núcleo do GitHub (CIDR) | −896 | −2 083 | −4 256 |
 | 3. Exclusão por PTR | Remove IPs cujo reverse DNS é de scanner conhecido (Shodan, Censys...) | ≈ −5 | ≈ −12 | −18 |
-| 4. Persistência | IP novo espera uma execução (ver abaixo) | ~−1–2 % | ~−1–2 % | — |
+| 4. Persistência | IP novo tem de qualificar em várias execuções horárias seguidas (ver abaixo) | 3 execuções | 2 execuções (leve) | — |
 | 5. `allowlist.txt` / `manual.txt` | A allowlist tem sempre prioridade; o manual acrescenta | — | — | — |
 | **Resultado** | | **~1 400** | **~3 500** | **~7 400** |
 
@@ -116,11 +116,40 @@ Se uma lista de exclusão não puder ser descarregada (exceto 404, lista removid
 
 Depois da exclusão por CIDR, os IPs que sobram são resolvidos por **PTR** (DNS-over-HTTPS, Cloudflare). Se o nome inverso corresponde a um scanner/serviço conhecido (`shodan`, `censys`, `shadowserver`, `binaryedge`, `onyphe`, `leakix`, `stretchoid`, `alphastrike`, `qrator`, ou rótulos `scan`/`scanner`/`probe`/`crawl`/`census`...), o IP é excluído. O padrão está em [`sources.json`](sources.json) (`ptr_exclusion.pattern`). É **best-effort**: se o DNS falhar, o IP mantém-se e repete-se na execução seguinte; os resultados ficam em cache (`state/`), por isso só a primeira execução é demorada (~7 min para ~7 000 IPs). Os IPs *trusted* (Feodo, strongips) não são consultados.
 
-### 4. Frescura e persistência
+### 4. Frescura e persistência (execuções horárias)
 
-- Só entram IPs que as fontes ainda listam **agora** (blocklist.de tem janela de 48 h; o IPsum é reconstruído diariamente). Nenhuma fonte usada fornece datas por IP.
-- **Persistência por nível:** *estrito* (`full`): um IP novo só é publicado se também passou na execução anterior (≥ ~6 h), só os trusted entram logo. *Equilibrado* (`lite`): igual, mas os IPs confirmados por ≥ 2 feeds ao vivo também entram logo. *Agressivo* (`none`): sem espera. O estado (`state/state.json`, não versionado) é guardado na cache do GitHub Actions; sem cache, a execução arranca em modo "bootstrap" (sem exigir persistência).
-- **Trade-off:** o atraso de ~6 h filtra picos e erros transitórios mas atrasa a entrada de ameaças novas; medido em ~1–2 % dos IPs por 4,5 h. Pode mudar o modo em cada nível de [`sources.json`](sources.json) (`"persistence": "full" | "lite" | "none"`).
+- Só entram IPs que as fontes ainda listam **agora** (blocklist.de tem janela de 48 h; o IPsum é reconstruído diariamente, por volta das 02:00 UTC). Nenhuma fonte usada fornece datas por IP.
+- **Persistência por nível, em execuções horárias seguidas** (`min_runs` em [`sources.json`](sources.json)): *estrito* (`full`): um IP novo só entra depois de qualificar em **3** execuções consecutivas (~3 h); só os trusted entram logo. *Equilibrado* (`lite`): **2** execuções, mas IPs confirmados por ≥ 2 feeds ao vivo (e trusted) entram logo. *Agressivo* (`none`): sem espera. Se o IP deixar de qualificar, o contador volta a zero. O estado (`state/state.json`) vive na cache do GitHub Actions; sem cache, a execução arranca em modo "bootstrap" (sem exigir persistência).
+- **Trade-off:** filtra picos transitórios mas atrasa a entrada de ameaças novas em 1–3 h (medido: ~1–2 % dos IPs são novos de uma execução para outra com 4,5 h de intervalo, por isso o custo é pequeno).
+
+## Eliminação contínua de falsos positivos
+
+A cada execução, **todos os IPs já listados são revalidados** (não só os novos) contra a evidência atual, as listas de exclusão atuais e o ficheiro de falsos positivos:
+
+| Situação do IP listado | O que acontece | Motivo em `removals.csv` |
+|---|---|---|
+| Passou a constar de uma lista de exclusão (scanner, CDN, DNS, vendor...) | **Removido de imediato** (todos os níveis) + cooldown de 72 h | `exclusao:<lista>` |
+| O PTR identifica um scanner conhecido | **Removido de imediato** + cooldown de 7 dias | `ptr:<nome>` |
+| Consta de [`falsos-positivos.txt`](falsos-positivos.txt) ou da `allowlist.txt` | **Removido de imediato e nunca mais entra** (ganha ao `manual.txt`, às fontes e a qualquer regra) | `falso-positivo-reportado` / `allowlist` |
+| Deixou de cumprir a política (sem evidência atual) | **Tolerância** (histerese): continua listado até `grace_runs` execuções seguidas sem evidência (estrito 6 h, equilibrado e agressivo 12 h) e depois **expira** + cooldown de 24 h | `expirou:sem-evidencia-N-execucoes` |
+| Voltou a qualificar durante a tolerância | O contador volta a zero (as listas não "piscam") | — |
+
+- **Anti-flap (cooldown):** um IP removido por exclusão, PTR ou expiração não pode reentrar durante o cooldown (24 h / 72 h / 7 dias), **exceto com evidência forte**: trusted ou IPsum ≥ 6 **e** ≥ 2 feeds ao vivo. Depois do cooldown tem de passar outra vez pela persistência. Os falsos positivos reportados são permanentes.
+- **Registo:** cada remoção fica em [`removals.csv`](removals.csv) (`timestamp_utc,nivel,ip,motivo,horas_listado`; rotativo, últimas 5 000 linhas; o histórico completo está no git) e as da última execução em `stats.json` (`remocoes_desta_execucao`, `niveis.<nível>.remocoes_por_motivo`, `falsos_positivos.remocoes_por_motivo` com as contagens de 24 h e 7 dias). Assim a **frequência de FP é acompanhável**: remoções por exclusão/PTR/reportados a dividir pelo tamanho da lista; `history.csv` tem as colunas `*_removidos_validacao` e `*_expirados` por hora.
+- **Imediato vs. tolerante:** o que é *sinal de benignidade* (exclusão, PTR, reporte) sai logo; o que é só *falta de evidência* (as fontes deixaram de listar) tem tolerância, porque feeds ao vivo oscilam e queremos listas coesas.
+
+### Como reportar um falso positivo
+
+1. **Por Issue (recomendado):** [Issues → New issue → *Reportar falso positivo*](https://github.com/nEcOLiNhOO/ioc-feeds/issues/new?template=falso-positivo.yml). Preencha «IP ou CIDR» (um por linha, até 20; só IPs públicos, IPv4 até /24, IPv6 até /48) e o contexto. Se a issue for aberta pelo **dono do repositório** (ou se o dono lhe puser a etiqueta `false-positive`), o workflow [`falso-positivo.yml`](.github/workflows/falso-positivo.yml) valida o input, regista-o em `falsos-positivos.txt`, **remove já o IP das 3 listas**, comenta, fecha a issue e dispara uma atualização. Issues de outras pessoas **não** são processadas automaticamente (revisão manual).
+2. **Por ficheiro:** adicione uma linha a [`falsos-positivos.txt`](falsos-positivos.txt) (`IP-ou-CIDR  # comentário (data)`) e faça commit; na execução seguinte (≤ 1 h) sai das listas e fica registado em `removals.csv`.
+3. **Só para a sua organização:** use [`allowlist.txt`](allowlist.txt). Na Check Point pode ainda usar *Global Exceptions*.
+
+Segurança do fluxo por issue: só o dono pode acioná-lo; o corpo da issue vai por variável de ambiente (nunca interpolado na shell); [`tools/report_fp.py`](tools/report_fp.py) só aceita linhas que sejam IPs/CIDRs válidos e públicos (rejeita blocos grandes, privados e qualquer texto); só os IPs validados, reformatados, são escritos nos ficheiros.
+
+### Frequência e cortesia para com as fontes
+
+- As listas de exclusão (MISP warninglists, GitHub meta) são **cacheadas 24 h** e revalidadas com `ETag`/`If-Modified-Since` (resposta 304); o IPsum, que só muda 1x/dia, é revalidado a cada 4 h; blocklist.de, CINS e ET são revalidados todas as horas com pedidos condicionais (a cache fica em `state/http/`). Se uma fonte falhar usa-se a cache antiga até 7 dias (com aviso); sem cache, a execução aborta e mantém as listas.
+- O PTR (DNS-over-HTTPS) fica em cache 14 dias por IP, com no máximo 4 000 consultas por execução, e uma consulta falhada só se repete passadas 24 h. Em regime normal só se consultam os IPs novos.
 
 ### Monitorização contínua
 
@@ -130,18 +159,19 @@ Cada execução regista, por nível, em [`stats.json`](stats.json) e numa linha 
 |---|---|---|
 | `taxa_benignos_pre_exclusao_pct` | `niveis.<nível>` | % de IPs que cumpriam a política mas eram benignos (scanner/CDN/DNS...). Se subir muito, uma fonte piorou |
 | `removidos_por_ptr` / `ptr.detetados` | `funil`, `ptr` | scanners apanhados por PTR depois da exclusão por CIDR (FP residual detetável) |
-| `rotacao.adicionados` / `removidos` | `niveis.<nível>` | rotação entre execuções (alta = instável). `history.csv`: colunas `*_adicionados`, `*_removidos` |
-| `tempo_de_vida_h.media_atuais` / `media_removidos` | `niveis.<nível>` | idade média dos IPs na lista e tempo de permanência dos já removidos (listas que "envelhecem" mal aumentam o risco de IPs reatribuídos) |
+| `rotacao.adicionados` / `removidos` | `niveis.<nível>` | rotação entre execuções (alta = instável). `history.csv`: `*_adicionados`, `*_removidos` |
+| `remocoes_por_motivo`, `em_tolerancia`, `em_cooldown` | `niveis.<nível>` | por que saem os IPs; quantos estão em tolerância/cooldown |
+| `tempo_de_vida_h.media_atuais` / `media_removidos` | `niveis.<nível>` | idade média dos IPs na lista e tempo de permanência dos já removidos |
 | `confirmados_pct` | `niveis.<nível>` | % de IPs com ≥ 2 feeds ao vivo ou trusted |
 
-O `history.csv` guarda as últimas 1 000 execuções (~8 meses).
+O `history.csv` guarda as últimas ~2 160 execuções (~90 dias de execuções horárias).
 
 ### Salvaguardas
 
 As listas anteriores são mantidas e o workflow falha (o que gera notificação do GitHub) se:
 - o IPsum falhar, estiver desatualizado ou for pequeno demais, ou houver menos de 4 fontes OK;
 - não for possível obter uma lista de exclusão;
-- o total de **qualquer nível** ficar abaixo de 300 IPs, cair mais de 40 % ou crescer mais de 3× face à versão anterior.
+- o total de **qualquer nível** ficar abaixo de 300 IPs, cair mais de 40 % ou crescer mais de 3× face à versão anterior (as remoções por tolerância são graduais, por isso uma falha de fonte não esvazia a lista de uma vez).
 
 Uma fonte secundária indisponível é ignorada e o processo continua.
 
@@ -233,7 +263,7 @@ ioc_feeds add --feed_name spamhaus_drop --transport https \
 ## Utilização local
 
 ```bash
-python3 aggregate.py            # gera as 3 listas, stats.json, history.csv (e state/state.json)
+python3 aggregate.py            # gera as 3 listas, stats.json, history.csv, removals.csv (e state/)
 python3 aggregate.py --dry-run  # só mostra contagens
 python3 aggregate.py --force    # ignora as salvaguardas de tamanho
 python3 -m unittest -v tests/test_aggregate.py
@@ -249,13 +279,18 @@ ips.txt             nível equilibrado (recomendado): cabeçalho # + 1 IP por li
 ips-strict.txt      nível estrito
 ips-aggressive.txt  nível agressivo
 stats.json          funil de validação, taxas de FP e rotação da última atualização
-history.csv         monitorização: uma linha por execução (totais, rotação, % benignos, idade média)
+history.csv         monitorização: uma linha por execução horária (totais, rotação, remoções, % benignos, idade média)
+removals.csv        registo rotativo das remoções (IP, nível, motivo, horas listado)
+falsos-positivos.txt  FP reportados: saem de imediato e nunca mais entram
 sources.json        fontes, níveis (regras de evidência, persistência), PTR e listas de exclusão
-state/              estado local (persistência, tempos de vida, cache de PTR; não versionado, em CI vai para a cache)
+state/              estado local (listados, tolerância, cooldown, persistência, PTR, cache HTTP, histórico; não versionado, em CI vai para a cache)
 allowlist.txt       IPs/CIDRs a excluir sempre
 manual.txt          IPs a incluir sempre
 aggregate.py        agregador
 tools/calibrate.py  calibração das políticas com dados reais
+tools/report_fp.py  validação e aplicação de falsos positivos reportados por issue
 tests/              testes offline
-.github/workflows/update.yml   automação
+.github/workflows/update.yml        automação horária
+.github/workflows/falso-positivo.yml  processa issues de falso positivo (só o dono)
+.github/ISSUE_TEMPLATE/           modelo «Reportar falso positivo»
 ```

@@ -2,14 +2,15 @@ name: Atualizar listas de IPs
 
 on:
   schedule:
-    # 4x por dia (03:17, 09:17, 15:17, 21:17 UTC). O IPsum atualiza por volta das 02:00 UTC,
-    # a ET ~02:40 UTC e blocklist.de/CINS a cada 30-60 min. Minuto 17 evita a hora cheia,
-    # quando o GitHub Actions tem mais atraso/carga.
-    - cron: "17 3,9,15,21 * * *"
+    # De hora a hora, ao minuto 23 (evita a hora cheia, quando o GitHub Actions tem mais atraso).
+    # As fontes ao vivo (blocklist.de, CINS) mudam a cada 30-60 min; o IPsum e diario (~02:00 UTC),
+    # por isso e revalidado por ETag/TTL e nao descarregado todas as horas.
+    - cron: "23 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write   # so para apagar caches de estado antigos
 
 concurrency:
   group: update-ips
@@ -23,11 +24,12 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Testes
-        run: python3 -m unittest -v tests/test_aggregate.py
+        run: python3 -m unittest discover -s tests -v
 
-      - name: Restaurar estado da persistencia (cache)
-        # state/state.json: IPs pendentes por nivel (persistencia), tempos de vida e cache de PTR. Sem
-        # cache (1.a vez ou expirada) o script arranca em modo "bootstrap" (sem exigir persistencia).
+      - name: Restaurar estado (cache)
+        # state/: IPs listados + tolerancia/cooldown/persistencia por nivel, cache PTR, cache HTTP das
+        # warninglists (ETag) e historico horario. Sem cache (1.a vez ou expirada) o script arranca em
+        # modo "bootstrap" (sem exigir persistencia) e volta a descarregar tudo.
         uses: actions/cache/restore@v6
         with:
           path: state
@@ -36,20 +38,38 @@ jobs:
 
       - name: Gerar listas
         # Falha (exit 1) se as salvaguardas dispararem ou se nao for possivel obter as listas de
-        # exclusao; nesse caso as listas anteriores ficam intactas.
+        # exclusao (nem da cache); nesse caso as listas anteriores ficam intactas.
         env:
           GITHUB_TOKEN: ${{ github.token }}   # so para listar os ficheiros do repo MISP (limite de API)
         run: python3 aggregate.py
 
-      - name: Guardar estado da persistencia (cache)
+      - name: Guardar estado (cache)
         uses: actions/cache/save@v6
         with:
           path: state
           key: ioc-state-${{ github.run_id }}
 
-      - name: Commit se houver alteracoes
+      - name: Limpar caches de estado antigos
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git add ips.txt ips-strict.txt ips-aggressive.txt stats.json history.csv
+          # mantem as 3 mais recentes (a atual incluida); falhas aqui nao sao criticas
+          gh cache list --key ioc-state- --sort created_at --order desc --limit 100 --json id --jq '.[3:][].id' 2>/dev/null \
+            | while read -r id; do gh cache delete "$id" || true; done || true
+
+      - name: Commit se houver alteracoes
+        # Commit de hora a hora SO quando os IPs das listas mudam. stats.json, history.csv e removals.csv
+        # vao no mesmo commit; sem alteracoes de IPs, so 1x por dia (03:xx UTC), para o historico e as
+        # estatisticas ficarem atualizados sem gerar 24 commits/dia.
+        run: |
+          git add ips.txt ips-strict.txt ips-aggressive.txt
+          if git diff --cached --quiet; then
+            if [ "$(date -u +%H)" != "03" ]; then
+              echo "Sem alteracoes de IPs."
+              exit 0
+            fi
+          fi
+          git add stats.json history.csv removals.csv 2>/dev/null || git add stats.json history.csv
           if git diff --cached --quiet; then
             echo "Sem alteracoes."
             exit 0

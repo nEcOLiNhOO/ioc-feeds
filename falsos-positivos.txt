@@ -1,0 +1,5 @@
+# Falsos positivos reportados: IPs ou CIDRs que NUNCA devem constar das listas (prioridade máxima:
+# ganham ao manual.txt, às fontes e a qualquer regra, e saem na execução seguinte).
+# Formato: um IP ou CIDR por linha; comentário opcional depois de '#'. Exemplo:
+#   203.0.113.45   # cliente X, reportado na issue #12 (2026-12-04)
+# Reporte por Issue ("Reportar falso positivo") ou edite este ficheiro.

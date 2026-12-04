@@ -1,0 +1,81 @@
+name: Processar falso positivo
+
+# Disparado por issues com a etiqueta "false-positive" (modelo "Reportar falso positivo").
+# Seguranca: so corre se a issue foi aberta PELO DONO do repositorio, ou se foi o DONO a pôr a
+# etiqueta. O corpo da issue nunca e interpolado na shell (vai por variavel de ambiente) e
+# tools/report_fp.py so aceita IPs/CIDRs validados.
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: update-ips
+  cancel-in-progress: false
+
+jobs:
+  falso-positivo:
+    if: >-
+      (github.event.action == 'opened'
+        && github.event.issue.user.login == github.repository_owner
+        && contains(github.event.issue.labels.*.name, 'false-positive'))
+      || (github.event.action == 'labeled'
+        && github.event.label.name == 'false-positive'
+        && github.event.sender.login == github.repository_owner)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Estado da issue
+        id: state
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          echo "state=$(gh issue view "$ISSUE_NUMBER" --json state --jq .state)" >> "$GITHUB_OUTPUT"
+
+      - name: Testes
+        if: steps.state.outputs.state == 'OPEN'
+        run: python3 -m unittest -v tests/test_report_fp.py
+
+      - name: Validar e aplicar
+        if: steps.state.outputs.state == 'OPEN'
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: python3 tools/report_fp.py --comment-file "$RUNNER_TEMP/comment.md" --result-file "$RUNNER_TEMP/result.txt"
+
+      - name: Commit
+        if: steps.state.outputs.state == 'OPEN'
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          git add falsos-positivos.txt ips.txt ips-strict.txt ips-aggressive.txt
+          if git diff --cached --quiet; then
+            echo "Sem alteracoes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "fix: falso positivo reportado na issue #${ISSUE_NUMBER}"
+          git pull --rebase
+          git push
+
+      - name: Responder, fechar e atualizar
+        if: steps.state.outputs.state == 'OPEN'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body-file "$RUNNER_TEMP/comment.md"
+          if grep -q '^close' "$RUNNER_TEMP/result.txt"; then
+            gh issue close "$ISSUE_NUMBER" --reason completed
+          fi
+          if grep -q '^changed' "$RUNNER_TEMP/result.txt"; then
+            gh workflow run update.yml || true
+          fi

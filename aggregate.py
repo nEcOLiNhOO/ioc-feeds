@@ -34,11 +34,14 @@ import bisect
 import concurrent.futures
 import datetime
 import email.utils
+import gzip
+import hashlib
 import ipaddress
 import json
 import os
 import re
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -53,7 +56,6 @@ MANUAL_FILE = ROOT / "manual.txt"
 STATE_DIR = ROOT / "state"
 STATE_FILE = STATE_DIR / "state.json"
 HISTORY_FILE = ROOT / "history.csv"
-HISTORY_MAX_ROWS = 1000
 
 USER_AGENT = "ioc-feed-aggregator/3.0 (+https://github.com/nEcOLiNhOO/ioc-feeds)"
 TIMEOUT = 60
@@ -239,10 +241,12 @@ def nets_from_strings(items) -> list:
 
 # --------------------------------------------------------------------------- download
 
-def fetch(url: str) -> str:
+def _request(url: str, extra_headers: dict | None = None):
+    """GET HTTPS com retries. Devolve (status, headers_lower, bytes). 304 devolve (304, headers, b'').
+    404 -> HTTPNotFound; outras falhas -> RuntimeError."""
     if not url.lower().startswith("https://"):
         raise ValueError("apenas HTTPS e permitido")
-    headers = {"User-Agent": USER_AGENT}
+    headers = {"User-Agent": USER_AGENT, **(extra_headers or {})}
     token = os.environ.get("GITHUB_TOKEN")
     if token and urllib.parse.urlparse(url).hostname == "api.github.com":
         headers["Authorization"] = f"Bearer {token}"
@@ -252,10 +256,13 @@ def fetch(url: str) -> str:
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
                 data = resp.read(MAX_BYTES + 1)
+                hdrs = {k.lower(): v for k, v in resp.headers.items()}
             if len(data) > MAX_BYTES:
                 raise ValueError("resposta demasiado grande")
-            return data.decode("utf-8", errors="replace")
+            return 200, hdrs, data
         except urllib.error.HTTPError as exc:
+            if exc.code == 304:
+                return 304, {k.lower(): v for k, v in exc.headers.items()}, b""
             if exc.code == 404:
                 raise HTTPNotFound(url) from exc
             last = exc
@@ -264,6 +271,99 @@ def fetch(url: str) -> str:
         if attempt < RETRIES:
             time.sleep(2 * attempt)
     raise RuntimeError(str(last))
+
+
+def fetch(url: str) -> str:
+    return _request(url)[2].decode("utf-8", errors="replace")
+
+
+class CachedFetcher:
+    """Fetch com cache em disco e pedidos condicionais (ETag / If-Modified-Since).
+
+    - dentro do TTL da regra (por substring do URL) nao faz pedido nenhum;
+    - fora do TTL revalida com If-None-Match/If-Modified-Since (304 = reutiliza a cache);
+    - se a rede falhar usa a cache ate `max_stale_hours` (com aviso); sem cache propaga o erro.
+    Corpo guardado em gzip. Seguro entre threads (um ficheiro por URL)."""
+
+    def __init__(self, cache_dir: Path, cfg: dict | None = None, requester=None, clock=time.time):
+        cfg = cfg or {}
+        self.dir = Path(cache_dir)
+        self.rules = cfg.get("rules", [])
+        self.default_ttl = float(cfg.get("default_ttl_minutes", 0))
+        self.max_stale = float(cfg.get("max_stale_hours", 168)) * 3600
+        self.requester = requester or _request
+        self.clock = clock
+        self.stats = {"rede": 0, "cache": 0, "nao_modificado": 0, "obsoleta": 0}
+        self._lock = threading.Lock()
+        self.dir.mkdir(parents=True, exist_ok=True)
+
+    def _count(self, k: str) -> None:
+        with self._lock:
+            self.stats[k] += 1
+
+    def ttl_for(self, url: str) -> float:
+        for r in self.rules:
+            if r["match"] in url:
+                return float(r["ttl_minutes"]) * 60
+        return self.default_ttl * 60
+
+    def _paths(self, url: str):
+        key = hashlib.sha256(url.encode()).hexdigest()[:32]
+        return self.dir / f"{key}.gz", self.dir / f"{key}.json"
+
+    def _load(self, url: str):
+        body_p, meta_p = self._paths(url)
+        try:
+            meta = json.loads(meta_p.read_text())
+            text = gzip.decompress(body_p.read_bytes()).decode("utf-8", errors="replace")
+            return meta, text
+        except (OSError, ValueError, EOFError):
+            return None, None
+
+    def _save(self, url: str, data: bytes, meta: dict) -> None:
+        body_p, meta_p = self._paths(url)
+        write_bytes_atomic(body_p, gzip.compress(data, 6))
+        write_bytes_atomic(meta_p, json.dumps(meta).encode())
+
+    def __call__(self, url: str) -> str:
+        meta, text = self._load(url)
+        now = self.clock()
+        if meta is not None:
+            age = now - float(meta.get("fetched_at", 0))
+            if age < self.ttl_for(url):
+                self._count("cache")
+                return text
+        headers = {}
+        if meta is not None:
+            if meta.get("etag"):
+                headers["If-None-Match"] = meta["etag"]
+            if meta.get("last_modified"):
+                headers["If-Modified-Since"] = meta["last_modified"]
+        try:
+            status, hdrs, data = self.requester(url, headers)
+        except HTTPNotFound:
+            raise
+        except Exception as exc:  # noqa: BLE001
+            if meta is not None and now - float(meta.get("fetched_at", 0)) <= self.max_stale:
+                log(f"[aviso] {url}: {exc}; a usar cache antiga")
+                self._count("obsoleta")
+                return text
+            raise
+        if status == 304 and meta is not None:
+            meta["fetched_at"] = now
+            write_bytes_atomic(self._paths(url)[1], json.dumps(meta).encode())
+            self._count("nao_modificado")
+            return text
+        self._save(url, data, {"etag": hdrs.get("etag"), "last_modified": hdrs.get("last-modified"),
+                               "fetched_at": now})
+        self._count("rede")
+        return data.decode("utf-8", errors="replace")
+
+
+def write_bytes_atomic(path: Path, data: bytes) -> None:
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_bytes(data)
+    os.replace(tmp, path)
 
 
 # --------------------------------------------------------------------------- sources
@@ -395,6 +495,17 @@ def load_exclusions(cfg: dict, fetcher):
 
 # --------------------------------------------------------------------------- core
 
+FP_FILE = ROOT / "falsos-positivos.txt"
+REMOVALS_FILE = ROOT / "removals.csv"
+STATE_HISTORY_FILE = STATE_DIR / "history.csv"
+HTTP_CACHE_DIR = STATE_DIR / "http"
+STATE_VERSION = 4
+REMOVALS_MAX_ROWS = 5000
+PTR_TTL_DAYS = 14
+PTR_FAIL_BACKOFF_H = 24
+DEFAULT_COOLDOWN_H = {"expirou": 24, "exclusao": 72, "ptr": 168}
+DEFAULT_OVERRIDE = {"ipsum_min": 6, "fresh_min": 2}
+
 DEFAULT_TIERS = [{"name": "balanced", "label": "equilibrado", "file": "ips.txt", "default": True,
                   "rules": [{"ipsum_min": 5, "fresh_min": 1}], "persistence": "lite"}]
 PERSISTENCE_MODES = ("full", "lite", "none")
@@ -408,12 +519,23 @@ def get_tiers(cfg: dict) -> list:
     tiers = cfg.get("tiers") or DEFAULT_TIERS
     seen = set()
     for t in tiers:
-        if t.get("persistence", "lite") not in PERSISTENCE_MODES:
-            raise SystemExit(f"persistence invalida no nivel {t.get('name')}: {t.get('persistence')}")
+        mode = t.get("persistence", "lite")
+        if mode not in PERSISTENCE_MODES:
+            raise SystemExit(f"persistence invalida no nivel {t.get('name')}: {mode}")
         if t["file"] in seen:
             raise SystemExit(f"ficheiro repetido nos niveis: {t['file']}")
         seen.add(t["file"])
+        for k in ("min_runs", "grace_runs"):
+            if k in t and (not isinstance(t[k], int) or t[k] < 1):
+                raise SystemExit(f"{k} invalido no nivel {t.get('name')}: {t[k]}")
     return tiers
+
+
+def tier_params(t: dict) -> tuple:
+    """(modo, min_runs, grace_runs)"""
+    mode = t.get("persistence", "lite")
+    min_runs = 1 if mode == "none" else int(t.get("min_runs", 2))
+    return mode, min_runs, int(t.get("grace_runs", 6))
 
 
 def describe_rules(rules: list) -> str:
@@ -424,6 +546,11 @@ def describe_rules(rules: list) -> str:
             p += f" + {r['fresh_min']} feed(s) ao vivo"
         parts.append(p)
     return " ou ".join(parts)
+
+
+def net_index(singles, nets) -> PrefixIndex:
+    allnets = list(nets) + [ipaddress.ip_network(ip) for ip in singles]
+    return PrefixIndex(allnets)
 
 
 def make_doh_resolver(pcfg: dict):
@@ -452,20 +579,35 @@ def make_doh_resolver(pcfg: dict):
     return resolve
 
 
-def ptr_scan(candidates, cache: dict, pcfg: dict, resolver):
-    """Resolve PTR (com cache) e devolve (flagged:set, novos_cache:dict, info). Best-effort."""
+def ptr_scan(candidates, cache: dict, fails: dict, pcfg: dict, resolver, now_ts: float):
+    """Resolve PTR com cache (TTL) e backoff de falhas. Devolve (flagged, cache_novo, fails_novo, info).
+    cache: {ip: [nome, ts]}; fails: {ip: ts}. Best-effort."""
     pattern = re.compile(pcfg["pattern"], re.I)
-    max_lookups = int(pcfg.get("max_lookups", 12000))
-    max_seconds = float(pcfg.get("max_seconds", 900))
+    max_lookups = int(pcfg.get("max_lookups", 4000))
+    max_seconds = float(pcfg.get("max_seconds", 600))
     workers = int(pcfg.get("workers", 16))
+    ttl = float(pcfg.get("ttl_days", PTR_TTL_DAYS)) * 86400
+    backoff = float(pcfg.get("fail_backoff_hours", PTR_FAIL_BACKOFF_H)) * 3600
     new_cache: dict = {}
+    new_fails: dict = {}
     todo = []
+    waiting = 0
+    fresh_hits = 0
     for ip in candidates:
         k = str(ip)
-        if k in cache:
-            new_cache[k] = cache[k]
-        else:
-            todo.append(ip)
+        ent = cache.get(k)
+        if ent is not None:
+            new_cache[k] = ent                      # mantem ate ser renovada
+        if ent is not None and now_ts - ent[1] < ttl:
+            fresh_hits += 1
+            continue
+        if k in fails and now_ts - fails[k] < backoff:
+            new_fails[k] = fails[k]
+            waiting += 1
+            continue
+        todo.append(ip)
+    # as mais antigas/novas primeiro: sem cache antes de renovacoes
+    todo.sort(key=lambda i: (str(i) in new_cache, ))
     todo = todo[:max_lookups]
     started = time.monotonic()
     done = failed = skipped = 0
@@ -479,31 +621,56 @@ def ptr_scan(candidates, cache: dict, pcfg: dict, resolver):
             for ip, res in zip(part, pool.map(resolver, part)):
                 if res is None:
                     failed += 1
+                    new_fails[str(ip)] = now_ts
                 else:
-                    new_cache[str(ip)] = res
+                    new_cache[str(ip)] = [res, now_ts]
                     done += 1
-    flagged = {ip for ip in candidates if pattern.search(new_cache.get(str(ip), "") or "")}
+    # entradas fora dos candidatos: mantem so enquanto dentro do TTL
+    for k, ent in cache.items():
+        if k not in new_cache and now_ts - ent[1] < ttl:
+            new_cache[k] = ent
+    flagged = {ip for ip in candidates if pattern.search((new_cache.get(str(ip)) or ["", 0])[0] or "")}
     unresolved = sum(1 for ip in candidates if str(ip) not in new_cache)
     info = {"consultas": done, "falhadas": failed, "adiadas_por_limite": skipped,
-            "em_cache": len(new_cache) - done, "sem_resolucao": unresolved, "detetados": len(flagged)}
-    return flagged, new_cache, info
+            "em_espera_apos_falha": waiting, "em_cache": fresh_hits,
+            "sem_resolucao": unresolved, "detetados": len(flagged)}
+    return flagged, new_cache, new_fails, info
+
+
+def kind_of(reason: str) -> str:
+    return reason.split(":", 1)[0]
 
 
 def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=None,
           now: datetime.datetime | None = None):
-    """Devolve (resultados:{nivel:[ips str]}, stats, novo_estado).
-    `fetcher` e `resolver` injetaveis para testes. prev_state=None -> bootstrap (persistencia nao aplicada)."""
+    """Devolve (resultados:{nivel:[ips str]}, stats, novo_estado). stats['_removals'] tem as remocoes.
+    `fetcher` e `resolver` injetaveis para testes. prev_state=None -> bootstrap (persistencia nao aplicada).
+
+    Por IP listado, em cada execucao: remocao IMEDIATA se cair numa lista de exclusao, PTR de scanner,
+    falsos-positivos.txt ou allowlist; sem evidencia atual -> histerese (grace_runs execucoes) e depois
+    expira. IPs removidos ficam em cooldown (nao voltam sem evidencia forte)."""
     tiers = get_tiers(cfg)
     if now is None:
         now = datetime.datetime.now(datetime.timezone.utc)
     now_ts = now.timestamp()
-    allow_singles, allow_nets = load_networks(ALLOW_FILE)
+    allow_idx = net_index(*load_networks(ALLOW_FILE))
+    fp_singles, fp_nets = load_networks(FP_FILE)
+    fp_idx = net_index(fp_singles, fp_nets)
     manual = load_manual(MANUAL_FILE)
+    cd_cfg = cfg.get("cooldown", {})
+    cooldown_h = {**DEFAULT_COOLDOWN_H, **cd_cfg.get("hours", {})}
+    override = {**DEFAULT_OVERRIDE, **cd_cfg.get("override", {})}
 
     trusted, scored, fresh, per_source, ok, required_failed = collect_sources(cfg, fetcher)
     excl, info_idx, ex_status = load_exclusions(cfg, fetcher)
     fresh_sets = list(fresh.values())
     fc_map = {ip: sum(1 for s in fresh_sets if ip in s) for ip in scored}
+
+    prev_tiers = (prev_state or {}).get("tiers", {})
+
+    def prev_listed_of(name):
+        return {ipaddress.ip_address(k): v for k, v in prev_tiers.get(name, {}).get("listed", {}).items()}
+    prev_listed = {t["name"]: prev_listed_of(t["name"]) for t in tiers}
 
     # --- evidencia por nivel ---------------------------------------------------------
     qual: dict = {}
@@ -524,116 +691,159 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
         qual[t["name"]] = q | trusted
         rule_hits[t["name"]] = hits
     union = set().union(*qual.values())
+    all_listed = set().union(*prev_listed.values()) if prev_listed else set()
 
-    # --- exclusao de infraestrutura benigna (feita uma vez sobre a uniao) ----------------
+    # --- exclusao de infraestrutura benigna: candidatos + IPs ja listados (revalidacao) ----
     exclusion_hits = {n: 0 for n in excl}
     samples: dict = {n: [] for n in excl}
-    benign: set = set()
-    for ip in sorted(union, key=lambda i: (i.version, int(i))):
+    benign_by: dict = {}
+    for ip in sorted(union | all_listed, key=lambda i: (i.version, int(i))):
         matched = [n for n, idx in excl.items() if ip in idx]
         if matched:
-            benign.add(ip)
-            for n in matched:
-                exclusion_hits[n] += 1
-            if len(samples[matched[0]]) < SAMPLES_PER_LIST:
-                samples[matched[0]].append(str(ip))
+            benign_by[ip] = matched[0]
+            if ip in union:
+                for n in matched:
+                    exclusion_hits[n] += 1
+                if len(samples[matched[0]]) < SAMPLES_PER_LIST:
+                    samples[matched[0]].append(str(ip))
+    benign = set(benign_by)
     exclusion_hits = {n: c for n, c in sorted(exclusion_hits.items(), key=lambda kv: (-kv[1], kv[0])) if c}
     removed_samples = [{"ip": s, "reason": n} for n in exclusion_hits for s in samples[n]][:MAX_SAMPLES]
-    after_excl = union - benign
+    benign_union = benign & union
 
-    # --- exclusao por PTR (scanners conhecidos; best-effort) --------------------------
+    # --- exclusao por PTR (scanners que as warninglists nao conhecem; best-effort) ----------
     pcfg = cfg.get("ptr_exclusion") or {}
     ptr_flagged: set = set()
+    ptr_name: dict = {}
     new_ptr_cache: dict = {}
+    new_ptr_fails: dict = {}
     ptr_info = {"ativo": False}
     if pcfg.get("enabled") and pcfg.get("pattern"):
         resolver = resolver or make_doh_resolver(pcfg)
-        cache = (prev_state or {}).get("ptr", {})
-        ordered = sorted(after_excl - trusted, key=lambda i: (i.version, int(i)))
-        ptr_flagged, new_ptr_cache, pinfo = ptr_scan(ordered, cache, pcfg, resolver)
-        ptr_info = {"ativo": True, **pinfo}
-        ptr_samples = [{"ip": str(i), "ptr": new_ptr_cache.get(str(i), "")} for i in sorted(ptr_flagged, key=int)[:20]]
-        ptr_info["exemplos"] = ptr_samples
-        log(f"[ptr] consultas={pinfo['consultas']} cache={pinfo['em_cache']} falhadas={pinfo['falhadas']} "
+        cache = {}
+        for k, v in (prev_state or {}).get("ptr", {}).items():
+            cache[k] = v if isinstance(v, list) else [v, now_ts]
+        fails = (prev_state or {}).get("ptr_fail", {})
+        cands = sorted(((union | all_listed) - benign) - trusted, key=lambda i: (i.version, int(i)))
+        ptr_flagged, new_ptr_cache, new_ptr_fails, pinfo = ptr_scan(cands, cache, fails, pcfg, resolver, now_ts)
+        ptr_name = {ip: new_ptr_cache[str(ip)][0] for ip in ptr_flagged}
+        ptr_info = {"ativo": True, **pinfo,
+                    "exemplos": [{"ip": str(i), "ptr": ptr_name[i]} for i in sorted(ptr_flagged, key=int)[:20]]}
+        log(f"[ptr] consultas={pinfo['consultas']} falhadas={pinfo['falhadas']} em_espera={pinfo['em_espera_apos_falha']} "
             f"adiadas={pinfo['adiadas_por_limite']} detetados={pinfo['detetados']}")
-    after_ptr = after_excl - ptr_flagged
 
     manual_ok = {ip for ip in manual if is_public(ip)}
     if len(manual_ok) != len(set(manual)):
         log("[aviso] manual.txt: IPs nao publicos foram ignorados")
 
-    def allowed(ip) -> bool:
-        return ip in allow_singles or any(ip in n for n in allow_nets if n.version == ip.version)
+    def strong(ip) -> bool:
+        return ip in trusted or (scored.get(ip, 0) >= override["ipsum_min"]
+                                 and fc_map.get(ip, 0) >= override["fresh_min"])
 
-    prev_tiers = (prev_state or {}).get("tiers", {})
     results: dict = {}
     tier_stats: dict = {}
     new_tiers_state: dict = {}
+    all_removals: list = []
     for t in tiers:
         name = t["name"]
         q = qual[name]
-        kept = q & after_ptr
-        mode = t.get("persistence", "lite")
+        mode, min_runs, grace = tier_params(t)
         pstate = prev_tiers.get(name)
-        if prev_state is None or pstate is None:
-            pmode, held_back = "bootstrap", 0
-            published = set(kept)
-        elif mode == "none":
-            pmode, held_back = "desativada", 0
-            published = set(kept)
-        else:
-            pmode = "ativa-" + mode
-            prev_pending = {ipaddress.ip_address(x) for x in pstate.get("pending", [])}
-
-            def exempt(ip, mode=mode):
-                return ip in trusted or (mode == "lite" and fc_map.get(ip, 0) >= 2)
-            published = {ip for ip in kept if ip in prev_pending or exempt(ip)}
-            held_back = len(kept) - len(published)
-        combined = published | manual_ok
-        removed_allow = {ip for ip in combined if allowed(ip)}
-        final_set = combined - removed_allow
-        final = sorted(final_set, key=lambda i: (i.version, int(i)))
-        results[name] = [str(i) for i in final]
-
-        # monitorizacao: rotacao e tempo de vida
-        since_prev = {k: v for k, v in (pstate or {}).get("since", {}).items()}
-        have_prev = pstate is not None
-        since = {str(ip): since_prev.get(str(ip), now_ts) for ip in final}
-        added = [k for k in since if k not in since_prev] if have_prev else None
-        removed = [k for k in since_prev if k not in since] if have_prev else None
+        bootstrap = prev_state is None or pstate is None
+        kept = {ip for ip in q if ip not in benign and ip not in ptr_flagged}   # evidencia + validacao
+        cool = {ipaddress.ip_address(k): v for k, v in (pstate or {}).get("cool", {}).items() if v[0] > now_ts}
+        eligible = {ip for ip in kept if ip not in fp_idx and ip not in allow_idx
+                    and not (ip in cool and not strong(ip))}
+        prev_l = prev_listed[name]
+        listed: dict = {}
+        removals: list = []
         life_n = int((pstate or {}).get("life_n", 0))
         life_sum = float((pstate or {}).get("life_sum_h", 0.0))
-        if removed:
-            life_n += len(removed)
-            life_sum += sum((now_ts - since_prev[k]) / 3600 for k in removed)
-        ages = [(now_ts - v) / 3600 for v in since.values()]
+        for ip, (since, miss) in prev_l.items():
+            reason = None
+            cool_kind = None
+            if ip in fp_idx:
+                reason = "falso-positivo-reportado"
+            elif ip in allow_idx:
+                reason = "allowlist"
+            elif ip in benign:
+                reason, cool_kind = f"exclusao:{benign_by[ip]}", "exclusao"
+            elif ip in ptr_flagged:
+                reason, cool_kind = f"ptr:{ptr_name.get(ip, '')}", "ptr"
+            elif ip in eligible or ip in kept:
+                listed[ip] = [since, 0]
+            elif miss + 1 > grace:
+                reason, cool_kind = f"expirou:sem-evidencia-{grace + 1}-execucoes", "expirou"
+            else:
+                listed[ip] = [since, miss + 1]
+            if reason is not None:
+                hours = round((now_ts - since) / 3600, 1)
+                removals.append({"nivel": name, "ip": str(ip), "motivo": reason, "horas_listado": hours})
+                life_n += 1
+                life_sum += hours
+                if cool_kind:
+                    cool[ip] = [now_ts + cooldown_h[cool_kind] * 3600, reason]
+        prev_streak = {ipaddress.ip_address(k): v for k, v in (pstate or {}).get("streak", {}).items()}
+        streak: dict = {}
+        for ip in sorted(eligible - set(listed), key=lambda i: (i.version, int(i))):
+            n = prev_streak.get(ip, 0) + 1
+            exempt = ip in trusted or (mode == "lite" and fc_map.get(ip, 0) >= 2)
+            if bootstrap or mode == "none" or n >= min_runs or exempt:
+                listed[ip] = [now_ts, 0]
+            else:
+                streak[ip] = n
+        listed_set = set(listed)
+        combined = listed_set | manual_ok
+        manual_blocked = {ip for ip in manual_ok if ip in fp_idx or ip in allow_idx}
+        final_set = combined - manual_blocked
+        final = sorted(final_set, key=lambda i: (i.version, int(i)))
+        results[name] = [str(i) for i in final]
+        allow_hit = {ip for ip in (kept | set(prev_l) | manual_ok) if ip in allow_idx}
+        fp_hit = {ip for ip in (kept | set(prev_l) | manual_ok) if ip in fp_idx}
+
+        added = [ip for ip in listed_set if ip not in prev_l] if not bootstrap else None
+        removed_n = len([r for r in removals]) if not bootstrap else None
+        ages = [(now_ts - v[0]) / 3600 for v in listed.values()]
         confirmed = sum(1 for ip in final_set if ip in trusted or fc_map.get(ip, 0) >= 2)
         benign_q = len(q & benign)
+        by_kind: dict = {}
+        for r in removals:
+            by_kind[kind_of(r["motivo"])] = by_kind.get(kind_of(r["motivo"]), 0) + 1
         tier_stats[name] = {
             "ficheiro": t["file"],
             "descricao": describe_rules(t["rules"]),
             "regras": [{"ipsum_min": r["ipsum_min"], "fresh_min": r.get("fresh_min", 0), "ips": rule_hits[name][i]}
                        for i, r in enumerate(t["rules"])],
-            "persistencia": {"modo": pmode, "retidos_1a_vez": held_back},
+            "persistencia": {"modo": "bootstrap" if bootstrap else ("desativada" if mode == "none" else f"ativa-{mode}"),
+                             "execucoes_minimas": min_runs, "tolerancia_execucoes": grace,
+                             "retidos_1a_vez": len(streak)},
             "qualificados": len(q),
             "benignos_antes_da_exclusao": benign_q,
             "taxa_benignos_pre_exclusao_pct": round(100 * benign_q / len(q), 1) if q else 0.0,
             "removidos_por_ptr": len((q - benign) & ptr_flagged),
             "apos_exclusao": len(kept),
+            "elegiveis": len(eligible),
+            "em_tolerancia": sum(1 for v in listed.values() if v[1] > 0),
+            "em_cooldown": len(cool),
             "manual": len(manual_ok),
-            "removidos_por_allowlist": len(removed_allow),
+            "removidos_por_allowlist": len(allow_hit),
+            "removidos_por_falso_positivo": len(fp_hit),
             "total": len(final),
             "confirmados": confirmed,
             "confirmados_pct": round(100 * confirmed / len(final), 1) if final else 0.0,
-            "rotacao": {"adicionados": None if added is None else len(added),
-                        "removidos": None if removed is None else len(removed)},
+            "rotacao": {"adicionados": None if added is None else len(added), "removidos": removed_n},
+            "remocoes_por_motivo": by_kind,
             "tempo_de_vida_h": {
                 "media_atuais": round(sum(ages) / len(ages), 1) if ages else 0.0,
                 "media_removidos": round(life_sum / life_n, 1) if life_n else None,
                 "removidos_total": life_n},
         }
-        new_tiers_state[name] = {"pending": sorted(str(i) for i in kept), "since": since,
-                                 "life_n": life_n, "life_sum_h": round(life_sum, 3)}
+        all_removals.extend(removals)
+        new_tiers_state[name] = {
+            "listed": {str(ip): v for ip, v in listed.items()},
+            "streak": {str(ip): n for ip, n in streak.items()},
+            "cool": {str(ip): v for ip, v in cool.items()},
+            "life_n": life_n, "life_sum_h": round(life_sum, 3)}
 
     default = next((t for t in tiers if t.get("default")), tiers[0])
     default_final = {ipaddress.ip_address(x) for x in results[default["name"]]}
@@ -655,11 +865,13 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
             "ipsum_ips_publicos": len(scored),
             "trusted": len(trusted),
             "evidencia_total_uniao_dos_niveis": len(union),
-            "removidos_por_exclusao": len(benign),
-            "removidos_por_ptr": len(ptr_flagged),
-            "apos_exclusao": len(after_ptr),
+            "removidos_por_exclusao": len(benign_union),
+            "removidos_por_ptr": len(ptr_flagged & union),
+            "apos_exclusao": len(union - benign - ptr_flagged),
         },
         "niveis": tier_stats,
+        "falsos_positivos": {"entradas_no_ficheiro": len(fp_singles) + len(fp_nets)},
+        "remocoes_desta_execucao": all_removals[:200],
         "exclusao_por_lista": exclusion_hits,
         "exemplos_removidos": removed_samples,
         "ptr": ptr_info,
@@ -667,8 +879,10 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
         "listas_exclusao_estado": {n: s for n, s in sorted(ex_status.items()) if s != "ok"},
         "listas_exclusao_usadas": len(excl),
         "sources": per_source,
+        "_removals": all_removals,
     }
-    new_state = {"version": 3, "updated": now_ts, "ptr": new_ptr_cache, "tiers": new_tiers_state}
+    new_state = {"version": STATE_VERSION, "updated": now_ts, "ptr": new_ptr_cache, "ptr_fail": new_ptr_fails,
+                 "tiers": new_tiers_state}
     return results, stats, new_state
 
 
@@ -683,14 +897,31 @@ def previous_count(path: Path) -> int:
     return count_ip_lines(path.read_text(encoding="utf-8"))
 
 
+def migrate_v3(data: dict) -> dict:
+    """Estado v3 (since/pending) -> v4 (listed/streak/cool)."""
+    now_ts = data.get("updated", time.time())
+    tiers = {}
+    for name, t in data.get("tiers", {}).items():
+        since = t.get("since", {})
+        pending = t.get("pending", [])
+        tiers[name] = {"listed": {ip: [ts, 0] for ip, ts in since.items()},
+                       "streak": {ip: 1 for ip in pending if ip not in since},
+                       "cool": {}, "life_n": t.get("life_n", 0), "life_sum_h": t.get("life_sum_h", 0.0)}
+    return {"version": STATE_VERSION, "updated": now_ts,
+            "ptr": {k: [v, now_ts] for k, v in data.get("ptr", {}).items()}, "ptr_fail": {}, "tiers": tiers}
+
+
 def load_state(path: Path = STATE_FILE) -> dict | None:
     """None se nao existir (ou for invalido) -> bootstrap."""
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
-        if isinstance(data, dict) and data.get("version") == 3:
-            return data
     except (OSError, ValueError):
-        pass
+        return None
+    if isinstance(data, dict):
+        if data.get("version") == STATE_VERSION:
+            return data
+        if data.get("version") == 3:
+            return migrate_v3(data)
     return None
 
 
@@ -751,33 +982,88 @@ def write_atomic(path: Path, content: str) -> None:
     os.replace(tmp, path)
 
 
+# --------------------------------------------------------------------------- monitorizacao
+
+HISTORY_MAX_ROWS = 24 * 90   # ~90 dias de execucoes horarias
+REMOVAL_COLS = "timestamp_utc,nivel,ip,motivo,horas_listado"
+VALIDATION_KINDS = ("exclusao", "ptr", "falso-positivo-reportado", "allowlist")
+
+
 def history_row(stats: dict, tiers: list) -> tuple:
     cols = ["timestamp_utc"]
     row = [stats["gerado_em"]]
     for t in tiers:
         n = t["name"]
         s = stats["niveis"][n]
-        cols += [f"{n}_total", f"{n}_adicionados", f"{n}_removidos", f"{n}_benignos_pre_pct",
-                 f"{n}_idade_media_h"]
+        k = s["remocoes_por_motivo"]
+        cols += [f"{n}_total", f"{n}_adicionados", f"{n}_removidos", f"{n}_removidos_validacao",
+                 f"{n}_expirados", f"{n}_benignos_pre_pct", f"{n}_idade_media_h"]
         row += [s["total"], "" if s["rotacao"]["adicionados"] is None else s["rotacao"]["adicionados"],
                 "" if s["rotacao"]["removidos"] is None else s["rotacao"]["removidos"],
+                sum(k.get(x, 0) for x in VALIDATION_KINDS), k.get("expirou", 0),
                 s["taxa_benignos_pre_exclusao_pct"], s["tempo_de_vida_h"]["media_atuais"]]
     cols.append("ptr_scanners_detetados")
     row.append(stats["funil"]["removidos_por_ptr"])
     return cols, [str(x) for x in row]
 
 
-def append_history(stats: dict, tiers: list, path: Path = HISTORY_FILE) -> None:
+def append_history(stats: dict, tiers: list, path: Path = STATE_HISTORY_FILE, seed: Path | None = None,
+                   max_rows: int = HISTORY_MAX_ROWS) -> str:
+    """Acrescenta uma linha (ao estado; se nao existir, parte de `seed`). Devolve o conteudo final."""
     cols, row = history_row(stats, tiers)
     header = ",".join(cols)
     lines: list = []
+    for src in (path, seed):
+        if src is not None and src.exists():
+            existing = src.read_text(encoding="utf-8").splitlines()
+            if existing and existing[0] == header:
+                lines = existing[1:]
+            break
+    lines.append(",".join(row))
+    lines = lines[-max_rows:]
+    content = header + "\n" + "\n".join(lines) + "\n"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    write_atomic(path, content)
+    return content
+
+
+def append_removals(rows: list, now: datetime.datetime, path: Path = REMOVALS_FILE,
+                    max_rows: int = REMOVALS_MAX_ROWS) -> None:
+    """Registo (rotativo) de remocoes de IPs listados, com motivo. So reescreve se houver remocoes."""
+    if not rows:
+        return
+    ts = now.astimezone(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+    lines: list = []
     if path.exists():
         existing = path.read_text(encoding="utf-8").splitlines()
-        if existing and existing[0] == header:
+        if existing and existing[0] == REMOVAL_COLS:
             lines = existing[1:]
-    lines.append(",".join(row))
-    lines = lines[-HISTORY_MAX_ROWS:]
-    write_atomic(path, header + "\n" + "\n".join(lines) + "\n")
+    for r in rows:
+        motivo = r["motivo"].replace(",", ";")
+        lines.append(f"{ts},{r['nivel']},{r['ip']},{motivo},{r['horas_listado']}")
+    write_atomic(path, REMOVAL_COLS + "\n" + "\n".join(lines[-max_rows:]) + "\n")
+
+
+def removal_frequency(path: Path, now: datetime.datetime) -> dict:
+    """Contagem de remocoes por motivo nas ultimas 24 h e 7 dias (a partir de removals.csv)."""
+    out = {"24h": {}, "7d": {}}
+    if not path.exists():
+        return out
+    for line in path.read_text(encoding="utf-8").splitlines()[1:]:
+        parts = line.split(",")
+        if len(parts) < 5:
+            continue
+        try:
+            ts = datetime.datetime.strptime(parts[0], "%Y-%m-%d %H:%M:%S UTC").replace(tzinfo=datetime.timezone.utc)
+        except ValueError:
+            continue
+        age = (now - ts).total_seconds()
+        kind = kind_of(parts[3])
+        if age <= 7 * 86400:
+            out["7d"][kind] = out["7d"].get(kind, 0) + 1
+            if age <= 86400:
+                out["24h"][kind] = out["24h"].get(kind, 0) + 1
+    return out
 
 
 def log_summary(stats: dict, olds: dict) -> None:
@@ -793,16 +1079,16 @@ def log_summary(stats: dict, olds: dict) -> None:
         log(f"    {n}: {c}")
     for name, s in stats["niveis"].items():
         p = s["persistencia"]
-        log(f"[{name}] {s['descricao']}: qualificados {s['qualificados']} (benignos pre-exclusao "
-            f"{s['taxa_benignos_pre_exclusao_pct']}%) -> apos exclusao {s['apos_exclusao']} -> "
-            f"persistencia {p['modo']} (retidos {p['retidos_1a_vez']}) -> TOTAL {s['total']} "
-            f"(anterior {olds.get(name, 0)}; +{s['rotacao']['adicionados']} / -{s['rotacao']['removidos']})")
+        log(f"[{name}] elegiveis {s['elegiveis']} | persistencia {p['modo']} (retidos {p['retidos_1a_vez']}) | "
+            f"em tolerancia {s['em_tolerancia']} | cooldown {s['em_cooldown']} | remocoes {s['remocoes_por_motivo']} "
+            f"-> TOTAL {s['total']} (anterior {olds.get(name, 0)}; +{s['rotacao']['adicionados']} / -{s['rotacao']['removidos']})")
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dry-run", action="store_true", help="nao escreve ficheiros")
     ap.add_argument("--force", action="store_true", help="ignora salvaguardas de tamanho")
+    ap.add_argument("--no-cache", action="store_true", help="ignora a cache HTTP (fetch direto)")
     args = ap.parse_args(argv)
 
     try:
@@ -812,11 +1098,16 @@ def main(argv=None) -> int:
         log(f"[erro] sources.json invalido: {exc}")
         return 2
 
+    fetcher = fetch if args.no_cache else CachedFetcher(HTTP_CACHE_DIR, cfg.get("http_cache"))
+    now = datetime.datetime.now(datetime.timezone.utc)
     try:
-        results, stats, state = build(cfg, fetch, load_state())
+        results, stats, state = build(cfg, fetcher, load_state(), None, now)
     except ExclusionError as exc:
         log(f"[ABORTADO] nao foi possivel obter listas de exclusao: {exc}. Listas anteriores mantidas.")
         return 1
+    if isinstance(fetcher, CachedFetcher):
+        stats["http_cache"] = dict(fetcher.stats)
+        log(f"[http] {fetcher.stats}")
 
     olds = {t["name"]: previous_count(ROOT / t["file"]) for t in tiers}
     log_summary(stats, olds)
@@ -827,21 +1118,27 @@ def main(argv=None) -> int:
             log(f"[ABORTADO] nivel {t['name']}: {problem}. Listas anteriores mantidas.")
             return 1
 
+    removals = stats.pop("_removals")
     if args.dry_run:
         return 0
 
     changed = []
     for t in tiers:
         path = ROOT / t["file"]
-        content = render_ips_file(results[t["name"]], cfg, t)
+        content = render_ips_file(results[t["name"]], cfg, t, now)
         old_text = path.read_text(encoding="utf-8") if path.exists() else ""
         # Ignora a linha da data: so reescreve se os IPs (ou o resto do cabecalho) mudarem.
         if content_without_timestamp(old_text) != content_without_timestamp(content):
             write_atomic(path, content)
             changed.append(t["file"])
+    append_removals(removals, now)
+    stats["falsos_positivos"]["remocoes_por_motivo"] = removal_frequency(REMOVALS_FILE, now)
     write_atomic(STATS_FILE, json.dumps(stats, indent=2, ensure_ascii=False) + "\n")
-    append_history(stats, tiers)
-    save_state(state)  # estado local (state/, nao versionado; em CI vai para a cache)
+    # Historico completo (1 linha por execucao) vive no estado/cache; history.csv e uma copia que o
+    # workflow so faz commit quando as listas mudam (ou 1x por dia), para nao gerar 1 commit extra por hora.
+    content = append_history(stats, tiers, STATE_HISTORY_FILE, HISTORY_FILE)
+    write_atomic(HISTORY_FILE, content)
+    save_state(state)
     log("listas atualizadas: " + (", ".join(changed) if changed else "nenhuma (sem alteracoes de IPs)"))
     return 0
 
