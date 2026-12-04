@@ -1,21 +1,75 @@
 {
-  "_comment": "role: trusted=entra sempre (apos exclusoes); scored=lista IPsum com nivel (n.o de listas); fresh=feed direto usado so como confirmacao 'ao vivo' (NAO soma votos: ja esta contido no IPsum). policy.rules: o IP qualifica se satisfizer QUALQUER regra (ipsum_min = nivel IPsum minimo; fresh_min = n.o minimo de feeds 'fresh' onde o IP tem de estar agora).",
-  "policy": {
-    "rules": [
-      {
-        "ipsum_min": 6,
-        "fresh_min": 0
-      },
-      {
-        "ipsum_min": 5,
-        "fresh_min": 1
-      },
-      {
-        "ipsum_min": 3,
-        "fresh_min": 2
-      }
-    ],
-    "require_previous_run": true
+  "_comment": "role: trusted=entra sempre (apos exclusoes); scored=lista IPsum com nivel (n.o de listas); fresh=feed direto usado so como confirmacao 'ao vivo' (NAO soma votos: ja esta contido no IPsum). tiers: cada nivel gera um ficheiro; o IP qualifica se satisfizer QUALQUER regra (ipsum_min = nivel IPsum minimo; fresh_min = n.o minimo de feeds 'fresh' onde o IP tem de estar agora). persistence: full = IP novo espera 1 execucao (so trusted isento); lite = idem, mas trusted e IPs confirmados por >=2 feeds ao vivo entram logo; none = sem espera.",
+  "tiers": [
+    {
+      "name": "strict",
+      "label": "estrito",
+      "file": "ips-strict.txt",
+      "persistence": "full",
+      "rules": [
+        {
+          "ipsum_min": 6,
+          "fresh_min": 0
+        },
+        {
+          "ipsum_min": 5,
+          "fresh_min": 1
+        },
+        {
+          "ipsum_min": 3,
+          "fresh_min": 2
+        }
+      ]
+    },
+    {
+      "name": "balanced",
+      "label": "equilibrado",
+      "file": "ips.txt",
+      "default": true,
+      "persistence": "lite",
+      "rules": [
+        {
+          "ipsum_min": 6,
+          "fresh_min": 0
+        },
+        {
+          "ipsum_min": 4,
+          "fresh_min": 1
+        },
+        {
+          "ipsum_min": 3,
+          "fresh_min": 2
+        }
+      ]
+    },
+    {
+      "name": "aggressive",
+      "label": "agressivo",
+      "file": "ips-aggressive.txt",
+      "persistence": "none",
+      "rules": [
+        {
+          "ipsum_min": 5,
+          "fresh_min": 0
+        },
+        {
+          "ipsum_min": 3,
+          "fresh_min": 1
+        },
+        {
+          "ipsum_min": 2,
+          "fresh_min": 2
+        }
+      ]
+    }
+  ],
+  "ptr_exclusion": {
+    "enabled": true,
+    "doh_url": "https://cloudflare-dns.com/dns-query?name={name}&type=PTR",
+    "workers": 16,
+    "max_seconds": 900,
+    "max_lookups": 12000,
+    "pattern": "(?:^|[.\\-])(?:census|scanner|scanners|portscanner|scan|scans|probe|probes|crawl|crawler|research-scanner)(?:[.\\-0-9]|$)|shodan|censys|shadowserver|binaryedge|onyphe|leakix|stretchoid|alphastrike|netsystemsresearch|project-?sonar|rapid7|qualys|nessus|tenable|socradar|cyberresilience|onlyscans|internet-?measurement|googlebot|baiduspider|qrator"
   },
   "sources": [
     {

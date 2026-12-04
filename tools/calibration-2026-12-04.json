@@ -1,0 +1,204 @@
+{
+  "policies": {
+    "atual (6 | 5+1 | 3+2)": {
+      "qualificados": 2284,
+      "benignos_pre_exclusao": 896,
+      "taxa_benignos_pre": 39.2,
+      "apos_exclusao": 1388,
+      "confirmados": 623,
+      "um_feed": 759,
+      "sem_feed": 6,
+      "tranco_ip": 0,
+      "tranco_24": 0,
+      "ptr_suspeitos": 5,
+      "retencao_pct": 98.9,
+      "novos_vs_snapshot": 15
+    },
+    "IPsum>=5": {
+      "qualificados": 2612,
+      "benignos_pre_exclusao": 1270,
+      "taxa_benignos_pre": 48.6,
+      "apos_exclusao": 1342,
+      "confirmados": 521,
+      "um_feed": 759,
+      "sem_feed": 62,
+      "tranco_ip": 0,
+      "tranco_24": 0,
+      "ptr_suspeitos": 5,
+      "retencao_pct": 100.0,
+      "novos_vs_snapshot": 0
+    },
+    "IPsum>=4 + 1 ao vivo": {
+      "qualificados": 5498,
+      "benignos_pre_exclusao": 1988,
+      "taxa_benignos_pre": 36.2,
+      "apos_exclusao": 3510,
+      "confirmados": 587,
+      "um_feed": 2923,
+      "sem_feed": 0,
+      "tranco_ip": 0,
+      "tranco_24": 1,
+      "ptr_suspeitos": 12,
+      "retencao_pct": 98.3,
+      "novos_vs_snapshot": 60
+    },
+    "IPsum>=4": {
+      "qualificados": 7677,
+      "benignos_pre_exclusao": 3758,
+      "taxa_benignos_pre": 49.0,
+      "apos_exclusao": 3919,
+      "confirmados": 587,
+      "um_feed": 2923,
+      "sem_feed": 409,
+      "tranco_ip": 0,
+      "tranco_24": 1,
+      "ptr_suspeitos": 12,
+      "retencao_pct": 100.0,
+      "novos_vs_snapshot": 0
+    },
+    "IPsum>=3 + 1 ao vivo": {
+      "qualificados": 11098,
+      "benignos_pre_exclusao": 3746,
+      "taxa_benignos_pre": 33.8,
+      "apos_exclusao": 7352,
+      "confirmados": 623,
+      "um_feed": 6729,
+      "sem_feed": 0,
+      "tranco_ip": 0,
+      "tranco_24": 1,
+      "ptr_suspeitos": 19,
+      "retencao_pct": 97.9,
+      "novos_vs_snapshot": 153
+    },
+    "IPsum>=3": {
+      "qualificados": 17183,
+      "benignos_pre_exclusao": 7795,
+      "taxa_benignos_pre": 45.4,
+      "apos_exclusao": 9388,
+      "confirmados": 623,
+      "um_feed": 6729,
+      "sem_feed": 2036,
+      "tranco_ip": 0,
+      "tranco_24": 1,
+      "ptr_suspeitos": 28,
+      "retencao_pct": 100.0,
+      "novos_vs_snapshot": 0
+    },
+    "hibrida (6 | 4+1 | 3+2)": {
+      "qualificados": 5635,
+      "benignos_pre_exclusao": 2083,
+      "taxa_benignos_pre": 37.0,
+      "apos_exclusao": 3552,
+      "confirmados": 623,
+      "um_feed": 2923,
+      "sem_feed": 6,
+      "tranco_ip": 0,
+      "tranco_24": 1,
+      "ptr_suspeitos": 12,
+      "retencao_pct": 98.1,
+      "novos_vs_snapshot": 66
+    },
+    "hibrida (5 | 3+1 | 2+2)": {
+      "qualificados": 11678,
+      "benignos_pre_exclusao": 4254,
+      "taxa_benignos_pre": 36.4,
+      "apos_exclusao": 7424,
+      "confirmados": 633,
+      "um_feed": 6729,
+      "sem_feed": 62,
+      "tranco_ip": 0,
+      "tranco_24": 1,
+      "ptr_suspeitos": 19,
+      "retencao_pct": 97.9,
+      "novos_vs_snapshot": 153
+    },
+    "IPsum>=2 + 2 ao vivo": {
+      "qualificados": 768,
+      "benignos_pre_exclusao": 135,
+      "taxa_benignos_pre": 17.6,
+      "apos_exclusao": 633,
+      "confirmados": 633,
+      "um_feed": 0,
+      "sem_feed": 0,
+      "tranco_ip": 0,
+      "tranco_24": 0,
+      "ptr_suspeitos": 2,
+      "retencao_pct": 96.8,
+      "novos_vs_snapshot": 20
+    }
+  },
+  "marginais": {
+    "IPsum>=2 + 2 ao vivo -> IPsum>=5": {
+      "apos_exclusao": 821,
+      "confirmados": 0,
+      "um_feed": 759,
+      "sem_feed": 62,
+      "tranco_ip": 0,
+      "tranco_24": 0,
+      "ptr_suspeitos": 3
+    },
+    "IPsum>=5 -> atual (6 | 5+1 | 3+2)": {
+      "apos_exclusao": 102,
+      "confirmados": 102,
+      "um_feed": 0,
+      "sem_feed": 0,
+      "tranco_ip": 0,
+      "tranco_24": 0,
+      "ptr_suspeitos": 0
+    },
+    "atual (6 | 5+1 | 3+2) -> IPsum>=4 + 1 ao vivo": {
+      "apos_exclusao": 2164,
+      "confirmados": 0,
+      "um_feed": 2164,
+      "sem_feed": 0,
+      "tranco_ip": 0,
+      "tranco_24": 1,
+      "ptr_suspeitos": 7
+    },
+    "IPsum>=4 + 1 ao vivo -> hibrida (6 | 4+1 | 3+2)": {
+      "apos_exclusao": 42,
+      "confirmados": 36,
+      "um_feed": 0,
+      "sem_feed": 6,
+      "tranco_ip": 0,
+      "tranco_24": 0,
+      "ptr_suspeitos": 0
+    },
+    "hibrida (6 | 4+1 | 3+2) -> IPsum>=4": {
+      "apos_exclusao": 403,
+      "confirmados": 0,
+      "um_feed": 0,
+      "sem_feed": 403,
+      "tranco_ip": 0,
+      "tranco_24": 0,
+      "ptr_suspeitos": 0
+    },
+    "IPsum>=4 -> IPsum>=3 + 1 ao vivo": {
+      "apos_exclusao": 3842,
+      "confirmados": 36,
+      "um_feed": 3806,
+      "sem_feed": 0,
+      "tranco_ip": 0,
+      "tranco_24": 0,
+      "ptr_suspeitos": 7
+    },
+    "IPsum>=3 + 1 ao vivo -> hibrida (5 | 3+1 | 2+2)": {
+      "apos_exclusao": 72,
+      "confirmados": 10,
+      "um_feed": 0,
+      "sem_feed": 62,
+      "tranco_ip": 0,
+      "tranco_24": 0,
+      "ptr_suspeitos": 0
+    },
+    "hibrida (5 | 3+1 | 2+2) -> IPsum>=3": {
+      "apos_exclusao": 1974,
+      "confirmados": 0,
+      "um_feed": 0,
+      "sem_feed": 1974,
+      "tranco_ip": 0,
+      "tranco_24": 0,
+      "ptr_suspeitos": 9
+    }
+  }
+}

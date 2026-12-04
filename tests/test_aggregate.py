@@ -83,10 +83,19 @@ class Pipeline(unittest.TestCase):
         a.ALLOW_FILE, a.MANUAL_FILE = self._orig
         self.tmp.cleanup()
 
-    def cfg(self):
-        return {
-            "policy": {"rules": [{"ipsum_min": 6, "fresh_min": 0}, {"ipsum_min": 5, "fresh_min": 1},
-                                 {"ipsum_min": 3, "fresh_min": 2}], "require_previous_run": True},
+    def cfg(self, ptr=False):
+        cfg = {
+            "tiers": [
+                {"name": "strict", "label": "estrito", "file": "s.txt", "persistence": "full",
+                 "rules": [{"ipsum_min": 6, "fresh_min": 0}, {"ipsum_min": 5, "fresh_min": 1},
+                           {"ipsum_min": 3, "fresh_min": 2}]},
+                {"name": "balanced", "label": "equilibrado", "file": "b.txt", "default": True, "persistence": "lite",
+                 "rules": [{"ipsum_min": 6, "fresh_min": 0}, {"ipsum_min": 4, "fresh_min": 1},
+                           {"ipsum_min": 3, "fresh_min": 2}]},
+                {"name": "aggressive", "label": "agressivo", "file": "a.txt", "persistence": "none",
+                 "rules": [{"ipsum_min": 5, "fresh_min": 0}, {"ipsum_min": 3, "fresh_min": 1},
+                           {"ipsum_min": 2, "fresh_min": 2}]},
+            ],
             "sources": [
                 {"name": "t", "url": "https://t", "role": "trusted"},
                 {"name": "ipsum", "url": "https://ipsum", "role": "scored", "required": True},
@@ -99,25 +108,31 @@ class Pipeline(unittest.TestCase):
                 "json_keys": [{"name": "gh", "url": "https://gh/meta", "keys": ["web"]}],
             },
         }
+        if ptr:
+            cfg["ptr_exclusion"] = {"enabled": True, "pattern": r"shodan|(?:^|[.\-])scanner(?:[.\-0-9]|$)",
+                                    "workers": 2, "max_seconds": 60}
+        return cfg
 
     def data(self):
         ipsum = "\n".join([
             "# Last update: x",
-            "1.1.1.10\t6",   # regra 1
-            "1.1.1.11\t5",   # regra 2 (f1)
-            "1.1.1.12\t5",   # sem confirmacao ao vivo -> nao qualifica
-            "1.1.1.13\t3",   # regra 3 (f1+f2)
-            "1.1.1.14\t3",   # so f1 -> nao qualifica
+            "1.1.1.10\t6",   # regra 6/0
+            "1.1.1.11\t5",   # 5 + f1
+            "1.1.1.12\t5",   # sem feed ao vivo: so agressivo (5/0)
+            "1.1.1.13\t3",   # f1+f2 (regra 3+2)
+            "1.1.1.14\t3",   # so f1: so agressivo (3+1)
+            "1.1.1.15\t4",   # 4 + f1: equilibrado e agressivo
             "2.2.2.20\t7",   # scanner (exclusao)
             "3.3.3.30\t7",   # CDN (exclusao)
             "4.4.4.40\t7",   # cloud (info: mantem)
             "5.5.5.50\t7",   # nucleo GitHub (json_keys)
+            "8.8.0.80\t7",   # scanner so detetavel por PTR
             "10.0.0.1\t9",   # privado
         ])
         return {
             "https://t": "6.6.6.60\n2.2.2.99\n",
             "https://ipsum": ipsum,
-            "https://f1": "1.1.1.11\n1.1.1.13\n1.1.1.14\n",
+            "https://f1": "1.1.1.11\n1.1.1.13\n1.1.1.14\n1.1.1.15\n",
             "https://f2": "1.1.1.13\n",
             "https://misp/scan.json": '{"list": ["2.2.2.0/24"]}',
             "https://misp/cdn.json": '{"list": ["3.3.3.0/24"]}',
@@ -125,46 +140,112 @@ class Pipeline(unittest.TestCase):
             "https://gh/meta": '{"web": ["5.5.5.0/24"], "actions": ["1.1.1.0/24"]}',
         }
 
-    def test_policy_exclusion_and_funnel(self):
-        ips, stats, pending = a.build(self.cfg(), make_fetcher(self.data()), None)
-        self.assertEqual(ips, ["1.1.1.10", "1.1.1.11", "1.1.1.13", "4.4.4.40", "6.6.6.60"])
+    def test_tiers_are_nested_and_exclusion_applied(self):
+        res, stats, state = a.build(self.cfg(), make_fetcher(self.data()), None)
+        base = ["1.1.1.10", "1.1.1.11", "1.1.1.13", "4.4.4.40", "6.6.6.60", "8.8.0.80"]
+        self.assertEqual(res["strict"], base)
+        self.assertEqual(res["balanced"], sorted(base + ["1.1.1.15"], key=lambda x: tuple(map(int, x.split(".")))))
+        self.assertEqual(res["aggressive"], sorted(res["balanced"] + ["1.1.1.12", "1.1.1.14"],
+                                                   key=lambda x: tuple(map(int, x.split(".")))))
+        self.assertTrue(set(res["strict"]) <= set(res["balanced"]) <= set(res["aggressive"]))
         f = stats["funil"]
-        self.assertEqual(f["qualificados_pela_politica"], 7)   # 1.1.1.10/11/13 + 2.2.2.20, 3.3.3.30, 4.4.4.40, 5.5.5.50
         self.assertEqual(f["trusted"], 2)
-        self.assertEqual(f["removidos_por_exclusao"], 4)       # 2.2.2.20, 3.3.3.30, 5.5.5.50, 2.2.2.99
-        self.assertEqual(f["apos_exclusao"], 5)
-        self.assertEqual(stats["exclusao_por_lista"].get("scan"), 2)
-        self.assertEqual(stats["exclusao_por_lista"].get("cdn"), 1)
-        self.assertEqual(stats["exclusao_por_lista"].get("gh"), 1)
-        self.assertEqual(stats["sobreposicao_informativa_final"], {"cloud": 1})
-        self.assertEqual(f["persistencia"]["modo"], "bootstrap")
+        self.assertEqual(f["removidos_por_exclusao"], 4)   # 2.2.2.20, 3.3.3.30, 5.5.5.50, 2.2.2.99
+        self.assertEqual(stats["exclusao_por_lista"], {"scan": 2, "cdn": 1, "gh": 1})
+        self.assertEqual(stats["sobreposicao_informativa_nivel_por_omissao"], {"cloud": 1})
+        self.assertEqual(stats["total"], len(res["balanced"]))
+        b = stats["niveis"]["balanced"]
+        self.assertEqual(b["persistencia"]["modo"], "bootstrap")
+        self.assertEqual(b["benignos_antes_da_exclusao"], 4)
+        self.assertEqual(b["qualificados"], len(res["balanced"]) + 4 - 0 + 0)  # 7 publicados + 4 benignos - 0
+        self.assertAlmostEqual(b["taxa_benignos_pre_exclusao_pct"], round(100 * 4 / b["qualificados"], 1))
         reasons = {s["ip"]: s["reason"] for s in stats["exemplos_removidos"]}
         self.assertEqual(reasons["2.2.2.20"], "scan")
         self.assertEqual(reasons["3.3.3.30"], "cdn")
-        self.assertEqual(set(map(str, pending)), set(ips))
+        self.assertEqual(set(state["tiers"]["strict"]["pending"]), set(res["strict"]))
 
-    def test_persistence_active(self):
-        prev = {IPA("1.1.1.10")}
-        ips, stats, pending = a.build(self.cfg(), make_fetcher(self.data()), prev)
-        # trusted (6.6.6.60) isento; 1.1.1.10 ja estava; os restantes ficam retidos 1 execucao
-        self.assertEqual(ips, ["1.1.1.10", "6.6.6.60"])
-        self.assertEqual(stats["funil"]["persistencia"], {"modo": "ativa", "retidos_1a_vez": 3})
-        self.assertEqual(len(pending), 5)  # o estado guarda tudo o que passou, para a proxima execucao
+    def test_persistence_modes(self):
+        prev = {"version": 3, "ptr": {}, "tiers": {
+            "strict": {"pending": ["1.1.1.10"], "since": {}},
+            "balanced": {"pending": ["1.1.1.10"], "since": {}},
+            "aggressive": {"pending": [], "since": {}}}}
+        res, stats, _ = a.build(self.cfg(), make_fetcher(self.data()), prev)
+        # strict (full): so o que ja estava + trusted
+        self.assertEqual(res["strict"], ["1.1.1.10", "6.6.6.60"])
+        self.assertEqual(stats["niveis"]["strict"]["persistencia"], {"modo": "ativa-full", "retidos_1a_vez": 4})
+        # balanced (lite): isenta ainda IPs confirmados por >= 2 feeds (1.1.1.13)
+        self.assertEqual(res["balanced"], ["1.1.1.10", "1.1.1.13", "6.6.6.60"])
+        self.assertEqual(stats["niveis"]["balanced"]["persistencia"]["modo"], "ativa-lite")
+        # aggressive (none): sem espera
+        self.assertEqual(len(res["aggressive"]), 9)
+        self.assertEqual(stats["niveis"]["aggressive"]["persistencia"]["modo"], "desativada")
 
-    def test_persistence_disabled(self):
-        cfg = self.cfg()
-        cfg["policy"]["require_previous_run"] = False
-        ips, stats, _ = a.build(cfg, make_fetcher(self.data()), set())
-        self.assertEqual(len(ips), 5)
-        self.assertEqual(stats["funil"]["persistencia"]["modo"], "desativada")
+    def test_ptr_exclusion_best_effort_and_cache(self):
+        calls = []
+
+        def resolver(ip):
+            calls.append(str(ip))
+            if str(ip) == "8.8.0.80":
+                return "x.census.shodan.io"
+            if str(ip) == "1.1.1.12":
+                return None            # falha: nao se exclui nem se guarda
+            return ""
+
+        res, stats, state = a.build(self.cfg(ptr=True), make_fetcher(self.data()), None, resolver)
+        self.assertNotIn("8.8.0.80", res["aggressive"])
+        self.assertIn("1.1.1.12", res["aggressive"])
+        self.assertEqual(stats["funil"]["removidos_por_ptr"], 1)
+        self.assertEqual(stats["ptr"]["detetados"], 1)
+        self.assertEqual(stats["ptr"]["falhadas"], 1)
+        self.assertNotIn("1.1.1.12", state["ptr"])
+        self.assertEqual(state["ptr"]["8.8.0.80"], "x.census.shodan.io")
+        self.assertNotIn("6.6.6.60", calls)      # trusted nunca e consultado
+        calls.clear()
+        a.build(self.cfg(ptr=True), make_fetcher(self.data()), state, resolver)
+        self.assertEqual(calls, ["1.1.1.12"])     # so repete o que falhou; resto vem da cache
+
+    def test_monitoring_churn_and_lifetime(self):
+        t0 = datetime.datetime(2026, 12, 4, 0, 0, tzinfo=UTC)
+        t1 = t0 + datetime.timedelta(hours=6)
+        t2 = t0 + datetime.timedelta(hours=12)
+        res0, st0, s0 = a.build(self.cfg(), make_fetcher(self.data()), None, None, t0)
+        self.assertIsNone(st0["niveis"]["balanced"]["rotacao"]["adicionados"])   # bootstrap
+        res1, st1, s1 = a.build(self.cfg(), make_fetcher(self.data()), s0, None, t1)
+        r = st1["niveis"]["balanced"]
+        self.assertEqual(r["rotacao"], {"adicionados": 0, "removidos": 0})
+        self.assertEqual(r["tempo_de_vida_h"]["media_atuais"], 6.0)
+        d = self.data()
+        d["https://ipsum"] = d["https://ipsum"].replace("1.1.1.15\t4\n", "")
+        res2, st2, s2 = a.build(self.cfg(), make_fetcher(d), s1, None, t2)
+        r = st2["niveis"]["balanced"]
+        self.assertEqual(r["rotacao"], {"adicionados": 0, "removidos": 1})
+        self.assertEqual(r["tempo_de_vida_h"]["removidos_total"], 1)
+        self.assertEqual(r["tempo_de_vida_h"]["media_removidos"], 12.0)
+        self.assertEqual(r["tempo_de_vida_h"]["media_atuais"], 12.0)
+
+    def test_history_csv(self):
+        _, stats, _ = a.build(self.cfg(), make_fetcher(self.data()), None)
+        tiers = a.get_tiers(self.cfg())
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d, "h.csv")
+            a.append_history(stats, tiers, p)
+            a.append_history(stats, tiers, p)
+            lines = p.read_text().splitlines()
+            self.assertEqual(len(lines), 3)
+            self.assertTrue(lines[0].startswith("timestamp_utc,strict_total,"))
+            self.assertEqual(lines[1].count(","), lines[0].count(","))
 
     def test_manual_bypass_and_allowlist_priority(self):
         a.MANUAL_FILE.write_text("2.2.2.55\n7.7.7.0/30\n10.1.1.1\n")      # 2.2.2.55 esta num scanner: manual ganha
         a.ALLOW_FILE.write_text("# x\n1.1.1.10\n7.7.7.2\n")             # allowlist ganha ao resto
-        ips, stats, _ = a.build(self.cfg(), make_fetcher(self.data()), {IPA("1.1.1.11")})
-        self.assertEqual(ips, ["1.1.1.11", "2.2.2.55", "6.6.6.60", "7.7.7.0", "7.7.7.1", "7.7.7.3"])
-        self.assertEqual(stats["funil"]["manual"], 5)
-        self.assertEqual(stats["funil"]["removidos_por_allowlist"], 1)  # 1.1.1.10 nem chegou a ser publicado (persistencia)
+        res, stats, _ = a.build(self.cfg(), make_fetcher(self.data()), None)
+        self.assertIn("2.2.2.55", res["strict"])
+        self.assertNotIn("1.1.1.10", res["strict"])
+        self.assertNotIn("7.7.7.2", res["balanced"])
+        self.assertIn("7.7.7.3", res["aggressive"])
+        s = stats["niveis"]["balanced"]
+        self.assertEqual(s["manual"], 5)
+        self.assertEqual(s["removidos_por_allowlist"], 2)
 
     def test_exclusion_failure_aborts(self):
         d = self.data()
@@ -176,10 +257,10 @@ class Pipeline(unittest.TestCase):
         d = self.data()
         d["https://misp/cdn.json"] = a.HTTPNotFound("x")
         d["https://misp/cloud.json"] = RuntimeError("falha")      # lista 'info': nao aborta
-        ips, stats, _ = a.build(self.cfg(), make_fetcher(d), None)
-        self.assertIn("3.3.3.30", ips)                           # sem a lista CDN o IP nao e removido
+        res, stats, _ = a.build(self.cfg(), make_fetcher(d), None)
+        self.assertIn("3.3.3.30", res["balanced"])                # sem a lista CDN o IP nao e removido
         self.assertIn("cdn", stats["listas_exclusao_estado"])
-        self.assertEqual(stats["sobreposicao_informativa_final"], {})
+        self.assertEqual(stats["sobreposicao_informativa_nivel_por_omissao"], {})
 
     def test_required_source_failure(self):
         d = self.data()
@@ -201,20 +282,30 @@ class Pipeline(unittest.TestCase):
         _, stats2, _ = a.build(cfg2, make_fetcher(self.data()), None)
         self.assertIn("minimo", stats2["sources"]["ipsum"]["status"])
 
-    def test_sorted_numeric(self):
+    def test_sorted_numeric_and_default_tier(self):
         cfg = {"sources": [{"name": "t", "url": "https://t", "role": "trusted"}]}
-        ips, _, _ = a.build(cfg, make_fetcher({"https://t": "100.1.1.1\n9.1.1.1\n20.1.1.1\n"}), None)
-        self.assertEqual(ips, ["9.1.1.1", "20.1.1.1", "100.1.1.1"])
+        res, _, _ = a.build(cfg, make_fetcher({"https://t": "100.1.1.1\n9.1.1.1\n20.1.1.1\n"}), None)
+        self.assertEqual(res["balanced"], ["9.1.1.1", "20.1.1.1", "100.1.1.1"])
+
+    def test_invalid_persistence_is_config_error(self):
+        cfg = self.cfg()
+        cfg["tiers"][0]["persistence"] = "xx"
+        with self.assertRaises(SystemExit):
+            a.get_tiers(cfg)
 
 
 class State(unittest.TestCase):
-    def test_pending_roundtrip(self):
+    def test_state_roundtrip_and_invalid(self):
         with tempfile.TemporaryDirectory() as d:
-            p = Path(d, "state", "pending.txt")
-            self.assertIsNone(a.load_pending(p))
-            a.save_pending({IPA("9.9.9.9"), IPA("1.1.1.1")}, p)
-            self.assertEqual(p.read_text(), "1.1.1.1\n9.9.9.9\n")
-            self.assertEqual(a.load_pending(p), {IPA("1.1.1.1"), IPA("9.9.9.9")})
+            p = Path(d, "state", "state.json")
+            self.assertIsNone(a.load_state(p))
+            st = {"version": 3, "ptr": {"1.1.1.1": ""}, "tiers": {}}
+            a.save_state(st, p)
+            self.assertEqual(a.load_state(p), st)
+            p.write_text("{lixo")
+            self.assertIsNone(a.load_state(p))
+            p.write_text('{"version": 1}')
+            self.assertIsNone(a.load_state(p))
 
 
 class Safety(unittest.TestCase):
@@ -236,14 +327,16 @@ class Header(unittest.TestCase):
             {"name": "off", "role": "fresh", "url": "https://c", "enabled": False},
         ]}
 
+    TIER = {"label": "equilibrado", "rules": [{"ipsum_min": 4, "fresh_min": 1}, {"ipsum_min": 6, "fresh_min": 0}]}
+
     def test_header_shape(self):
         now = datetime.datetime(2026, 12, 4, 10, 30, 0, tzinfo=UTC)
-        text = a.render_ips_file(["1.2.3.4", "5.6.7.8"], self.cfg(), now)
+        text = a.render_ips_file(["1.2.3.4", "5.6.7.8"], self.cfg(), self.TIER, now)
         lines = text.splitlines()
         self.assertTrue(all(lines[i].startswith("#") for i in range(5)))
-        self.assertEqual(lines[0], "# Lista de IPs maliciosos (IOCs) agregada de fontes públicas")
+        self.assertEqual(lines[0], "# Lista de IPs maliciosos (IOCs) agregada de fontes públicas - nível equilibrado")
         self.assertEqual(lines[1], "# Fontes: alpha, beta")
-        self.assertTrue(lines[2].startswith("# Validação:"))
+        self.assertTrue(lines[2].startswith("# Validação: IPsum≥4 + 1 feed(s) ao vivo ou IPsum≥6;"))
         self.assertEqual(lines[3], "# Última atualização: 2026-12-04 10:30:00 UTC")
         self.assertEqual(lines[4], "# Total: 2 IPs")
         self.assertEqual(lines[5:], ["1.2.3.4", "5.6.7.8"])
@@ -257,16 +350,16 @@ class Header(unittest.TestCase):
         cfg = self.cfg()
         t1 = datetime.datetime(2026, 12, 4, 10, 0, 0, tzinfo=UTC)
         t2 = datetime.datetime(2026, 12, 4, 16, 0, 0, tzinfo=UTC)
-        a_file = a.render_ips_file(["1.2.3.4"], cfg, t1)
-        b_same = a.render_ips_file(["1.2.3.4"], cfg, t2)
-        c_diff = a.render_ips_file(["1.2.3.4", "9.9.9.9"], cfg, t2)
+        a_file = a.render_ips_file(["1.2.3.4"], cfg, self.TIER, t1)
+        b_same = a.render_ips_file(["1.2.3.4"], cfg, self.TIER, t2)
+        c_diff = a.render_ips_file(["1.2.3.4", "9.9.9.9"], cfg, self.TIER, t2)
         self.assertNotEqual(a_file, b_same)
         self.assertEqual(a.content_without_timestamp(a_file), a.content_without_timestamp(b_same))
         self.assertNotEqual(a.content_without_timestamp(a_file), a.content_without_timestamp(c_diff))
 
     def test_count_ip_lines_skips_comments(self):
         now = datetime.datetime(2026, 12, 4, 10, 30, 0, tzinfo=UTC)
-        text = a.render_ips_file(["1.2.3.4", "5.6.7.8"], self.cfg(), now)
+        text = a.render_ips_file(["1.2.3.4", "5.6.7.8"], self.cfg(), self.TIER, now)
         self.assertEqual(a.count_ip_lines(text), 2)
         self.assertEqual(a.count_ip_lines("1.1.1.1\n"), 1)
         self.assertEqual(a.count_ip_lines(""), 0)
