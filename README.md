@@ -25,6 +25,7 @@ https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-aggressive.txt  
 ```
 
 - **Atualizadas de hora a hora** pelo GitHub Actions (minuto :23 de cada hora), ver [`.github/workflows/update.yml`](.github/workflows/update.yml). Uma execução demora ~1–2 min (as listas de exclusão e o PTR vêm de cache). Só há commit quando os IPs mudam (a linha da data no cabeçalho é ignorada na comparação); `stats.json`, `history.csv` e `removals.csv` vão no mesmo commit e, se os IPs não mudarem, uma vez por dia (~03:23 UTC), para não gerar 24 commits/dia só de estatísticas. O histórico completo (1 linha por hora) vive na cache do Actions e é copiado para o `history.csv`.
+- O agendamento horário do GitHub Actions é de melhor esforço (*best-effort*): o cron está no minuto :23, mas o GitHub pode saltar execuções. Na prática, as listas podem ficar **5 a 10 horas** desatualizadas (o atraso costuma ser maior ao fim de semana). As horas em falta não são recuperadas. O cabeçalho `#` de cada ficheiro indica a data e hora UTC da última geração. Consumidores (Check Point Indicators, outros firewalls ou SIEM) podem continuar a consultar o URL de hora a hora, sem prejuízo.
 - [`stats.json`](stats.json) mostra o funil de validação, as taxas de FP e a rotação de cada nível na última execução.
 
 ## Calibração com dados reais
