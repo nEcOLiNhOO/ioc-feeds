@@ -37,7 +37,7 @@ Para escolher o nível por omissão, o script [`tools/calibrate.py`](tools/calib
 
 - **Benignos antes da exclusão** = IPs que cumprem a política mas caem em listas de scanners/CDN/DNS/vendors (MISP warninglists). É o melhor proxy de FP que as regras de evidência produziriam *sem* a exclusão: mostra o que o filtro evita.
 - **O que sobra depois da exclusão**, medido por proxies independentes: sobreposição com a infraestrutura dos **1 000 sites do topo do Tranco** (IPs de `domínio` e `www.domínio` resolvidos por DNS-over-HTTPS), IPs na mesma /24 dessa infraestrutura, e **PTR com padrão de scanner/serviço** (`*.census.shodan.io`, `scanner.*`, `probe`, `crawl`...).
-- **Confirmação independente**: IPs trusted (Feodo, strongips) ou presentes em ≥ 2 feeds ao vivo (blocklist.de, CINS, ET); com 1 feed; sem nenhum feed ao vivo (só no snapshot diário do IPsum).
+- **Confirmação independente**: IPs trusted (strongips) ou presentes em ≥ 2 feeds ao vivo (blocklist.de, CINS, ET); com 1 feed; sem nenhum feed ao vivo (só no snapshot diário do IPsum).
 - **Retenção/novos** face a um snapshot de ~4,5 h antes (proxy do efeito da persistência).
 
 | Política | Cumprem a política | Benignos antes da exclusão | **Após exclusão** | Confirmados (≥ 2 feeds/trusted) | 1 feed ao vivo | 0 feeds ao vivo | PTR de scanner (residual) | Sobreposição Tranco top‑1000 (IP) | Novos em ~4,5 h |
@@ -81,7 +81,7 @@ Cada execução aplica este funil a **cada nível** (contagens reais de 04/12/20
 | Etapa | O que faz | Estrito | Equilibrado | Agressivo |
 |---|---|---:|---:|---:|
 | 0. Fonte de evidência | IPsum: IPs públicos válidos com o nº de listas em que aparecem | 184 367 | 184 367 | 184 367 |
-| 1. Política de evidência + trusted | Regras do nível (tabela acima) + Feodo e blocklist.de `strongips` (sempre) | 2 285 | 5 634 | 11 669 |
+| 1. Política de evidência + trusted | Regras do nível (tabela acima) + blocklist.de `strongips` (sempre) | 2 285 | 5 634 | 11 669 |
 | 2. Exclusão de infraestrutura benigna | Scanners de investigação, CDNs/anycast, DNS público, serviços de vendors, sinkholes, núcleo do GitHub (CIDR) | −896 | −2 083 | −4 256 |
 | 3. Exclusão por PTR | Remove IPs cujo reverse DNS é de scanner conhecido (Shodan, Censys...) | ≈ −5 | ≈ −12 | −18 |
 | 4. Persistência | IP novo tem de qualificar em várias execuções horárias seguidas (ver abaixo) | 3 execuções | 2 execuções (leve) | — |
@@ -94,6 +94,7 @@ O IPsum **já agrega** o blocklist.de, o CINS Army, o Emerging Threats `compromi
 
 - o **nível do IPsum** é a única medida de "quantas listas concordam";
 - blocklist.de (48 h), CINS Army e ET são usados **apenas como confirmação ao vivo** (o IP está lá *agora*, não só num snapshot diário do IPsum) e **nunca somam votos**;
+- **Fontes desligadas e revalidação imediata**: uma fonte com `"enabled": false` deixa de contar (não entra no cabeçalho `# Fontes:` nem no número de fontes OK). Se tiver também `"retired": true`, essa lista é descarregada só para saber que IPs eram seus: um IP listado dessa fonte que **não** qualifica hoje com as fontes restantes (em nenhum nível) perde a tolerância e sai **nesta** execução, com o motivo `fonte-retirada:<fonte>` em `removals.csv` (sem cooldown). Se outras fontes ainda o qualificam pelas regras normais, mantém-se. Se não for possível descarregar a fonte desligada, nada é revalidado e aplica-se a tolerância normal. Foi assim que o Feodo Tracker foi retirado em 09/12/2026.
 - o IPsum é rejeitado se o cabeçalho indicar mais de 72 h (lista desatualizada) ou tiver menos de 50 000 entradas;
 - o **Spamhaus DROP** (blocos de rede sequestrados ou entregues a operações criminosas) entra como **mais uma confirmação**, igual a um feed ao vivo: um IP que o IPsum já reporta e que está dentro de um bloco DROP ganha 1 confirmação. Os blocos **nunca são expandidos** em IPs nem publicados (as listas continuam a ter só IPs individuais) e um IP que só está no DROP, sem o IPsum o ver, **nunca entra**. Decisão: o DROP não qualifica um IP sozinho porque é uma lista de redes (milhões de endereços, a maioria sem atividade observada); como confirmação é muito fiável, porque a Spamhaus só lista blocos que não estão sob controlo de nenhuma rede legítima.
 
@@ -119,7 +120,7 @@ Se uma lista de exclusão não puder ser descarregada (exceto 404, lista removid
 
 ### 3. Exclusão por PTR (scanners que as warninglists não conhecem)
 
-Depois da exclusão por CIDR, os IPs que sobram são resolvidos por **PTR** (DNS-over-HTTPS, Cloudflare). Se o nome inverso corresponde a um scanner/serviço conhecido (`shodan`, `censys`, `shadowserver`, `binaryedge`, `onyphe`, `leakix`, `stretchoid`, `alphastrike`, `qrator`, ou rótulos `scan`/`scanner`/`probe`/`crawl`/`census`...), o IP é excluído. O padrão está em [`sources.json`](sources.json) (`ptr_exclusion.pattern`). É **best-effort**: se o DNS falhar, o IP mantém-se e repete-se na execução seguinte; os resultados ficam em cache (`state/`), por isso só a primeira execução é demorada (~7 min para ~7 000 IPs). Os IPs *trusted* (Feodo, strongips) não são consultados.
+Depois da exclusão por CIDR, os IPs que sobram são resolvidos por **PTR** (DNS-over-HTTPS, Cloudflare). Se o nome inverso corresponde a um scanner/serviço conhecido (`shodan`, `censys`, `shadowserver`, `binaryedge`, `onyphe`, `leakix`, `stretchoid`, `alphastrike`, `qrator`, ou rótulos `scan`/`scanner`/`probe`/`crawl`/`census`...), o IP é excluído. O padrão está em [`sources.json`](sources.json) (`ptr_exclusion.pattern`). É **best-effort**: se o DNS falhar, o IP mantém-se e repete-se na execução seguinte; os resultados ficam em cache (`state/`), por isso só a primeira execução é demorada (~7 min para ~7 000 IPs). Os IPs *trusted* (blocklist.de strongips) não são consultados.
 
 ### 4. Frescura e persistência (execuções horárias)
 
@@ -202,7 +203,7 @@ Opções futuras (não implementadas, exigiriam chave gratuita): consulta ao Gre
 | Fonte | Papel | Licença / termos | Frequência | Notas |
 |---|---|---|---|---|
 | [IPsum](https://github.com/stamparm/ipsum) — `ipsum.txt` | **evidência** (nível = nº de listas) | Unlicense (domínio público) | diária | Agrega 30+ listas públicas; obrigatória. |
-| [abuse.ch Feodo Tracker](https://feodotracker.abuse.ch/blocklist/) — `ipblocklist.txt` | trusted | CC0, uso comercial e não comercial ([Terms of Use §3.4](https://abuse.ch/terms-of-use/)) | 5 min | C2 de botnets (Dridex, Emotet, TrickBot, QakBot…). Muito pouco volume, praticamente zero falsos positivos. Atualmente quase vazia. |
+| [abuse.ch Feodo Tracker](https://feodotracker.abuse.ch/blocklist/) — `ipblocklist.txt` | trusted — **desligado** (09/12/2026) | CC0, uso comercial e não comercial ([Terms of Use §3.4](https://abuse.ch/terms-of-use/)) | 5 min | C2 de botnets. **Desligado**: o ficheiro sem chave está parado desde 04/03/2026 e só tinha 5 IPs (2 deles da AWS). Continua em [`sources.json`](sources.json) com `"enabled": false` e `"retired": true`; para o reativar basta pôr `enabled` a `true` e retirar `retired`. |
 | [blocklist.de](https://www.blocklist.de/en/export.html) — `strongips.txt` | trusted | Uso livre, "as is" | 30 min | IPs com > 5000 ataques e com mais de 2 meses. |
 | [blocklist.de](https://www.blocklist.de/en/export.html) — `all.txt` | confirmação ao vivo | Uso livre, "as is" | 30 min | Janela de 48 h. Não soma votos (já está no IPsum). |
 | [CINS Army](https://cinsscore.com/) — `ci-badguys.txt` | confirmação ao vivo | Disponibilizada à comunidade para uso em firewalls (sem licença formal) | ~1 h | Máx. 15 000 IPs. Não soma votos. |

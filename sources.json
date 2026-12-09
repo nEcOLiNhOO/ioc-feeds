@@ -118,7 +118,10 @@
       "role": "trusted",
       "min_entries": 0,
       "license": "CC0 (abuse.ch Terms of Use, s.3.4)",
-      "homepage": "https://feodotracker.abuse.ch/blocklist/"
+      "homepage": "https://feodotracker.abuse.ch/blocklist/",
+      "enabled": false,
+      "retired": true,
+      "disabled_note": "Desligado em 09/12/2026 por decisao do Vasco: o ficheiro sem chave esta parado desde 04/03/2026 (5 IPs, 2 deles AWS). 'retired': os IPs listados desta fonte que nao qualificam com as restantes fontes saem logo, sem tolerancia. Para reativar: por enabled a true e retirar retired."
     },
     {
       "name": "blocklist-de-strongips",

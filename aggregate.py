@@ -9,7 +9,7 @@ por linha) com tres niveis de rigor, validadas para equilibrar fiabilidade e pro
 Pipeline (ver README, "Validacao e reducao de falsos positivos"):
   1. IPs publicos validos (sem privados/reservados/bogons/multicast...).
   2. Politica de evidencia por nivel: IPsum (n.o de listas) + confirmacao em feeds "ao vivo"
-     (sem contar duas vezes a mesma origem) ou fontes trusted (Feodo, blocklist.de strongips).
+     (sem contar duas vezes a mesma origem) ou fontes trusted (blocklist.de strongips).
   3. Exclusao de infraestrutura benigna (MISP warninglists CC0: CDNs, DNS publico, scanners de
      investigacao, vendors, sinkholes + nucleo do GitHub), com CIDR; mais exclusao por PTR de
      scanners conhecidos (DNS-over-HTTPS, best-effort, com cache).
@@ -393,13 +393,14 @@ def write_bytes_atomic(path: Path, data: bytes) -> None:
 
 def collect_sources(cfg: dict, fetcher):
     """Descarrega as fontes de IPs. Devolve (trusted:set, scored:dict, fresh:{nome:set}, info, ok, required_failed,
-    trusted_by:{nome:set}, networks:{nome:PrefixIndex}).
+    trusted_by:{nome:set}, networks:{nome:PrefixIndex}, retired:{nome:set|None}).
 
     role "network" (ex.: Spamhaus DROP): lista de blocos CIDR. NUNCA e expandida para IPs nem publicada; serve
     so como voto de confirmacao (como um feed "fresh") para IPs que o IPsum ja reporta."""
     trusted: set = set()
     trusted_by: dict = {}
     networks: dict = {}
+    retired: dict = {}
     scored: dict = {}
     fresh: dict = {}
     per_source: dict = {}
@@ -409,6 +410,9 @@ def collect_sources(cfg: dict, fetcher):
     for src in cfg["sources"]:
         name, role = src["name"], src["role"]
         if src.get("enabled", True) is False:
+            # Fonte desligada: nao conta para nada. Se tiver "retired", os seus IPs sao descarregados
+            # apenas para a revalidacao imediata (ver build(): revalidacao_imediata).
+            retired[name] = None
             continue
         if role not in ("trusted", "scored", "fresh", "network"):
             raise SystemExit(f"role invalido na fonte {name}: {role}")
@@ -466,7 +470,26 @@ def collect_sources(cfg: dict, fetcher):
             if src.get("required"):
                 required_failed.append(name)
         per_source[name] = info
-    return trusted, scored, fresh, per_source, ok, required_failed, trusted_by, networks
+    # Fontes desligadas marcadas "retired": descarrega so para saber que IPs eram seus (revalidacao imediata).
+    for src in cfg["sources"]:
+        name = src["name"]
+        if src.get("enabled", True) is not False or not src.get("retired") or name not in retired:
+            continue
+        info = {"role": src["role"], "status": "desativada", "raw": 0, "valid": 0}
+        if src["role"] not in ("trusted", "fresh"):
+            info["status"] = "desativada (retired ignorado: so fontes trusted/fresh)"
+            per_source[name] = info
+            continue
+        try:
+            ips, _ = parse_lines(fetcher(src["url"]))
+            retired[name] = {ip for ip in ips if is_public(ip)}
+            info["raw"] = len(ips)
+            info["valid"] = len(retired[name])
+        except Exception as exc:  # noqa: BLE001 - best-effort: sem a lista, nada e revalidado
+            info["status"] = f"desativada (retired: nao foi possivel obter a lista: {exc})"
+            log(f"[aviso] fonte desativada {name}: {exc}")
+        per_source[name] = info
+    return trusted, scored, fresh, per_source, ok, required_failed, trusted_by, networks, retired
 
 
 def load_exclusions(cfg: dict, fetcher):
@@ -709,7 +732,7 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
     cooldown_h = {**DEFAULT_COOLDOWN_H, **cd_cfg.get("hours", {})}
     override = {**DEFAULT_OVERRIDE, **cd_cfg.get("override", {})}
 
-    trusted, scored, fresh, per_source, ok, required_failed, trusted_by, networks = collect_sources(cfg, fetcher)
+    trusted, scored, fresh, per_source, ok, required_failed, trusted_by, networks, retired = collect_sources(cfg, fetcher)
     excl, info_idx, ex_status = load_exclusions(cfg, fetcher)
     # Votos de confirmacao ao vivo: feeds "fresh" (IP exato) + listas "network" (IP dentro de um bloco CIDR, ex.:
     # Spamhaus DROP). So contam para IPs que o IPsum ja reporta: um bloco DROP sozinho nunca qualifica um IP.
@@ -761,6 +784,21 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
     removed_samples = [{"ip": s, "reason": n} for n in exclusion_hits for s in samples[n]][:MAX_SAMPLES]
     benign_union = benign & union
 
+    # --- revalidacao imediata de IPs de fontes desligadas ("retired") -------------------------
+    # Um IP listado que pertence a uma fonte desligada e que NAO qualifica hoje com as fontes restantes
+    # (em nenhum nivel) perde a tolerancia: sai nesta execucao ("fonte-retirada:<fonte>"), sem esperar
+    # grace_hours. Perde tambem a isencao de PTR das fontes trusted. IPs que outras fontes ainda
+    # qualificam (com as regras normais, persistencia e exclusoes) mantem-se.
+    recheck: set = set()
+    recheck_src: dict = {}
+    for rname, rset in retired.items():
+        for ip in (rset or set()):
+            if ip in all_listed and all(ip not in qual[t["name"]] for t in tiers):
+                recheck.add(ip)
+                recheck_src.setdefault(ip, rname)
+    if retired:
+        log(f"[fontes] desativadas: {', '.join(sorted(retired))}; IPs listados a revalidar ja: {len(recheck)}")
+
     # --- exclusao por PTR (scanners que as warninglists nao conhecem; best-effort) ----------
     pcfg = cfg.get("ptr_exclusion") or {}
     ptr_flagged: set = set()
@@ -774,7 +812,7 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
         for k, v in (prev_state or {}).get("ptr", {}).items():
             cache[k] = v if isinstance(v, list) else [v, now_ts]
         fails = (prev_state or {}).get("ptr_fail", {})
-        cands = sorted(((union | all_listed) - benign) - trusted, key=lambda i: (i.version, int(i)))
+        cands = sorted((((union | all_listed) - benign) - trusted) | recheck, key=lambda i: (i.version, int(i)))
         ptr_flagged, new_ptr_cache, new_ptr_fails, pinfo = ptr_scan(cands, cache, fails, pcfg, resolver, now_ts)
         ptr_name = {ip: new_ptr_cache[str(ip)][0] for ip in ptr_flagged}
         ptr_info = {"ativo": True, **pinfo,
@@ -830,6 +868,8 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
                 reason, cool_kind = f"ptr:{ptr_name.get(ip, '')}", "ptr"
             elif ip in eligible or ip in kept:
                 listed[ip] = [since, now_ts]
+            elif ip in recheck:
+                reason = f"fonte-retirada:{recheck_src[ip]}"
             elif now_ts - last_ev > grace_s:
                 reason, cool_kind = f"expirou:sem-evidencia-{grace_label}", "expirou"
             else:

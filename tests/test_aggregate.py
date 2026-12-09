@@ -248,6 +248,41 @@ class Pipeline(unittest.TestCase):
         self.assertIn("minimo", st["sources"]["drop"]["status"])
         self.assertEqual(res, res0)
 
+    def retired_data(self):
+        data = self.data()
+        data["https://t"] = "6.6.6.60\n7.7.7.71\n"   # 7.7.7.71: so a fonte trusted, sem exclusao
+        return data
+
+    def test_retired_source_ips_leave_immediately_unless_qualified_elsewhere(self):
+        # 1.a execucao com a fonte trusted "t" ligada: 6.6.6.60 e 7.7.7.71 entram (trusted)
+        _, _, state = self.run_at(0, data=self.retired_data())
+        cfg = self.cfg()
+        cfg["sources"][0].update({"enabled": False, "retired": True})
+        data = self.retired_data()
+        data["https://ipsum"] += "\n6.6.6.60\t8"      # 6.6.6.60 continua qualificado pelo IPsum (>= 6)
+        res, st, state2 = self.run_at(1, cfg=cfg, data=data, state=state)
+        for tier in ("strict", "balanced", "aggressive"):
+            self.assertIn("6.6.6.60", res[tier])        # outras fontes qualificam-no: fica
+            self.assertNotIn("7.7.7.71", res[tier])     # so vinha da fonte desligada: sai ja (sem tolerancia)
+            self.assertNotIn("7.7.7.71", state2["tiers"][tier]["listed"])
+        reasons = {(r["nivel"], r["ip"]): r["motivo"] for r in st["_removals"]}
+        self.assertEqual(reasons[("strict", "7.7.7.71")], "fonte-retirada:t")
+        self.assertNotIn("Fontes: t,", a.format_header([], cfg, cfg["tiers"][0]))
+        self.assertEqual(st["sources"]["t"]["status"], "desativada")
+        self.assertEqual(st["sources_ok"], 3)           # fontes desligadas nao contam como OK
+        by = {r["ip"]: r for r in st["_details"]}
+        self.assertNotIn("t", by["6.6.6.60"]["sources"])
+
+    def test_retired_source_unavailable_keeps_grace(self):
+        _, _, state = self.run_at(0, data=self.retired_data())
+        cfg = self.cfg()
+        cfg["sources"][0].update({"enabled": False, "retired": True})
+        data = self.retired_data()
+        del data["https://t"]                            # nao da para saber que IPs eram da fonte desligada
+        res, st, _ = self.run_at(1, cfg=cfg, data=data, state=state)
+        self.assertIn("7.7.7.71", res["aggressive"])     # comportamento normal: tolerancia (grace)
+        self.assertIn("nao foi possivel", st["sources"]["t"]["status"])
+
     def test_persistence_runs_per_tier(self):
         prev = {"version": 4, "ptr": {}, "tiers": {
             "strict": {"listed": {"1.1.1.10": [0, 0]}, "streak": {"1.1.1.11": 2, "1.1.1.13": 1}},
