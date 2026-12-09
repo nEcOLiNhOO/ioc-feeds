@@ -132,7 +132,7 @@ A cada execução, **todos os IPs já listados são revalidados** (não só os n
 | Passou a constar de uma lista de exclusão (scanner, CDN, DNS, vendor...) | **Removido de imediato** (todos os níveis) + cooldown de 72 h | `exclusao:<lista>` |
 | O PTR identifica um scanner conhecido | **Removido de imediato** + cooldown de 7 dias | `ptr:<nome>` |
 | Consta de [`falsos-positivos.txt`](falsos-positivos.txt) ou da `allowlist.txt` | **Removido de imediato e nunca mais entra** (ganha ao `manual.txt`, às fontes e a qualquer regra) | `falso-positivo-reportado` / `allowlist` |
-| Deixou de cumprir a política (sem evidência atual) | **Tolerância** (histerese): continua listado até `grace_runs` execuções seguidas sem evidência (estrito 6 h, equilibrado e agressivo 12 h) e depois **expira** + cooldown de 24 h | `expirou:sem-evidencia-N-execucoes` |
+| Deixou de cumprir a política (sem evidência atual) | **Tolerância** (histerese): continua listado até passarem **horas reais** sem evidência, contadas desde a última vez em que cumpriu a política (estrito 6 h, equilibrado e agressivo 12 h), **independentemente de quantas vezes o workflow corra** (o agendamento do GitHub pode espaçar as execuções várias horas). Depois **expira** + cooldown de 24 h | `expirou:sem-evidencia-12h` (ou `-6h` no estrito) |
 | Voltou a qualificar durante a tolerância | O contador volta a zero (as listas não "piscam") | — |
 
 - **Anti-flap (cooldown):** um IP removido por exclusão, PTR ou expiração não pode reentrar durante o cooldown (24 h / 72 h / 7 dias), **exceto com evidência forte**: trusted ou IPsum ≥ 6 **e** ≥ 2 feeds ao vivo. Depois do cooldown tem de passar outra vez pela persistência. Os falsos positivos reportados são permanentes.

@@ -1,5 +1,5 @@
 {
-  "_comment": "role: trusted=entra sempre (apos exclusoes); scored=lista IPsum com nivel (n.o de listas); fresh=feed direto usado so como confirmacao 'ao vivo' (NAO soma votos: ja esta contido no IPsum). tiers: cada nivel gera um ficheiro; o IP qualifica se satisfizer QUALQUER regra (ipsum_min = nivel IPsum minimo; fresh_min = n.o minimo de feeds 'fresh' onde o IP tem de estar agora). persistence/min_runs: full = IP novo tem de qualificar em min_runs execucoes seguidas (so trusted isento); lite = idem, mas trusted e IPs confirmados por >=2 feeds ao vivo entram logo; none = sem espera. grace_runs: execucoes seguidas sem evidencia atual antes de um IP listado expirar (histerese); exclusao/PTR/falso-positivo removem de imediato. cooldown: horas em que um IP removido nao volta a entrar, exceto com evidencia forte (override). http_cache: TTL por URL e pedidos condicionais.",
+  "_comment": "role: trusted=entra sempre (apos exclusoes); scored=lista IPsum com nivel (n.o de listas); fresh=feed direto usado so como confirmacao 'ao vivo' (NAO soma votos: ja esta contido no IPsum). tiers: cada nivel gera um ficheiro; o IP qualifica se satisfizer QUALQUER regra (ipsum_min = nivel IPsum minimo; fresh_min = n.o minimo de feeds 'fresh' onde o IP tem de estar agora). persistence/min_runs: full = IP novo tem de qualificar em min_runs execucoes seguidas (so trusted isento); lite = idem, mas trusted e IPs confirmados por >=2 feeds ao vivo entram logo; none = sem espera. grace_hours: horas REAIS (desde a ultima evidencia atual, independentemente do n.o de execucoes) antes de um IP listado expirar (histerese); exclusao/PTR/falso-positivo removem de imediato. cooldown: horas em que um IP removido nao volta a entrar, exceto com evidencia forte (override). http_cache: TTL por URL e pedidos condicionais.",
   "tiers": [
     {
       "name": "strict",
@@ -21,7 +21,7 @@
         }
       ],
       "min_runs": 3,
-      "grace_runs": 6
+      "grace_hours": 6
     },
     {
       "name": "balanced",
@@ -44,7 +44,7 @@
         }
       ],
       "min_runs": 2,
-      "grace_runs": 12
+      "grace_hours": 12
     },
     {
       "name": "aggressive",
@@ -65,7 +65,7 @@
           "fresh_min": 2
         }
       ],
-      "grace_runs": 12
+      "grace_hours": 12
     }
   ],
   "cooldown": {

@@ -85,18 +85,19 @@ class Pipeline(unittest.TestCase):
         self.tmp.cleanup()
 
     def cfg(self, ptr=False, grace=2):
+        # grace = horas REAIS de tolerancia
         cfg = {
             "tiers": [
                 {"name": "strict", "label": "estrito", "file": "s.txt", "persistence": "full", "min_runs": 3,
-                 "grace_runs": grace,
+                 "grace_hours": grace,
                  "rules": [{"ipsum_min": 6, "fresh_min": 0}, {"ipsum_min": 5, "fresh_min": 1},
                            {"ipsum_min": 3, "fresh_min": 2}]},
                 {"name": "balanced", "label": "equilibrado", "file": "b.txt", "default": True, "persistence": "lite",
-                 "min_runs": 2, "grace_runs": grace,
+                 "min_runs": 2, "grace_hours": grace,
                  "rules": [{"ipsum_min": 6, "fresh_min": 0}, {"ipsum_min": 4, "fresh_min": 1},
                            {"ipsum_min": 3, "fresh_min": 2}]},
                 {"name": "aggressive", "label": "agressivo", "file": "a.txt", "persistence": "none",
-                 "grace_runs": grace,
+                 "grace_hours": grace,
                  "rules": [{"ipsum_min": 5, "fresh_min": 0}, {"ipsum_min": 3, "fresh_min": 1},
                            {"ipsum_min": 2, "fresh_min": 2}]},
             ],
@@ -194,15 +195,16 @@ class Pipeline(unittest.TestCase):
         gone = dict(d)
         gone["https://ipsum"] = d["https://ipsum"].replace("1.1.1.15\t4\n", "")
         res1, st1, s1 = self.run_at(1, data=gone, state=s)
-        self.assertIn("1.1.1.15", res1["balanced"])                       # tolerancia 1/2
+        self.assertIn("1.1.1.15", res1["balanced"])                       # 1 h sem evidencia (<= 2 h)
         self.assertEqual(st1["niveis"]["balanced"]["em_tolerancia"], 1)
+        self.assertEqual(st1["niveis"]["balanced"]["persistencia"]["tolerancia_horas"], 2)
         res2, _, s2 = self.run_at(2, data=gone, state=s1)
-        self.assertIn("1.1.1.15", res2["balanced"])                       # tolerancia 2/2
+        self.assertIn("1.1.1.15", res2["balanced"])                       # 2 h (limite, ainda dentro)
         res3, st3, s3 = self.run_at(3, data=gone, state=s2)
-        self.assertNotIn("1.1.1.15", res3["balanced"])                    # expirou
+        self.assertNotIn("1.1.1.15", res3["balanced"])                    # 3 h > 2 h: expirou
         rem = [r for r in st3["_removals"] if r["nivel"] == "balanced"]
         self.assertEqual(len(rem), 1)
-        self.assertTrue(rem[0]["motivo"].startswith("expirou:"))
+        self.assertEqual(rem[0]["motivo"], "expirou:sem-evidencia-2h")
         self.assertEqual(rem[0]["horas_listado"], 3.0)
         self.assertEqual(st3["niveis"]["balanced"]["remocoes_por_motivo"], {"expirou": 1})
         self.assertEqual(st3["niveis"]["balanced"]["em_cooldown"], 1)
@@ -216,6 +218,74 @@ class Pipeline(unittest.TestCase):
         self.assertNotIn("1.1.1.15", res6["balanced"])
         res7, _, _ = self.run_at(31, data=d, state=s6)
         self.assertIn("1.1.1.15", res7["balanced"])
+
+    def test_grace_counts_real_hours_not_runs(self):
+        _, _, s = self.run_at(0)
+        gone = self.data()
+        gone["https://ipsum"] = gone["https://ipsum"].replace("1.1.1.15\t4\n", "")
+        # varias execucoes seguidas dentro da janela nao expiram (antes: contavam como execucoes)
+        st = s
+        for h in (0.25, 0.5, 1, 1.5, 2):
+            res, _, st = self.run_at(h, data=gone, state=st)
+            self.assertIn("1.1.1.15", res["balanced"])
+        # uma unica execucao espacada, passada a janela, expira
+        res, stats, _ = self.run_at(2.5, data=gone, state=st)
+        self.assertNotIn("1.1.1.15", res["balanced"])
+        # evidencia intermedia renova a janela
+        _, _, s2 = self.run_at(0)
+        _, _, s2 = self.run_at(1, data=gone, state=s2)
+        _, _, s2 = self.run_at(2, data=self.data(), state=s2)         # evidencia: renova last_evidence
+        res, _, _ = self.run_at(3.5, data=gone, state=s2)
+        self.assertIn("1.1.1.15", res["balanced"])
+        self.assertEqual(s2["tiers"]["balanced"]["listed"]["1.1.1.15"][1],
+                         (datetime.datetime(2026, 12, 4, 2, 0, tzinfo=UTC)).timestamp())
+
+    def test_legacy_state_migration_to_hours(self):
+        _, _, s = self.run_at(0)
+        base = datetime.datetime(2026, 12, 4, 0, 0, tzinfo=UTC).timestamp()
+        listed = s["tiers"]["balanced"]["listed"]
+        since = listed["1.1.1.15"][0]
+        # antigo [since, miss]: 1.1.1.15 miss=0 ; 1.1.1.13 miss=0 ; 6.6.6.60 trusted miss=5 ;
+        # 1.1.1.10 miss=3 ; todos sem evidencia atual exceto trusted/1.1.1.10
+        gone = self.data()
+        gone["https://ipsum"] = gone["https://ipsum"].replace("1.1.1.15\t4\n", "").replace("1.1.1.13\t3\n", "")
+        gone["https://f1"] = "1.1.1.11\n1.1.1.14\n"
+        gone["https://f2"] = ""
+        old = {"version": 4, "updated": base + 3600 * 40, "ptr": {}, "tiers": {"balanced": {
+            "listed": {"1.1.1.15": [since, 0], "1.1.1.13": [since, 2], "1.1.1.10": [since, 3],
+                       "6.6.6.60": [since, 5]},
+            "streak": {}, "cool": {}}}}
+        res, st, ns = self.run_at(41, data=gone, state=old)
+        bal = res["balanced"]
+        self.assertIn("1.1.1.15", bal)          # miss==0: ultima evidencia = execucao anterior (1 h atras)
+        self.assertNotIn("1.1.1.13", bal)       # miss>0 sem evidencia: expira na migracao
+        self.assertIn("1.1.1.10", bal)          # miss>0 mas com evidencia atual: fica
+        self.assertIn("6.6.6.60", bal)          # trusted: evidencia atual
+        rem = {r["ip"]: r["motivo"] for r in st["_removals"] if r["nivel"] == "balanced"}
+        self.assertEqual(rem, {"1.1.1.13": "expirou:sem-evidencia-2h"})
+        l = ns["tiers"]["balanced"]["listed"]
+        self.assertTrue(all(v[1] > 1e9 for v in l.values()))     # tudo no formato novo
+        self.assertEqual(l["1.1.1.15"][1], base + 3600 * 40)     # nao renovada (sem evidencia)
+        self.assertEqual(l["1.1.1.10"][1], base + 3600 * 41)
+
+    def test_expiry_drop_does_not_trip_safeguard_but_source_failure_does(self):
+        ok = {"sources_ok": 6}
+        # 7000 -> 3800, 3300 por expiracao e evidencia estavel: passa
+        ts = {"remocoes_por_motivo": {"expirou": 3300}, "apos_exclusao": 3800, "evidencia_anterior": 3700}
+        self.assertIsNone(a.check_safety(3800, 7000, ok, ts))
+        # sem a informacao do nivel, a queda de 46 % continua a abortar
+        self.assertIsNotNone(a.check_safety(3800, 7000, ok))
+        # queda sem expiracoes (remocao por exclusao, etc.) continua a abortar
+        ts2 = {"remocoes_por_motivo": {"exclusao": 3300}, "apos_exclusao": 3800, "evidencia_anterior": 3700}
+        self.assertIsNotNone(a.check_safety(3800, 7000, ok, ts2))
+        # fonte "ok" mas truncada: a evidencia colapsa -> aborta, mesmo que a queda seja so por expiracao
+        ts3 = {"remocoes_por_motivo": {"expirou": 3300}, "apos_exclusao": 1500, "evidencia_anterior": 3700}
+        self.assertIn("evidencia", a.check_safety(3800, 7000, ok, ts3))
+        # sem evidencia_anterior (1.a execucao apos migracao) nao ha comparacao
+        ts4 = {"remocoes_por_motivo": {"expirou": 3300}, "apos_exclusao": 1500, "evidencia_anterior": None}
+        self.assertIsNone(a.check_safety(3800, 7000, ok, ts4))
+        # fontes em falha abortam sempre
+        self.assertIsNotNone(a.check_safety(3800, 7000, {"sources_ok": 6, "required_failed": ["ipsum"]}, ts))
 
     def test_cooldown_override_with_strong_evidence(self):
         _, _, s = self.run_at(0)
@@ -415,7 +485,7 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(res["balanced"], ["9.1.1.1", "20.1.1.1", "100.1.1.1"])
 
     def test_invalid_config_is_error(self):
-        for key, val in (("persistence", "xx"), ("min_runs", 0), ("grace_runs", "a")):
+        for key, val in (("persistence", "xx"), ("min_runs", 0), ("grace_hours", "a"), ("grace_hours", 0)):
             cfg = self.cfg()
             cfg["tiers"][0][key] = val
             with self.assertRaises(SystemExit):

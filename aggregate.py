@@ -500,6 +500,8 @@ REMOVALS_FILE = ROOT / "removals.csv"
 STATE_HISTORY_FILE = STATE_DIR / "history.csv"
 HTTP_CACHE_DIR = STATE_DIR / "http"
 STATE_VERSION = 4
+DEFAULT_GRACE_H = 12      # tolerancia por omissao (horas REAIS sem evidencia atual)
+LEGACY_TS_MIN = 1e9       # listed[ip][1] < isto -> formato antigo [since, n.o de execucoes sem evidencia]
 REMOVALS_MAX_ROWS = 5000
 PTR_TTL_DAYS = 14
 PTR_FAIL_BACKOFF_H = 24
@@ -525,17 +527,19 @@ def get_tiers(cfg: dict) -> list:
         if t["file"] in seen:
             raise SystemExit(f"ficheiro repetido nos niveis: {t['file']}")
         seen.add(t["file"])
-        for k in ("min_runs", "grace_runs"):
-            if k in t and (not isinstance(t[k], int) or t[k] < 1):
-                raise SystemExit(f"{k} invalido no nivel {t.get('name')}: {t[k]}")
+        if "min_runs" in t and (not isinstance(t["min_runs"], int) or t["min_runs"] < 1):
+            raise SystemExit(f"min_runs invalido no nivel {t.get('name')}: {t['min_runs']}")
+        gh = t.get("grace_hours")
+        if "grace_hours" in t and (isinstance(gh, bool) or not isinstance(gh, (int, float)) or gh <= 0):
+            raise SystemExit(f"grace_hours invalido no nivel {t.get('name')}: {gh}")
     return tiers
 
 
 def tier_params(t: dict) -> tuple:
-    """(modo, min_runs, grace_runs)"""
+    """(modo, min_runs, grace_hours)"""
     mode = t.get("persistence", "lite")
     min_runs = 1 if mode == "none" else int(t.get("min_runs", 2))
-    return mode, min_runs, int(t.get("grace_runs", 6))
+    return mode, min_runs, float(t.get("grace_hours", DEFAULT_GRACE_H))
 
 
 def describe_rules(rules: list) -> str:
@@ -647,8 +651,8 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
     `fetcher` e `resolver` injetaveis para testes. prev_state=None -> bootstrap (persistencia nao aplicada).
 
     Por IP listado, em cada execucao: remocao IMEDIATA se cair numa lista de exclusao, PTR de scanner,
-    falsos-positivos.txt ou allowlist; sem evidencia atual -> histerese (grace_runs execucoes) e depois
-    expira. IPs removidos ficam em cooldown (nao voltam sem evidencia forte)."""
+    falsos-positivos.txt ou allowlist; sem evidencia atual -> histerese medida em HORAS REAIS (grace_hours,
+    desde a ultima vez com evidencia, independentemente de quantas execucoes houve) e depois expira. IPs removidos ficam em cooldown (nao voltam sem evidencia forte)."""
     tiers = get_tiers(cfg)
     if now is None:
         now = datetime.datetime.now(datetime.timezone.utc)
@@ -747,7 +751,9 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
     for t in tiers:
         name = t["name"]
         q = qual[name]
-        mode, min_runs, grace = tier_params(t)
+        mode, min_runs, grace_h = tier_params(t)
+        grace_s = grace_h * 3600
+        grace_label = f"{grace_h:g}h"
         pstate = prev_tiers.get(name)
         bootstrap = prev_state is None or pstate is None
         kept = {ip for ip in q if ip not in benign and ip not in ptr_flagged}   # evidencia + validacao
@@ -759,7 +765,13 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
         removals: list = []
         life_n = int((pstate or {}).get("life_n", 0))
         life_sum = float((pstate or {}).get("life_sum_h", 0.0))
-        for ip, (since, miss) in prev_l.items():
+        for ip, (since, last_ev) in prev_l.items():
+            if last_ev < LEGACY_TS_MIN:
+                # Estado antigo [since, execucoes_sem_evidencia]. miss==0 -> teve evidencia na execucao
+                # anterior (usa a hora dessa execucao; senao agora). miss>0 -> nao sabemos quando foi a
+                # ultima evidencia (execucoes esparsas): conta como fora da tolerancia, expira ja se
+                # continuar sem evidencia (migracao unica).
+                last_ev = (prev_state or {}).get("updated", now_ts) if last_ev == 0 else 0.0
             reason = None
             cool_kind = None
             if ip in fp_idx:
@@ -771,11 +783,11 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
             elif ip in ptr_flagged:
                 reason, cool_kind = f"ptr:{ptr_name.get(ip, '')}", "ptr"
             elif ip in eligible or ip in kept:
-                listed[ip] = [since, 0]
-            elif miss + 1 > grace:
-                reason, cool_kind = f"expirou:sem-evidencia-{grace + 1}-execucoes", "expirou"
+                listed[ip] = [since, now_ts]
+            elif now_ts - last_ev > grace_s:
+                reason, cool_kind = f"expirou:sem-evidencia-{grace_label}", "expirou"
             else:
-                listed[ip] = [since, miss + 1]
+                listed[ip] = [since, last_ev]
             if reason is not None:
                 hours = round((now_ts - since) / 3600, 1)
                 removals.append({"nivel": name, "ip": str(ip), "motivo": reason, "horas_listado": hours})
@@ -789,7 +801,7 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
             n = prev_streak.get(ip, 0) + 1
             exempt = ip in trusted or (mode == "lite" and fc_map.get(ip, 0) >= 2)
             if bootstrap or mode == "none" or n >= min_runs or exempt:
-                listed[ip] = [now_ts, 0]
+                listed[ip] = [now_ts, now_ts]
             else:
                 streak[ip] = n
         listed_set = set(listed)
@@ -815,7 +827,7 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
             "regras": [{"ipsum_min": r["ipsum_min"], "fresh_min": r.get("fresh_min", 0), "ips": rule_hits[name][i]}
                        for i, r in enumerate(t["rules"])],
             "persistencia": {"modo": "bootstrap" if bootstrap else ("desativada" if mode == "none" else f"ativa-{mode}"),
-                             "execucoes_minimas": min_runs, "tolerancia_execucoes": grace,
+                             "execucoes_minimas": min_runs, "tolerancia_horas": grace_h,
                              "retidos_1a_vez": len(streak)},
             "qualificados": len(q),
             "benignos_antes_da_exclusao": benign_q,
@@ -823,8 +835,9 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
             "removidos_por_ptr": len((q - benign) & ptr_flagged),
             "apos_exclusao": len(kept),
             "elegiveis": len(eligible),
-            "em_tolerancia": sum(1 for v in listed.values() if v[1] > 0),
+            "em_tolerancia": sum(1 for v in listed.values() if v[1] < now_ts),
             "em_cooldown": len(cool),
+            "evidencia_anterior": (pstate or {}).get("evidencia_n"),
             "manual": len(manual_ok),
             "removidos_por_allowlist": len(allow_hit),
             "removidos_por_falso_positivo": len(fp_hit),
@@ -843,7 +856,8 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
             "listed": {str(ip): v for ip, v in listed.items()},
             "streak": {str(ip): n for ip, n in streak.items()},
             "cool": {str(ip): v for ip, v in cool.items()},
-            "life_n": life_n, "life_sum_h": round(life_sum, 3)}
+            "life_n": life_n, "life_sum_h": round(life_sum, 3),
+            "evidencia_n": len(kept)}
 
     default = next((t for t in tiers if t.get("default")), tiers[0])
     default_final = {ipaddress.ip_address(x) for x in results[default["name"]]}
@@ -961,7 +975,14 @@ def content_without_timestamp(text: str) -> str:
     return "\n".join(kept) + ("\n" if kept else "")
 
 
-def check_safety(new_total: int, old_total: int, stats: dict) -> str | None:
+def check_safety(new_total: int, old_total: int, stats: dict, tier_stats: dict | None = None) -> str | None:
+    """Salvaguardas contra falhas de fontes. `tier_stats` (stats do nivel) permite distinguir quedas por
+    politica de quedas por falha: as expiracoes por tolerancia (sem evidencia ha > grace_hours) sao uma
+    decisao da politica, nao um sintoma de falha, e nao contam para a queda; em vez disso verifica-se que a
+    evidencia atual (IPs que cumprem a politica) nao caiu > MAX_DROP face a execucao anterior."""
+    expired = 0
+    if tier_stats:
+        expired = int(tier_stats.get("remocoes_por_motivo", {}).get("expirou", 0))
     if stats.get("required_failed"):
         return f"fonte(s) obrigatoria(s) em falha: {', '.join(stats['required_failed'])}"
     if stats["sources_ok"] < MIN_SOURCES_OK:
@@ -969,10 +990,15 @@ def check_safety(new_total: int, old_total: int, stats: dict) -> str | None:
     if new_total < MIN_TOTAL:
         return f"total {new_total} abaixo do minimo {MIN_TOTAL}"
     if old_total >= MIN_TOTAL:
-        if new_total < old_total * (1 - MAX_DROP):
+        if new_total + expired < old_total * (1 - MAX_DROP):
             return f"queda de {old_total} para {new_total} (> {int(MAX_DROP*100)}%)"
         if new_total > old_total * MAX_GROWTH:
             return f"crescimento de {old_total} para {new_total} (> {MAX_GROWTH}x)"
+    if tier_stats:
+        prev_ev, cur_ev = tier_stats.get("evidencia_anterior"), tier_stats.get("apos_exclusao")
+        if prev_ev and cur_ev is not None and prev_ev >= MIN_TOTAL and cur_ev < prev_ev * (1 - MAX_DROP):
+            return (f"evidencia atual caiu de {prev_ev} para {cur_ev} (> {int(MAX_DROP*100)}%): "
+                    "possivel falha de fonte")
     return None
 
 
@@ -1113,7 +1139,7 @@ def main(argv=None) -> int:
     log_summary(stats, olds)
 
     for t in tiers:
-        problem = check_safety(stats["niveis"][t["name"]]["total"], olds[t["name"]], stats)
+        problem = check_safety(stats["niveis"][t["name"]]["total"], olds[t["name"]], stats, stats["niveis"][t["name"]])
         if problem and not args.force:
             log(f"[ABORTADO] nivel {t['name']}: {problem}. Listas anteriores mantidas.")
             return 1
