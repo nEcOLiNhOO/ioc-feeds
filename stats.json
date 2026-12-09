@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-09 11:30:29 UTC",
+  "gerado_em": "2026-12-09 11:32:22 UTC",
   "nivel_por_omissao": "balanced",
-  "total": 4197,
+  "total": 4202,
   "sources_ok": 6,
   "sources_total": 6,
   "required_failed": [],
@@ -48,7 +48,7 @@
       "elegiveis": 2053,
       "em_tolerancia": 7,
       "em_cooldown": 884,
-      "evidencia_anterior": 2085,
+      "evidencia_anterior": 2087,
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
@@ -56,12 +56,12 @@
       "confirmados": 1429,
       "confirmados_pct": 69.5,
       "rotacao": {
-        "adicionados": 19,
+        "adicionados": 0,
         "removidos": 0
       },
       "remocoes_por_motivo": {},
       "tempo_de_vida_h": {
-        "media_atuais": 57.0,
+        "media_atuais": 57.1,
         "media_removidos": 75.5,
         "removidos_total": 1210
       }
@@ -90,7 +90,7 @@
         "modo": "ativa-lite",
         "execucoes_minimas": 2,
         "tolerancia_horas": 12.0,
-        "retidos_1a_vez": 5
+        "retidos_1a_vez": 0
       },
       "qualificados": 6441,
       "benignos_antes_da_exclusao": 2379,
@@ -100,20 +100,20 @@
       "elegiveis": 4045,
       "em_tolerancia": 157,
       "em_cooldown": 3476,
-      "evidencia_anterior": 4060,
+      "evidencia_anterior": 4051,
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
-      "total": 4197,
+      "total": 4202,
       "confirmados": 1436,
       "confirmados_pct": 34.2,
       "rotacao": {
-        "adicionados": 0,
+        "adicionados": 5,
         "removidos": 0
       },
       "remocoes_por_motivo": {},
       "tempo_de_vida_h": {
-        "media_atuais": 79.6,
+        "media_atuais": 79.5,
         "media_removidos": 84.0,
         "removidos_total": 3476
       },
@@ -152,16 +152,16 @@
       "apos_exclusao": 8049,
       "elegiveis": 8037,
       "em_tolerancia": 652,
-      "em_cooldown": 5151,
-      "evidencia_anterior": 8110,
+      "em_cooldown": 5150,
+      "evidencia_anterior": 8049,
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
-      "total": 8689,
+      "total": 8690,
       "confirmados": 1453,
       "confirmados_pct": 16.7,
       "rotacao": {
-        "adicionados": 3,
+        "adicionados": 1,
         "removidos": 0
       },
       "remocoes_por_motivo": {},
@@ -170,7 +170,7 @@
         "media_removidos": 90.5,
         "removidos_total": 5152
       },
-      "herdados_de_nivel_mais_estrito": 0
+      "herdados_de_nivel_mais_estrito": 1
     }
   },
   "falsos_positivos": {
@@ -477,11 +477,11 @@
   ],
   "ptr": {
     "ativo": true,
-    "consultas": 3,
+    "consultas": 0,
     "falhadas": 0,
     "adiadas_por_limite": 0,
     "em_espera_apos_falha": 504,
-    "em_cache": 7926,
+    "em_cache": 7929,
     "sem_resolucao": 504,
     "detetados": 19,
     "exemplos": [
@@ -564,15 +564,15 @@
     ]
   },
   "sobreposicao_informativa_nivel_por_omissao": {
-    "datacenter-ipv4": 1571,
+    "datacenter-ipv4": 1573,
     "google-gcp": 269,
-    "microsoft-azure": 175,
-    "digitalocean": 168,
+    "microsoft-azure": 176,
+    "digitalocean": 169,
     "tencent-cloud": 143,
-    "github": 134,
+    "github": 135,
     "amazon-aws": 132,
     "alibaba-cloud": 29,
-    "tor-exit-nodes": 24,
+    "tor-exit-nodes": 25,
     "oracle-oci": 23,
     "godaddy": 13,
     "linode": 13,
@@ -639,9 +639,9 @@
     }
   },
   "http_cache": {
-    "rede": 3,
+    "rede": 0,
     "cache": 157,
-    "nao_modificado": 2,
+    "nao_modificado": 5,
     "obsoleta": 0
   }
 }
