@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09 10:14:12 UTC",
+  "gerado_em": "2026-12-09 11:30:29 UTC",
   "nivel_por_omissao": "balanced",
   "total": 4197,
   "sources_ok": 6,
@@ -8,10 +8,10 @@
   "funil": {
     "ipsum_ips_publicos": 156459,
     "trusted": 287,
-    "evidencia_total_uniao_dos_niveis": 12886,
-    "removidos_por_exclusao": 4757,
+    "evidencia_total_uniao_dos_niveis": 12790,
+    "removidos_por_exclusao": 4722,
     "removidos_por_ptr": 19,
-    "apos_exclusao": 8110
+    "apos_exclusao": 8049
   },
   "niveis": {
     "strict": {
@@ -26,42 +26,42 @@
         {
           "ipsum_min": 5,
           "fresh_min": 1,
-          "ips": 2654
+          "ips": 2666
         },
         {
           "ipsum_min": 3,
           "fresh_min": 2,
-          "ips": 1396
+          "ips": 1387
         }
       ],
       "persistencia": {
         "modo": "ativa-full",
         "execucoes_minimas": 3,
         "tolerancia_horas": 6.0,
-        "retidos_1a_vez": 19
+        "retidos_1a_vez": 5
       },
-      "qualificados": 3070,
-      "benignos_antes_da_exclusao": 983,
-      "taxa_benignos_pre_exclusao_pct": 32.0,
+      "qualificados": 3075,
+      "benignos_antes_da_exclusao": 986,
+      "taxa_benignos_pre_exclusao_pct": 32.1,
       "removidos_por_ptr": 2,
-      "apos_exclusao": 2085,
-      "elegiveis": 2055,
-      "em_tolerancia": 0,
+      "apos_exclusao": 2087,
+      "elegiveis": 2053,
+      "em_tolerancia": 7,
       "em_cooldown": 884,
       "evidencia_anterior": 2085,
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
-      "total": 2036,
-      "confirmados": 1425,
-      "confirmados_pct": 70.0,
+      "total": 2055,
+      "confirmados": 1429,
+      "confirmados_pct": 69.5,
       "rotacao": {
-        "adicionados": 341,
+        "adicionados": 19,
         "removidos": 0
       },
       "remocoes_por_motivo": {},
       "tempo_de_vida_h": {
-        "media_atuais": 56.3,
+        "media_atuais": 57.0,
         "media_removidos": 75.5,
         "removidos_total": 1210
       }
@@ -78,42 +78,42 @@
         {
           "ipsum_min": 4,
           "fresh_min": 1,
-          "ips": 6178
+          "ips": 6171
         },
         {
           "ipsum_min": 3,
           "fresh_min": 2,
-          "ips": 1396
+          "ips": 1387
         }
       ],
       "persistencia": {
         "modo": "ativa-lite",
         "execucoes_minimas": 2,
         "tolerancia_horas": 12.0,
-        "retidos_1a_vez": 0
+        "retidos_1a_vez": 5
       },
-      "qualificados": 6452,
-      "benignos_antes_da_exclusao": 2381,
+      "qualificados": 6441,
+      "benignos_antes_da_exclusao": 2379,
       "taxa_benignos_pre_exclusao_pct": 36.9,
       "removidos_por_ptr": 11,
-      "apos_exclusao": 4060,
-      "elegiveis": 4060,
-      "em_tolerancia": 137,
+      "apos_exclusao": 4051,
+      "elegiveis": 4045,
+      "em_tolerancia": 157,
       "em_cooldown": 3476,
       "evidencia_anterior": 4060,
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
       "total": 4197,
-      "confirmados": 1445,
-      "confirmados_pct": 34.4,
+      "confirmados": 1436,
+      "confirmados_pct": 34.2,
       "rotacao": {
-        "adicionados": 8,
+        "adicionados": 0,
         "removidos": 0
       },
       "remocoes_por_motivo": {},
       "tempo_de_vida_h": {
-        "media_atuais": 78.3,
+        "media_atuais": 79.6,
         "media_removidos": 84.0,
         "removidos_total": 3476
       },
@@ -131,12 +131,12 @@
         {
           "ipsum_min": 3,
           "fresh_min": 1,
-          "ips": 12218
+          "ips": 12135
         },
         {
           "ipsum_min": 2,
           "fresh_min": 2,
-          "ips": 1420
+          "ips": 1409
         }
       ],
       "persistencia": {
@@ -145,32 +145,32 @@
         "tolerancia_horas": 12.0,
         "retidos_1a_vez": 0
       },
-      "qualificados": 12886,
-      "benignos_antes_da_exclusao": 4757,
+      "qualificados": 12790,
+      "benignos_antes_da_exclusao": 4722,
       "taxa_benignos_pre_exclusao_pct": 36.9,
       "removidos_por_ptr": 19,
-      "apos_exclusao": 8110,
-      "elegiveis": 8108,
-      "em_tolerancia": 577,
+      "apos_exclusao": 8049,
+      "elegiveis": 8037,
+      "em_tolerancia": 652,
       "em_cooldown": 5151,
       "evidencia_anterior": 8110,
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
-      "total": 8686,
-      "confirmados": 1463,
-      "confirmados_pct": 16.8,
+      "total": 8689,
+      "confirmados": 1453,
+      "confirmados_pct": 16.7,
       "rotacao": {
-        "adicionados": 1,
+        "adicionados": 3,
         "removidos": 0
       },
       "remocoes_por_motivo": {},
       "tempo_de_vida_h": {
-        "media_atuais": 89.4,
+        "media_atuais": 90.6,
         "media_removidos": 90.5,
         "removidos_total": 5152
       },
-      "herdados_de_nivel_mais_estrito": 1
+      "herdados_de_nivel_mais_estrito": 0
     }
   },
   "falsos_positivos": {
@@ -186,47 +186,47 @@
   },
   "remocoes_desta_execucao": [],
   "exclusao_por_lista": {
-    "infrawatch-scanning": 959,
-    "palo-alto-networks-cortex-xpanse": 756,
-    "stretchoid-scanning": 720,
-    "censys-scanning": 421,
-    "hunter-scanning": 318,
+    "infrawatch-scanning": 954,
+    "palo-alto-networks-cortex-xpanse": 757,
+    "stretchoid-scanning": 721,
+    "censys-scanning": 417,
+    "hunter-scanning": 304,
     "bitsight-scanning": 291,
-    "stretchoid-nt-scanning": 279,
-    "driftnet": 273,
+    "stretchoid-nt-scanning": 277,
+    "driftnet": 268,
     "shadowserver": 261,
-    "internet-census-nt-scanning": 252,
+    "internet-census-nt-scanning": 253,
     "deepfield-scanning": 222,
-    "quake-scanning": 112,
-    "onyphe-scanner": 111,
-    "onyphe-nt-scanning": 103,
-    "modat-scanner": 76,
-    "modat-nt-scanning": 57,
+    "quake-scanning": 114,
+    "onyphe-scanner": 102,
+    "onyphe-nt-scanning": 93,
+    "modat-scanner": 77,
+    "modat-nt-scanning": 58,
     "fofa-scanning": 44,
-    "shodan-scanning": 36,
-    "criminalip-scanning": 18,
+    "shodan-scanning": 37,
     "crowdstrikefalconsurface-scanning": 18,
+    "criminalip-scanning": 17,
     "shodan-nt-scanning": 17,
     "leakix-scanning": 15,
     "binaryedge-scanning": 14,
     "cyberresilience-scanning": 14,
     "akamai": 11,
-    "zoomeye-scanning": 10,
     "cybcube-scanning": 9,
+    "zoomeye-scanning": 9,
     "ipip-scanning": 8,
-    "netscout-scanning": 7,
     "shadowserver-nt-scanning": 7,
+    "netscout-scanning": 6,
     "university-scanning": 5,
     "visionheight-scanning": 5,
     "public-dns-v4": 4,
     "bufferoverrun-scanning": 3,
     "groupib-scanning": 3,
     "ipinfo-scanning": 3,
-    "alphastrike-scanning": 2,
     "ipip-nt-scanning": 2,
     "odin-scanning": 2,
     "onlyscans-scanning": 2,
     "academyforinternetresearch-scanning": 1,
+    "alphastrike-scanning": 1,
     "bufferover-nt-scanning": 1,
     "coalition-signals-intelligence-nt-scanning": 1,
     "cybergreen-nt-scanning": 1,
@@ -287,11 +287,11 @@
       "reason": "hunter-scanning"
     },
     {
-      "ip": "8.138.155.88",
+      "ip": "8.209.82.97",
       "reason": "hunter-scanning"
     },
     {
-      "ip": "8.209.82.97",
+      "ip": "8.209.90.17",
       "reason": "hunter-scanning"
     },
     {
@@ -375,7 +375,7 @@
       "reason": "onyphe-scanner"
     },
     {
-      "ip": "91.230.168.14",
+      "ip": "91.230.168.2",
       "reason": "onyphe-scanner"
     },
     {
@@ -439,18 +439,6 @@
       "reason": "shodan-scanning"
     },
     {
-      "ip": "45.140.222.187",
-      "reason": "criminalip-scanning"
-    },
-    {
-      "ip": "185.242.226.8",
-      "reason": "criminalip-scanning"
-    },
-    {
-      "ip": "185.242.226.17",
-      "reason": "criminalip-scanning"
-    },
-    {
       "ip": "18.97.5.53",
       "reason": "crowdstrikefalconsurface-scanning"
     },
@@ -461,6 +449,18 @@
     {
       "ip": "18.97.19.206",
       "reason": "crowdstrikefalconsurface-scanning"
+    },
+    {
+      "ip": "45.140.222.187",
+      "reason": "criminalip-scanning"
+    },
+    {
+      "ip": "185.242.226.8",
+      "reason": "criminalip-scanning"
+    },
+    {
+      "ip": "185.242.226.17",
+      "reason": "criminalip-scanning"
     },
     {
       "ip": "66.240.205.34",
@@ -477,11 +477,11 @@
   ],
   "ptr": {
     "ativo": true,
-    "consultas": 0,
+    "consultas": 3,
     "falhadas": 0,
     "adiadas_por_limite": 0,
     "em_espera_apos_falha": 504,
-    "em_cache": 7915,
+    "em_cache": 7926,
     "sem_resolucao": 504,
     "detetados": 19,
     "exemplos": [
@@ -611,13 +611,13 @@
       "raw": 156459,
       "valid": 156459,
       "dropped_non_public": 0,
-      "age_hours": 8.2
+      "age_hours": 9.5
     },
     "blocklist-de-all": {
       "role": "fresh",
       "status": "ok",
-      "raw": 27504,
-      "valid": 27503,
+      "raw": 27308,
+      "valid": 27307,
       "dropped_non_public": 1,
       "skipped_cidr": 0
     },
@@ -639,9 +639,9 @@
     }
   },
   "http_cache": {
-    "rede": 0,
+    "rede": 3,
     "cache": 157,
-    "nao_modificado": 5,
+    "nao_modificado": 2,
     "obsoleta": 0
   }
 }
