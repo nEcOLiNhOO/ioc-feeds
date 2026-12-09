@@ -369,8 +369,10 @@ def write_bytes_atomic(path: Path, data: bytes) -> None:
 # --------------------------------------------------------------------------- sources
 
 def collect_sources(cfg: dict, fetcher):
-    """Descarrega as fontes de IPs. Devolve (trusted:set, scored:dict, fresh:{nome:set}, info, ok, required_failed)."""
+    """Descarrega as fontes de IPs. Devolve (trusted:set, scored:dict, fresh:{nome:set}, info, ok, required_failed,
+    trusted_by:{nome:set})."""
     trusted: set = set()
+    trusted_by: dict = {}
     scored: dict = {}
     fresh: dict = {}
     per_source: dict = {}
@@ -413,6 +415,7 @@ def collect_sources(cfg: dict, fetcher):
                 info["dropped_non_public"] = len(set(parsed_ips)) - len(valid)
                 if role == "trusted":
                     trusted |= valid
+                    trusted_by[name] = valid
                 else:
                     fresh[name] = valid
             ok += 1
@@ -422,7 +425,7 @@ def collect_sources(cfg: dict, fetcher):
             if src.get("required"):
                 required_failed.append(name)
         per_source[name] = info
-    return trusted, scored, fresh, per_source, ok, required_failed
+    return trusted, scored, fresh, per_source, ok, required_failed, trusted_by
 
 
 def load_exclusions(cfg: dict, fetcher):
@@ -665,7 +668,7 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
     cooldown_h = {**DEFAULT_COOLDOWN_H, **cd_cfg.get("hours", {})}
     override = {**DEFAULT_OVERRIDE, **cd_cfg.get("override", {})}
 
-    trusted, scored, fresh, per_source, ok, required_failed = collect_sources(cfg, fetcher)
+    trusted, scored, fresh, per_source, ok, required_failed, trusted_by = collect_sources(cfg, fetcher)
     excl, info_idx, ex_status = load_exclusions(cfg, fetcher)
     fresh_sets = list(fresh.values())
     fc_map = {ip: sum(1 for s in fresh_sets if ip in s) for ip in scored}
@@ -944,6 +947,30 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
     }
     new_state = {"version": STATE_VERSION, "updated": now_ts, "ptr": new_ptr_cache, "ptr_fail": new_ptr_fails,
                  "tiers": new_tiers_state}
+
+    # --- detalhes por IP (ioc-details.csv, informativo): 1 linha por IP do nivel mais lato -----------
+    def sources_of(ip) -> list:
+        out = [n for n, sset in trusted_by.items() if ip in sset]
+        if ip in scored:
+            out.append(ipsum_name)
+        out.extend(n for n, sset in fresh.items() if ip in sset)
+        if ip in manual_ok:
+            out.append("manual")
+        return out
+    ipsum_name = next((src["name"] for src in cfg["sources"] if src["role"] == "scored"), "ipsum")
+    tier_sets = [(t["name"], set(results[t["name"]])) for t in tiers]
+    details = []
+    for ip_s in results[tiers[-1]["name"]]:
+        ip = ipaddress.ip_address(ip_s)
+        strictest = next(n for n, sset in tier_sets if ip_s in sset)
+        ents = [ts["listed"][ip_s] for ts in new_tiers_state.values() if ip_s in ts["listed"]]
+        details.append({
+            "ip": ip_s, "tier": strictest, "sources": sources_of(ip),
+            "ipsum_score": scored.get(ip),
+            "first_seen": min(e[0] for e in ents) if ents else None,
+            "last_evidence": max(e[1] for e in ents) if ents else None,
+        })
+    stats["_details"] = details
     return results, stats, new_state
 
 
@@ -1014,6 +1041,27 @@ def format_header(ips: list, cfg: dict, tier: dict | None = None, now: datetime.
 
 def render_ips_file(ips: list, cfg: dict, tier: dict | None = None, now: datetime.datetime | None = None) -> str:
     return format_header(ips, cfg, tier, now) + "".join(ip + "\n" for ip in ips)
+
+
+DETAILS_FILE = ROOT / "ioc-details.csv"
+DETAILS_COLS = ("ip", "tier", "sources", "ipsum_score", "first_seen", "last_evidence")
+
+
+def iso_utc(ts: float | None) -> str:
+    if ts is None:
+        return ""
+    return datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def render_details_csv(rows: list) -> str:
+    """CSV informativo (RFC 4180, sem comentarios): ip,tier,sources,ipsum_score,first_seen,last_evidence.
+    sources separadas por ';'; datas em UTC ISO 8601; campos vazios quando nao se aplicam."""
+    out = [",".join(DETAILS_COLS)]
+    for r in rows:
+        score = "" if r.get("ipsum_score") is None else str(r["ipsum_score"])
+        out.append(",".join([r["ip"], r["tier"], ";".join(r["sources"]), score,
+                             iso_utc(r.get("first_seen")), iso_utc(r.get("last_evidence"))]))
+    return "\n".join(out) + "\n"
 
 
 def content_without_timestamp(text: str) -> str:
@@ -1192,6 +1240,7 @@ def main(argv=None) -> int:
             return 1
 
     removals = stats.pop("_removals")
+    details = stats.pop("_details")
     if args.dry_run:
         return 0
 
@@ -1204,6 +1253,7 @@ def main(argv=None) -> int:
         if content_without_timestamp(old_text) != content_without_timestamp(content):
             write_atomic(path, content)
             changed.append(t["file"])
+    write_atomic(DETAILS_FILE, render_details_csv(details))
     append_removals(removals, now)
     stats["falsos_positivos"]["remocoes_por_motivo"] = removal_frequency(REMOVALS_FILE, now)
     write_atomic(STATS_FILE, json.dumps(stats, indent=2, ensure_ascii=False) + "\n")

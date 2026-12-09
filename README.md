@@ -24,9 +24,10 @@ https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-strict.txt      
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-aggressive.txt   (agressivo)
 ```
 
-- **Atualizadas de hora a hora** pelo GitHub Actions (minuto :23 de cada hora), ver [`.github/workflows/update.yml`](.github/workflows/update.yml). Uma execução demora ~1–2 min (as listas de exclusão e o PTR vêm de cache). Só há commit quando os IPs mudam (a linha da data no cabeçalho é ignorada na comparação); `stats.json`, `history.csv` e `removals.csv` vão no mesmo commit e, se os IPs não mudarem, uma vez por dia (~03:23 UTC), para não gerar 24 commits/dia só de estatísticas. O histórico completo (1 linha por execução) vive no branch [`state`](../../tree/state) e é copiado para o `history.csv`.
+- **Atualizadas de hora a hora** pelo GitHub Actions (minuto :23 de cada hora), ver [`.github/workflows/update.yml`](.github/workflows/update.yml). Uma execução demora ~1–2 min (as listas de exclusão e o PTR vêm de cache). Só há commit quando os IPs mudam (a linha da data no cabeçalho é ignorada na comparação); `stats.json`, `ioc-details.csv`, `history.csv` e `removals.csv` vão no mesmo commit e, se os IPs não mudarem, uma vez por dia (~03:23 UTC), para não gerar 24 commits/dia só de estatísticas. O histórico completo (1 linha por execução) vive no branch [`state`](../../tree/state) e é copiado para o `history.csv`.
 - O agendamento horário do GitHub Actions é de melhor esforço (*best-effort*): o cron está no minuto :23, mas o GitHub pode saltar execuções. Na prática, as listas podem ficar **5 a 10 horas** desatualizadas (o atraso costuma ser maior ao fim de semana). As horas em falta não são recuperadas. O cabeçalho `#` de cada ficheiro indica a data e hora UTC da última geração. Consumidores (Check Point Indicators, outros firewalls ou SIEM) podem continuar a consultar o URL de hora a hora, sem prejuízo.
 - [`stats.json`](stats.json) mostra o funil de validação, as taxas de FP e a rotação de cada nível na última execução.
+- [`ioc-details.csv`](ioc-details.csv) (**informativo**; as listas de texto acima continuam a ser o produto principal): uma linha por IP do nível agressivo (que contém os outros dois), com as colunas `ip`, `tier` (o nível mais estrito em que o IP está: `strict`, `balanced` ou `aggressive`), `sources` (fontes que reportam o IP **nesta** execução, separadas por `;`; `manual` = veio de `manual.txt`), `ipsum_score` (n.º de listas no IPsum, vazio se o IP não estiver no IPsum), `first_seen` (quando o IP entrou na lista, UTC ISO 8601) e `last_evidence` (última vez que cumpriu a regra de evidência de um nível, UTC ISO 8601). Um IP com `last_evidence` antigo está em tolerância e sai se não voltar a ter evidência dentro de `grace_hours`. É atualizado no mesmo commit que `stats.json`. URL raw: `https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ioc-details.csv`
 
 ## Calibração com dados reais
 
@@ -275,7 +276,7 @@ ioc_feeds add --feed_name spamhaus_drop --transport https \
 ## Utilização local
 
 ```bash
-python3 aggregate.py            # gera as 3 listas, stats.json, history.csv, removals.csv (e state/)
+python3 aggregate.py            # gera as 3 listas, ioc-details.csv, stats.json, history.csv, removals.csv (e state/)
 python3 aggregate.py --dry-run  # só mostra contagens
 python3 aggregate.py --force    # ignora as salvaguardas de tamanho
 python3 -m unittest -v tests/test_aggregate.py
@@ -290,6 +291,7 @@ Apenas biblioteca standard do Python 3.10+.
 ips.txt             nível equilibrado (recomendado): cabeçalho # + 1 IP por linha
 ips-strict.txt      nível estrito
 ips-aggressive.txt  nível agressivo
+ioc-details.csv     informativo: 1 linha por IP do nível agressivo (nível mais estrito, fontes, score IPsum, first_seen, last_evidence)
 stats.json          funil de validação, taxas de FP e rotação da última atualização
 history.csv         monitorização: uma linha por execução horária (totais, rotação, remoções, % benignos, idade média)
 removals.csv        registo rotativo das remoções (IP, nível, motivo, horas listado)

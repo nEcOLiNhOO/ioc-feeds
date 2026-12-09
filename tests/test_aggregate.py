@@ -172,6 +172,35 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(reasons["2.2.2.20"], "scan")
         self.assertEqual(set(state["tiers"]["strict"]["listed"]), set(res["strict"]))
 
+    def test_details_rows_match_loosest_list(self):
+        Path(a.MANUAL_FILE).write_text("7.7.7.70\n", encoding="utf-8")
+        res, st, state = self.run_at(0)
+        rows = st["_details"]
+        self.assertEqual([r["ip"] for r in rows], res["aggressive"])
+        by = {r["ip"]: r for r in rows}
+        for ip, r in by.items():
+            strictest = next(t for t in ("strict", "balanced", "aggressive") if ip in res[t])
+            self.assertEqual(r["tier"], strictest, ip)
+        self.assertEqual(by["1.1.1.13"]["sources"], ["ipsum", "f1", "f2"])
+        self.assertEqual(by["1.1.1.13"]["ipsum_score"], 3)
+        self.assertEqual(by["6.6.6.60"]["sources"], ["t"])
+        self.assertIsNone(by["6.6.6.60"]["ipsum_score"])
+        self.assertEqual(by["7.7.7.70"]["sources"], ["manual"])
+        self.assertIsNone(by["7.7.7.70"]["first_seen"])
+        t0 = datetime.datetime(2026, 12, 4, tzinfo=UTC).timestamp()
+        self.assertEqual(by["1.1.1.12"]["first_seen"], t0)
+        # 2.a execucao 1 h depois: first_seen mantem-se, last_evidence avanca
+        _, st2, _ = self.run_at(1, state=state)
+        r2 = {r["ip"]: r for r in st2["_details"]}["1.1.1.12"]
+        self.assertEqual(r2["first_seen"], t0)
+        self.assertEqual(r2["last_evidence"], t0 + 3600)
+        csv = a.render_details_csv(rows).splitlines()
+        self.assertEqual(csv[0], "ip,tier,sources,ipsum_score,first_seen,last_evidence")
+        self.assertEqual(len(csv), len(rows) + 1)
+        line = next(x for x in csv if x.startswith("1.1.1.13,"))
+        self.assertEqual(line, "1.1.1.13,strict,ipsum;f1;f2,3,2026-12-04T00:00:00Z,2026-12-04T00:00:00Z")
+        self.assertIn("7.7.7.70,strict,manual,,,", csv)   # manual.txt entra em todos os niveis
+
     def test_persistence_runs_per_tier(self):
         prev = {"version": 4, "ptr": {}, "tiers": {
             "strict": {"listed": {"1.1.1.10": [0, 0]}, "streak": {"1.1.1.11": 2, "1.1.1.13": 1}},
