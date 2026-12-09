@@ -10,7 +10,7 @@ on:
 
 permissions:
   contents: write
-  actions: write   # so para apagar caches de estado antigos
+  actions: write   # so para apagar caches HTTP antigas
 
 concurrency:
   group: update-ips
@@ -26,15 +26,63 @@ jobs:
       - name: Testes
         run: python3 -m unittest discover -s tests -v
 
-      - name: Restaurar estado (cache)
-        # state/: IPs listados + tolerancia/cooldown/persistencia por nivel, cache PTR, cache HTTP das
-        # warninglists (ETag) e historico horario. Sem cache (1.a vez ou expirada) o script arranca em
-        # modo "bootstrap" (sem exigir persistencia) e volta a descarregar tudo.
+      - name: Restaurar estado (branch state)
+        # Estado duravel (state.json: IPs listados + tolerancia/cooldown/persistencia por nivel e cache PTR;
+        # history.csv: historico completo) vive no branch orfao `state` (so dados, sem codigo). O branch nao
+        # dispara nenhum workflow (nao ha gatilhos "push"; e pushes com o GITHUB_TOKEN nunca disparam workflows).
+        id: state
+        run: |
+          mkdir -p state
+          if git ls-remote --exit-code --heads origin state >/dev/null 2>&1; then
+            git fetch --no-tags --depth=1 origin +refs/heads/state:refs/remotes/origin/state
+            sha=$(git rev-parse refs/remotes/origin/state)
+            git show "$sha:state.json" > state/state.json
+            git show "$sha:history.csv" > state/history.csv 2>/dev/null || rm -f state/history.csv
+            echo "source=branch" >> "$GITHUB_OUTPUT"
+            echo "sha=$sha" >> "$GITHUB_OUTPUT"
+            echo "Estado lido do branch state ($sha)."
+          else
+            echo "source=migrate" >> "$GITHUB_OUTPUT"
+            echo "sha=" >> "$GITHUB_OUTPUT"
+            echo "Branch state ainda nao existe: migracao unica a partir da cache do Actions."
+          fi
+
+      - name: Migracao unica (cache antiga do Actions -> branch state)
+        # So corre se o branch state nao existir. Importa o estado da ultima cache ioc-state-* (formato
+        # antigo, que guardava a pasta state/ inteira). Fallback: se a cache ja nao existir (expira apos
+        # 7 dias sem uso), o script arranca em modo "bootstrap".
+        if: steps.state.outputs.source == 'migrate'
+        id: legacy
         uses: actions/cache/restore@v6
         with:
           path: state
-          key: ioc-state-${{ github.run_id }}
+          key: ioc-state-none
           restore-keys: ioc-state-
+
+      - name: Verificar estado importado
+        # Na migracao: o estado tem de existir, nao estar vazio e bater certo com as listas publicadas;
+        # senao a execucao para aqui e nada e gravado. Nas execucoes normais so informa.
+        run: |
+          if [ "${{ steps.state.outputs.source }}" = "migrate" ]; then
+            if [ "${{ steps.legacy.outputs.cache-matched-key }}" = "" ]; then
+              # So acontece se o branch state for apagado E a cache antiga ja tiver expirado.
+              echo "::warning::sem branch state e sem cache ioc-state-*: arranque em modo bootstrap (sem persistencia nesta execucao)."
+              exit 0
+            fi
+            echo "Cache importada: ${{ steps.legacy.outputs.cache-matched-key }}"
+            python3 tools/state_check.py --strict
+          else
+            python3 tools/state_check.py
+          fi
+
+      - name: Restaurar cache HTTP
+        # state/http: so cache de downloads (ETag/TTL). Perde-la nao tem impacto nas listas (volta a
+        # descarregar tudo), por isso continua na cache do Actions e nao vai para o branch.
+        uses: actions/cache/restore@v6
+        with:
+          path: state/http
+          key: ioc-http-${{ github.run_id }}
+          restore-keys: ioc-http-
 
       - name: Gerar listas
         # Falha (exit 1) se as salvaguardas dispararem ou se nao for possivel obter as listas de
@@ -43,18 +91,19 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}   # so para listar os ficheiros do repo MISP (limite de API)
         run: python3 aggregate.py
 
-      - name: Guardar estado (cache)
+      - name: Guardar cache HTTP
         uses: actions/cache/save@v6
         with:
-          path: state
-          key: ioc-state-${{ github.run_id }}
+          path: state/http
+          key: ioc-http-${{ github.run_id }}
 
-      - name: Limpar caches de estado antigos
+      - name: Limpar caches antigas
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # mantem as 3 mais recentes (a atual incluida); falhas aqui nao sao criticas
-          gh cache list --key ioc-state- --sort created_at --order desc --limit 100 --json id --jq '.[3:][].id' 2>/dev/null \
+          # cache HTTP: mantem as 3 mais recentes. As caches ioc-state-* (formato antigo) deixam de ser
+          # usadas depois da migracao e expiram sozinhas. Falhas aqui nao sao criticas.
+          gh cache list --key ioc-http- --sort created_at --order desc --limit 100 --json id --jq '.[3:][].id' 2>/dev/null \
             | while read -r id; do gh cache delete "$id" || true; done || true
 
       - name: Commit se houver alteracoes
@@ -80,3 +129,31 @@ jobs:
           git commit -m "chore: atualiza listas (equilibrado $(count ips.txt), estrito $(count ips-strict.txt), agressivo $(count ips-aggressive.txt)) $(date -u +'%Y-%m-%d %H:%M UTC')"
           git pull --rebase
           git push
+
+      - name: Gravar estado (branch state)
+        # So chega aqui se a execucao passou todas as salvaguardas (um passo anterior falhado para o job),
+        # por isso uma execucao abortada nunca substitui o estado bom. Cada gravacao e um commit orfao
+        # unico (o branch nao acumula historico: ~1 MB por execucao). --force-with-lease garante que so
+        # substitui o commit que foi lido no inicio desta execucao (ou cria o branch, na migracao).
+        env:
+          EXPECTED: ${{ steps.state.outputs.sha }}
+        run: |
+          test -s state/state.json
+          python3 -c "import json,sys; d=json.load(open('state/state.json')); sys.exit(0 if d.get('tiers') else 1)"
+          export GIT_INDEX_FILE="$RUNNER_TEMP/state.index"
+          rm -f "$GIT_INDEX_FILE"
+          printf '%s\n' "# Estado do ioc-feeds" "" \
+            "Branch so de dados, escrito automaticamente pelo workflow \"Atualizar listas de IPs\" no fim de cada" \
+            "execucao bem-sucedida. Nao editar a mao; nao contem codigo. Ver README do branch main." > "$RUNNER_TEMP/STATE_README.md"
+          for f in state.json history.csv; do
+            if [ -f "state/$f" ]; then
+              git update-index --add --cacheinfo "100644,$(git hash-object -w "state/$f"),$f"
+            fi
+          done
+          git update-index --add --cacheinfo "100644,$(git hash-object -w "$RUNNER_TEMP/STATE_README.md"),README.md"
+          tree=$(git write-tree)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          commit=$(echo "state: $(date -u +'%Y-%m-%d %H:%M UTC') (run ${{ github.run_id }})" | git commit-tree "$tree")
+          git push --force-with-lease="refs/heads/state:$EXPECTED" origin "$commit:refs/heads/state"
+          echo "Estado gravado no branch state: $commit"

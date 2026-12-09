@@ -24,7 +24,7 @@ https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-strict.txt      
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-aggressive.txt   (agressivo)
 ```
 
-- **Atualizadas de hora a hora** pelo GitHub Actions (minuto :23 de cada hora), ver [`.github/workflows/update.yml`](.github/workflows/update.yml). Uma execução demora ~1–2 min (as listas de exclusão e o PTR vêm de cache). Só há commit quando os IPs mudam (a linha da data no cabeçalho é ignorada na comparação); `stats.json`, `history.csv` e `removals.csv` vão no mesmo commit e, se os IPs não mudarem, uma vez por dia (~03:23 UTC), para não gerar 24 commits/dia só de estatísticas. O histórico completo (1 linha por hora) vive na cache do Actions e é copiado para o `history.csv`.
+- **Atualizadas de hora a hora** pelo GitHub Actions (minuto :23 de cada hora), ver [`.github/workflows/update.yml`](.github/workflows/update.yml). Uma execução demora ~1–2 min (as listas de exclusão e o PTR vêm de cache). Só há commit quando os IPs mudam (a linha da data no cabeçalho é ignorada na comparação); `stats.json`, `history.csv` e `removals.csv` vão no mesmo commit e, se os IPs não mudarem, uma vez por dia (~03:23 UTC), para não gerar 24 commits/dia só de estatísticas. O histórico completo (1 linha por execução) vive no branch [`state`](../../tree/state) e é copiado para o `history.csv`.
 - O agendamento horário do GitHub Actions é de melhor esforço (*best-effort*): o cron está no minuto :23, mas o GitHub pode saltar execuções. Na prática, as listas podem ficar **5 a 10 horas** desatualizadas (o atraso costuma ser maior ao fim de semana). As horas em falta não são recuperadas. O cabeçalho `#` de cada ficheiro indica a data e hora UTC da última geração. Consumidores (Check Point Indicators, outros firewalls ou SIEM) podem continuar a consultar o URL de hora a hora, sem prejuízo.
 - [`stats.json`](stats.json) mostra o funil de validação, as taxas de FP e a rotação de cada nível na última execução.
 
@@ -120,7 +120,7 @@ Depois da exclusão por CIDR, os IPs que sobram são resolvidos por **PTR** (DNS
 ### 4. Frescura e persistência (execuções horárias)
 
 - Só entram IPs que as fontes ainda listam **agora** (blocklist.de tem janela de 48 h; o IPsum é reconstruído diariamente, por volta das 02:00 UTC). Nenhuma fonte usada fornece datas por IP.
-- **Persistência por nível, em execuções horárias seguidas** (`min_runs` em [`sources.json`](sources.json)): *estrito* (`full`): um IP novo só entra depois de qualificar em **3** execuções consecutivas (~3 h); só os trusted entram logo. *Equilibrado* (`lite`): **2** execuções, mas IPs confirmados por ≥ 2 feeds ao vivo (e trusted) entram logo. *Agressivo* (`none`): sem espera. Se o IP deixar de qualificar, o contador volta a zero. O estado (`state/state.json`) vive na cache do GitHub Actions; sem cache, a execução arranca em modo "bootstrap" (sem exigir persistência).
+- **Persistência por nível, em execuções horárias seguidas** (`min_runs` em [`sources.json`](sources.json)): *estrito* (`full`): um IP novo só entra depois de qualificar em **3** execuções consecutivas (~3 h); só os trusted entram logo. *Equilibrado* (`lite`): **2** execuções, mas IPs confirmados por ≥ 2 feeds ao vivo (e trusted) entram logo. *Agressivo* (`none`): sem espera. Se o IP deixar de qualificar, o contador volta a zero. O estado (`state/state.json`) vive no branch `state` (ver [Estado duradouro](#estado-duradouro-branch-state)); sem estado, a execução arranca em modo "bootstrap" (sem exigir persistência).
 - **Trade-off:** filtra picos transitórios mas atrasa a entrada de ameaças novas em 1–3 h (medido: ~1–2 % dos IPs são novos de uma execução para outra com 4,5 h de intervalo, por isso o custo é pequeno).
 
 ## Eliminação contínua de falsos positivos
@@ -151,6 +151,17 @@ Segurança do fluxo por issue: só o dono pode acioná-lo; o corpo da issue vai 
 
 - As listas de exclusão (MISP warninglists, GitHub meta) são **cacheadas 24 h** e revalidadas com `ETag`/`If-Modified-Since` (resposta 304); o IPsum, que só muda 1x/dia, é revalidado a cada 4 h; blocklist.de, CINS e ET são revalidados todas as horas com pedidos condicionais (a cache fica em `state/http/`). Se uma fonte falhar usa-se a cache antiga até 7 dias (com aviso); sem cache, a execução aborta e mantém as listas.
 - O PTR (DNS-over-HTTPS) fica em cache 14 dias por IP, com no máximo 4 000 consultas por execução, e uma consulta falhada só se repete passadas 24 h. Em regime normal só se consultam os IPs novos.
+
+### Estado duradouro (branch `state`)
+
+O sistema precisa de memória entre execuções (há quanto tempo cada IP está listado, última evidência, persistência e cooldowns, cache PTR). Essa memória vive no branch órfão [`state`](../../tree/state), que só tem dados (`state.json`, `history.csv`) e nenhum código:
+
+- No início de cada execução o workflow lê o estado desse branch; no fim, **só se a execução passou todas as salvaguardas**, grava-o de volta. Uma execução abortada (fonte em falha, queda anormal, etc.) para antes desse passo, por isso nunca substitui o estado bom.
+- Cada gravação é um único commit órfão que substitui o anterior (`--force-with-lease`, só se o branch ainda estiver no commit lido no início), para o branch não acumular ~1 MB de histórico por execução.
+- Escrever no branch `state` não dispara nenhum workflow (não há gatilhos `push`, e os pushes feitos com o `GITHUB_TOKEN` nunca disparam workflows). As execuções nunca se sobrepõem (grupo de concorrência `update-ips`, partilhado com o workflow de falsos positivos).
+- Antes, o estado vivia na cache do GitHub Actions, que [não é permanente](https://docs.github.com/en/actions/using-workflows/caching-dependencies-to-speed-up-workflows#usage-limits-and-eviction-policy) (apagada após 7 dias sem uso ou acima de 10 GB). A migração foi feita uma única vez: se o branch não existir, o estado é importado da última cache `ioc-state-*` e verificado (`tools/state_check.py --strict`: não vazio e com exatamente os IPs das listas publicadas); se não bater certo, a execução para e nada é gravado.
+- A cache do Actions continua a ser usada **só** para a cache de downloads (`state/http/`, chave `ioc-http-*`). Perdê-la não muda as listas: a execução seguinte volta a descarregar tudo.
+- Se o branch `state` for apagado, a execução seguinte tenta de novo a importação da cache antiga (enquanto existir); sem ela, arranca em modo "bootstrap" com um aviso no log (as salvaguardas de variação continuam a proteger as listas) e recria o branch.
 
 ### Monitorização contínua
 
@@ -284,7 +295,8 @@ history.csv         monitorização: uma linha por execução horária (totais, 
 removals.csv        registo rotativo das remoções (IP, nível, motivo, horas listado)
 falsos-positivos.txt  FP reportados: saem de imediato e nunca mais entram
 sources.json        fontes, níveis (regras de evidência, persistência), PTR e listas de exclusão
-state/              estado local (listados, tolerância, cooldown, persistência, PTR, cache HTTP, histórico; não versionado, em CI vai para a cache)
+state/              estado local (listados, tolerância, cooldown, persistência, PTR, cache HTTP, histórico; não versionado no main: em CI, state.json e history.csv vão para o branch `state` e state/http/ para a cache do Actions)
+tools/state_check.py  verifica se o estado bate certo com as listas publicadas (usado na migração do estado)
 allowlist.txt       IPs/CIDRs a excluir sempre
 manual.txt          IPs a incluir sempre
 aggregate.py        agregador
