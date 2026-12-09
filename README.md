@@ -12,9 +12,9 @@ O objetivo é **equilibrar fiabilidade e proteção**. Nenhuma lista pública te
 
 | Ficheiro | Nível | Regras de evidência (qualquer uma) | Persistência | IPs (aprox., 09/12/2026; valor atual em [`stats.json`](stats.json)) | Quando usar |
 |---|---|---|---|---|---|
-| [`ips-strict.txt`](ips-strict.txt) | **estrito** | IPsum ≥ 6 · IPsum ≥ 5 + 1 feed ao vivo · IPsum ≥ 3 + 2 feeds ao vivo | total (IP novo só entra após 3 execuções seguidas) | ~2 050 (a subir para ~2 300 com o efeito do Spamhaus DROP) | Bloqueio automático no perímetro onde um FP custa caro |
+| [`ips-strict.txt`](ips-strict.txt) | **estrito** | IPsum ≥ 6 · IPsum ≥ 5 + 1 feed ao vivo · IPsum ≥ 3 + 2 feeds ao vivo | total (IP novo só entra após 3 execuções seguidas) | ~2 300 | Bloqueio automático no perímetro onde um FP custa caro |
 | [`ips.txt`](ips.txt) | **equilibrado** (recomendado) | IPsum ≥ 6 · **IPsum ≥ 4 + 1 feed ao vivo** · IPsum ≥ 3 + 2 feeds ao vivo | leve (2 execuções seguidas, exceto se confirmado por ≥ 2 feeds) | ~4 300 | Por omissão: bloqueio depois de validar em modo de deteção/log |
-| [`ips-aggressive.txt`](ips-aggressive.txt) | **agressivo** | IPsum ≥ 5 · IPsum ≥ 3 + 1 feed ao vivo · IPsum ≥ 2 + 2 feeds ao vivo | nenhuma | ~8 900 | Deteção/log, SIEM, ou bloqueio só de tráfego de entrada |
+| [`ips-aggressive.txt`](ips-aggressive.txt) | **agressivo** | IPsum ≥ 5 · IPsum ≥ 3 + 1 feed ao vivo · IPsum ≥ 2 + 2 feeds ao vivo | nenhuma | ~8 500 | Deteção/log, SIEM, ou bloqueio só de tráfego de entrada |
 
 "Feed ao vivo" conta blocklist.de, CINS Army, ET e, desde 09/12/2026, um bloco do Spamhaus DROP que contenha o IP (ver [Sem contar duas vezes a mesma origem](#1-sem-contar-duas-vezes-a-mesma-origem)).
 
@@ -24,9 +24,15 @@ As três são **aninhadas** (estrito ⊂ equilibrado ⊂ agressivo) e têm exata
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips.txt             (equilibrado, recomendado)
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-strict.txt      (estrito)
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-aggressive.txt   (agressivo)
+
+https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls.txt             (URLs, equilibrado, recomendado)
+https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls-strict.txt      (URLs, estrito)
+https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls-aggressive.txt   (URLs, agressivo)
 ```
 
-- **Agendadas de hora a hora** pelo GitHub Actions (minuto :23 de cada hora), ver [`.github/workflows/update.yml`](.github/workflows/update.yml). Uma execução demora ~1–2 min (as listas de exclusão e o PTR vêm de cache). Só há commit quando os IPs mudam (a linha da data no cabeçalho é ignorada na comparação); `stats.json`, `ioc-details.csv`, `history.csv` e `removals.csv` vão no mesmo commit e, se os IPs não mudarem, uma vez por dia (~03:23 UTC), para não gerar um commit por execução só de estatísticas. O histórico completo (1 linha por execução) vive no branch [`state`](../../tree/state) e é copiado para o `history.csv`.
+As listas de URLs são texto simples com um URL por linha, **sem esquema** (`http://`/`https://`), ver [Listas de URLs](#listas-de-urls).
+
+- **Agendadas de hora a hora** pelo GitHub Actions (minuto :23 de cada hora), ver [`.github/workflows/update.yml`](.github/workflows/update.yml). Uma execução demora ~1–2 min (as listas de exclusão e o PTR vêm de cache). As listas de URLs são geradas num passo separado da mesma execução. Só há commit quando os IPs ou os URLs mudam (a linha da data no cabeçalho é ignorada na comparação); `stats.json`, `ioc-details.csv`, `history.csv` e `removals.csv` vão no mesmo commit e, se nem os IPs nem os URLs mudarem, uma vez por dia (~03:23 UTC), para não gerar um commit por execução só de estatísticas. O histórico completo (1 linha por execução) vive no branch [`state`](../../tree/state) e é copiado para o `history.csv`.
 - O agendamento horário do GitHub Actions é de melhor esforço (*best-effort*): o cron está no minuto :23, mas o GitHub pode saltar execuções. Na prática há **2 a 3 execuções por dia** e as listas podem ficar **5 a 10 horas** desatualizadas (o atraso costuma ser maior ao fim de semana). As horas em falta não são recuperadas. O cabeçalho `#` de cada ficheiro indica a data e hora UTC da última geração. Os consumidores (qualquer firewall, SIEM ou outra ferramenta) podem continuar a consultar o URL com a frequência que quiserem, sem prejuízo: recebem sempre a última versão publicada.
 - [`stats.json`](stats.json) mostra o funil de validação, as taxas de FP e a rotação de cada nível na última execução.
 - [`ioc-details.csv`](ioc-details.csv) (**informativo**; as listas de texto acima continuam a ser o produto principal): uma linha por IP do nível agressivo (que contém os outros dois), com as colunas `ip`, `tier` (o nível mais estrito em que o IP está: `strict`, `balanced` ou `aggressive`), `sources` (fontes que reportam o IP **nesta** execução, separadas por `;`; `manual` = veio de `manual.txt`), `ipsum_score` (n.º de listas no IPsum, vazio se o IP não estiver no IPsum), `first_seen` (quando o IP entrou na lista, UTC ISO 8601) e `last_evidence` (última vez que cumpriu a regra de evidência de um nível, UTC ISO 8601). Um IP com `last_evidence` antigo está em tolerância e sai se não voltar a ter evidência dentro de `grace_hours`. É atualizado no mesmo commit que `stats.json`. URL raw: `https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ioc-details.csv`
@@ -90,7 +96,7 @@ Cada execução aplica este funil a **cada nível** (contagens reais de 04/12/20
 
 ### 1. Sem contar duas vezes a mesma origem
 
-O IPsum **já agrega** o blocklist.de, o CINS Army, o Emerging Threats `compromised-ips` e o Feodo (feeds do [Maltrail](https://github.com/stamparm/maltrail/tree/master/trails/feeds)). Somar estes feeds ao IPsum seria contar a mesma origem duas vezes. Por isso:
+O IPsum **já agrega** o blocklist.de, o CINS Army, o Emerging Threats `compromised-ips` e o Feodo (feeds do [Maltrail](https://github.com/stamparm/maltrail)). Somar estes feeds ao IPsum seria contar a mesma origem duas vezes. Por isso:
 
 - o **nível do IPsum** é a única medida de "quantas listas concordam";
 - blocklist.de (48 h), CINS Army e ET são usados **apenas como confirmação ao vivo** (o IP está lá *agora*, não só num snapshot diário do IPsum) e **nunca somam votos**;
@@ -147,11 +153,11 @@ A cada execução, **todos os IPs já listados são revalidados** (não só os n
 
 ### Como reportar um falso positivo
 
-1. **Por Issue (recomendado):** [Issues → New issue → *Reportar falso positivo*](https://github.com/nEcOLiNhOO/ioc-feeds/issues/new?template=falso-positivo.yml). Preencha «IP ou CIDR» (um por linha, até 20; só IPs públicos, IPv4 até /24, IPv6 até /48) e/ou «URL» (ver [Listas de URLs](#persistência-tolerância-e-falsos-positivos)) e o contexto. Se a issue for aberta pelo **dono do repositório** (ou se o dono lhe puser a etiqueta `false-positive`), o workflow [`falso-positivo.yml`](.github/workflows/falso-positivo.yml) valida o input, regista-o em `falsos-positivos.txt`, **remove já o IP das 3 listas**, comenta, fecha a issue e dispara uma atualização. Issues de outras pessoas **não** são processadas automaticamente (revisão manual).
-2. **Por ficheiro:** adicione uma linha a [`falsos-positivos.txt`](falsos-positivos.txt) (`IP-ou-CIDR  # comentário (data)`) e faça commit; na execução seguinte sai das listas e fica registado em `removals.csv`.
+1. **Por Issue (recomendado):** [Issues → New issue → *Reportar falso positivo*](https://github.com/nEcOLiNhOO/ioc-feeds/issues/new?template=falso-positivo.yml). Preencha «IP ou CIDR» (um por linha, até 20; só IPs públicos, IPv4 até /24, IPv6 até /48) e/ou «URL» (ver [Listas de URLs](#persistência-tolerância-e-falsos-positivos)) e o contexto. Se a issue for aberta pelo **dono do repositório** (ou se o dono lhe puser a etiqueta `false-positive`), o workflow [`falso-positivo.yml`](.github/workflows/falso-positivo.yml) valida o input, regista-o em `falsos-positivos.txt` (IPs) ou `falsos-positivos-urls.txt` (URLs), **remove já o IP ou o URL das respetivas 3 listas**, comenta, fecha a issue e dispara uma atualização. Issues de outras pessoas **não** são processadas automaticamente (revisão manual).
+2. **Por ficheiro:** adicione uma linha a [`falsos-positivos.txt`](falsos-positivos.txt) (`IP-ou-CIDR  # comentário (data)`) ou a [`falsos-positivos-urls.txt`](falsos-positivos-urls.txt) (URL ou host) e faça commit; na execução seguinte sai das listas e fica registado em `removals.csv`.
 3. **Só para a sua organização:** use [`allowlist.txt`](allowlist.txt), ou a função de exceções/allowlist do seu próprio equipamento.
 
-Segurança do fluxo por issue: só o dono pode acioná-lo; o corpo da issue vai por variável de ambiente (nunca interpolado na shell); [`tools/report_fp.py`](tools/report_fp.py) só aceita linhas que sejam IPs/CIDRs válidos e públicos (rejeita blocos grandes, privados e qualquer texto); só os IPs validados, reformatados, são escritos nos ficheiros.
+Segurança do fluxo por issue: só o dono pode acioná-lo; o corpo da issue vai por variável de ambiente (nunca interpolado na shell); [`tools/report_fp.py`](tools/report_fp.py) só aceita linhas que sejam IPs/CIDRs válidos e públicos (rejeita blocos grandes, privados e qualquer texto) ou URLs `http`/`https` válidos até 255 caracteres; só os IPs e URLs validados, reformatados, são escritos nos ficheiros.
 
 ### Frequência e cortesia para com as fontes
 
@@ -218,14 +224,9 @@ https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls-strict.txt     
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls-aggressive.txt   (agressivo)
 ```
 
-### Fontes (CC0, sem chave)
+As fontes das listas de URLs ([Phishunt](https://phishunt.io) e [TweetFeed](https://tweetfeed.live), ambas CC0 e sem chave) e as listas de apoio (Public Suffix List, MISP warninglists) estão na tabela [Fontes das listas de URLs](#fontes-das-listas-de-urls).
 
-| Fonte | O que dá | Licença |
-|---|---|---|
-| [Phishunt](https://phishunt.io) (Daniel López) — `feed.json` | ~790 sites de phishing **ativos** (revisitados a cada 6 h), com veredicto e flags por fonte externa | [CC0 1.0](https://phishunt.io/tos/) (secção 7). Atribuição apreciada, não obrigatória: obrigado ao phishunt.io |
-| [TweetFeed](https://tweetfeed.live) (Daniel López) — `/v1/month` e `urls-corroborated.txt` | URLs partilhados pela comunidade de segurança no X/Twitter (atualizado a cada 15 min); o subconjunto *corroborated* também foi visto por URLhaus, ThreatFox, MalwareBazaar, USOM ou IPsum | [CC0 1.0](https://github.com/0xDanielLopez/TweetFeed). Obrigado ao TweetFeed |
-
-**OpenPhish nunca conta:** a licença do OpenPhish proíbe a redistribuição. O Phishunt indica, por URL, se esse URL está no feed do OpenPhish (`malicious_openphish`); um URL cuja **única** confirmação externa é o OpenPhish é descartado, e o peso do OpenPhish é retirado ao score do Phishunt antes de calcular o veredicto usado nos níveis. Também **não** se usam: URLhaus (exige chave desde 21/10/2026 e uso não comercial; a cópia não oficial também fica de fora), PhishTank (exige chave), Phishing.Database (a maioria dos URLs já não existe), ThreatView (sem licença publicada) nem listas de domínios.
+**OpenPhish nunca conta:** a licença do OpenPhish proíbe a redistribuição. O Phishunt indica, por URL, se esse URL está no feed do OpenPhish (`malicious_openphish`); um URL cuja **única** confirmação externa é o OpenPhish é descartado, e o peso do OpenPhish é retirado ao score do Phishunt antes de calcular o veredicto usado nos níveis. Ver [Fontes avaliadas e não incluídas](#fontes-avaliadas-e-não-incluídas) para as restantes fontes de URLs rejeitadas (URLhaus, PhishTank, Phishing.Database, ThreatView) e o motivo de cada uma.
 
 ### Formato: sem `http://` nem `https://`
 
@@ -267,32 +268,55 @@ Muito phishing está alojado em serviços legítimos (blogspot, vercel.app, gith
 
 ## Fontes
 
-| Fonte | Papel | Licença / termos | Frequência | Notas |
-|---|---|---|---|---|
-| [IPsum](https://github.com/stamparm/ipsum) — `ipsum.txt` | **evidência** (nível = nº de listas) | Unlicense (domínio público) | diária | Agrega 30+ listas públicas; obrigatória. |
-| [abuse.ch Feodo Tracker](https://feodotracker.abuse.ch/blocklist/) — `ipblocklist.txt` | trusted — **desligado** (09/12/2026) | CC0, uso comercial e não comercial ([Terms of Use §3.4](https://abuse.ch/terms-of-use/)) | 5 min | C2 de botnets. **Desligado**: o ficheiro sem chave está parado desde 04/03/2026 e só tinha 5 IPs (2 deles da AWS). Continua em [`sources.json`](sources.json) com `"enabled": false` e `"retired": true`; para o reativar basta pôr `enabled` a `true` e retirar `retired`. |
-| [blocklist.de](https://www.blocklist.de/en/export.html) — `strongips.txt` | trusted | Uso livre, "as is" | 30 min | IPs com > 5000 ataques e com mais de 2 meses. |
-| [blocklist.de](https://www.blocklist.de/en/export.html) — `all.txt` | confirmação ao vivo | Uso livre, "as is" | 30 min | Janela de 48 h. Não soma votos (já está no IPsum). |
-| [CINS Army](https://cinsscore.com/) — `ci-badguys.txt` | confirmação ao vivo | Disponibilizada à comunidade para uso em firewalls (sem licença formal) | ~1 h | Máx. 15 000 IPs. Não soma votos. |
-| [Emerging Threats (Proofpoint)](https://rules.emergingthreats.net/blockrules/) — `compromised-ips.txt` | confirmação ao vivo | ET Open (BSD) | diária | Hosts comprometidos. Não soma votos. |
-| [Spamhaus DROP](https://www.spamhaus.org/drop/) — `drop.txt` (inclui o antigo EDROP) | confirmação (blocos CIDR) | Gratuito ([DROP Terms of Use](https://www.spamhaus.org/drop/terms/)); © The Spamhaus Project SLU | descarregado no máx. 1x/dia | ~1 750 blocos. Só confirma IPs que o IPsum já vê; os blocos nunca são publicados. Rejeitado se o `Last-Modified` tiver mais de 7 dias. |
-| [MISP warninglists](https://github.com/MISP/misp-warninglists) | exclusões | CC0 (algumas listas derivadas mantêm a licença de origem, p. ex. X4BNet/MIT, só usadas para relatório) | contínua | Infraestrutura benigna. |
-| [GitHub meta API](https://api.github.com/meta) | exclusões | API pública | contínua | Núcleo do GitHub. |
+Todas as fontes são **públicas, gratuitas e sem chave nem registo**. Os feeds exatos estão em [`sources.json`](sources.json).
 
-Nota: o ficheiro final é uma compilação de dados de terceiros (o DROP é usado com crédito à Spamhaus, como os termos pedem: "Spamhaus DROP, © The Spamhaus Project SLU"); respeite os termos de cada fonte se o reutilizar. A licença MIT deste repositório ([`LICENSE`](LICENSE)) aplica-se apenas ao código. Como o IPsum e os feeds diretos se sobrepõem, os níveis e as regras em [`sources.json`](sources.json) (`tiers`) são configuráveis.
+### Fontes das listas de IPs
+
+| Fonte (site oficial) | Feed usado | O que contribui | Papel | Licença / termos |
+|---|---|---|---|---|
+| [IPsum](https://github.com/stamparm/ipsum) | <https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt> | IPs com o número de listas públicas (30+) em que aparecem; é a base das regras de evidência | **consenso** (nível = n.º de listas); obrigatória | Unlicense (domínio público) |
+| [blocklist.de](https://www.blocklist.de/en/export.html) — `strongips` | <https://lists.blocklist.de/lists/strongips.txt> | IPs com mais de 5 000 ataques e com mais de 2 meses de historial | **trusted** (entra sempre, após exclusões) | Uso livre, "as is" (sem licença formal) |
+| [blocklist.de](https://www.blocklist.de/en/export.html) — `all` | <https://lists.blocklist.de/lists/all.txt> | Ataques das últimas 48 h | **ao vivo** (confirmação; não soma votos, já está no IPsum) | Uso livre, "as is" (sem licença formal) |
+| [CINS Army](https://cinsscore.com/) | <https://cinsscore.com/list/ci-badguys.txt> | IPs com reputação de ameaça (máx. 15 000) | **ao vivo** (confirmação; não soma votos) | Disponibilizada à comunidade para uso em firewalls (sem licença formal) |
+| [Emerging Threats (Proofpoint)](https://rules.emergingthreats.net/blockrules/) | <https://rules.emergingthreats.net/blockrules/compromised-ips.txt> | Hosts comprometidos | **ao vivo** (confirmação; não soma votos) | ET Open (BSD) |
+| [Spamhaus DROP](https://www.spamhaus.org/drop/) | <https://www.spamhaus.org/drop/drop.txt> (inclui o antigo EDROP) | Blocos CIDR sequestrados ou entregues a operações criminosas (~1 750) | **confirmação** (blocos): conta como 1 feed ao vivo para IPs que o IPsum já vê; os blocos nunca são publicados | Gratuito ([DROP Terms of Use](https://www.spamhaus.org/drop/terms/)); © The Spamhaus Project SLU |
+| [abuse.ch Feodo Tracker](https://feodotracker.abuse.ch/blocklist/) | <https://feodotracker.abuse.ch/downloads/ipblocklist.txt> | C2 de botnets | **retired** (retirado em 09/12/2026) | CC0, uso comercial e não comercial ([Terms of Use §3.4](https://abuse.ch/terms-of-use/)) |
+| [MISP warninglists](https://github.com/MISP/misp-warninglists) | `https://raw.githubusercontent.com/MISP/misp-warninglists/main/lists/{nome}/list.json` | Infraestrutura benigna: scanners de investigação, CDNs, DNS público, serviços de vendors, sinkholes | **exclusão** | CC0 (algumas listas derivadas mantêm a licença de origem, p. ex. X4BNet/MIT, só usadas para relatório) |
+| [GitHub meta API](https://api.github.com/meta) | <https://api.github.com/meta> | Núcleo da infraestrutura do GitHub | **exclusão** | API pública |
+| [Cloudflare DNS-over-HTTPS](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/) | `https://cloudflare-dns.com/dns-query?name={name}&type=PTR` | PTR (reverse DNS) dos IPs, para detetar scanners conhecidos (Shodan, Censys...) | **exclusão** (PTR, best-effort) | Serviço público, sem chave |
+| [Tranco](https://tranco-list.eu/) | <https://tranco-list.eu/top-1m.csv.zip> | Sites populares usados **só** na calibração ([`tools/calibrate.py`](tools/calibrate.py)) para estimar FP; não entra na geração das listas | **apoio** (calibração) | Lista de investigação, uso académico/livre |
+
+O Feodo Tracker continua em [`sources.json`](sources.json) com `"enabled": false` e `"retired": true`: o ficheiro sem chave está parado desde 04/03/2026 e só tinha 5 IPs (2 deles da AWS). Para o reativar basta pôr `enabled` a `true` e retirar `retired`.
+
+### Fontes das listas de URLs
+
+| Fonte (site oficial) | Feed usado | O que contribui | Papel | Licença / termos |
+|---|---|---|---|---|
+| [Phishunt](https://phishunt.io) (Daniel López) | <https://phishunt.io/feed.json> | ~790 sites de phishing **ativos** (revisitados a cada 6 h), com veredicto e flags por fonte externa (Google Safe Browsing, PhishTank, urlscan, TweetFeed, OpenPhish) | **phishing ativo**: níveis estrito, equilibrado e agressivo (a flag OpenPhish nunca conta) | [CC0 1.0](https://phishunt.io/tos/) (secção 7). Obrigado ao phishunt.io |
+| [TweetFeed](https://tweetfeed.live) (Daniel López) | <https://api.tweetfeed.live/v1/month> | URLs partilhados pela comunidade de segurança no X/Twitter; usam-se os últimos 14 dias | **comunidade**: só no nível agressivo | [CC0 1.0](https://github.com/0xDanielLopez/TweetFeed). Obrigado ao TweetFeed |
+| [TweetFeed](https://tweetfeed.live) — corroborado | <https://api.tweetfeed.live/v1/blocklist/urls-corroborated.txt> | Subconjunto do TweetFeed também visto por URLhaus, ThreatFox, MalwareBazaar, USOM ou IPsum | **corroboração**: níveis estrito e equilibrado | [CC0 1.0](https://github.com/0xDanielLopez/TweetFeed) |
+| [MISP warninglists](https://github.com/MISP/misp-warninglists) | `https://raw.githubusercontent.com/MISP/misp-warninglists/main/lists/{nome}/list.json` (`tranco10k`, `lots-project`, `url-shortener`, `link-in-bio`, `public-ipfs-gateways`, `google`, `microsoft`, `security-provider-blogpost`) | Hosts populares ou partilhados e encurtadores | **exclusão / segurança**: só URL exato; raiz e pastas desses hosts descartadas | CC0 |
+| [Public Suffix List](https://publicsuffix.org) | <https://publicsuffix.org/list/public_suffix_list.dat> | Sufixos públicos e privados (p. ex. `vercel.app`, `blogspot.com`) para saber qual é o "site" de cada host | **apoio** (segurança) | Mozilla Public License 2.0 |
 
 ### Fontes avaliadas e não incluídas
 
-| Fonte | Motivo |
-|---|---|
-| Spamhaus DROP como lista de bloqueio | São **CIDRs** (blocos inteiros, não IPs) e os [termos](https://www.spamhaus.org/drop/terms/) não concedem licença de redistribuição, por isso os blocos não são republicados aqui. É usado só como confirmação (ver [Fontes](#fontes)); o EDROP foi fundido no DROP. |
-| abuse.ch ThreatFox / URLhaus / SSLBL | Os exports antigos devolvem HTTP 410 desde 21/10/2026 (agora exigem Auth-Key e uso "not-for-profit"); SSLBL está descontinuada. Verificado de novo em 09/12/2026: os exports de IPs do ThreatFox continuam a devolver 410 e a API devolve `Unauthorized` sem chave. Este projeto não usa chaves, por isso o ThreatFox fica de fora. |
-| FireHOL level1/level2 | Inclui bogons e Spamhaus DROP (CIDRs, redistribuição não permitida) e é redundante com as fontes acima. |
-| GreenSnow | O site proíbe "reproduction or republication". (Pode ser configurada diretamente no seu equipamento, não a partir deste repo.) |
-| Binary Defense banlist | Uso apenas "public/non-commercial", sem revenda nem uso comercial. |
-| DShield block.txt | Blocos /24 e licença CC BY-NC-SA (não comercial). |
-| Talos IP blacklist | HTTP 403 (acesso bloqueado). |
-| Tor exit nodes (como fonte) | Não são necessariamente maliciosos (muitos falsos positivos). |
+| Fonte | Listas | Motivo |
+|---|---|---|
+| [abuse.ch URLhaus](https://urlhaus.abuse.ch/) | URLs | Exige Auth-Key desde 21/10/2026 e uso "not-for-profit"; a cópia não oficial (mirror) também fica de fora |
+| [abuse.ch ThreatFox](https://threatfox.abuse.ch/) | IPs | Exige chave (os exports antigos devolvem HTTP 410; a API devolve `Unauthorized` sem chave) |
+| [PhishTank](https://phishtank.org/) | URLs | Exige chave de aplicação para downloads automáticos |
+| [OpenPhish](https://openphish.com/) | URLs | A licença proíbe o uso comercial e a redistribuição; a flag do OpenPhish no Phishunt também nunca conta |
+| [Phishing.Database](https://github.com/Phishing-Database/Phishing.Database) | URLs | Licença MIT, mas numa amostra de 09/12/2026 mais de metade dos URLs já não tinha domínio e só 7 % respondiam |
+| [ThreatView.io](https://threatview.io/) | URLs | O site diz que os feeds são gratuitos, mas não há página de licença ou termos; maioria dos URLs são IP:porta |
+| Spamhaus DROP como lista de bloqueio | IPs | São **CIDRs** (blocos inteiros) e os [termos](https://www.spamhaus.org/drop/terms/) não concedem licença de redistribuição; é usado só como confirmação |
+| [FireHOL](https://iplists.firehol.org/) level1/level2 | IPs | Inclui bogons e Spamhaus DROP (CIDRs) e é redundante |
+| [GreenSnow](https://www.greensnow.co/) | IPs | O site proíbe "reproduction or republication" |
+| [Binary Defense banlist](https://binarydefense.com/banlist.txt) | IPs | Uso apenas "public/non-commercial" |
+| [DShield block.txt](https://www.dshield.org/block.txt) | IPs | Blocos /24 e licença CC BY-NC-SA (não comercial) |
+| Talos IP blacklist | IPs | HTTP 403 (acesso bloqueado) |
+| Tor exit nodes (como fonte) | IPs | Não são necessariamente maliciosos (muitos falsos positivos) |
+
+Nota: os ficheiros finais são uma compilação de dados de terceiros (o DROP é usado com crédito à Spamhaus, como os termos pedem: "Spamhaus DROP, © The Spamhaus Project SLU"); respeite os termos de cada fonte se os reutilizar. A licença MIT deste repositório ([`LICENSE`](LICENSE)) aplica-se apenas ao código. Como o IPsum e os feeds diretos se sobrepõem, os níveis e as regras em [`sources.json`](sources.json) (`tiers`) são configuráveis.
 
 ## Como usar (integração em qualquer fabricante)
 
@@ -339,29 +363,37 @@ Apenas biblioteca standard do Python 3.10+.
 ## Ficheiros
 
 ```
-ips.txt             nível equilibrado (recomendado): cabeçalho # + 1 IP por linha
-ips-strict.txt      nível estrito
-ips-aggressive.txt  nível agressivo
-ioc-details.csv     informativo: 1 linha por IP do nível agressivo (nível mais estrito, fontes, score IPsum, first_seen, last_evidence)
-stats.json          funil de validação, taxas de FP e rotação da última atualização
-history.csv         monitorização: uma linha por execução (totais, rotação, remoções, % benignos, idade média)
-removals.csv        registo rotativo das remoções (IP, nível, motivo, horas listado)
-falsos-positivos.txt  FP reportados: saem de imediato e nunca mais entram
-urls.txt            URLs, nível equilibrado (recomendado): cabeçalho # + 1 URL por linha, sem esquema
-urls-strict.txt     URLs, nível estrito
-urls-aggressive.txt URLs, nível agressivo
-falsos-positivos-urls.txt  FP de URLs (URL exato ou host inteiro)
-aggregate_urls.py   agregador das listas de URLs (passo separado; nunca afeta os IPs)
-sources.json        fontes, níveis (regras de evidência, persistência), PTR e listas de exclusão
-state/              estado local (listados, tolerância, cooldown, persistência, PTR, cache HTTP, histórico; não versionado no main: em CI, state.json, urls-state.json e history.csv vão para o branch `state` e state/http/ para a cache do Actions)
-tools/state_check.py  verifica se o estado bate certo com as listas publicadas (usado na migração do estado)
-allowlist.txt       IPs/CIDRs a excluir sempre
-manual.txt          IPs a incluir sempre
-aggregate.py        agregador
-tools/calibrate.py  calibração das políticas com dados reais
-tools/report_fp.py  validação e aplicação de falsos positivos reportados por issue
-tests/              testes offline
-.github/workflows/update.yml        automação (cron horário; na prática 2–3 execuções/dia)
-.github/workflows/falso-positivo.yml  processa issues de falso positivo (só o dono)
-.github/ISSUE_TEMPLATE/           modelo «Reportar falso positivo»
+Listas de IPs
+  ips.txt               nível equilibrado (recomendado): cabeçalho # + 1 IP por linha
+  ips-strict.txt        nível estrito
+  ips-aggressive.txt    nível agressivo
+  ioc-details.csv       informativo: 1 linha por IP do nível agressivo (nível mais estrito, fontes, score IPsum, first_seen, last_evidence)
+Listas de URLs
+  urls.txt              nível equilibrado (recomendado): cabeçalho # + 1 URL por linha, sem esquema
+  urls-strict.txt       nível estrito
+  urls-aggressive.txt   nível agressivo
+Falsos positivos e exceções
+  falsos-positivos.txt       FP de IPs reportados: saem de imediato e nunca mais entram
+  falsos-positivos-urls.txt  FP de URLs (URL exato ou host inteiro)
+  allowlist.txt              IPs/CIDRs a excluir sempre
+  manual.txt                 IPs a incluir sempre
+Monitorização
+  stats.json            funil de validação (IPs e, no bloco "urls", URLs), taxas de FP e rotação da última atualização
+  history.csv           uma linha por execução (totais, rotação, remoções, % benignos, idade média)
+  removals.csv          registo rotativo das remoções (IP, nível, motivo, horas listado)
+Código e configuração
+  sources.json          fontes, níveis (regras de evidência, persistência), PTR, listas de exclusão e bloco "urls"
+  aggregate.py          agregador das listas de IPs
+  aggregate_urls.py     agregador das listas de URLs (passo separado; nunca afeta os IPs)
+  tools/report_fp.py    validação e aplicação de falsos positivos (IPs e URLs) reportados por issue
+  tools/calibrate.py    calibração das políticas de IPs com dados reais
+  tools/state_check.py  verifica se o estado bate certo com as listas publicadas (usado na migração do estado)
+  tests/                testes offline
+  state/                estado local (não versionado no main)
+Automação
+  .github/workflows/update.yml          gera as listas de IPs e de URLs (cron horário; na prática 2–3 execuções/dia)
+  .github/workflows/falso-positivo.yml  processa issues de falso positivo (só o dono)
+  .github/ISSUE_TEMPLATE/               modelo «Reportar falso positivo» (campos «IP ou CIDR» e «URL»)
+
+Branch `state` (só dados): state.json · urls-state.json · history.csv
 ```
