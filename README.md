@@ -10,11 +10,11 @@ O objetivo é **equilibrar fiabilidade e proteção**. Nenhuma lista pública te
 
 ## Que lista usar
 
-| Ficheiro | Nível | Regras de evidência (qualquer uma) | Persistência | IPs (04/12/2026) | Quando usar |
+| Ficheiro | Nível | Regras de evidência (qualquer uma) | Persistência | IPs (aprox., 09/12/2026; valor atual em [`stats.json`](stats.json)) | Quando usar |
 |---|---|---|---|---|---|
-| [`ips-strict.txt`](ips-strict.txt) | **estrito** | IPsum ≥ 6 · IPsum ≥ 5 + 1 feed ao vivo · IPsum ≥ 3 + 2 feeds ao vivo | total (IP novo só entra após 3 execuções horárias seguidas) | ~1 400 | Bloqueio automático no perímetro onde um FP custa caro |
-| [`ips.txt`](ips.txt) | **equilibrado** (recomendado) | IPsum ≥ 6 · **IPsum ≥ 4 + 1 feed ao vivo** · IPsum ≥ 3 + 2 feeds ao vivo | leve (2 execuções horárias seguidas, exceto se confirmado por ≥ 2 feeds) | ~3 500 | Por omissão: bloqueio com *Prevent* depois de validar em *Detect* |
-| [`ips-aggressive.txt`](ips-aggressive.txt) | **agressivo** | IPsum ≥ 5 · IPsum ≥ 3 + 1 feed ao vivo · IPsum ≥ 2 + 2 feeds ao vivo | nenhuma | ~7 400 | Deteção/log, SIEM, ou bloqueio só de tráfego de entrada |
+| [`ips-strict.txt`](ips-strict.txt) | **estrito** | IPsum ≥ 6 · IPsum ≥ 5 + 1 feed ao vivo · IPsum ≥ 3 + 2 feeds ao vivo | total (IP novo só entra após 3 execuções seguidas) | ~2 050 (a subir para ~2 300 com o efeito do Spamhaus DROP) | Bloqueio automático no perímetro onde um FP custa caro |
+| [`ips.txt`](ips.txt) | **equilibrado** (recomendado) | IPsum ≥ 6 · **IPsum ≥ 4 + 1 feed ao vivo** · IPsum ≥ 3 + 2 feeds ao vivo | leve (2 execuções seguidas, exceto se confirmado por ≥ 2 feeds) | ~4 300 | Por omissão: bloqueio depois de validar em modo de deteção/log |
+| [`ips-aggressive.txt`](ips-aggressive.txt) | **agressivo** | IPsum ≥ 5 · IPsum ≥ 3 + 1 feed ao vivo · IPsum ≥ 2 + 2 feeds ao vivo | nenhuma | ~8 900 | Deteção/log, SIEM, ou bloqueio só de tráfego de entrada |
 
 "Feed ao vivo" conta blocklist.de, CINS Army, ET e, desde 09/12/2026, um bloco do Spamhaus DROP que contenha o IP (ver [Sem contar duas vezes a mesma origem](#1-sem-contar-duas-vezes-a-mesma-origem)).
 
@@ -26,8 +26,8 @@ https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-strict.txt      
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-aggressive.txt   (agressivo)
 ```
 
-- **Atualizadas de hora a hora** pelo GitHub Actions (minuto :23 de cada hora), ver [`.github/workflows/update.yml`](.github/workflows/update.yml). Uma execução demora ~1–2 min (as listas de exclusão e o PTR vêm de cache). Só há commit quando os IPs mudam (a linha da data no cabeçalho é ignorada na comparação); `stats.json`, `ioc-details.csv`, `history.csv` e `removals.csv` vão no mesmo commit e, se os IPs não mudarem, uma vez por dia (~03:23 UTC), para não gerar 24 commits/dia só de estatísticas. O histórico completo (1 linha por execução) vive no branch [`state`](../../tree/state) e é copiado para o `history.csv`.
-- O agendamento horário do GitHub Actions é de melhor esforço (*best-effort*): o cron está no minuto :23, mas o GitHub pode saltar execuções. Na prática, as listas podem ficar **5 a 10 horas** desatualizadas (o atraso costuma ser maior ao fim de semana). As horas em falta não são recuperadas. O cabeçalho `#` de cada ficheiro indica a data e hora UTC da última geração. Consumidores (Check Point Indicators, outros firewalls ou SIEM) podem continuar a consultar o URL de hora a hora, sem prejuízo.
+- **Agendadas de hora a hora** pelo GitHub Actions (minuto :23 de cada hora), ver [`.github/workflows/update.yml`](.github/workflows/update.yml). Uma execução demora ~1–2 min (as listas de exclusão e o PTR vêm de cache). Só há commit quando os IPs mudam (a linha da data no cabeçalho é ignorada na comparação); `stats.json`, `ioc-details.csv`, `history.csv` e `removals.csv` vão no mesmo commit e, se os IPs não mudarem, uma vez por dia (~03:23 UTC), para não gerar um commit por execução só de estatísticas. O histórico completo (1 linha por execução) vive no branch [`state`](../../tree/state) e é copiado para o `history.csv`.
+- O agendamento horário do GitHub Actions é de melhor esforço (*best-effort*): o cron está no minuto :23, mas o GitHub pode saltar execuções. Na prática há **2 a 3 execuções por dia** e as listas podem ficar **5 a 10 horas** desatualizadas (o atraso costuma ser maior ao fim de semana). As horas em falta não são recuperadas. O cabeçalho `#` de cada ficheiro indica a data e hora UTC da última geração. Os consumidores (qualquer firewall, SIEM ou outra ferramenta) podem continuar a consultar o URL com a frequência que quiserem, sem prejuízo: recebem sempre a última versão publicada.
 - [`stats.json`](stats.json) mostra o funil de validação, as taxas de FP e a rotação de cada nível na última execução.
 - [`ioc-details.csv`](ioc-details.csv) (**informativo**; as listas de texto acima continuam a ser o produto principal): uma linha por IP do nível agressivo (que contém os outros dois), com as colunas `ip`, `tier` (o nível mais estrito em que o IP está: `strict`, `balanced` ou `aggressive`), `sources` (fontes que reportam o IP **nesta** execução, separadas por `;`; `manual` = veio de `manual.txt`), `ipsum_score` (n.º de listas no IPsum, vazio se o IP não estiver no IPsum), `first_seen` (quando o IP entrou na lista, UTC ISO 8601) e `last_evidence` (última vez que cumpriu a regra de evidência de um nível, UTC ISO 8601). Um IP com `last_evidence` antigo está em tolerância e sai se não voltar a ter evidência dentro de `grace_hours`. É atualizado no mesmo commit que `stats.json`. URL raw: `https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ioc-details.csv`
 
@@ -84,9 +84,9 @@ Cada execução aplica este funil a **cada nível** (contagens reais de 04/12/20
 | 1. Política de evidência + trusted | Regras do nível (tabela acima) + blocklist.de `strongips` (sempre) | 2 285 | 5 634 | 11 669 |
 | 2. Exclusão de infraestrutura benigna | Scanners de investigação, CDNs/anycast, DNS público, serviços de vendors, sinkholes, núcleo do GitHub (CIDR) | −896 | −2 083 | −4 256 |
 | 3. Exclusão por PTR | Remove IPs cujo reverse DNS é de scanner conhecido (Shodan, Censys...) | ≈ −5 | ≈ −12 | −18 |
-| 4. Persistência | IP novo tem de qualificar em várias execuções horárias seguidas (ver abaixo) | 3 execuções | 2 execuções (leve) | — |
+| 4. Persistência | IP novo tem de qualificar em várias execuções seguidas (ver abaixo) | 3 execuções | 2 execuções (leve) | — |
 | 5. `allowlist.txt` / `manual.txt` | A allowlist tem sempre prioridade; o manual acrescenta | — | — | — |
-| **Resultado** | | **~1 400** | **~3 500** | **~7 400** |
+| **Resultado** (04/12/2026) | | **~1 400** | **~3 500** | **~7 400** |
 
 ### 1. Sem contar duas vezes a mesma origem
 
@@ -112,7 +112,7 @@ Usa as [MISP warninglists](https://github.com/MISP/misp-warninglists) (licença 
 | Serviços de vendors | Apple (incl. iCloud Private Relay), Gmail, Google VPN, Office 365, Salesforce, Telegram, Wikimedia, Zscaler |
 | Infraestrutura / sinkholes | CRL/OCSP, sinkholes, páginas de bloqueio Umbrella, domínios "parking" |
 
-**Cloud, hosting, VPN e Tor não são excluídos** (AWS, Azure, GCP, DigitalOcean, Linode, Hetzner, `datacenter-ipv4`, `vpn-ipv4`, `tor-exit-nodes`, GitHub Actions...): máquinas comprometidas ou alugadas por atacantes nesses ranges são ameaças reais. Fica apenas o relatório informativo da sobreposição em `stats.json` (`sobreposicao_informativa_final`). Se preferir excluí-los, mova a lista de `info` para `exclude` em [`sources.json`](sources.json).
+**Cloud, hosting, VPN e Tor não são excluídos** (AWS, Azure, GCP, DigitalOcean, Linode, Hetzner, `datacenter-ipv4`, `vpn-ipv4`, `tor-exit-nodes`, GitHub Actions...): máquinas comprometidas ou alugadas por atacantes nesses ranges são ameaças reais. Fica apenas o relatório informativo da sobreposição em `stats.json` (`sobreposicao_informativa_nivel_por_omissao`). Se preferir excluí-los, mova a lista de `info` para `exclude` em [`sources.json`](sources.json).
 
 **Efeito medido** (execução de 04/12/2026): dos 2 285 IPs que cumpriam as regras de evidência, **896 (39 %)** estavam em listas de infraestrutura benigna, quase todos scanners de investigação (InfraWatch 266, Censys 172, Palo Alto Xpanse 108, BitSight 87, Internet Census 87...). Aplicada à lista anterior de 7 769 IPs, a exclusão teria removido 3 799 (3 769 scanners, 27 Akamai, 3 resolvers DNS públicos). CDNs e DNS são raros nestes feeds, o ganho vem sobretudo dos scanners. Exemplos removidos: `66.132.159.17` (Censys), `64.62.197.2` (Shadowserver), `165.227.55.4` (Shodan), `2.57.17.88` (InfraWatch), `172.232.6.172` (Akamai).
 
@@ -122,11 +122,11 @@ Se uma lista de exclusão não puder ser descarregada (exceto 404, lista removid
 
 Depois da exclusão por CIDR, os IPs que sobram são resolvidos por **PTR** (DNS-over-HTTPS, Cloudflare). Se o nome inverso corresponde a um scanner/serviço conhecido (`shodan`, `censys`, `shadowserver`, `binaryedge`, `onyphe`, `leakix`, `stretchoid`, `alphastrike`, `qrator`, ou rótulos `scan`/`scanner`/`probe`/`crawl`/`census`...), o IP é excluído. O padrão está em [`sources.json`](sources.json) (`ptr_exclusion.pattern`). É **best-effort**: se o DNS falhar, o IP mantém-se e repete-se na execução seguinte; os resultados ficam em cache (`state/`), por isso só a primeira execução é demorada (~7 min para ~7 000 IPs). Os IPs *trusted* (blocklist.de strongips) não são consultados.
 
-### 4. Frescura e persistência (execuções horárias)
+### 4. Frescura e persistência
 
 - Só entram IPs que as fontes ainda listam **agora** (blocklist.de tem janela de 48 h; o IPsum é reconstruído diariamente, por volta das 02:00 UTC). Nenhuma fonte usada fornece datas por IP.
-- **Persistência por nível, em execuções horárias seguidas** (`min_runs` em [`sources.json`](sources.json)): *estrito* (`full`): um IP novo só entra depois de qualificar em **3** execuções consecutivas (~3 h); só os trusted entram logo. *Equilibrado* (`lite`): **2** execuções, mas IPs confirmados por ≥ 2 feeds ao vivo (e trusted) entram logo. *Agressivo* (`none`): sem espera. Se o IP deixar de qualificar, o contador volta a zero. O estado (`state/state.json`) vive no branch `state` (ver [Estado duradouro](#estado-duradouro-branch-state)); sem estado, a execução arranca em modo "bootstrap" (sem exigir persistência).
-- **Trade-off:** filtra picos transitórios mas atrasa a entrada de ameaças novas em 1–3 h (medido: ~1–2 % dos IPs são novos de uma execução para outra com 4,5 h de intervalo, por isso o custo é pequeno).
+- **Persistência por nível, em execuções seguidas** (`min_runs` em [`sources.json`](sources.json)): *estrito* (`full`): um IP novo só entra depois de qualificar em **3** execuções consecutivas; só os trusted entram logo. *Equilibrado* (`lite`): **2** execuções, mas IPs confirmados por ≥ 2 feeds ao vivo (e trusted) entram logo. *Agressivo* (`none`): sem espera. Se o IP deixar de qualificar, o contador volta a zero. O estado (`state/state.json`) vive no branch `state` (ver [Estado duradouro](#estado-duradouro-branch-state)); sem estado, a execução arranca em modo "bootstrap" (sem exigir persistência).
+- **Trade-off:** filtra picos transitórios mas atrasa a entrada de ameaças novas em 2–3 execuções (com 2–3 execuções por dia, isso pode ser cerca de um dia; medido em 04/12/2026: ~1–2 % dos IPs são novos de uma execução para outra com 4,5 h de intervalo, por isso o custo é pequeno).
 
 ## Eliminação contínua de falsos positivos
 
@@ -139,16 +139,17 @@ A cada execução, **todos os IPs já listados são revalidados** (não só os n
 | Consta de [`falsos-positivos.txt`](falsos-positivos.txt) ou da `allowlist.txt` | **Removido de imediato e nunca mais entra** (ganha ao `manual.txt`, às fontes e a qualquer regra) | `falso-positivo-reportado` / `allowlist` |
 | Deixou de cumprir a política (sem evidência atual) | **Tolerância** (histerese): continua listado até passarem **horas reais** sem evidência, contadas desde a última vez em que cumpriu a política (estrito 6 h, equilibrado e agressivo 12 h), **independentemente de quantas vezes o workflow corra** (o agendamento do GitHub pode espaçar as execuções várias horas). Depois **expira** + cooldown de 24 h | `expirou:sem-evidencia-12h` (ou `-6h` no estrito) |
 | Voltou a qualificar durante a tolerância | O contador volta a zero (as listas não "piscam") | — |
+| Vinha de uma fonte desligada (`retired`) e já não qualifica com as fontes restantes | **Removido de imediato**, sem tolerância e sem cooldown | `fonte-retirada:<fonte>` |
 
 - **Anti-flap (cooldown):** um IP removido por exclusão, PTR ou expiração não pode reentrar durante o cooldown (24 h / 72 h / 7 dias), **exceto com evidência forte**: trusted ou IPsum ≥ 6 **e** ≥ 2 feeds ao vivo. Depois do cooldown tem de passar outra vez pela persistência. Os falsos positivos reportados são permanentes.
-- **Registo:** cada remoção fica em [`removals.csv`](removals.csv) (`timestamp_utc,nivel,ip,motivo,horas_listado`; rotativo, últimas 5 000 linhas; o histórico completo está no git) e as da última execução em `stats.json` (`remocoes_desta_execucao`, `niveis.<nível>.remocoes_por_motivo`, `falsos_positivos.remocoes_por_motivo` com as contagens de 24 h e 7 dias). Assim a **frequência de FP é acompanhável**: remoções por exclusão/PTR/reportados a dividir pelo tamanho da lista; `history.csv` tem as colunas `*_removidos_validacao` e `*_expirados` por hora.
+- **Registo:** cada remoção fica em [`removals.csv`](removals.csv) (`timestamp_utc,nivel,ip,motivo,horas_listado`; rotativo, últimas 5 000 linhas; o histórico completo está no git) e as da última execução em `stats.json` (`remocoes_desta_execucao`, `niveis.<nível>.remocoes_por_motivo`, `falsos_positivos.remocoes_por_motivo` com as contagens de 24 h e 7 dias). Assim a **frequência de FP é acompanhável**: remoções por exclusão/PTR/reportados a dividir pelo tamanho da lista; `history.csv` tem as colunas `*_removidos_validacao` e `*_expirados` por execução.
 - **Imediato vs. tolerante:** o que é *sinal de benignidade* (exclusão, PTR, reporte) sai logo; o que é só *falta de evidência* (as fontes deixaram de listar) tem tolerância, porque feeds ao vivo oscilam e queremos listas coesas.
 
 ### Como reportar um falso positivo
 
 1. **Por Issue (recomendado):** [Issues → New issue → *Reportar falso positivo*](https://github.com/nEcOLiNhOO/ioc-feeds/issues/new?template=falso-positivo.yml). Preencha «IP ou CIDR» (um por linha, até 20; só IPs públicos, IPv4 até /24, IPv6 até /48) e o contexto. Se a issue for aberta pelo **dono do repositório** (ou se o dono lhe puser a etiqueta `false-positive`), o workflow [`falso-positivo.yml`](.github/workflows/falso-positivo.yml) valida o input, regista-o em `falsos-positivos.txt`, **remove já o IP das 3 listas**, comenta, fecha a issue e dispara uma atualização. Issues de outras pessoas **não** são processadas automaticamente (revisão manual).
-2. **Por ficheiro:** adicione uma linha a [`falsos-positivos.txt`](falsos-positivos.txt) (`IP-ou-CIDR  # comentário (data)`) e faça commit; na execução seguinte (≤ 1 h) sai das listas e fica registado em `removals.csv`.
-3. **Só para a sua organização:** use [`allowlist.txt`](allowlist.txt). Na Check Point pode ainda usar *Global Exceptions*.
+2. **Por ficheiro:** adicione uma linha a [`falsos-positivos.txt`](falsos-positivos.txt) (`IP-ou-CIDR  # comentário (data)`) e faça commit; na execução seguinte sai das listas e fica registado em `removals.csv`.
+3. **Só para a sua organização:** use [`allowlist.txt`](allowlist.txt), ou a função de exceções/allowlist do seu próprio equipamento.
 
 Segurança do fluxo por issue: só o dono pode acioná-lo; o corpo da issue vai por variável de ambiente (nunca interpolado na shell); [`tools/report_fp.py`](tools/report_fp.py) só aceita linhas que sejam IPs/CIDRs válidos e públicos (rejeita blocos grandes, privados e qualquer texto); só os IPs validados, reformatados, são escritos nos ficheiros.
 
@@ -181,14 +182,15 @@ Cada execução regista, por nível, em [`stats.json`](stats.json) e numa linha 
 | `tempo_de_vida_h.media_atuais` / `media_removidos` | `niveis.<nível>` | idade média dos IPs na lista e tempo de permanência dos já removidos |
 | `confirmados_pct` | `niveis.<nível>` | % de IPs com ≥ 2 feeds ao vivo ou trusted |
 
-O `history.csv` guarda as últimas ~2 160 execuções (~90 dias de execuções horárias).
+O `history.csv` guarda as últimas 2 160 execuções (o limite é de 24 × 90 linhas, pensado para uma execução por hora). Com as 2–3 execuções por dia que o GitHub faz na prática, isso corresponde a cerca de 2 anos; quando o limite é atingido, as linhas mais antigas são descartadas.
 
 ### Salvaguardas
 
 As listas anteriores são mantidas e o workflow falha (o que gera notificação do GitHub) se:
 - o IPsum falhar, estiver desatualizado ou for pequeno demais, ou houver menos de 4 fontes OK;
 - não for possível obter uma lista de exclusão;
-- o total de **qualquer nível** ficar abaixo de 300 IPs, cair mais de 40 % ou crescer mais de 3× face à versão anterior (as remoções por tolerância são graduais, por isso uma falha de fonte não esvazia a lista de uma vez).
+- o total de **qualquer nível** ficar abaixo de 300 IPs, cair mais de 40 % ou crescer mais de 3× face à versão anterior. As expirações por tolerância (falta de evidência durante `grace_hours`) são uma decisão da política, não um sintoma de falha, e não contam para a queda;
+- a **evidência atual** de qualquer nível (IPs que cumprem a política nessa execução, `apos_exclusao`) cair mais de 40 % face à execução anterior: isto apanha falhas de fontes que a tolerância esconderia no tamanho da lista.
 
 Uma fonte secundária indisponível é ignorada e o processo continua.
 
@@ -221,62 +223,40 @@ Nota: o ficheiro final é uma compilação de dados de terceiros (o DROP é usad
 | Spamhaus DROP como lista de bloqueio | São **CIDRs** (blocos inteiros, não IPs) e os [termos](https://www.spamhaus.org/drop/terms/) não concedem licença de redistribuição, por isso os blocos não são republicados aqui. É usado só como confirmação (ver [Fontes](#fontes)); o EDROP foi fundido no DROP. |
 | abuse.ch ThreatFox / URLhaus / SSLBL | Os exports antigos devolvem HTTP 410 desde 21/10/2026 (agora exigem Auth-Key e uso "not-for-profit"); SSLBL está descontinuada. Verificado de novo em 09/12/2026: os exports de IPs do ThreatFox continuam a devolver 410 e a API devolve `Unauthorized` sem chave. Este projeto não usa chaves, por isso o ThreatFox fica de fora. |
 | FireHOL level1/level2 | Inclui bogons e Spamhaus DROP (CIDRs, redistribuição não permitida) e é redundante com as fontes acima. |
-| GreenSnow | O site proíbe "reproduction or republication". (Pode ser usada diretamente pela Check Point, não a partir deste repo.) |
+| GreenSnow | O site proíbe "reproduction or republication". (Pode ser configurada diretamente no seu equipamento, não a partir deste repo.) |
 | Binary Defense banlist | Uso apenas "public/non-commercial", sem revenda nem uso comercial. |
 | DShield block.txt | Blocos /24 e licença CC BY-NC-SA (não comercial). |
 | Talos IP blacklist | HTTP 403 (acesso bloqueado). |
 | Tor exit nodes (como fonte) | Não são necessariamente maliciosos (muitos falsos positivos). |
 
-## Como usar
+## Como usar (integração em qualquer fabricante)
 
-Qualquer uma das listas pode ser apontada diretamente (URL HTTPS) ou descarregado periodicamente. As linhas que começam por `#` são comentários e devem ser ignoradas; o resto são IPs, um por linha. Muitos produtos aceitam este formato (listas de bloqueio, *external block lists*, feeds de inteligência, etc.). Confirme no seu equipamento se o comentário `#` é suportado e se a lista é aplicada de forma stateful ou não (em alguns casos, bloquear um IP pode afetar também o tráfego de retorno).
-
-Abaixo está a configuração detalhada para Check Point; noutros produtos o princípio é o mesmo: URL raw + ignorar linhas `#` + tipo IP.
-
-## Configurar na Check Point (SmartConsole)
-
-Baseado na documentação oficial: [sk132193](https://support.checkpoint.com/results/sk/sk132193) e [Importing External Custom Intelligence Feeds in SmartConsole (R82.20)](https://sc1.checkpoint.com/documents/R82.20/WebAdminGuides/EN/CP_R82.20_ThreatPrevention_AdminGuide/Content/Topics-TPG/Importing-External-Custom-Intelligence-Feeds-in-SmartConsole.htm). Suportado a partir do R80.30; IPv6 a partir do R81.
-
-1. **Perfil de Threat Prevention → Indicators → Activation** e confirmar **Enable indicator scanning**.
-2. **Security Policies → Threat Prevention → Custom Policy → Custom Policy Tools → Indicators** (em Autonomous Threat Prevention: *Autonomous Policy → Autonomous Policy Tools → Indicators*).
-3. **New → New IoC Feed**.
-4. **Nome** do objeto (ex.: `ioc-feed-github`).
-5. **Action**: começar por **Detect** (só log); depois **Prevent**.
-6. **Feed URL**: `https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips.txt` (com `https://`).
-7. **Feed Parsing → Format: Custom CSV** e configurar para um ficheiro de uma coluna:
-   - **Value** = coluna **1** (`value:1`);
-   - **Type** = **IP** (valor por defeito para todos os registos, `type:ip`);
-   - **Ignore lines with prefix** / carácter de comentário = **`#`** (obrigatório: o ficheiro começa com um cabeçalho de comentários);
-   - delimitador: `,` (o ficheiro tem uma só coluna, mas o campo existe na janela).
-
-   Equivale ao comando oficial por CLI (a sk132193 descreve `--comment` para ignorar linhas com esse prefixo):
-   ```
-   ioc_feeds add --feed_name ioc_feed_github --transport https \
-     --resource "https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips.txt" \
-     --format [value:1,type:ip] --comment "#"
-   ```
-8. Expandir **Advanced** (sem autenticação nem proxy, a menos que o gateway precise de proxy → *Use gateway proxy for connection*).
-9. **Test Feed** → escolher o gateway → deve carregar sem erro → **Close** → **OK**.
-10. **Publish** e **Install Policy** (Threat Prevention) nos gateways.
-11. O gateway volta a descarregar o feed por defeito de **5 em 5 minutos** (alterável em *Manage & Settings → Blades → Threat Prevention → Advanced Settings → External Feed*). Para verificar um IP carregado, no gateway: `ioc_search`.
-
-O gateway tem de conseguir resolver e aceder a `raw.githubusercontent.com` por HTTPS (certificado válido). Recomenda-se repositório **público**: o feed é lido por HTTPS sem autenticação (a sk132193 refere suporte a utilizador/palavra-passe só a partir do R81.20 e não está validado com repositórios privados do GitHub).
-
-### Spamhaus DROP (CIDRs) — feed separado, opcional
-
-Como o DROP é uma lista de blocos e não pode ser redistribuído aqui, configure-o como segundo IoC Feed diretamente na fonte (exemplo oficial da sk132193):
+O formato é **texto simples, um IP por linha**, precedido de um cabeçalho de comentários (linhas a começar por `#`). Serve qualquer firewall, SIEM, IDS/IPS ou outra ferramenta que consiga ler um URL HTTPS (ou um ficheiro) com IPs. Em todos os produtos o princípio é o mesmo: **URL raw da lista + ignorar as linhas `#` + tipo IP**.
 
 ```
-ioc_feeds add --feed_name spamhaus_drop --transport https \
-  --resource "https://www.spamhaus.org/drop/drop.txt" \
-  --format [value:1,type:ip] --delimiter ";" --comment ";"
+https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips.txt              (equilibrado, recomendado)
+https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-strict.txt       (estrito)
+https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-aggressive.txt   (agressivo)
 ```
 
-### Pontos de atenção (da documentação)
+Escolha o nível (ver [Que lista usar](#que-lista-usar)), comece em modo de **deteção/log** quando o produto o permitir, valide e só depois passe a **bloquear**. O equipamento tem de conseguir aceder a `raw.githubusercontent.com` por HTTPS. O repositório é público, por isso não é preciso autenticação.
 
-- Os IoC Feeds de IP são aplicados na camada SecureXL de forma **stateless**: um IP da lista é bloqueado também no **tráfego de retorno** de ligações iniciadas por dentro. Se não for isso que quer, não use IoC Feeds; use *Network Feed* objects na rulebase.
-- Exceções: use `allowlist.txt` neste repo (o IP nunca chega ao gateway) e/ou *Threat Prevention → Exceptions → Global Exceptions* na Check Point.
-- Capacidade: certificados até 2 milhões de IPs no R81.20; as listas têm entre ~1 400 e ~7 400 IPs.
+Exemplos (resumo; os nomes dos menus e as opções variam com a versão, confirme na documentação do fabricante):
+
+| Produto | Onde configurar | Notas |
+|---|---|---|
+| **Fortinet FortiGate** | *Security Fabric → External Connectors → Threat Feeds*, tipo *IP Address*, com o URL da lista | Texto simples, um IP por linha; as linhas que começam por `#` são comentários ([documentação](https://docs.fortinet.com/document/fortigate/latest/administration-guide/9463/external-feeds)). Depois use o feed como origem/destino numa política. |
+| **Palo Alto Networks** | *Objects → External Dynamic Lists*, tipo *IP List*, com o URL da lista | Um IP por linha. Antes de bloquear, veja na firewall se há entradas ignoradas ([guia de formato](https://docs.paloaltonetworks.com/network-security/security-policy/administration/objects/external-dynamic-lists/formatting-guidelines-for-an-external-dynamic-list)). |
+| **pfSense / OPNsense** | *Firewall → Aliases*, tipo *URL Table (IPs)*, com o URL da lista e um intervalo de atualização | Alias atualizado periodicamente, usado numa regra de bloqueio ([documentação pfSense](https://docs.netgate.com/pfsense/en/latest/firewall/aliases-types.html)). |
+| **Check Point** | *Threat Prevention → Indicators → New IoC Feed*; formato *Custom CSV* com `value:1`, `type:ip` e comentário `#` ([sk132193](https://support.checkpoint.com/results/sk/sk132193)) | Suportado a partir do R80.30. Os IoC Feeds de IP são aplicados de forma *stateless* (também no tráfego de retorno); se não for isso que quer, use objetos *Network Feed* na rulebase. |
+| **SIEM** (Splunk, Elastic, Microsoft Sentinel, ...) | Importar o URL/ficheiro como *lookup* / *watchlist* de IPs, ignorando as linhas `#`, e cruzar com os logs | Para deteção e correlação, sem bloquear. O [`ioc-details.csv`](ioc-details.csv) dá o contexto de cada IP (nível, fontes, datas). |
+
+Pontos a confirmar no seu equipamento:
+- se as linhas de comentário `#` são ignoradas (se não forem, há ferramentas que as removem antes de servir a lista);
+- se a lista é aplicada de forma *stateful* ou não (em alguns casos, bloquear um IP pode afetar também o tráfego de retorno de ligações iniciadas por dentro);
+- o limite de entradas por lista (as listas têm hoje ~2 000 a ~9 000 IPs, muito abaixo dos limites habituais).
+
+Exceções: use [`allowlist.txt`](allowlist.txt) neste repositório (o IP nunca chega ao equipamento) e/ou a função de exceções do próprio produto.
 
 ## Utilização local
 
@@ -298,7 +278,7 @@ ips-strict.txt      nível estrito
 ips-aggressive.txt  nível agressivo
 ioc-details.csv     informativo: 1 linha por IP do nível agressivo (nível mais estrito, fontes, score IPsum, first_seen, last_evidence)
 stats.json          funil de validação, taxas de FP e rotação da última atualização
-history.csv         monitorização: uma linha por execução horária (totais, rotação, remoções, % benignos, idade média)
+history.csv         monitorização: uma linha por execução (totais, rotação, remoções, % benignos, idade média)
 removals.csv        registo rotativo das remoções (IP, nível, motivo, horas listado)
 falsos-positivos.txt  FP reportados: saem de imediato e nunca mais entram
 sources.json        fontes, níveis (regras de evidência, persistência), PTR e listas de exclusão
@@ -310,7 +290,7 @@ aggregate.py        agregador
 tools/calibrate.py  calibração das políticas com dados reais
 tools/report_fp.py  validação e aplicação de falsos positivos reportados por issue
 tests/              testes offline
-.github/workflows/update.yml        automação horária
+.github/workflows/update.yml        automação (cron horário; na prática 2–3 execuções/dia)
 .github/workflows/falso-positivo.yml  processa issues de falso positivo (só o dono)
 .github/ISSUE_TEMPLATE/           modelo «Reportar falso positivo»
 ```
