@@ -71,7 +71,7 @@ class Normalize(unittest.TestCase):
         self.assertEqual(n("http://evil.com:80/a"), "evil.com/a")
         self.assertEqual(n("http://evil.com:8080/a"), "evil.com:8080/a")
         self.assertEqual(n("https://user:pw@evil.com/a"), "evil.com/a")
-        self.assertEqual(n("http://1.2.3.4:81/x.sh"), "1.2.3.4:81/x.sh")
+        self.assertIsNone(n("http://1.2.3.4:81/x.sh"))          # host IP: rejeitado
         self.assertEqual(n("http://bücher.example/a"), "xn--bcher-kva.example/a")
         self.assertEqual(n("http://evil.com/a b"), None)        # espaco no meio
         self.assertEqual(n("ftp://evil.com/a"), None)
@@ -184,14 +184,14 @@ class Build(unittest.TestCase):
         ]
         tfm = [tf("http://tf-recent.com/a", 3), tf("http://tf-old.com/a", 25), tf("http://bit.ly", 1),
                tf("https://haveibeenpwned.com/Breach/X", 1)]
-        corr = ["http://corr.com/payload.exe", "1.2.3.4:8080/x"]
+        corr = ["http://corr.com/payload.exe", "http://corr2.net/a.exe", "1.2.3.4:8080/x"]
         return phd, tfm, corr
 
     def test_tiers_and_safety(self):
         res, st, state = run_build(FakeFetcher(*self.data()))
         s, b, ag = set(res["strict"]), set(res["balanced"]), set(res["aggressive"])
         self.assertTrue(s <= b <= ag)
-        self.assertEqual(s, {"strict-ph.com/login", "corr.com/payload.exe", "1.2.3.4:8080/x",
+        self.assertEqual(s, {"strict-ph.com/login", "corr.com/payload.exe", "corr2.net/a.exe",
                              "docs.google.com/forms/d/abc", "evil.blogspot.com"})
         self.assertEqual(b - s, {"bal-ph.com/login", "hi-noflag.com/x"})
         self.assertEqual(ag - b, {"agg-ph.com/x", "tf-recent.com/a"})
@@ -318,3 +318,71 @@ class Main(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class IpHostRejected(unittest.TestCase):
+    def test_is_ip_literal(self):
+        yes = ["1.2.3.4", "8.8.8.8", "2001:db8::1", "[2001:db8::1]", "::1", "3232235777", "0x7f000001",
+               "0177.0.0.1", "127.1", "0x7f.1", "1.2.3.4.", "10.0.0.1"]
+        no = ["exemplo.com", "1688360.cc", "123.com", "a.0x1", "0xgg.com", "xn--bcher-kva.example", "evil.com.br",
+              "1e2.com", "3com.com"]
+        for h in yes:
+            self.assertTrue(u.is_ip_literal(h), h)
+        for h in no:
+            self.assertFalse(u.is_ip_literal(h), h)
+
+    def test_normalize_rejects_ip_hosts(self):
+        for raw in ["http://1.2.3.4", "https://1.2.3.4:8080/bins/x.sh", "1.2.3.4/login?a=1", "http://[2001:db8::1]/x",
+                    "http://[2001:db8::1]:81/x", "http://0x7f000001/", "http://3232235777/a", "http://0177.0.0.1/",
+                    "http://127.1/", "http://user:pw@8.8.8.8/", "http://10.0.0.1/"]:
+            self.assertIsNone(u.normalize_url(raw), raw)
+            self.assertEqual(u.normalize_url(raw, reject=u.IP_HOST), u.IP_HOST, raw)
+        # IP no caminho nao conta; dominios numericos com TLD alfabetico sao dominios
+        self.assertEqual(u.normalize_url("http://exemplo.com/1.2.3.4"), "exemplo.com/1.2.3.4")
+        self.assertEqual(u.normalize_url("http://1688360.cc/track.js"), "1688360.cc/track.js")
+
+    def test_sources_count_host_ip(self):
+        data = [ph("http://ok.com/a", flags=("google",)), ph("http://1.2.3.4/a", flags=("google",))]
+        out, cnt = u.phishunt_entries(json.dumps(data), Sources.SCFG)
+        self.assertEqual(list(out), ["ok.com/a"])
+        self.assertEqual((cnt[u.IP_HOST], cnt["invalidos"]), (1, 0))
+        out, cnt = u.tweetfeed_recent(json.dumps([tf("http://new.com/a"), tf("http://9.9.9.9:81/x"), tf("http://[::1]/")]), 14, NOW)
+        self.assertEqual(out, {"new.com/a"})
+        self.assertEqual(cnt[u.IP_HOST], 2)
+        out, cnt = u.text_urls("# c\nhttp://a.com/x\nhttp://5.6.7.8/y\n")
+        self.assertEqual((out, cnt[u.IP_HOST]), ({"a.com/x"}, 1))
+
+    def _state_with_ips(self):
+        now = NOW.timestamp()
+        tiers = {}
+        for t in ("strict", "balanced", "aggressive"):
+            tiers[t] = {"listed": {"1.2.3.4:8080/x": [now - 3600, now - 3600], "[2001:db8::1]/a": [now, now],
+                                   "old-domain.com/keep": [now - 3600, now - 3600]},
+                        "pending": {"5.6.7.8/p": 1}, "cooldown": {}, "evidence": 3, "evidence_host_ip": 0}
+        return {"version": 1, "tiers": tiers}
+
+    def test_listed_ip_hosts_leave_immediately(self):
+        phd = [ph("http://strict-ph.com/login", flags=("google",), verdict="high", score=50)]
+        res, st, state = run_build(FakeFetcher(phd, [tf("http://tf.com/a")], ["http://corr.com/p.exe"]),
+                                   self._state_with_ips(),
+                                   NOW + datetime.timedelta(hours=1))
+        for t in ("strict", "balanced", "aggressive"):
+            for gone in ("1.2.3.4:8080/x", "[2001:db8::1]/a"):
+                self.assertNotIn(gone, res[t])
+            self.assertNotIn("5.6.7.8/p", state["tiers"][t]["pending"])
+            self.assertEqual(st["niveis"][t]["remocoes_por_motivo"]["host_ip"], 2)
+        # dominio sem evidencia atual fica em tolerancia (comportamento normal)
+        self.assertIn("old-domain.com/keep", res["aggressive"])
+        self.assertTrue(set(res["strict"]) <= set(res["balanced"]) <= set(res["aggressive"]))
+
+    def test_host_ip_removal_does_not_trip_swing(self):
+        sg = {"min_total": {"strict": 250}, "max_drop": 0.5, "max_growth": 3.0}
+        # 831 -> 400: sem a politica dispararia (> 50 %); com 450 remocoes host_ip nao dispara
+        self.assertIn("queda", u.check_safety("strict", 400, 831, {}, sg))
+        self.assertIsNone(u.check_safety("strict", 400, 831, {"remocoes_por_motivo": {"host_ip": 450}}, sg))
+        self.assertIsNone(u.check_safety("strict", 400, 831, {"remocoes_por_motivo": {"expirou": 100, "host_ip": 350}}, sg))
+        # evidencia: anterior 831 dos quais 300 eram host IP -> compara-se com 531
+        ev = {"evidencia_anterior": 831, "apos_seguranca": 300}
+        self.assertIn("evidencia", u.check_safety("strict", 600, 831, ev, sg))
+        ev["evidencia_anterior_host_ip"] = 300
+        self.assertIsNone(u.check_safety("strict", 600, 831, ev, sg))

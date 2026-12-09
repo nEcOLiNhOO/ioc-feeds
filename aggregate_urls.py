@@ -12,7 +12,8 @@ erros pela Palo Alto (EDL do tipo URL List) e pela Fortinet (threat feed URL/cat
 Pipeline (ver README, "Listas de URLs"):
   1. Fontes CC0 sem chave (sources.json -> urls.sources): Phishunt (feed JSON, com flags por fonte) e
      TweetFeed (URLs dos ultimos N dias + subconjunto corroborado).
-  2. Normalizacao: so http/https; host em minusculas (IDN -> punycode); sem fragmento, credenciais,
+  2. Normalizacao: so http/https; hosts que sao enderecos IP (IPv4, IPv6, decimal/hex/octal) rejeitados
+     (as listas de URLs so tem URLs com nome de dominio; motivo host_ip nas estatisticas); host em minusculas (IDN -> punycode); sem fragmento, credenciais,
      espacos nem porta por omissao; caminho/query mantidos tal como vieram; maximo 255 caracteres; dedup.
   3. OpenPhish nunca conta (licenca proibe redistribuicao): URLs do Phishunt cuja UNICA flag externa e
      malicious_openphish sao descartados, e o contributo do OpenPhish e retirado ao score do Phishunt
@@ -68,11 +69,51 @@ class SourceError(Exception):
 # --------------------------------------------------------------------------- normalizacao
 
 _BAD_CHARS = re.compile(r"[\s\x00-\x1f\x7f]")
+IP_HOST = "host_ip"   # motivo: o "host" do URL e um endereco IP (a lista de URLs so aceita nomes de dominio)
 
 
-def normalize_url(raw: str) -> str | None:
+def _num(label: str):
+    """Numero de um rotulo ao estilo inet_aton: decimal, octal (0...), hexadecimal (0x...). None se nao for."""
+    try:
+        if label.lower().startswith("0x"):
+            return int(label, 16) if len(label) > 2 else None
+        if len(label) > 1 and label.startswith("0"):
+            return int(label, 8)
+        return int(label, 10) if label.isdigit() else None
+    except ValueError:
+        return None
+
+
+def is_ip_literal(host: str) -> bool:
+    """True se o host for um IP: IPv4/IPv6 normal, IPv6 entre [], ou IPv4 em forma decimal/hex/octal
+    (3232235777, 0x7f000001, 0177.0.0.1, 127.1). Um dominio termina sempre num TLD com letras/xn--."""
+    h = host.strip().strip("[]").rstrip(".").split("%", 1)[0]
+    if not h:
+        return False
+    try:
+        ipaddress.ip_address(h)
+        return True
+    except ValueError:
+        pass
+    labels = h.split(".")
+    if not 1 <= len(labels) <= 4:
+        return False
+    nums = [_num(x) for x in labels]
+    if any(n is None for n in nums):
+        return False
+    # inet_aton: os primeiros rotulos sao bytes; o ultimo ocupa os bytes restantes
+    if any(n > 255 for n in nums[:-1]):
+        return False
+    return nums[-1] < 256 ** (5 - len(labels))
+
+
+def normalize_url(raw: str, reject: str | None = None) -> str | None:
     """Devolve 'host[:porta]/caminho?query' (sem esquema) ou None se invalido.
-    So http/https (um valor sem esquema e tratado como http). Raiz = so o host (sem '/')."""
+    So http/https (um valor sem esquema e tratado como http). Raiz = so o host (sem '/').
+    Hosts que sao enderecos IP (IPv4, IPv6, formas decimal/hex/octal) sao rejeitados; com reject=IP_HOST
+    devolve IP_HOST em vez de None, para as estatisticas distinguirem esse motivo."""
+    def ip_reject():
+        return IP_HOST if reject == IP_HOST else None
     if not isinstance(raw, str):
         return None
     s = raw.strip()
@@ -102,18 +143,18 @@ def normalize_url(raw: str) -> str | None:
         ip = ipaddress.ip_address(host)
     except ValueError:
         pass
-    if ip is not None:
-        if not agg.is_public(ip):
-            return None
-        hostpart = f"[{ip}]" if ip.version == 6 else str(ip)
-    else:
-        try:
-            host = host.encode("idna").decode("ascii")
-        except (UnicodeError, ValueError):
-            return None
-        if not re.fullmatch(r"[a-z0-9_]([a-z0-9_-]{0,62}\.)*[a-z0-9_-]{1,63}", host) or "." not in host:
-            return None
-        hostpart = host
+    if ip is not None or is_ip_literal(host):
+        return ip_reject()
+    try:
+        host = host.encode("idna").decode("ascii")
+    except (UnicodeError, ValueError):
+        return None
+    if not re.fullmatch(r"[a-z0-9_]([a-z0-9_-]{0,62}\.)*[a-z0-9_-]{1,63}", host) or "." not in host:
+        return None
+    tld = host.rsplit(".", 1)[1]
+    if tld.isdigit():          # TLD numerico nao existe: e um IP malformado (ex.: 1.2.3.4.5, 999.999.999.999)
+        return ip_reject()
+    hostpart = host
     if port is not None and not (port == 80 and scheme == "http") and not (port == 443 and scheme == "https"):
         if port in (80, 443):
             pass  # porta "trocada" (http:443): o esquema perde-se, a porta e irrelevante para o filtro
@@ -272,12 +313,15 @@ def phishunt_entries(text: str, scfg: dict) -> tuple:
         raise SourceError("phishunt: JSON nao e uma lista")
     th = scfg["verdict_thresholds"]
     op_default = float(scfg.get("openphish_default_points", 3.0))
-    out, cnt = {}, {"brutos": len(data), "invalidos": 0, "so_openphish": 0, "noise": 0}
+    out, cnt = {}, {"brutos": len(data), "invalidos": 0, IP_HOST: 0, "so_openphish": 0, "noise": 0}
     for e in data:
         if not isinstance(e, dict):
             cnt["invalidos"] += 1
             continue
-        u = normalize_url(e.get("url", ""))
+        u = normalize_url(e.get("url", ""), reject=IP_HOST)
+        if u == IP_HOST:
+            cnt[IP_HOST] += 1
+            continue
         if u is None:
             cnt["invalidos"] += 1
             continue
@@ -315,7 +359,7 @@ def tweetfeed_recent(text: str, max_days: float, now: datetime.datetime) -> tupl
     if not isinstance(data, list):
         raise SourceError("tweetfeed: JSON nao e uma lista")
     cutoff = now - datetime.timedelta(days=max_days)
-    out, cnt = set(), {"brutos": 0, "invalidos": 0, "antigos": 0}
+    out, cnt = set(), {"brutos": 0, "invalidos": 0, IP_HOST: 0, "antigos": 0}
     for r in data:
         if not isinstance(r, dict) or r.get("type") != "url":
             continue
@@ -328,7 +372,10 @@ def tweetfeed_recent(text: str, max_days: float, now: datetime.datetime) -> tupl
         if d < cutoff:
             cnt["antigos"] += 1
             continue
-        u = normalize_url(r.get("value", ""))
+        u = normalize_url(r.get("value", ""), reject=IP_HOST)
+        if u == IP_HOST:
+            cnt[IP_HOST] += 1
+            continue
         if u is None:
             cnt["invalidos"] += 1
             continue
@@ -337,13 +384,16 @@ def tweetfeed_recent(text: str, max_days: float, now: datetime.datetime) -> tupl
 
 
 def text_urls(text: str) -> tuple:
-    out, cnt = set(), {"brutos": 0, "invalidos": 0}
+    out, cnt = set(), {"brutos": 0, "invalidos": 0, IP_HOST: 0}
     for line in text.splitlines():
         s = line.strip()
         if not s or s.startswith("#"):
             continue
         cnt["brutos"] += 1
-        u = normalize_url(s)
+        u = normalize_url(s, reject=IP_HOST)
+        if u == IP_HOST:
+            cnt[IP_HOST] += 1
+            continue
         if u is None:
             cnt["invalidos"] += 1
         else:
@@ -364,14 +414,14 @@ def collect(cfg: dict, fetcher, now: datetime.datetime) -> tuple:
             text = fetcher(s["url"])
             if fmt == "phishunt-json":
                 ph, cnt = phishunt_entries(text, s)
-                n = len(ph) + cnt["so_openphish"] + cnt["noise"]
+                n = len(ph) + cnt["so_openphish"] + cnt["noise"] + cnt[IP_HOST]
             elif fmt == "tweetfeed-json":
                 tf_recent, cnt = tweetfeed_recent(text, float(s.get("max_days", 14)), now)
                 n = cnt["brutos"]
                 cnt["aceites"] = len(tf_recent)
             elif fmt == "text":
                 tf_corr, cnt = text_urls(text)
-                n = len(tf_corr)
+                n = cnt["brutos"]
             else:
                 raise SourceError(f"formato desconhecido {fmt}")
             if n < int(s.get("min_entries", 1)):
@@ -465,7 +515,14 @@ def build(cfg: dict, fetcher, prev_state: dict | None, now: datetime.datetime) -
         prev_listed_all |= set((pt or {}).get("listed", {}))
     dropped = {}  # url -> motivo (avaliado tambem para os URLs ja listados: um FP sai de imediato)
     popular_n = 0
-    for u in universe | prev_listed_all:
+    prev_known_all = set(prev_listed_all)
+    for pt in ((prev_state or {}).get("tiers") or {}).values():
+        prev_known_all |= set((pt or {}).get("pending", {}))
+    for u in universe | prev_known_all:
+        if is_ip_literal(url_host(u)):
+            # URLs com IP no lugar do dominio nunca entram e saem logo (sem tolerancia)
+            dropped[u] = IP_HOST
+            continue
         if fp_match(u, fp_exact, fp_hosts):
             dropped[u] = "falso-positivo-reportado"
             continue
@@ -494,6 +551,7 @@ def build(cfg: dict, fetcher, prev_state: dict | None, now: datetime.datetime) -
         "removidos_prefixo_host_popular": sum(1 for u, m in dropped.items() if m == "prefixo-host-popular" and u in universe),
         "removidos_host_de_referencia": sum(1 for u, m in dropped.items() if m == "host-de-referencia" and u in universe),
         "removidos_falso_positivo": sum(1 for u, m in dropped.items() if m == "falso-positivo-reportado"),
+        "candidatos_host_ip": sum(1 for u, m in dropped.items() if m == IP_HOST and u in universe),
     }
     stats["funil"] = funnel
 
@@ -508,8 +566,9 @@ def build(cfg: dict, fetcher, prev_state: dict | None, now: datetime.datetime) -
         name = t["name"]
         p = prev_tiers.get(name, {})
         listed_prev = p.get("listed", {})   # url -> [since, last_evidence]
-        pending_prev = p.get("pending", {})  # url -> execucoes seguidas a qualificar
-        cooldown = {u: v for u, v in p.get("cooldown", {}).items() if float(v[0]) > now_ts}
+        pending_prev = {u: n for u, n in p.get("pending", {}).items() if not is_ip_literal(url_host(u))}
+        cooldown = {u: v for u, v in p.get("cooldown", {}).items()
+                    if float(v[0]) > now_ts and not is_ip_literal(url_host(u))}
         min_runs = int(t.get("min_runs", 1)) if t.get("persistence", "none") != "none" else 1
         grace = float(t.get("grace_hours", 24)) * 3600
         ok = {u for u in elig[name] if u not in dropped}
@@ -555,7 +614,8 @@ def build(cfg: dict, fetcher, prev_state: dict | None, now: datetime.datetime) -
         new_state["tiers"][name] = {"listed": listed, "pending": pending, "cooldown": cooldown}
         tier_stats[name] = {
             "ficheiro": t["file"], "total": len(final), "elegiveis": len(elig[name]), "apos_seguranca": len(ok),
-            "evidencia_anterior": p.get("evidence"), "persistencia": "bootstrap" if bootstrap else (
+            "evidencia_anterior": p.get("evidence"),
+            "evidencia_anterior_host_ip": p.get("evidence_host_ip", 0), "persistencia": "bootstrap" if bootstrap else (
                 f"{min_runs} execucoes" if min_runs > 1 else "desativada"),
             "retidos_1a_vez": held, "em_tolerancia": grace_n, "em_cooldown": in_cd,
             "remocoes_por_motivo": {k: v for k, v in removals.items() if v},
@@ -563,6 +623,9 @@ def build(cfg: dict, fetcher, prev_state: dict | None, now: datetime.datetime) -
                         "removidos": len(prev_set - set(final)) if not bootstrap else None},
         }
         new_state["tiers"][name]["evidence"] = len(ok)
+        # quantos dos URLs com evidencia desta execucao teriam host IP se nao fossem rejeitados (0 apos a regra):
+        # permite comparar a evidencia da proxima execucao sem o efeito desta mudanca de politica
+        new_state["tiers"][name]["evidence_host_ip"] = 0
     stats["niveis"] = tier_stats
     return results, stats, new_state
 
@@ -575,19 +638,24 @@ def count_lines(path: Path) -> int:
     return sum(1 for line in path.read_text(encoding="utf-8").splitlines() if line.strip() and not line.startswith("#"))
 
 
+POLICY_REMOVALS = ("expirou", IP_HOST)   # motivos de remocao que nao contam para a queda maxima
+
+
 def check_safety(name: str, new_total: int, old_total: int, tstats: dict, sg: dict) -> str | None:
     mn = int(sg["min_total"].get(name, 1))
     if new_total < mn:
         return f"total {new_total} abaixo do minimo {mn}"
-    expired = int(tstats.get("remocoes_por_motivo", {}).get("expirou", 0))
+    # remocoes por politica (expiracao por tolerancia, URLs com IP no host) nao sao sintoma de falha de fonte
+    policy = sum(int(tstats.get("remocoes_por_motivo", {}).get(k, 0)) for k in POLICY_REMOVALS)
     drop, growth = float(sg["max_drop"]), float(sg["max_growth"])
     if old_total >= mn:
-        if new_total + expired < old_total * (1 - drop):
+        if new_total + policy < old_total * (1 - drop):
             return f"queda de {old_total} para {new_total} (> {int(drop*100)}%)"
         if new_total > old_total * growth:
             return f"crescimento de {old_total} para {new_total} (> {growth}x)"
     prev_ev, cur_ev = tstats.get("evidencia_anterior"), tstats.get("apos_seguranca")
-    if prev_ev and prev_ev >= mn and cur_ev is not None and cur_ev < prev_ev * (1 - drop):
+    prev_ip = int(tstats.get("evidencia_anterior_host_ip", 0))
+    if prev_ev and prev_ev - prev_ip >= mn and cur_ev is not None and cur_ev < (prev_ev - prev_ip) * (1 - drop):
         return f"evidencia atual caiu de {prev_ev} para {cur_ev} (> {int(drop*100)}%): possivel falha de fonte"
     return None
 

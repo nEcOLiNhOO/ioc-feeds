@@ -214,9 +214,9 @@ Além dos IPs, há **três listas de URLs maliciosos** (phishing e distribuiçã
 
 | Ficheiro | Nível | Regras (qualquer uma) | Persistência | URLs (aprox., 09/12/2026; valor atual em [`stats.json`](stats.json) → `urls`) |
 |---|---|---|---|---|
-| [`urls-strict.txt`](urls-strict.txt) | **estrito** | Phishunt com confirmação externa (Google Safe Browsing, PhishTank, urlscan ou TweetFeed) **e** veredicto ≥ médio · TweetFeed corroborado | 2 execuções seguidas | ~830 |
-| [`urls.txt`](urls.txt) | **equilibrado** (recomendado) | Phishunt com confirmação externa · Phishunt com veredicto ≥ alto · TweetFeed corroborado | 2 execuções seguidas | ~1 000 |
-| [`urls-aggressive.txt`](urls-aggressive.txt) | **agressivo** | todo o Phishunt (exceto veredicto `noise`) · todos os URLs do TweetFeed dos últimos 14 dias | nenhuma | ~2 200 |
+| [`urls-strict.txt`](urls-strict.txt) | **estrito** | Phishunt com confirmação externa (Google Safe Browsing, PhishTank, urlscan ou TweetFeed) **e** veredicto ≥ médio · TweetFeed corroborado | 2 execuções seguidas | ~580 |
+| [`urls.txt`](urls.txt) | **equilibrado** (recomendado) | Phishunt com confirmação externa · Phishunt com veredicto ≥ alto · TweetFeed corroborado | 2 execuções seguidas | ~770 |
+| [`urls-aggressive.txt`](urls-aggressive.txt) | **agressivo** | todo o Phishunt (exceto veredicto `noise`) · todos os URLs do TweetFeed dos últimos 14 dias | nenhuma | ~1 800 |
 
 ```
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls.txt             (equilibrado, recomendado)
@@ -230,9 +230,11 @@ As fontes das listas de URLs ([Phishunt](https://phishunt.io) e [TweetFeed](http
 
 ### Formato: sem `http://` nem `https://`
 
-Cada linha é `host[:porta][/caminho][?query]`, por exemplo `exemplo.com/login.php?id=1` ou `203.0.113.7:8080/bins/x.sh`. A raiz de um host aparece só como o host (`exemplo.com`). Porquê sem esquema: é a **única forma aceite por todos os fabricantes sem erros**. A Palo Alto rejeita entradas com `http://`/`https://` (dão erros de commit ou são ignoradas) e a Fortinet ignora o esquema de qualquer forma. Para um filtro de URL, `http` e `https` são o mesmo URL.
+Cada linha é `host[:porta][/caminho][?query]`, por exemplo `exemplo.com/login.php?id=1` ou `exemplo.net:8080/bins/x.sh`. A raiz de um host aparece só como o host (`exemplo.com`). Porquê sem esquema: é a **única forma aceite por todos os fabricantes sem erros**. A Palo Alto rejeita entradas com `http://`/`https://` (dão erros de commit ou são ignoradas) e a Fortinet ignora o esquema de qualquer forma. Para um filtro de URL, `http` e `https` são o mesmo URL.
 
-Normalização: só URLs `http`/`https`; host em minúsculas (domínios internacionalizados em punycode `xn--`); sem fragmento (`#...`), credenciais (`user:pass@`), espaços nem porta por omissão (`:80`/`:443`); caminho e query mantidos como vieram (maiúsculas incluídas); IPs privados descartados; **máximo 255 caracteres** (limite da Palo Alto); sem duplicados.
+**Só URLs com nome de domínio:** as listas de URLs nunca contêm entradas em que o host é um endereço IP (por exemplo `1.2.3.4/login`, `1.2.3.4:8080/x` ou `[2001:db8::1]/x`, nem formas decimal, hexadecimal ou octal como `3232235777` ou `0x7f000001`). Essas entradas são rejeitadas na normalização e, se já estivessem listadas, saem logo, sem esperar pela tolerância. Os IPs maliciosos estão nas [listas de IPs](#que-lista-usar); os que aparecem nas fontes de URLs não são passados para lá. A contagem destas rejeições fica em [`stats.json`](stats.json) (bloco `urls`, `host_ip` por fonte).
+
+Normalização: só URLs `http`/`https`; host em minúsculas (domínios internacionalizados em punycode `xn--`); sem fragmento (`#...`), credenciais (`user:pass@`), espaços nem porta por omissão (`:80`/`:443`); caminho e query mantidos como vieram (maiúsculas incluídas); hosts que são IPs descartados; **máximo 255 caracteres** (limite da Palo Alto); sem duplicados.
 
 ### Segurança: sites populares e partilhados
 
@@ -253,7 +255,7 @@ Muito phishing está alojado em serviços legítimos (blogspot, vercel.app, gith
 
 - **Fonte obrigatória em falha:** Phishunt, TweetFeed, Public Suffix List e as warninglists. Se a rede falhar, usa-se a cache até **12 h**. Sem cache, as listas de URLs anteriores ficam intactas.
 - **Mínimo por nível:** estrito 250, equilibrado 350, agressivo 1 000.
-- **Variação máxima** face à lista publicada: queda > **50 %** (as expirações por tolerância não contam) ou crescimento > **3x**. A evidência atual também não pode cair mais de 50 % face à execução anterior.
+- **Variação máxima** face à lista publicada: queda > **50 %** ou crescimento > **3x**. As remoções decididas pela política não contam como queda: expirações por tolerância e URLs retirados por terem um IP no lugar do domínio. A evidência atual também não pode cair mais de 50 % face à execução anterior (descontando dessa execução anterior os URLs com IP no host).
 - Uma falha nas listas de URLs **nunca impede** a publicação das listas de IPs. O motivo fica em `stats.json` (`urls.estado` e `urls.motivo`) e como aviso na execução do Actions. O estado das URLs (`urls-state.json`) vive no branch `state`, ao lado do dos IPs.
 
 ### Como usar as listas de URLs em cada fabricante
