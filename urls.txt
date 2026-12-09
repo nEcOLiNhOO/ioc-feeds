@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-09 15:19:16 UTC
-# Total: 771 URLs
+# Última atualização: 2026-12-09 17:01:13 UTC
+# Total: 772 URLs
 13d.pw
 1688360.cc
 1688360.cc/track.js
@@ -50,6 +50,7 @@ akc.binance-web.com
 alibabamobaile.ir
 alibabasauce.com
 allegro-lokalnie.267-65.top
+allegro-lokalnie.g02.click
 allegro.perfamoria1847.world
 allegro.pl-6435523432.shop
 allegro.support24h.app

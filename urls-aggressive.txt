@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-09 15:19:16 UTC
-# Total: 1816 URLs
+# Última atualização: 2026-12-09 17:01:13 UTC
+# Total: 1818 URLs
 01hdkasiihfn.vu
 03zoom.us
 05teste.im
@@ -183,6 +183,7 @@ apexrpzz.com/Tax_05_D35148110.zip
 apexrpzz.com/tax_05_d35148110.zip
 api-com.cfd
 api.8331202-coinbase.com
+api.aavcareer.ink
 api.cerysoi.ink
 api.failproxy.space
 api.fallgamsterb.ink
@@ -1308,6 +1309,7 @@ prem1um.onl/m
 premio-instagram.com
 price-yea-doctors-oxygen.trycloudflare.com
 prime-factu-11.com/blog/
+prime-facture-traitement.com/blog/
 primelending.mountmykey.com
 primequill.wolfpackadventure.surf/google.php
 primequill.wolfpackadventure.surf/panel/
