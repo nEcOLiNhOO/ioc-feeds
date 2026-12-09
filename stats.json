@@ -1,17 +1,17 @@
 {
-  "gerado_em": "2026-12-09 11:35:19 UTC",
+  "gerado_em": "2026-12-09 11:43:26 UTC",
   "nivel_por_omissao": "balanced",
-  "total": 4286,
-  "sources_ok": 7,
+  "total": 4308,
+  "sources_ok": 6,
   "sources_total": 7,
   "required_failed": [],
   "funil": {
     "ipsum_ips_publicos": 156459,
-    "trusted": 287,
-    "evidencia_total_uniao_dos_niveis": 13275,
-    "removidos_por_exclusao": 4847,
+    "trusted": 282,
+    "evidencia_total_uniao_dos_niveis": 13265,
+    "removidos_por_exclusao": 4846,
     "removidos_por_ptr": 19,
-    "apos_exclusao": 8409
+    "apos_exclusao": 8400
   },
   "niveis": {
     "strict": {
@@ -31,7 +31,7 @@
         {
           "ipsum_min": 3,
           "fresh_min": 2,
-          "ips": 1829
+          "ips": 1828
         }
       ],
       "persistencia": {
@@ -40,30 +40,32 @@
         "tolerancia_horas": 6.0,
         "retidos_1a_vez": 248
       },
-      "qualificados": 3381,
+      "qualificados": 3376,
       "benignos_antes_da_exclusao": 989,
       "taxa_benignos_pre_exclusao_pct": 29.3,
       "removidos_por_ptr": 2,
-      "apos_exclusao": 2390,
-      "elegiveis": 2301,
+      "apos_exclusao": 2385,
+      "elegiveis": 2296,
       "em_tolerancia": 7,
       "em_cooldown": 884,
-      "evidencia_anterior": 2087,
+      "evidencia_anterior": 2390,
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
-      "total": 2060,
-      "confirmados": 1542,
-      "confirmados_pct": 74.9,
+      "total": 2055,
+      "confirmados": 1536,
+      "confirmados_pct": 74.7,
       "rotacao": {
-        "adicionados": 5,
-        "removidos": 0
+        "adicionados": 0,
+        "removidos": 5
       },
-      "remocoes_por_motivo": {},
+      "remocoes_por_motivo": {
+        "fonte-retirada": 5
+      },
       "tempo_de_vida_h": {
         "media_atuais": 57.0,
-        "media_removidos": 75.5,
-        "removidos_total": 1210
+        "media_removidos": 75.6,
+        "removidos_total": 1215
       }
     },
     "balanced": {
@@ -78,44 +80,46 @@
         {
           "ipsum_min": 4,
           "fresh_min": 1,
-          "ips": 6262
+          "ips": 6256
         },
         {
           "ipsum_min": 3,
           "fresh_min": 2,
-          "ips": 1829
+          "ips": 1828
         }
       ],
       "persistencia": {
         "modo": "ativa-lite",
         "execucoes_minimas": 2,
         "tolerancia_horas": 12.0,
-        "retidos_1a_vez": 27
+        "retidos_1a_vez": 0
       },
-      "qualificados": 6695,
-      "benignos_antes_da_exclusao": 2403,
+      "qualificados": 6684,
+      "benignos_antes_da_exclusao": 2401,
       "taxa_benignos_pre_exclusao_pct": 35.9,
       "removidos_por_ptr": 11,
-      "apos_exclusao": 4281,
-      "elegiveis": 4161,
-      "em_tolerancia": 152,
+      "apos_exclusao": 4272,
+      "elegiveis": 4151,
+      "em_tolerancia": 157,
       "em_cooldown": 3476,
-      "evidencia_anterior": 4051,
+      "evidencia_anterior": 4281,
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
-      "total": 4286,
-      "confirmados": 1751,
-      "confirmados_pct": 40.9,
+      "total": 4308,
+      "confirmados": 1745,
+      "confirmados_pct": 40.5,
       "rotacao": {
-        "adicionados": 84,
-        "removidos": 0
+        "adicionados": 27,
+        "removidos": 5
       },
-      "remocoes_por_motivo": {},
+      "remocoes_por_motivo": {
+        "fonte-retirada": 5
+      },
       "tempo_de_vida_h": {
-        "media_atuais": 78.0,
-        "media_removidos": 84.0,
-        "removidos_total": 3476
+        "media_atuais": 77.6,
+        "media_removidos": 84.1,
+        "removidos_total": 3481
       },
       "herdados_de_nivel_mais_estrito": 0
     },
@@ -131,12 +135,12 @@
         {
           "ipsum_min": 3,
           "fresh_min": 1,
-          "ips": 12480
+          "ips": 12475
         },
         {
           "ipsum_min": 2,
           "fresh_min": 2,
-          "ips": 2014
+          "ips": 2013
         }
       ],
       "persistencia": {
@@ -145,46 +149,141 @@
         "tolerancia_horas": 12.0,
         "retidos_1a_vez": 0
       },
-      "qualificados": 13275,
-      "benignos_antes_da_exclusao": 4847,
+      "qualificados": 13265,
+      "benignos_antes_da_exclusao": 4846,
       "taxa_benignos_pre_exclusao_pct": 36.5,
       "removidos_por_ptr": 19,
-      "apos_exclusao": 8409,
-      "elegiveis": 8306,
-      "em_tolerancia": 640,
-      "em_cooldown": 5150,
-      "evidencia_anterior": 8049,
+      "apos_exclusao": 8400,
+      "elegiveis": 8294,
+      "em_tolerancia": 647,
+      "em_cooldown": 5149,
+      "evidencia_anterior": 8409,
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
-      "total": 8946,
-      "confirmados": 1975,
-      "confirmados_pct": 22.1,
+      "total": 8942,
+      "confirmados": 1969,
+      "confirmados_pct": 22.0,
       "rotacao": {
-        "adicionados": 256,
-        "removidos": 0
+        "adicionados": 1,
+        "removidos": 5
       },
-      "remocoes_por_motivo": {},
+      "remocoes_por_motivo": {
+        "fonte-retirada": 5
+      },
       "tempo_de_vida_h": {
-        "media_atuais": 88.1,
-        "media_removidos": 90.5,
-        "removidos_total": 5152
+        "media_atuais": 88.2,
+        "media_removidos": 90.6,
+        "removidos_total": 5157
       },
-      "herdados_de_nivel_mais_estrito": 0
+      "herdados_de_nivel_mais_estrito": 1
     }
   },
   "falsos_positivos": {
     "entradas_no_ficheiro": 0,
     "remocoes_por_motivo": {
       "24h": {
-        "expirou": 5000
+        "expirou": 4985,
+        "fonte-retirada": 15
       },
       "7d": {
-        "expirou": 5000
+        "expirou": 4985,
+        "fonte-retirada": 15
       }
     }
   },
-  "remocoes_desta_execucao": [],
+  "remocoes_desta_execucao": [
+    {
+      "nivel": "strict",
+      "ip": "27.133.154.218",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "strict",
+      "ip": "34.204.119.63",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "strict",
+      "ip": "50.16.16.211",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "strict",
+      "ip": "162.243.103.246",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "strict",
+      "ip": "178.62.3.223",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "balanced",
+      "ip": "27.133.154.218",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "balanced",
+      "ip": "34.204.119.63",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "balanced",
+      "ip": "50.16.16.211",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "balanced",
+      "ip": "162.243.103.246",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "balanced",
+      "ip": "178.62.3.223",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "aggressive",
+      "ip": "27.133.154.218",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "aggressive",
+      "ip": "34.204.119.63",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "aggressive",
+      "ip": "50.16.16.211",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "aggressive",
+      "ip": "162.243.103.246",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    },
+    {
+      "nivel": "aggressive",
+      "ip": "178.62.3.223",
+      "motivo": "fonte-retirada:feodo-tracker",
+      "horas_listado": 116.6
+    }
+  ],
   "exclusao_por_lista": {
     "infrawatch-scanning": 954,
     "palo-alto-networks-cortex-xpanse": 757,
@@ -203,7 +302,7 @@
     "onyphe-nt-scanning": 93,
     "modat-scanner": 77,
     "modat-nt-scanning": 58,
-    "fofa-scanning": 51,
+    "fofa-scanning": 50,
     "shodan-scanning": 37,
     "crowdstrikefalconsurface-scanning": 18,
     "criminalip-scanning": 17,
@@ -478,11 +577,11 @@
   ],
   "ptr": {
     "ativo": true,
-    "consultas": 233,
-    "falhadas": 28,
+    "consultas": 5,
+    "falhadas": 0,
     "adiadas_por_limite": 0,
-    "em_espera_apos_falha": 504,
-    "em_cache": 8016,
+    "em_espera_apos_falha": 532,
+    "em_cache": 8252,
     "sem_resolucao": 532,
     "detetados": 19,
     "exemplos": [
@@ -565,13 +664,13 @@
     ]
   },
   "sobreposicao_informativa_nivel_por_omissao": {
-    "datacenter-ipv4": 1615,
+    "datacenter-ipv4": 1626,
     "google-gcp": 269,
     "microsoft-azure": 176,
-    "digitalocean": 169,
+    "digitalocean": 167,
     "tencent-cloud": 143,
     "github": 135,
-    "amazon-aws": 132,
+    "amazon-aws": 130,
     "alibaba-cloud": 29,
     "tor-exit-nodes": 25,
     "oracle-oci": 23,
@@ -590,14 +689,6 @@
   },
   "listas_exclusao_usadas": 127,
   "sources": {
-    "feodo-tracker": {
-      "role": "trusted",
-      "status": "ok",
-      "raw": 5,
-      "valid": 5,
-      "dropped_non_public": 0,
-      "skipped_cidr": 0
-    },
     "blocklist-de-strongips": {
       "role": "trusted",
       "status": "ok",
@@ -612,13 +703,13 @@
       "raw": 156459,
       "valid": 156459,
       "dropped_non_public": 0,
-      "age_hours": 9.6
+      "age_hours": 9.7
     },
     "blocklist-de-all": {
       "role": "fresh",
       "status": "ok",
-      "raw": 27308,
-      "valid": 27307,
+      "raw": 27303,
+      "valid": 27302,
       "dropped_non_public": 1,
       "skipped_cidr": 0
     },
@@ -644,13 +735,20 @@
       "raw": 1757,
       "valid": 1757,
       "dropped_non_public": 0,
-      "age_hours": 20.0
+      "age_hours": 20.2
+    },
+    "feodo-tracker": {
+      "role": "trusted",
+      "status": "desativada",
+      "raw": 5,
+      "valid": 5,
+      "dropped_non_public": 0
     }
   },
   "http_cache": {
-    "rede": 1,
-    "cache": 157,
-    "nao_modificado": 5,
+    "rede": 2,
+    "cache": 158,
+    "nao_modificado": 3,
     "obsoleta": 0
   }
 }
