@@ -16,7 +16,7 @@ O objetivo é **equilibrar fiabilidade e proteção**. Nenhuma lista pública te
 | [`ips.txt`](ips.txt) | **equilibrado** (recomendado) | IPsum ≥ 6 · **IPsum ≥ 4 + 1 feed ao vivo** · IPsum ≥ 3 + 2 feeds ao vivo | leve (2 execuções horárias seguidas, exceto se confirmado por ≥ 2 feeds) | ~3 500 | Por omissão: bloqueio com *Prevent* depois de validar em *Detect* |
 | [`ips-aggressive.txt`](ips-aggressive.txt) | **agressivo** | IPsum ≥ 5 · IPsum ≥ 3 + 1 feed ao vivo · IPsum ≥ 2 + 2 feeds ao vivo | nenhuma | ~7 400 | Deteção/log, SIEM, ou bloqueio só de tráfego de entrada |
 
-As três são **aninhadas** (estrito ⊂ equilibrado ⊂ agressivo, a menos da persistência) e têm exatamente o mesmo formato. Em todas se aplicam as mesmas exclusões de infraestrutura benigna. URLs raw:
+As três são **aninhadas** (estrito ⊂ equilibrado ⊂ agressivo) e têm exatamente o mesmo formato. O aninhamento é **garantido** pelo gerador: se um IP estiver num nível mais estrito, é incluído automaticamente nos níveis mais latos, mesmo que aí estivesse em cooldown ou à espera de persistência (só `falsos-positivos.txt` e a allowlist, que valem para todos os níveis, o podem excluir). Em todas se aplicam as mesmas exclusões de infraestrutura benigna. URLs raw:
 
 ```
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips.txt             (equilibrado, recomendado)

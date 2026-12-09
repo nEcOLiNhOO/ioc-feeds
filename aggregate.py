@@ -859,6 +859,53 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
             "life_n": life_n, "life_sum_h": round(life_sum, 3),
             "evidencia_n": len(kept)}
 
+    # --- aninhamento garantido: estrito subset equilibrado subset agressivo ---------------------
+    # Os niveis estao por ordem do mais estrito ao mais lato em sources.json. Um nivel mais lato tem de
+    # conter todos os IPs do nivel anterior; se um IP ficou de fora so por cooldown proprio, persistencia
+    # ou tolerancia desse nivel, e herdado (conta como listado e com evidencia). falsos-positivos.txt e
+    # allowlist aplicam-se a todos os niveis (logo nunca estao no nivel mais estrito); exclusao/PTR
+    # tambem sao globais.
+    keyf = lambda i: (i.version, int(i))  # noqa: E731
+    for i in range(1, len(tiers)):
+        prev_name, name = tiers[i - 1]["name"], tiers[i]["name"]
+        prev_final = {ipaddress.ip_address(x) for x in results[prev_name]}
+        cur_final = {ipaddress.ip_address(x) for x in results[name]}
+        inherited = prev_final - cur_final
+        inherited = {ip for ip in inherited if ip not in fp_idx and ip not in allow_idx}
+        ts = new_tiers_state[name]
+        st_stats = tier_stats[name]
+        was_removal: set = set()
+        if inherited:
+            for ip in inherited:
+                ent = ts["listed"].get(str(ip))
+                since = ent[0] if ent else now_ts
+                ts["listed"][str(ip)] = [since, now_ts]
+                ts["streak"].pop(str(ip), None)
+                ts["cool"].pop(str(ip), None)
+            inh_str = {str(ip) for ip in inherited}
+            keep_rem = []
+            for r in all_removals:
+                if r["nivel"] == name and r["ip"] in inh_str:
+                    was_removal.add(r["ip"])
+                    continue
+                keep_rem.append(r)
+            all_removals = keep_rem
+            if was_removal:
+                by_kind = {}
+                for r in all_removals:
+                    if r["nivel"] == name:
+                        by_kind[kind_of(r["motivo"])] = by_kind.get(kind_of(r["motivo"]), 0) + 1
+                st_stats["remocoes_por_motivo"] = by_kind
+            if was_removal and st_stats["rotacao"]["removidos"] is not None:
+                st_stats["rotacao"]["removidos"] -= len(was_removal)
+        results[name] = [str(x) for x in sorted(cur_final | inherited, key=keyf)]
+        st_stats["herdados_de_nivel_mais_estrito"] = len(inherited)
+        if inherited and st_stats["rotacao"]["adicionados"] is not None:
+            prev_looser = prev_tiers.get(name, {}).get("listed", {})
+            st_stats["rotacao"]["adicionados"] += len({ip for ip in inherited if str(ip) not in prev_looser})
+        st_stats["total"] = len(results[name])
+        st_stats["em_cooldown"] = len(ts["cool"])
+
     default = next((t for t in tiers if t.get("default")), tiers[0])
     default_final = {ipaddress.ip_address(x) for x in results[default["name"]]}
     info_overlap: dict = {}

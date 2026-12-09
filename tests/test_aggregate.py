@@ -287,6 +287,32 @@ class Pipeline(unittest.TestCase):
         # fontes em falha abortam sempre
         self.assertIsNotNone(a.check_safety(3800, 7000, {"sources_ok": 6, "required_failed": ["ipsum"]}, ts))
 
+    def test_nesting_inherited_ip_ignores_looser_tier_cooldown(self):
+        # Caso 175.24.165.227: IP na equilibrada mas a agressiva tem-no em cooldown (24 h) e nao o lista.
+        _, _, s = self.run_at(0)
+        now = datetime.datetime(2026, 12, 4, 1, 0, tzinfo=UTC).timestamp()
+        s["tiers"]["aggressive"]["listed"].pop("1.1.1.15", None)
+        s["tiers"]["aggressive"]["cool"] = {"1.1.1.15": [now + 20 * 3600, "expirou:sem-evidencia-12h"]}
+        res, st, ns = self.run_at(1, state=s)
+        self.assertIn("1.1.1.15", res["balanced"])
+        self.assertIn("1.1.1.15", res["aggressive"])                        # herdado da equilibrada
+        self.assertTrue(set(res["strict"]) <= set(res["balanced"]) <= set(res["aggressive"]))
+        self.assertEqual(st["niveis"]["aggressive"]["herdados_de_nivel_mais_estrito"], 1)
+        self.assertEqual(st["niveis"]["balanced"]["herdados_de_nivel_mais_estrito"], 0)
+        self.assertNotIn("1.1.1.15", ns["tiers"]["aggressive"]["cool"])       # cooldown nao bloqueia herdados
+        self.assertEqual(ns["tiers"]["aggressive"]["listed"]["1.1.1.15"][1], now)
+        # execucao seguinte: continua aninhada
+        res2, _, _ = self.run_at(2, state=ns)
+        self.assertTrue(set(res2["strict"]) <= set(res2["balanced"]) <= set(res2["aggressive"]))
+
+    def test_nesting_does_not_override_false_positive_or_allowlist(self):
+        _, _, s = self.run_at(0)
+        a.FP_FILE.write_text("1.1.1.10\n")
+        res, _, _ = self.run_at(1, state=s)
+        for tier in ("strict", "balanced", "aggressive"):
+            self.assertNotIn("1.1.1.10", res[tier])
+        self.assertTrue(set(res["strict"]) <= set(res["balanced"]) <= set(res["aggressive"]))
+
     def test_cooldown_override_with_strong_evidence(self):
         _, _, s = self.run_at(0)
         gone = self.data()
