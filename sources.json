@@ -1,5 +1,5 @@
 {
-  "_comment": "role: trusted=entra sempre (apos exclusoes); scored=lista IPsum com nivel (n.o de listas); fresh=feed direto usado so como confirmacao 'ao vivo' (NAO soma votos: ja esta contido no IPsum). tiers: cada nivel gera um ficheiro; o IP qualifica se satisfizer QUALQUER regra (ipsum_min = nivel IPsum minimo; fresh_min = n.o minimo de feeds 'fresh' onde o IP tem de estar agora). persistence/min_runs: full = IP novo tem de qualificar em min_runs execucoes seguidas (so trusted isento); lite = idem, mas trusted e IPs confirmados por >=2 feeds ao vivo entram logo; none = sem espera. grace_hours: horas REAIS (desde a ultima evidencia atual, independentemente do n.o de execucoes) antes de um IP listado expirar (histerese); exclusao/PTR/falso-positivo removem de imediato. cooldown: horas em que um IP removido nao volta a entrar, exceto com evidencia forte (override). http_cache: TTL por URL e pedidos condicionais.",
+  "_comment": "role: trusted=entra sempre (apos exclusoes); scored=lista IPsum com nivel (n.o de listas); fresh=feed direto usado so como confirmacao 'ao vivo' (NAO soma votos: ja esta contido no IPsum); network=lista de blocos CIDR (Spamhaus DROP) que NUNCA e expandida nem publicada: um IP do IPsum dentro de um bloco conta como 1 confirmacao (como um feed fresh); sozinho nunca qualifica um IP. tiers: cada nivel gera um ficheiro; o IP qualifica se satisfizer QUALQUER regra (ipsum_min = nivel IPsum minimo; fresh_min = n.o minimo de feeds 'fresh' onde o IP tem de estar agora). persistence/min_runs: full = IP novo tem de qualificar em min_runs execucoes seguidas (so trusted isento); lite = idem, mas trusted e IPs confirmados por >=2 feeds ao vivo entram logo; none = sem espera. grace_hours: horas REAIS (desde a ultima evidencia atual, independentemente do n.o de execucoes) antes de um IP listado expirar (histerese); exclusao/PTR/falso-positivo removem de imediato. cooldown: horas em que um IP removido nao volta a entrar, exceto com evidencia forte (override). http_cache: TTL por URL e pedidos condicionais.",
   "tiers": [
     {
       "name": "strict",
@@ -94,6 +94,10 @@
       {
         "match": "stamparm/ipsum",
         "ttl_minutes": 240
+      },
+      {
+        "match": "spamhaus.org",
+        "ttl_minutes": 1440
       }
     ]
   },
@@ -158,6 +162,17 @@
       "min_entries": 100,
       "license": "Proofpoint ET Open (BSD)",
       "homepage": "https://rules.emergingthreats.net/blockrules/"
+    },
+    {
+      "name": "spamhaus-drop",
+      "url": "https://www.spamhaus.org/drop/drop.txt",
+      "role": "network",
+      "min_entries": 500,
+      "max_age_hours": 168,
+      "age_header_regex": "Last-Modified:\\s*(.+)",
+      "license": "Spamhaus DROP Terms of Use (gratuito; (c) The Spamhaus Project SLU; credito obrigatorio; sem uso do nome em material comercial). Descarregado no maximo 1x/dia (http_cache).",
+      "homepage": "https://www.spamhaus.org/drop/",
+      "terms": "https://www.spamhaus.org/drop/terms/"
     }
   ],
   "exclusions": {

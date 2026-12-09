@@ -16,6 +16,8 @@ O objetivo é **equilibrar fiabilidade e proteção**. Nenhuma lista pública te
 | [`ips.txt`](ips.txt) | **equilibrado** (recomendado) | IPsum ≥ 6 · **IPsum ≥ 4 + 1 feed ao vivo** · IPsum ≥ 3 + 2 feeds ao vivo | leve (2 execuções horárias seguidas, exceto se confirmado por ≥ 2 feeds) | ~3 500 | Por omissão: bloqueio com *Prevent* depois de validar em *Detect* |
 | [`ips-aggressive.txt`](ips-aggressive.txt) | **agressivo** | IPsum ≥ 5 · IPsum ≥ 3 + 1 feed ao vivo · IPsum ≥ 2 + 2 feeds ao vivo | nenhuma | ~7 400 | Deteção/log, SIEM, ou bloqueio só de tráfego de entrada |
 
+"Feed ao vivo" conta blocklist.de, CINS Army, ET e, desde 09/12/2026, um bloco do Spamhaus DROP que contenha o IP (ver [Sem contar duas vezes a mesma origem](#1-sem-contar-duas-vezes-a-mesma-origem)).
+
 As três são **aninhadas** (estrito ⊂ equilibrado ⊂ agressivo) e têm exatamente o mesmo formato. O aninhamento é **garantido** pelo gerador: se um IP estiver num nível mais estrito, é incluído automaticamente nos níveis mais latos, mesmo que aí estivesse em cooldown ou à espera de persistência (só `falsos-positivos.txt` e a allowlist, que valem para todos os níveis, o podem excluir). Em todas se aplicam as mesmas exclusões de infraestrutura benigna. URLs raw:
 
 ```
@@ -92,7 +94,8 @@ O IPsum **já agrega** o blocklist.de, o CINS Army, o Emerging Threats `compromi
 
 - o **nível do IPsum** é a única medida de "quantas listas concordam";
 - blocklist.de (48 h), CINS Army e ET são usados **apenas como confirmação ao vivo** (o IP está lá *agora*, não só num snapshot diário do IPsum) e **nunca somam votos**;
-- o IPsum é rejeitado se o cabeçalho indicar mais de 72 h (lista desatualizada) ou tiver menos de 50 000 entradas.
+- o IPsum é rejeitado se o cabeçalho indicar mais de 72 h (lista desatualizada) ou tiver menos de 50 000 entradas;
+- o **Spamhaus DROP** (blocos de rede sequestrados ou entregues a operações criminosas) entra como **mais uma confirmação**, igual a um feed ao vivo: um IP que o IPsum já reporta e que está dentro de um bloco DROP ganha 1 confirmação. Os blocos **nunca são expandidos** em IPs nem publicados (as listas continuam a ter só IPs individuais) e um IP que só está no DROP, sem o IPsum o ver, **nunca entra**. Decisão: o DROP não qualifica um IP sozinho porque é uma lista de redes (milhões de endereços, a maioria sem atividade observada); como confirmação é muito fiável, porque a Spamhaus só lista blocos que não estão sob controlo de nenhuma rede legítima.
 
 Nota honesta: as listas subjacentes também partilham sensores e dados entre si; a independência total não existe em listas públicas.
 
@@ -150,7 +153,7 @@ Segurança do fluxo por issue: só o dono pode acioná-lo; o corpo da issue vai 
 
 ### Frequência e cortesia para com as fontes
 
-- As listas de exclusão (MISP warninglists, GitHub meta) são **cacheadas 24 h** e revalidadas com `ETag`/`If-Modified-Since` (resposta 304); o IPsum, que só muda 1x/dia, é revalidado a cada 4 h; blocklist.de, CINS e ET são revalidados todas as horas com pedidos condicionais (a cache fica em `state/http/`). Se uma fonte falhar usa-se a cache antiga até 7 dias (com aviso); sem cache, a execução aborta e mantém as listas.
+- As listas de exclusão (MISP warninglists, GitHub meta) são **cacheadas 24 h** e revalidadas com `ETag`/`If-Modified-Since` (resposta 304); o IPsum, que só muda 1x/dia, é revalidado a cada 4 h; o Spamhaus DROP é descarregado no máximo 1x por dia (a Spamhaus pede no mínimo 1 h entre downloads e diz que 1x/dia chega); blocklist.de, CINS e ET são revalidados em cada execução com pedidos condicionais (a cache fica em `state/http/`). Se uma fonte falhar usa-se a cache antiga até 7 dias (com aviso); sem cache, a execução aborta e mantém as listas.
 - O PTR (DNS-over-HTTPS) fica em cache 14 dias por IP, com no máximo 4 000 consultas por execução, e uma consulta falhada só se repete passadas 24 h. Em regime normal só se consultam os IPs novos.
 
 ### Estado duradouro (branch `state`)
@@ -204,17 +207,18 @@ Opções futuras (não implementadas, exigiriam chave gratuita): consulta ao Gre
 | [blocklist.de](https://www.blocklist.de/en/export.html) — `all.txt` | confirmação ao vivo | Uso livre, "as is" | 30 min | Janela de 48 h. Não soma votos (já está no IPsum). |
 | [CINS Army](https://cinsscore.com/) — `ci-badguys.txt` | confirmação ao vivo | Disponibilizada à comunidade para uso em firewalls (sem licença formal) | ~1 h | Máx. 15 000 IPs. Não soma votos. |
 | [Emerging Threats (Proofpoint)](https://rules.emergingthreats.net/blockrules/) — `compromised-ips.txt` | confirmação ao vivo | ET Open (BSD) | diária | Hosts comprometidos. Não soma votos. |
+| [Spamhaus DROP](https://www.spamhaus.org/drop/) — `drop.txt` (inclui o antigo EDROP) | confirmação (blocos CIDR) | Gratuito ([DROP Terms of Use](https://www.spamhaus.org/drop/terms/)); © The Spamhaus Project SLU | descarregado no máx. 1x/dia | ~1 750 blocos. Só confirma IPs que o IPsum já vê; os blocos nunca são publicados. Rejeitado se o `Last-Modified` tiver mais de 7 dias. |
 | [MISP warninglists](https://github.com/MISP/misp-warninglists) | exclusões | CC0 (algumas listas derivadas mantêm a licença de origem, p. ex. X4BNet/MIT, só usadas para relatório) | contínua | Infraestrutura benigna. |
 | [GitHub meta API](https://api.github.com/meta) | exclusões | API pública | contínua | Núcleo do GitHub. |
 
-Nota: o ficheiro final é uma compilação de dados de terceiros; respeite os termos de cada fonte se o reutilizar. A licença MIT deste repositório ([`LICENSE`](LICENSE)) aplica-se apenas ao código. Como o IPsum e os feeds diretos se sobrepõem, os níveis e as regras em [`sources.json`](sources.json) (`tiers`) são configuráveis.
+Nota: o ficheiro final é uma compilação de dados de terceiros (o DROP é usado com crédito à Spamhaus, como os termos pedem: "Spamhaus DROP, © The Spamhaus Project SLU"); respeite os termos de cada fonte se o reutilizar. A licença MIT deste repositório ([`LICENSE`](LICENSE)) aplica-se apenas ao código. Como o IPsum e os feeds diretos se sobrepõem, os níveis e as regras em [`sources.json`](sources.json) (`tiers`) são configuráveis.
 
 ### Fontes avaliadas e não incluídas
 
 | Fonte | Motivo |
 |---|---|
-| Spamhaus DROP/EDROP | São **CIDRs** (blocos inteiros, não IPs) e os [termos](https://www.spamhaus.org/drop/terms/) não concedem licença de redistribuição. A Check Point suporta DROP diretamente — ver abaixo. |
-| abuse.ch ThreatFox / URLhaus / SSLBL | Os exports antigos devolvem HTTP 410 desde 21/10/2026 (agora exigem Auth-Key e uso "not-for-profit"); SSLBL está descontinuada. |
+| Spamhaus DROP como lista de bloqueio | São **CIDRs** (blocos inteiros, não IPs) e os [termos](https://www.spamhaus.org/drop/terms/) não concedem licença de redistribuição, por isso os blocos não são republicados aqui. É usado só como confirmação (ver [Fontes](#fontes)); o EDROP foi fundido no DROP. |
+| abuse.ch ThreatFox / URLhaus / SSLBL | Os exports antigos devolvem HTTP 410 desde 21/10/2026 (agora exigem Auth-Key e uso "not-for-profit"); SSLBL está descontinuada. Verificado de novo em 09/12/2026: os exports de IPs do ThreatFox continuam a devolver 410 e a API devolve `Unauthorized` sem chave. Este projeto não usa chaves, por isso o ThreatFox fica de fora. |
 | FireHOL level1/level2 | Inclui bogons e Spamhaus DROP (CIDRs, redistribuição não permitida) e é redundante com as fontes acima. |
 | GreenSnow | O site proíbe "reproduction or republication". (Pode ser usada diretamente pela Check Point, não a partir deste repo.) |
 | Binary Defense banlist | Uso apenas "public/non-commercial", sem revenda nem uso comercial. |

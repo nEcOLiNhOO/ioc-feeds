@@ -19,6 +19,11 @@ class Parse(unittest.TestCase):
         self.assertEqual([str(i) for i in ips], ["1.2.3.4", "5.6.7.8", "10.0.0.1", "1.2.3.4", "2.2.2.2"])
         self.assertEqual(cidr, 1)
 
+    def test_parse_networks(self):
+        text = ('; Spamhaus DROP List\n; Last-Modified: x\n1.10.16.0/20 ; SBL256894\n2.56.192.0/22;SBL1\n'
+                'lixo ; x\n{"cidr":"5.0.0.0/24","sblid":"SBL2"}\n{"type":"metadata","records":3}\n')
+        self.assertEqual([str(n) for n in a.parse_networks(text)], ["1.10.16.0/20", "2.56.192.0/22", "5.0.0.0/24"])
+
     def test_parse_scored(self):
         text = "# IPsum\n# Last update: x\n#\n1.1.1.1\t9\n2.2.2.2\t3\nbad\t1\n3.3.3.3\n"
         self.assertEqual(a.parse_scored(text), {IPA("1.1.1.1"): 9, IPA("2.2.2.2"): 3})
@@ -200,6 +205,48 @@ class Pipeline(unittest.TestCase):
         line = next(x for x in csv if x.startswith("1.1.1.13,"))
         self.assertEqual(line, "1.1.1.13,strict,ipsum;f1;f2,3,2026-12-04T00:00:00Z,2026-12-04T00:00:00Z")
         self.assertIn("7.7.7.70,strict,manual,,,", csv)   # manual.txt entra em todos os niveis
+
+    def drop_cfg_data(self, drop="; Spamhaus DROP\n1.1.1.0/28 ; SBL1\n9.9.0.0/16 ; SBL2\n"):
+        cfg = self.cfg()
+        cfg["sources"].append({"name": "drop", "url": "https://drop", "role": "network", "min_entries": 1})
+        data = self.data()
+        if drop is not None:
+            data["https://drop"] = drop
+        return cfg, data
+
+    def test_network_source_corroborates_but_never_qualifies_alone(self):
+        cfg, data = self.drop_cfg_data()
+        data["https://t"] = "6.6.6.60\n"
+        data["https://ipsum"] += "\n9.9.1.1\t1"   # IPsum 1 + DROP: nao chega a nenhuma regra
+        res0, _, _ = self.run_at(0)
+        res, st, _ = self.run_at(0, cfg=cfg, data=data)
+        # 1.1.1.12 (IPsum 5, sem feed ao vivo) + DROP = 5+1 -> passa a estrito; 1.1.1.14 (3 + f1) + DROP -> estrito
+        self.assertNotIn("1.1.1.12", res0["strict"])
+        self.assertIn("1.1.1.12", res["strict"])
+        self.assertIn("1.1.1.14", res["strict"])
+        # blocos DROP nunca sao expandidos nem publicados; IPs so no DROP (ou com IPsum fraco) nao entram
+        for t in res:
+            self.assertFalse(any("/" in x for x in res[t]))
+            self.assertNotIn("9.9.1.1", res[t])
+            self.assertNotIn("9.9.0.1", res[t])
+        by = {r["ip"]: r for r in st["_details"]}
+        self.assertEqual(by["1.1.1.14"]["sources"], ["ipsum", "f1", "drop"])
+        self.assertEqual(by["1.1.1.10"]["sources"], ["ipsum", "drop"])
+        self.assertEqual(st["sources"]["drop"]["raw"], 2)
+        self.assertIn("drop", a.format_header([], cfg, cfg["tiers"][0]))
+
+    def test_network_source_failure_is_not_fatal(self):
+        cfg, data = self.drop_cfg_data(drop=None)       # fetcher falha para https://drop
+        res, st, _ = self.run_at(0, cfg=cfg, data=data)
+        self.assertTrue(st["sources"]["drop"]["status"].startswith("falhou"))
+        self.assertEqual(st["required_failed"], [])
+        res0, _, _ = self.run_at(0)
+        self.assertEqual(res, res0)
+        cfg, data = self.drop_cfg_data(drop="; vazio\n")  # abaixo de min_entries -> ignorada, nao aborta
+        cfg["sources"][-1]["min_entries"] = 5
+        res, st, _ = self.run_at(0, cfg=cfg, data=data)
+        self.assertIn("minimo", st["sources"]["drop"]["status"])
+        self.assertEqual(res, res0)
 
     def test_persistence_runs_per_tier(self):
         prev = {"version": 4, "ptr": {}, "tiers": {

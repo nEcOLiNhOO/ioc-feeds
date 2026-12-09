@@ -202,6 +202,29 @@ def load_manual(path: Path) -> list:
     return out
 
 
+def parse_networks(text: str) -> list:
+    """Blocos CIDR de listas tipo Spamhaus DROP ('1.2.3.0/24 ; SBL123'), ignorando comentarios (# ;).
+    Aceita tambem o formato JSON por linha ({"cidr": "..."})."""
+    nets = []
+    for raw in text.splitlines():
+        line = raw.strip()
+        if line.startswith("{"):
+            try:
+                token = json.loads(line).get("cidr") or ""
+            except ValueError:
+                continue
+        else:
+            line = line.split("#", 1)[0].split(";", 1)[0].strip()
+            if not line:
+                continue
+            token = line.split()[0]
+        try:
+            nets.append(ipaddress.ip_network(token, strict=False))
+        except ValueError:
+            continue
+    return nets
+
+
 # --------------------------------------------------------------------------- CIDR index
 
 class PrefixIndex:
@@ -370,9 +393,13 @@ def write_bytes_atomic(path: Path, data: bytes) -> None:
 
 def collect_sources(cfg: dict, fetcher):
     """Descarrega as fontes de IPs. Devolve (trusted:set, scored:dict, fresh:{nome:set}, info, ok, required_failed,
-    trusted_by:{nome:set})."""
+    trusted_by:{nome:set}, networks:{nome:PrefixIndex}).
+
+    role "network" (ex.: Spamhaus DROP): lista de blocos CIDR. NUNCA e expandida para IPs nem publicada; serve
+    so como voto de confirmacao (como um feed "fresh") para IPs que o IPsum ja reporta."""
     trusted: set = set()
     trusted_by: dict = {}
+    networks: dict = {}
     scored: dict = {}
     fresh: dict = {}
     per_source: dict = {}
@@ -383,16 +410,13 @@ def collect_sources(cfg: dict, fetcher):
         name, role = src["name"], src["role"]
         if src.get("enabled", True) is False:
             continue
-        if role not in ("trusted", "scored", "fresh"):
+        if role not in ("trusted", "scored", "fresh", "network"):
             raise SystemExit(f"role invalido na fonte {name}: {role}")
         info = {"role": role, "status": "ok", "raw": 0, "valid": 0, "dropped_non_public": 0}
         try:
             text = fetcher(src["url"])
-            if role == "scored":
-                parsed = parse_scored(text)
-                info["raw"] = len(parsed)
-                if len(parsed) < int(src.get("min_entries", 0)):
-                    raise RuntimeError(f"so {len(parsed)} entradas (minimo {src['min_entries']}); lista ignorada")
+
+            def check_age():
                 if src.get("max_age_hours") and src.get("age_header_regex"):
                     age = header_age_hours(text, src["age_header_regex"])
                     info["age_hours"] = None if age is None else round(age, 1)
@@ -400,6 +424,23 @@ def collect_sources(cfg: dict, fetcher):
                         raise RuntimeError("sem data no cabecalho; nao da para validar o frescor")
                     if age > float(src["max_age_hours"]):
                         raise RuntimeError(f"lista desatualizada ({age:.0f} h > {src['max_age_hours']} h)")
+
+            if role == "network":
+                nets = parse_networks(text)
+                info["raw"] = len(nets)
+                if len(nets) < int(src.get("min_entries", 0)):
+                    raise RuntimeError(f"so {len(nets)} blocos (minimo {src['min_entries']}); lista ignorada")
+                check_age()
+                public = [n for n in nets if is_public(n.network_address) and is_public(n.broadcast_address)]
+                info["valid"] = len(public)
+                info["dropped_non_public"] = len(nets) - len(public)
+                networks[name] = PrefixIndex(public)
+            elif role == "scored":
+                parsed = parse_scored(text)
+                info["raw"] = len(parsed)
+                if len(parsed) < int(src.get("min_entries", 0)):
+                    raise RuntimeError(f"so {len(parsed)} entradas (minimo {src['min_entries']}); lista ignorada")
+                check_age()
                 public = {ip: lvl for ip, lvl in parsed.items() if is_public(ip)}
                 info["valid"] = len(public)
                 info["dropped_non_public"] = len(parsed) - len(public)
@@ -425,7 +466,7 @@ def collect_sources(cfg: dict, fetcher):
             if src.get("required"):
                 required_failed.append(name)
         per_source[name] = info
-    return trusted, scored, fresh, per_source, ok, required_failed, trusted_by
+    return trusted, scored, fresh, per_source, ok, required_failed, trusted_by, networks
 
 
 def load_exclusions(cfg: dict, fetcher):
@@ -668,9 +709,11 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
     cooldown_h = {**DEFAULT_COOLDOWN_H, **cd_cfg.get("hours", {})}
     override = {**DEFAULT_OVERRIDE, **cd_cfg.get("override", {})}
 
-    trusted, scored, fresh, per_source, ok, required_failed, trusted_by = collect_sources(cfg, fetcher)
+    trusted, scored, fresh, per_source, ok, required_failed, trusted_by, networks = collect_sources(cfg, fetcher)
     excl, info_idx, ex_status = load_exclusions(cfg, fetcher)
-    fresh_sets = list(fresh.values())
+    # Votos de confirmacao ao vivo: feeds "fresh" (IP exato) + listas "network" (IP dentro de um bloco CIDR, ex.:
+    # Spamhaus DROP). So contam para IPs que o IPsum ja reporta: um bloco DROP sozinho nunca qualifica um IP.
+    fresh_sets = list(fresh.values()) + list(networks.values())
     fc_map = {ip: sum(1 for s in fresh_sets if ip in s) for ip in scored}
 
     prev_tiers = (prev_state or {}).get("tiers", {})
@@ -954,6 +997,7 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
         if ip in scored:
             out.append(ipsum_name)
         out.extend(n for n, sset in fresh.items() if ip in sset)
+        out.extend(n for n, idx in networks.items() if ip in idx)
         if ip in manual_ok:
             out.append("manual")
         return out
