@@ -1,8 +1,8 @@
 # Lista de IPs maliciosos (IOCs) agregada de fontes públicas - nível estrito
-# Fontes: feodo-tracker, blocklist-de-strongips, ipsum, blocklist-de-all, cins-army, et-compromised
+# Fontes: feodo-tracker, blocklist-de-strongips, ipsum, blocklist-de-all, cins-army, et-compromised, spamhaus-drop
 # Validação: IPsum≥6 ou IPsum≥5 + 1 feed(s) ao vivo ou IPsum≥3 + 2 feed(s) ao vivo; exclusão de infraestrutura benigna (MISP warninglists)
-# Última atualização: 2026-12-09 11:30:29 UTC
-# Total: 2055 IPs
+# Última atualização: 2026-12-09 11:35:19 UTC
+# Total: 2060 IPs
 1.212.225.99
 1.214.214.114
 1.222.42.237
@@ -33,6 +33,7 @@
 3.82.119.56
 3.82.152.46
 3.82.219.233
+3.83.129.97
 3.86.50.20
 3.86.164.114
 3.95.168.235
@@ -249,6 +250,7 @@
 35.210.160.81
 35.210.166.45
 35.210.167.3
+35.210.172.109
 35.210.174.30
 35.210.176.28
 35.210.178.114
@@ -648,6 +650,7 @@
 62.99.5.57
 62.193.91.121
 62.210.114.99
+62.210.142.64
 63.41.9.210
 64.188.23.200
 64.202.191.109
@@ -909,6 +912,7 @@
 101.96.193.145
 101.96.193.183
 101.168.23.127
+101.201.71.54
 102.23.122.235
 102.88.137.80
 102.88.137.145
@@ -1165,6 +1169,7 @@
 119.93.153.178
 119.156.28.157
 119.160.166.237
+119.160.214.163
 119.203.240.122
 119.203.251.187
 119.204.122.94
