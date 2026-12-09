@@ -475,7 +475,7 @@ def collect_sources(cfg: dict, fetcher):
         name = src["name"]
         if src.get("enabled", True) is not False or not src.get("retired") or name not in retired:
             continue
-        info = {"role": src["role"], "status": "desativada", "raw": 0, "valid": 0}
+        info = {"role": src["role"], "status": "desativada", "raw": 0, "valid": 0, "dropped_non_public": 0}
         if src["role"] not in ("trusted", "fresh"):
             info["status"] = "desativada (retired ignorado: so fontes trusted/fresh)"
             per_source[name] = info
@@ -1274,7 +1274,7 @@ def removal_frequency(path: Path, now: datetime.datetime) -> dict:
 def log_summary(stats: dict, olds: dict) -> None:
     log("fonte                     papel    estado  brutos  validos  nao-publicos")
     for name, s in stats["sources"].items():
-        st = "ok" if s["status"] == "ok" else "FALHOU"
+        st = "ok" if s["status"] == "ok" else ("DESLIG." if s["status"].startswith("desativada") else "FALHOU")
         log(f"{name:25} {s['role']:8} {st:7} {s['raw']:6}  {s['valid']:7}  {s['dropped_non_public']:12}")
     f = stats["funil"]
     log("--- funil (uniao dos niveis) ---")

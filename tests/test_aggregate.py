@@ -270,6 +270,7 @@ class Pipeline(unittest.TestCase):
         self.assertNotIn("Fontes: t,", a.format_header([], cfg, cfg["tiers"][0]))
         self.assertEqual(st["sources"]["t"]["status"], "desativada")
         self.assertEqual(st["sources_ok"], 3)           # fontes desligadas nao contam como OK
+        a.log_summary(st, {})                           # o resumo do log tem de aceitar fontes desligadas
         by = {r["ip"]: r for r in st["_details"]}
         self.assertNotIn("t", by["6.6.6.60"]["sources"])
 
