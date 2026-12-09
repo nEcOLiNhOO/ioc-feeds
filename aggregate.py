@@ -1181,6 +1181,19 @@ def check_safety(new_total: int, old_total: int, stats: dict, tier_stats: dict |
     return None
 
 
+def preserve_urls_block(stats: dict, path: Path | None = None) -> dict:
+    """O bloco "urls" do stats.json e escrito por aggregate_urls.py (passo separado do workflow); o agregador
+    de IPs reescreve o ficheiro e tem de o manter tal como estava."""
+    path = path or STATS_FILE
+    try:
+        old = json.loads(path.read_text(encoding="utf-8"))
+        if isinstance(old, dict) and "urls" in old:
+            stats["urls"] = old["urls"]
+    except (OSError, ValueError):
+        pass
+    return stats
+
+
 def write_atomic(path: Path, content: str) -> None:
     tmp = path.with_suffix(path.suffix + ".tmp")
     tmp.write_text(content, encoding="utf-8", newline="\n")
@@ -1340,6 +1353,7 @@ def main(argv=None) -> int:
     write_atomic(DETAILS_FILE, render_details_csv(details))
     append_removals(removals, now)
     stats["falsos_positivos"]["remocoes_por_motivo"] = removal_frequency(REMOVALS_FILE, now)
+    preserve_urls_block(stats)
     write_atomic(STATS_FILE, json.dumps(stats, indent=2, ensure_ascii=False) + "\n")
     # Historico completo (1 linha por execucao) vive no estado/cache; history.csv e uma copia que o
     # workflow so faz commit quando as listas mudam (ou 1x por dia), para nao gerar 1 commit extra por hora.

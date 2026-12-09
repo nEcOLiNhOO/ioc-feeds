@@ -1,0 +1,6 @@
+# Falsos positivos reportados nas listas de URLs (urls*.txt): NUNCA entram (prioridade máxima) e
+# saem na execução seguinte, com cooldown de 72 h se a entrada for retirada daqui.
+# Formato: um por linha, com ou sem http(s)://; comentário opcional depois de ' #'.
+#   exemplo.com/pagina-legitima   -> só esse URL exato
+#   exemplo.com                   -> todos os URLs desse host e dos seus subdomínios
+# Reporte por Issue ("Reportar falso positivo", secção «URL») ou edite este ficheiro.

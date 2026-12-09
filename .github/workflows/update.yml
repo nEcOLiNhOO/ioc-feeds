@@ -38,6 +38,7 @@ jobs:
             sha=$(git rev-parse refs/remotes/origin/state)
             git show "$sha:state.json" > state/state.json
             git show "$sha:history.csv" > state/history.csv 2>/dev/null || rm -f state/history.csv
+            git show "$sha:urls-state.json" > state/urls-state.json 2>/dev/null || rm -f state/urls-state.json
             echo "source=branch" >> "$GITHUB_OUTPUT"
             echo "sha=$sha" >> "$GITHUB_OUTPUT"
             echo "Estado lido do branch state ($sha)."
@@ -91,6 +92,14 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}   # so para listar os ficheiros do repo MISP (limite de API)
         run: python3 aggregate.py
 
+      - name: Gerar listas de URLs
+        # Passo independente: corre depois das listas de IPs e NUNCA as afeta. Se uma fonte de URLs falhar
+        # (ou uma salvaguarda disparar), as urls*.txt anteriores ficam intactas, o motivo fica em
+        # stats.json (urls.estado/motivo) e o job continua (as listas de IPs publicam-se na mesma).
+        id: urls
+        continue-on-error: true
+        run: python3 aggregate_urls.py
+
       - name: Guardar cache HTTP
         uses: actions/cache/save@v6
         with:
@@ -107,14 +116,15 @@ jobs:
             | while read -r id; do gh cache delete "$id" || true; done || true
 
       - name: Commit se houver alteracoes
-        # Commit de hora a hora SO quando os IPs das listas mudam. stats.json, history.csv e removals.csv
+        # Commit de hora a hora SO quando os IPs ou URLs das listas mudam. stats.json, history.csv e removals.csv
         # vao no mesmo commit; sem alteracoes de IPs, so 1x por dia (03:xx UTC), para o historico e as
         # estatisticas ficarem atualizados sem gerar 24 commits/dia.
         run: |
           git add ips.txt ips-strict.txt ips-aggressive.txt
+          git add urls.txt urls-strict.txt urls-aggressive.txt 2>/dev/null || true
           if git diff --cached --quiet; then
             if [ "$(date -u +%H)" != "03" ]; then
-              echo "Sem alteracoes de IPs."
+              echo "Sem alteracoes de IPs nem de URLs."
               exit 0
             fi
           fi
@@ -126,7 +136,7 @@ jobs:
           count() { grep -cvE '^[[:space:]]*(#|$)' "$1" || true; }
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: atualiza listas (equilibrado $(count ips.txt), estrito $(count ips-strict.txt), agressivo $(count ips-aggressive.txt)) $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git commit -m "chore: atualiza listas (equilibrado $(count ips.txt), estrito $(count ips-strict.txt), agressivo $(count ips-aggressive.txt); URLs $(count urls.txt)/$(count urls-strict.txt)/$(count urls-aggressive.txt)) $(date -u +'%Y-%m-%d %H:%M UTC')"
           git pull --rebase
           git push
 
@@ -145,7 +155,8 @@ jobs:
           printf '%s\n' "# Estado do ioc-feeds" "" \
             "Branch so de dados, escrito automaticamente pelo workflow \"Atualizar listas de IPs\" no fim de cada" \
             "execucao bem-sucedida. Nao editar a mao; nao contem codigo. Ver README do branch main." > "$RUNNER_TEMP/STATE_README.md"
-          for f in state.json history.csv; do
+          # urls-state.json: estado das listas de URLs (se o passo de URLs falhou, e o estado anterior, intacto).
+          for f in state.json history.csv urls-state.json; do
             if [ -f "state/$f" ]; then
               git update-index --add --cacheinfo "100644,$(git hash-object -w "state/$f"),$f"
             fi

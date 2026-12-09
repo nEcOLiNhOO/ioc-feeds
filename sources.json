@@ -372,5 +372,157 @@
         "why": "infraestrutura do proprio GitHub (esta lista e servida por raw.githubusercontent.com)"
       }
     ]
+  },
+  "urls": {
+    "_comment": "Listas de URLs (aggregate_urls.py, passo separado do workflow: uma falha aqui nunca afeta as listas de IPs). Fontes CC0 sem chave. OpenPhish nunca conta (licenca proibe redistribuicao): URLs do Phishunt so com a flag malicious_openphish sao descartados e o peso do OpenPhish e retirado ao score antes do veredicto. Niveis: o URL qualifica se cumprir a regra do nivel; phishunt_require_flag = exige pelo menos uma flag externa que nao o OpenPhish (Google Safe Browsing, PhishTank, TweetFeed, urlscan); phishunt_flagged_min_verdict = veredicto minimo (sem OpenPhish) para URLs com flag; phishunt_min_verdict = veredicto minimo para URLs sem flag (se a flag nao for exigida); 'noise' nunca entra. tweetfeed_corroborated = subconjunto do TweetFeed tambem visto por URLhaus/ThreatFox/MalwareBazaar/USOM/IPsum; tweetfeed_recent = todos os URLs do TweetFeed dos ultimos max_days dias. persistence/min_runs e grace_hours como nas listas de IPs; cooldown so apos falso positivo reportado. safeguards: minimo por nivel, queda/crescimento maximos face a lista publicada (expiracoes por tolerancia nao contam), fonte obrigatoria em falha -> listas de URLs anteriores mantidas.",
+    "sources": [
+      {
+        "name": "phishunt",
+        "url": "https://phishunt.io/feed.json",
+        "format": "phishunt-json",
+        "required": true,
+        "min_entries": 200,
+        "license": "CC0 1.0 (phishunt.io/tos, secao 7)",
+        "license_short": "CC0",
+        "homepage": "https://phishunt.io",
+        "verdict_thresholds": {
+          "low": 20,
+          "medium": 31,
+          "high": 40,
+          "critical": 95
+        },
+        "openphish_default_points": 3.0
+      },
+      {
+        "name": "tweetfeed",
+        "url": "https://api.tweetfeed.live/v1/month",
+        "format": "tweetfeed-json",
+        "max_days": 14,
+        "required": true,
+        "min_entries": 300,
+        "license": "CC0 1.0 (tweetfeed.live)",
+        "license_short": "CC0",
+        "homepage": "https://tweetfeed.live"
+      },
+      {
+        "name": "tweetfeed-corroborated",
+        "url": "https://api.tweetfeed.live/v1/blocklist/urls-corroborated.txt",
+        "format": "text",
+        "required": true,
+        "min_entries": 50,
+        "license": "CC0 1.0 (tweetfeed.live)",
+        "license_short": "CC0",
+        "homepage": "https://tweetfeed.live"
+      }
+    ],
+    "tiers": [
+      {
+        "name": "strict",
+        "label": "estrito",
+        "file": "urls-strict.txt",
+        "persistence": "full",
+        "min_runs": 2,
+        "grace_hours": 24,
+        "rules": {
+          "phishunt_require_flag": true,
+          "phishunt_flagged_min_verdict": "medium",
+          "tweetfeed_corroborated": true
+        },
+        "description": "Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções"
+      },
+      {
+        "name": "balanced",
+        "label": "equilibrado",
+        "file": "urls.txt",
+        "default": true,
+        "persistence": "full",
+        "min_runs": 2,
+        "grace_hours": 24,
+        "rules": {
+          "phishunt_require_flag": false,
+          "phishunt_flagged_min_verdict": "low",
+          "phishunt_min_verdict": "high",
+          "tweetfeed_corroborated": true
+        },
+        "description": "Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções"
+      },
+      {
+        "name": "aggressive",
+        "label": "agressivo",
+        "file": "urls-aggressive.txt",
+        "persistence": "none",
+        "grace_hours": 24,
+        "rules": {
+          "phishunt_require_flag": false,
+          "phishunt_flagged_min_verdict": "low",
+          "phishunt_min_verdict": "low",
+          "tweetfeed_corroborated": true,
+          "tweetfeed_recent": true
+        },
+        "description": "todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência"
+      }
+    ],
+    "cooldown_hours": {
+      "falso-positivo": 72
+    },
+    "safeguards": {
+      "min_total": {
+        "strict": 250,
+        "balanced": 350,
+        "aggressive": 1000
+      },
+      "max_drop": 0.5,
+      "max_growth": 3.0
+    },
+    "safety": {
+      "psl_url": "https://publicsuffix.org/list/public_suffix_list.dat",
+      "misp_base_url": "https://raw.githubusercontent.com/MISP/misp-warninglists/main/lists/{name}/list.json",
+      "misp_lists": [
+        "tranco10k",
+        "lots-project",
+        "url-shortener",
+        "link-in-bio",
+        "public-ipfs-gateways",
+        "google",
+        "microsoft",
+        "security-provider-blogpost"
+      ],
+      "never_list_hosts": [
+        "haveibeenpwned.com",
+        "virustotal.com",
+        "urlscan.io",
+        "any.run",
+        "abuse.ch",
+        "hybrid-analysis.com",
+        "joesandbox.com",
+        "tria.ge",
+        "shodan.io",
+        "censys.io",
+        "otx.alienvault.com",
+        "threatfox.abuse.ch",
+        "phishunt.io",
+        "tweetfeed.live",
+        "bleepingcomputer.com",
+        "malpedia.caad.fkie.fraunhofer.de"
+      ]
+    },
+    "http_cache": {
+      "max_stale_hours": 12,
+      "default_ttl_minutes": 0,
+      "rules": [
+        {
+          "match": "misp-warninglists",
+          "ttl_minutes": 1440
+        },
+        {
+          "match": "publicsuffix.org",
+          "ttl_minutes": 1440
+        },
+        {
+          "match": "tweetfeed.live",
+          "ttl_minutes": 15
+        }
+      ]
+    }
   }
 }

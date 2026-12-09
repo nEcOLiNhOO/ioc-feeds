@@ -3,7 +3,7 @@ name: Processar falso positivo
 # Disparado por issues com a etiqueta "false-positive" (modelo "Reportar falso positivo").
 # Seguranca: so corre se a issue foi aberta PELO DONO do repositorio, ou se foi o DONO a pôr a
 # etiqueta. O corpo da issue nunca e interpolado na shell (vai por variavel de ambiente) e
-# tools/report_fp.py so aceita IPs/CIDRs validados.
+# tools/report_fp.py so aceita IPs/CIDRs e URLs validados.
 on:
   issues:
     types: [opened, labeled]
@@ -56,6 +56,7 @@ jobs:
           ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           git add falsos-positivos.txt ips.txt ips-strict.txt ips-aggressive.txt
+          git add falsos-positivos-urls.txt urls.txt urls-strict.txt urls-aggressive.txt 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Sem alteracoes."
             exit 0

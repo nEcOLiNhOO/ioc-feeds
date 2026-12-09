@@ -70,5 +70,30 @@ class Apply(unittest.TestCase):
             self.assertEqual(out, "# t\n# Total: 2 IPs\n2.2.2.2\n9.9.9.9\n")
 
 
+class Urls(unittest.TestCase):
+    def test_parse_url_section(self):
+        body = ("### IP ou CIDR\n\n_No response_\n\n### URL\n\nhttps://Legit.EXAMPLE.com/pagina?x=1\n"
+                "`exemplo.org`\nftp://x.com/a\n$(rm -rf /)\nhttps://legit.example.com/pagina?x=1#frag\n\n"
+                "### Contexto\n\nhttps://nao-ler.com/a\n")
+        acc, rej = r.parse_url_entries(body)
+        self.assertEqual(acc, ["legit.example.com/pagina?x=1", "exemplo.org"])
+        self.assertEqual([t for t, _ in rej], ["ftp://x.com/a", "$(rm -rf /)"])
+        self.assertEqual(r.parse_entries(body), ([], []))   # sem IPs: nao falha
+
+    def test_append_and_remove_urls(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            fp = root / "fpu.txt"
+            fp.write_text("# cab\nexemplo.org  # antigo\n")
+            new, old = r.append_url_fp(["legit.com/a", "sub.exemplo.org/x", "host.net"], "9", "2026-12-09", fp)
+            self.assertEqual(new, ["legit.com/a", "host.net"])
+            self.assertEqual(old, ["sub.exemplo.org/x"])
+            self.assertIn("legit.com/a  # reportado na issue #9, 2026-12-09", fp.read_text())
+            (root / "urls.txt").write_text("# t\n# Total: 5 URLs\nlegit.com/a\nlegit.com/b\nhost.net\nwww.host.net/p\nmau.com/x\n")
+            removed = r.remove_urls_from_lists(["legit.com/a", "host.net"], root, ["urls.txt", "nao-existe.txt"])
+            self.assertEqual(removed, {"urls.txt": 3})
+            self.assertEqual((root / "urls.txt").read_text(), "# t\n# Total: 2 URLs\nlegit.com/b\nmau.com/x\n")
+
+
 if __name__ == "__main__":
     unittest.main()

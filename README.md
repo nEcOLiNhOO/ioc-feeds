@@ -1,8 +1,8 @@
-# ioc-feeds — listas de IPs maliciosos (IOCs)
+# ioc-feeds — listas de IPs e URLs maliciosos (IOCs)
 
 ## Objetivo
 
-Este repositório disponibiliza **listas agregadas, validadas e atualizadas automaticamente** de IPs maliciosos (IOCs), no formato mais simples possível: um **cabeçalho de comentários** (linhas a começar por `#`) e, a seguir, **um IP por linha**. Destinam-se a ser integradas em firewalls, SIEM, IDS/IPS ou outras ferramentas que consigam consumir um URL ou um ficheiro de texto com IPs.
+Este repositório disponibiliza **listas agregadas, validadas e atualizadas automaticamente** de IPs maliciosos (IOCs), no formato mais simples possível: um **cabeçalho de comentários** (linhas a começar por `#`) e, a seguir, **um IP por linha**. Destinam-se a ser integradas em firewalls, SIEM, IDS/IPS ou outras ferramentas que consigam consumir um URL ou um ficheiro de texto com IPs. Há também **listas de URLs maliciosos** no mesmo formato (um URL por linha), mais pequenas: ver [Listas de URLs](#listas-de-urls).
 
 O objetivo é **equilibrar fiabilidade e proteção**. Nenhuma lista pública tem zero falsos positivos (FP) e uma lista demasiado apertada deixa passar ameaças reais; por isso há **três níveis de rigor**, calibrados com dados medidos (ver [Calibração](#calibração-com-dados-reais)) e com **monitorização contínua da taxa de FP** ([`stats.json`](stats.json) e [`history.csv`](history.csv)). Pode excluir endereços em [`allowlist.txt`](allowlist.txt) (já inclui resolvers DNS públicos; adicione os IPs da sua organização) e acrescentar IPs à mão em [`manual.txt`](manual.txt).
 
@@ -147,7 +147,7 @@ A cada execução, **todos os IPs já listados são revalidados** (não só os n
 
 ### Como reportar um falso positivo
 
-1. **Por Issue (recomendado):** [Issues → New issue → *Reportar falso positivo*](https://github.com/nEcOLiNhOO/ioc-feeds/issues/new?template=falso-positivo.yml). Preencha «IP ou CIDR» (um por linha, até 20; só IPs públicos, IPv4 até /24, IPv6 até /48) e o contexto. Se a issue for aberta pelo **dono do repositório** (ou se o dono lhe puser a etiqueta `false-positive`), o workflow [`falso-positivo.yml`](.github/workflows/falso-positivo.yml) valida o input, regista-o em `falsos-positivos.txt`, **remove já o IP das 3 listas**, comenta, fecha a issue e dispara uma atualização. Issues de outras pessoas **não** são processadas automaticamente (revisão manual).
+1. **Por Issue (recomendado):** [Issues → New issue → *Reportar falso positivo*](https://github.com/nEcOLiNhOO/ioc-feeds/issues/new?template=falso-positivo.yml). Preencha «IP ou CIDR» (um por linha, até 20; só IPs públicos, IPv4 até /24, IPv6 até /48) e/ou «URL» (ver [Listas de URLs](#persistência-tolerância-e-falsos-positivos)) e o contexto. Se a issue for aberta pelo **dono do repositório** (ou se o dono lhe puser a etiqueta `false-positive`), o workflow [`falso-positivo.yml`](.github/workflows/falso-positivo.yml) valida o input, regista-o em `falsos-positivos.txt`, **remove já o IP das 3 listas**, comenta, fecha a issue e dispara uma atualização. Issues de outras pessoas **não** são processadas automaticamente (revisão manual).
 2. **Por ficheiro:** adicione uma linha a [`falsos-positivos.txt`](falsos-positivos.txt) (`IP-ou-CIDR  # comentário (data)`) e faça commit; na execução seguinte sai das listas e fica registado em `removals.csv`.
 3. **Só para a sua organização:** use [`allowlist.txt`](allowlist.txt), ou a função de exceções/allowlist do seu próprio equipamento.
 
@@ -160,7 +160,7 @@ Segurança do fluxo por issue: só o dono pode acioná-lo; o corpo da issue vai 
 
 ### Estado duradouro (branch `state`)
 
-O sistema precisa de memória entre execuções (há quanto tempo cada IP está listado, última evidência, persistência e cooldowns, cache PTR). Essa memória vive no branch órfão [`state`](../../tree/state), que só tem dados (`state.json`, `history.csv`) e nenhum código:
+O sistema precisa de memória entre execuções (há quanto tempo cada IP está listado, última evidência, persistência e cooldowns, cache PTR). Essa memória vive no branch órfão [`state`](../../tree/state), que só tem dados (`state.json`, `history.csv` e, para as listas de URLs, `urls-state.json`) e nenhum código:
 
 - No início de cada execução o workflow lê o estado desse branch; no fim, **só se a execução passou todas as salvaguardas**, grava-o de volta. Uma execução abortada (fonte em falha, queda anormal, etc.) para antes desse passo, por isso nunca substitui o estado bom.
 - Cada gravação é um único commit órfão que substitui o anterior (`--force-with-lease`, só se o branch ainda estiver no commit lido no início), para o branch não acumular ~1 MB de histórico por execução.
@@ -199,6 +199,71 @@ Uma fonte secundária indisponível é ignorada e o processo continua.
 **Nenhuma lista pública garante zero falsos positivos.** Esta pipeline reduz muito o risco, mas ainda pode incluir: IPs dinâmicos entretanto reatribuídos a utilizadores legítimos (antes da próxima atualização), máquinas legítimas em cloud que foram comprometidas, ou scanners de investigação sem PTR identificável. Responsabilidade final: valide em modo *Detect*, mantenha a [`allowlist.txt`](allowlist.txt) com os IPs dos seus clientes/parceiros e reveja os logs. Os proxies da calibração são indicadores, não medições de FP reais.
 
 Opções futuras (não implementadas, exigiriam chave gratuita): consulta ao GreyNoise Community (classifica benigno/malicioso por IP) e ao AbuseIPDB (pontuação de confiança) para os IPs de fronteira.
+
+## Listas de URLs
+
+Além dos IPs, há **três listas de URLs maliciosos** (phishing e distribuição de malware), com o mesmo princípio: cabeçalho `#` e **um URL por linha**, em três níveis aninhados (estrito ⊂ equilibrado ⊂ agressivo, garantido pelo gerador). São geradas por [`aggregate_urls.py`](aggregate_urls.py), num **passo separado** do mesmo workflow.
+
+> **Importante:** as listas de URLs são **bem mais pequenas e mais ruidosas** do que as de IPs. Há poucas fontes de URLs que sejam gratuitas, sem chave **e** com licença que permita republicar; as duas usadas quase não se sobrepõem, por isso não é possível exigir "várias fontes de acordo" como nos IPs. Os níveis baseiam-se na evidência de cada URL (confirmações externas, veredicto). Use-as primeiro em modo de deteção/log.
+
+| Ficheiro | Nível | Regras (qualquer uma) | Persistência | URLs (aprox., 09/12/2026; valor atual em [`stats.json`](stats.json) → `urls`) |
+|---|---|---|---|---|
+| [`urls-strict.txt`](urls-strict.txt) | **estrito** | Phishunt com confirmação externa (Google Safe Browsing, PhishTank, urlscan ou TweetFeed) **e** veredicto ≥ médio · TweetFeed corroborado | 2 execuções seguidas | ~830 |
+| [`urls.txt`](urls.txt) | **equilibrado** (recomendado) | Phishunt com confirmação externa · Phishunt com veredicto ≥ alto · TweetFeed corroborado | 2 execuções seguidas | ~1 000 |
+| [`urls-aggressive.txt`](urls-aggressive.txt) | **agressivo** | todo o Phishunt (exceto veredicto `noise`) · todos os URLs do TweetFeed dos últimos 14 dias | nenhuma | ~2 200 |
+
+```
+https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls.txt             (equilibrado, recomendado)
+https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls-strict.txt      (estrito)
+https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls-aggressive.txt   (agressivo)
+```
+
+### Fontes (CC0, sem chave)
+
+| Fonte | O que dá | Licença |
+|---|---|---|
+| [Phishunt](https://phishunt.io) (Daniel López) — `feed.json` | ~790 sites de phishing **ativos** (revisitados a cada 6 h), com veredicto e flags por fonte externa | [CC0 1.0](https://phishunt.io/tos/) (secção 7). Atribuição apreciada, não obrigatória: obrigado ao phishunt.io |
+| [TweetFeed](https://tweetfeed.live) (Daniel López) — `/v1/month` e `urls-corroborated.txt` | URLs partilhados pela comunidade de segurança no X/Twitter (atualizado a cada 15 min); o subconjunto *corroborated* também foi visto por URLhaus, ThreatFox, MalwareBazaar, USOM ou IPsum | [CC0 1.0](https://github.com/0xDanielLopez/TweetFeed). Obrigado ao TweetFeed |
+
+**OpenPhish nunca conta:** a licença do OpenPhish proíbe a redistribuição. O Phishunt indica, por URL, se esse URL está no feed do OpenPhish (`malicious_openphish`); um URL cuja **única** confirmação externa é o OpenPhish é descartado, e o peso do OpenPhish é retirado ao score do Phishunt antes de calcular o veredicto usado nos níveis. Também **não** se usam: URLhaus (exige chave desde 21/10/2026 e uso não comercial; a cópia não oficial também fica de fora), PhishTank (exige chave), Phishing.Database (a maioria dos URLs já não existe), ThreatView (sem licença publicada) nem listas de domínios.
+
+### Formato: sem `http://` nem `https://`
+
+Cada linha é `host[:porta][/caminho][?query]`, por exemplo `exemplo.com/login.php?id=1` ou `203.0.113.7:8080/bins/x.sh`. A raiz de um host aparece só como o host (`exemplo.com`). Porquê sem esquema: é a **única forma aceite por todos os fabricantes sem erros**. A Palo Alto rejeita entradas com `http://`/`https://` (dão erros de commit ou são ignoradas) e a Fortinet ignora o esquema de qualquer forma. Para um filtro de URL, `http` e `https` são o mesmo URL.
+
+Normalização: só URLs `http`/`https`; host em minúsculas (domínios internacionalizados em punycode `xn--`); sem fragmento (`#...`), credenciais (`user:pass@`), espaços nem porta por omissão (`:80`/`:443`); caminho e query mantidos como vieram (maiúsculas incluídas); IPs privados descartados; **máximo 255 caracteres** (limite da Palo Alto); sem duplicados.
+
+### Segurança: sites populares e partilhados
+
+Muito phishing está alojado em serviços legítimos (blogspot, vercel.app, github.io, Google Forms, Dropbox...). Por isso:
+
+- Um URL num **host popular ou partilhado** (top 10 000 do Tranco, LOTS Project, encurtadores, link-in-bio, gateways IPFS e outras MISP warninglists) só entra **como URL exato**. Nunca se lista o domínio.
+- A **raiz** desses hosts (ex.: `accounts.google.com`, `bit.ly`) e caminhos tipo **diretório** (ex.: `download-files.wixmp.com/ugd/`) são **descartados**, porque bloqueariam o site ou uma pasta inteira.
+- O site de cada host é calculado com a [Public Suffix List](https://publicsuffix.org): `phish.vercel.app` ou `x.blogspot.com` são sites do atacante (podem entrar com a raiz), enquanto `accounts.google.com` pertence a `google.com`.
+- Sites de referência de segurança (haveibeenpwned, VirusTotal, urlscan...) nunca entram (aparecem no TweetFeed como links de contexto).
+
+### Persistência, tolerância e falsos positivos
+
+- **Persistência:** no estrito e no equilibrado, um URL novo só entra depois de qualificar em **2 execuções seguidas**; no agressivo entra logo.
+- **Tolerância:** um URL listado que deixa de ser reportado mantém-se **24 h reais** e depois expira.
+- **Falsos positivos:** use a secção «URL» do mesmo modelo de issue [*Reportar falso positivo*](https://github.com/nEcOLiNhOO/ioc-feeds/issues/new?template=falso-positivo.yml), ou edite [`falsos-positivos-urls.txt`](falsos-positivos-urls.txt). Uma linha com caminho remove **esse URL exato**; só o host remove **todos os URLs desse host e subdomínios**. Sai de imediato das 3 listas e nunca mais entra; se a entrada for depois retirada do ficheiro, há um **cooldown de 72 h**.
+
+### Salvaguardas (independentes das dos IPs)
+
+- **Fonte obrigatória em falha:** Phishunt, TweetFeed, Public Suffix List e as warninglists. Se a rede falhar, usa-se a cache até **12 h**. Sem cache, as listas de URLs anteriores ficam intactas.
+- **Mínimo por nível:** estrito 250, equilibrado 350, agressivo 1 000.
+- **Variação máxima** face à lista publicada: queda > **50 %** (as expirações por tolerância não contam) ou crescimento > **3x**. A evidência atual também não pode cair mais de 50 % face à execução anterior.
+- Uma falha nas listas de URLs **nunca impede** a publicação das listas de IPs. O motivo fica em `stats.json` (`urls.estado` e `urls.motivo`) e como aviso na execução do Actions. O estado das URLs (`urls-state.json`) vive no branch `state`, ao lado do dos IPs.
+
+### Como usar as listas de URLs em cada fabricante
+
+| Produto | Como | Notas |
+|---|---|---|
+| **Palo Alto Networks** (PAN-OS) | *Objects → External Dynamic Lists*, tipo **URL List**, a apontar para o URL raw; usar numa regra de segurança ou num perfil de URL Filtering | Sem esquema (como estas listas). Máximo 255 caracteres por entrada. Limite total de URLs por modelo: 50 000 a 250 000 |
+| **Fortinet** (FortiGate) | *Security Fabric → External Connectors → Threat Feeds*, tipo **FortiGuard Category** (lista de URLs), e usar a categoria num perfil de Web Filter | O esquema é opcional (seria truncado). Limite global de 200 000 entradas / 16 MB |
+| **Check Point** | *Custom Intelligence Feeds* (sk132193) | Não lê uma lista simples de texto: exige CSV no formato Check Point (ou STIX), ou o *Custom CSV* configurado com `--format`. É preciso converter. Para URLs em HTTPS é necessária a HTTPS Inspection |
+| **pfSense / OPNsense** | — | Os aliases (URL Table) só aceitam IPs, redes e FQDN, **não URLs com caminho**. Use as listas de IPs |
+| **SIEM / proxy** | Lookup/watchlist pelo campo de URL (host + caminho, sem esquema) | Compare sem o esquema e com o host em minúsculas |
 
 ## Fontes
 
@@ -265,6 +330,7 @@ python3 aggregate.py            # gera as 3 listas, ioc-details.csv, stats.json,
 python3 aggregate.py --dry-run  # só mostra contagens
 python3 aggregate.py --force    # ignora as salvaguardas de tamanho
 python3 -m unittest -v tests/test_aggregate.py
+python3 aggregate_urls.py          # gera/atualiza as listas de URLs (--dry-run, --force)
 python3 tools/calibrate.py --ptr  # recalcula a tabela de calibração (usa rede; demora)
 ```
 
@@ -281,8 +347,13 @@ stats.json          funil de validação, taxas de FP e rotação da última atu
 history.csv         monitorização: uma linha por execução (totais, rotação, remoções, % benignos, idade média)
 removals.csv        registo rotativo das remoções (IP, nível, motivo, horas listado)
 falsos-positivos.txt  FP reportados: saem de imediato e nunca mais entram
+urls.txt            URLs, nível equilibrado (recomendado): cabeçalho # + 1 URL por linha, sem esquema
+urls-strict.txt     URLs, nível estrito
+urls-aggressive.txt URLs, nível agressivo
+falsos-positivos-urls.txt  FP de URLs (URL exato ou host inteiro)
+aggregate_urls.py   agregador das listas de URLs (passo separado; nunca afeta os IPs)
 sources.json        fontes, níveis (regras de evidência, persistência), PTR e listas de exclusão
-state/              estado local (listados, tolerância, cooldown, persistência, PTR, cache HTTP, histórico; não versionado no main: em CI, state.json e history.csv vão para o branch `state` e state/http/ para a cache do Actions)
+state/              estado local (listados, tolerância, cooldown, persistência, PTR, cache HTTP, histórico; não versionado no main: em CI, state.json, urls-state.json e history.csv vão para o branch `state` e state/http/ para a cache do Actions)
 tools/state_check.py  verifica se o estado bate certo com as listas publicadas (usado na migração do estado)
 allowlist.txt       IPs/CIDRs a excluir sempre
 manual.txt          IPs a incluir sempre
