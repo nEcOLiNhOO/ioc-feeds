@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-09 15:19:16 UTC
-# Total: 582 URLs
+# Última atualização: 2026-12-11 00:23:37 UTC
+# Total: 585 URLs
 13d.pw
 1688360.cc
 1688360.cc/track.js
@@ -23,9 +23,7 @@
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
-aadcdn.microsoftspros.com
 account.microsoft.signin.resetting.password.21512121.dogsitters.ie
-account.microsoftspros.com
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.search.er.in
 activatepasskey.com
@@ -37,8 +35,10 @@ ads-edge.com
 ai.binance-web.com
 ai.stacklab.bid
 akc.binance-web.com
+allegro.8245x129n9.top/konsola-playstation-5-pro-plus-g/1v6n94zvwyv6
+allegro.pl-6435523432.shop
+allegrolokalnie.8245x129n9.top/konsola-playstation-5-pro-plus-g/1v6n94zvwyv6
 alphanoob.com
-amazon-finance-ai.com
 amazon-game-online.life
 amazon-order-service.us
 amazon-revss.com
@@ -50,6 +50,7 @@ anthropic-console.com
 apapg.com
 api-com.cfd
 api.8331202-coinbase.com
+api.aavcareer.ink
 api.cerysoi.ink
 api.failproxy.space
 api.fallgamsterb.ink
@@ -70,6 +71,7 @@ at.binance-web.com
 att-mail-108282.square.site
 audit.bitfetch.cc
 autoconfig.glovonetwork.com
+autoconfig.icloud-io.com
 aztechires.online
 basequill9.com
 bbvalues.uk
@@ -105,11 +107,15 @@ cashapp-account-security-check.165-154-255-254.cpanel.site
 cazar.cc
 cdm.binance-web.com
 cheatseller.com
-checkogosdfg33.cc
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ci1.binance-web.com
+claude.anthropic-globals.com
+claude.anthropic-hub.com
+claudehr.anthropic-globals.com
+claudehr.anthropic-hub.com
 cloaderx.sytes.net
+cloflare-codes.beer
 cloude.ai
 cloudfiare-verification.app
 cloudvault-app.com/api/upload
@@ -122,9 +128,12 @@ coolcams.duckdns.org/s
 copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40
 correosncr.cc
 cp.ketts.online
+cp.s158.as.paypal-com-aspi-dll.us
 cpanel.glovonetwork.com
+cpanel.icloud-io.com
 cs18-ord.paypal-com-aspi-dll.us
 ctl.it-bd.com
+culpablecommuting.info
 cyberleakgta6.net
 d19v1tntmz2i98.cloudfront.net
 d35htktbyt7nxc.cloudfront.net
@@ -158,6 +167,7 @@ elcorteingles-eucom.sbs
 elitecheatsx.live
 elitemods.shop
 elwqelwqele.duckdns.org
+employeecapture.com
 emqx.supbox.net
 ene.binance-web.com
 enfejar.casino
@@ -170,6 +180,7 @@ f8.binance-web.com
 facebook--br.blogspot.com/?m=1
 facebook-5645464.blogspot.com/?m=1
 facebook-account-login-page.blogspot.com
+facebook-alpha.blogspot.com
 facebook-benjamin.blogspot.com
 facebook-community.blogspot.com
 facebook-eu.blogspot.com/?m=1
@@ -211,7 +222,6 @@ files.catbox.moe/zzfqc1.msi
 flippingscriptelaine.xyz
 florabrocuisine.com
 ft.binance-web.com
-ftw.alibaba99.com
 fudcomcheck.art
 fw.binance-web.com
 fy.binance-web.com
@@ -239,11 +249,9 @@ googleeptay.com
 googleepway.com
 googlelikenadav.com
 googlemeets.live
-googleplaymarket.com
 googlerecovery.email
 googlesupportt.netlify.app
 googleyahooaol.com
-govrobczxc.cc
 grillchefsecrets.com
 grillgastronomy.com
 grillmastersrecipes.com
@@ -263,6 +271,7 @@ hunkoufer.com
 hunoenwf.com
 hunslfa.com
 icloud-a-in.com
+icloud-io.com
 icloud.delacion.com
 img-codes-cloude.info
 info-facebook.blogspot.com
@@ -314,7 +323,6 @@ legal-paychex.com
 legal-pepsico.com
 legal-twitch.tv
 leia-santander.vercel.app
-lgincdn.microsoftspros.com
 litlesun.com
 lmomimro.barclaysea.com
 localhost.8331202-coinbase.com
@@ -324,9 +332,6 @@ login-coinbase.net
 login-dev.instagram-services.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.m-microsoft.com
-login.microsoftspros.com
-loginlive.microsoftspros.com
-loginw.microsoftspros.com
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
@@ -339,6 +344,7 @@ mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 mail.epicgtx.com
+mail.icloud-io.com
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.outlookmails.de
 mainsearchtools.com
@@ -389,7 +395,6 @@ netflixa.shop
 netflixbymanoj.vercel.app
 netflixgpt-sigma.vercel.app
 netflixsupport.help
-netflixvoid.org
 netflixzap.com
 new-netflix-eight.vercel.app
 newblackage.com
@@ -407,7 +412,6 @@ openseadeals.shop
 opoad.com
 outagerestored.sbs
 outlook-8.onrender.com
-outlook.microsoftspros.com
 outlookmails.de
 overlord.milky1337.ru
 owna.loveslife.biz
@@ -431,7 +435,6 @@ postu.cloud
 pre.hifive.net.au
 privatel11ayer.com
 prodev-whatsapp.com
-products.microsoftspros.com
 progrillguide.com
 protectedviewer.linkpc.net
 psy.flise-mesteren.dk
@@ -451,7 +454,6 @@ recover-paypal-p73809.com
 redjaxfire.com
 remote-helpdesk.com/sc.ps1
 reoddium-thistle.pro
-res.microsoftspros.com
 reserveringenavonturenboerderij.nl
 resight-cheats.net
 rkbot.houtzkvaternik.workers.dev
@@ -463,6 +465,7 @@ satano.xyz
 satdevinfo.org
 sbobet.uspsstampcollectors.com
 schubert-kamphausen.de/bankofamerica/?entity=28139406
+searchtag.top
 searedrecipes.com
 secureapi-connect.xyz
 securefileproof.date
@@ -476,6 +479,7 @@ site.hfgjjkrewjk.com
 site.jiancai008.com
 solar-glide-moss-flaeo.pro
 spellmarketplace.club
+spotifycareerswebsite.com
 spotifypremiummodapk.com.co
 src.img-codes-cloude.info
 static.docs-helper.top
@@ -504,12 +508,11 @@ top.service-host.icu
 trdenizmobilekayit.vercel.app
 trezo.shop
 trezoorr--thego.gitbook.io/us
-trezorstart.net
 trezrhiwanlt.gitbook.io/us
 truegamefishing.com
 tthcsslread21.cc
+turfchokehold.info
 twnic.top
-ubbrobccheck20.cc
 ubuntulivepatch.com
 ultimategrillhub.com
 uncvlizd.com
@@ -525,16 +528,16 @@ velmontriq.net
 veriearth.xyz
 verify-google-app.netlify.app
 verify.coinbase-invest.com
-verifyidentrob01.cc
 version.ydns.eu
 videohostinginsort.net
 vine-96.com
+vinted.8245x129n9.top/konsola-playstation-5-pro-i-2-pa/1oyv2bgkncnq
 wahat-ipp.sa-onedrive.com
-wallets-trezor-cloud-topology.vercel.app
 wallpapersengine.com
 webdisk.8331202-coinbase.com
 webffoo002.cc
 webmail.glovonetwork.com
+webmail.icloud-io.com
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
 webshell.lol

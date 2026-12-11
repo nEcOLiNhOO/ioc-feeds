@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-09 17:01:13 UTC
-# Total: 772 URLs
+# Última atualização: 2026-12-11 00:23:37 UTC
+# Total: 764 URLs
 13d.pw
 1688360.cc
 1688360.cc/track.js
@@ -25,18 +25,14 @@
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
-aadcdn.microsoftspros.com
 abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html?hl=en/
 account.microsoft.signin.resetting.password.21512121.dogsitters.ie
-account.microsoftspros.com
 accounts.binanceuz.co/ru/login/password
-accounts.google.arroz.site/v3/signin/identifier?continue=https://ssh.cloud.google.arroz.site/&followup=https://ssh.cloud.google.arroz.site/&osid=1&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1808856512:1796786405220131
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
 acct-goog1e.com
 activatepasskey.com
 adeccohr-jobs.com
-admin.glallegro.com
 admin.google-amazon-tesla.com
 admin.google-amazon-ultraman.cc
 admin.santandercitas.com
@@ -50,15 +46,15 @@ akc.binance-web.com
 alibabamobaile.ir
 alibabasauce.com
 allegro-lokalnie.267-65.top
-allegro-lokalnie.g02.click
+allegro.8245x129n9.top/konsola-playstation-5-pro-plus-g/1v6n94zvwyv6
 allegro.perfamoria1847.world
 allegro.pl-6435523432.shop
 allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
+allegrolokalnie.8245x129n9.top/konsola-playstation-5-pro-plus-g/1v6n94zvwyv6
 alphanoob.com
-amazon-finance-ai.com
 amazon-game-online.life
 amazon-order-service.us
 amazon-revss.com
@@ -66,6 +62,7 @@ amazon-section-opal.vercel.app
 amazon-slots.buzz
 amazon-slots.digital
 amazon-slots.rest
+amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 americanexpresstransportation.com
 anthropic-console.com
@@ -73,6 +70,7 @@ apapg.com
 apexrecoveryconsulting.com.glovonetwork.com
 api-com.cfd
 api.8331202-coinbase.com
+api.aavcareer.ink
 api.cerysoi.ink
 api.failproxy.space
 api.fallgamsterb.ink
@@ -95,11 +93,11 @@ att-mail-108282.square.site
 audit.bitfetch.cc
 auto.chatgptown.cn
 autoconfig.glovonetwork.com
+autoconfig.icloud-io.com
 aztechires.online
 back.amazon-revss.com
 bankofamericatreasury.info
 basequill9.com
-bbvaexperiences.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
 best-pc-softs.top
@@ -144,11 +142,15 @@ cdm.binance-web.com
 centre-google.com
 chatgpt-vwas-us.com
 cheatseller.com
-checkogosdfg33.cc
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ci1.binance-web.com
+claude.anthropic-globals.com
+claude.anthropic-hub.com
+claudehr.anthropic-globals.com
+claudehr.anthropic-hub.com
 cloaderx.sytes.net
+cloflare-codes.beer
 cloude.ai
 cloudfiare-verification.app
 cloudvault-app.com/api/upload
@@ -162,16 +164,17 @@ coinbaseassets.com
 coinbaseprotect.com
 coinbasevault.onrender.com/register.html
 confluence.coinbaseweb3wallet.com
-console.firebase.google.arroz.site
 coolcams.duckdns.org/s
 copilot.m365cloud-microsoft.com
 copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40
 correosncr.cc
 cp.ketts.online
+cp.s158.as.paypal-com-aspi-dll.us
 cpanel.glovonetwork.com
-cs.glallegro.com
+cpanel.icloud-io.com
 cs18-ord.paypal-com-aspi-dll.us
 ctl.it-bd.com
+culpablecommuting.info
 cyberleakgta6.net
 d19v1tntmz2i98.cloudfront.net
 d35htktbyt7nxc.cloudfront.net
@@ -187,7 +190,6 @@ dist-cdn.net
 dnow.top
 do4.binance-web.com
 doc.pdf-unico.lat/d/abpod6
-docs.google.arroz.site
 docusign.com.myfolder.secure-docusign.preview.smallflyingarts.net
 dofpod.com
 domae-trs.club
@@ -212,6 +214,7 @@ elcorteingles-eucom.sbs
 elitecheatsx.live
 elitemods.shop
 elwqelwqele.duckdns.org
+employeecapture.com
 emqx.supbox.net
 en-whatsapp.com
 ene.binance-web.com
@@ -279,7 +282,6 @@ florabrocuisine.com
 fnamazon.com
 fotos-icloud.info
 ft.binance-web.com
-ftw.alibaba99.com
 fudcomcheck.art
 fw.binance-web.com
 fy.binance-web.com
@@ -306,7 +308,6 @@ google-drive-jp.com
 google-drive-login-acces-video-viral-barabai-terbaru.daily-reward.com
 google-login.business-bm.com
 google-meet-app.com
-google-static-09.com
 google.drive03.com
 google1208.com
 google1308.com
@@ -326,12 +327,10 @@ googleme-cc.duckdns.org
 googlemeets.live
 googleplaiby.com
 googleplaydown.com
-googleplaymarket.com
 googleplsky.com
 googlerecovery.email
 googlesupportt.netlify.app
 googleyahooaol.com
-govrobczxc.cc
 grillchefsecrets.com
 grillgastronomy.com
 grillmastersrecipes.com
@@ -355,7 +354,7 @@ hw-whatsapp.com
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
-icloud.1n8-cw0.com
+icloud-io.com
 icloud.delacion.com
 icloud.you
 img-codes-cloude.info
@@ -422,7 +421,6 @@ legal-paychex.com
 legal-pepsico.com
 legal-twitch.tv
 leia-santander.vercel.app
-lgincdn.microsoftspros.com
 link.m365cloud-microsoft.com
 litlesun.com
 lmomimro.barclaysea.com
@@ -435,9 +433,6 @@ login-facebookaccount.blogspot.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.icloudhelp.com
 login.m-microsoft.com
-login.microsoftspros.com
-loginlive.microsoftspros.com
-loginw.microsoftspros.com
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
@@ -449,12 +444,12 @@ m-facebookk.com.vn
 m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 ma-amazon.com
 mail.bankofamerica-tx.com
-mail.bbvaexperiences.com
 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 mail.epicgtx.com
+mail.icloud-io.com
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.outlookmails.de
 mail.swift-hsbc.com
@@ -521,7 +516,6 @@ netflixfeitoaqui.com.br
 netflixgpt-sigma.vercel.app
 netflixmedia.com
 netflixsupport.help
-netflixvoid.org
 netflixzap.com
 new-netflix-eight.vercel.app
 newblackage.com
@@ -544,7 +538,6 @@ opoad.com
 outagerestored.sbs
 outlook-8.onrender.com
 outlook-notifications.com
-outlook.microsoftspros.com
 outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-ce86e8d0d81a
 outlookmails.de
 overlord.milky1337.ru
@@ -555,7 +548,6 @@ paimon.alldata.cc
 parentlinkportal.com
 passkeyhelpdesk.com
 passkeyportal.com
-passwords.google.arroz.site
 paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com
 paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu
 paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com
@@ -579,7 +571,6 @@ pre.hifive.net.au
 premio-instagram.com
 privatel11ayer.com
 prodev-whatsapp.com
-products.microsoftspros.com
 progrillguide.com
 protectedviewer.linkpc.net
 psy.flise-mesteren.dk
@@ -602,13 +593,13 @@ redjaxfire.com
 remboursement-confirmation-vinted.bolt.host
 remote-helpdesk.com/sc.ps1
 reoddium-thistle.pro
-res.microsoftspros.com
 reserveringenavonturenboerderij.nl
 resight-cheats.net
 rkbot.houtzkvaternik.workers.dev
 roblox.com.sy/users/5307849914/profile
 roro2016.linkpc.net
 royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev/hhohi
+rubrique-souscription-chatgpt.com
 ruthaiv.com
 samplel-ks6yxvur5-instagramm.vercel.app
 santander2026.dothome.co.kr
@@ -618,6 +609,7 @@ satdevinfo.org
 sbobet.uspsstampcollectors.com
 schubert-kamphausen.de/bankofamerica/?entity=28139406
 scotiabank-uas6-cams.com
+searchtag.top
 searedrecipes.com
 secureapi-connect.xyz
 securefileproof.date
@@ -634,10 +626,10 @@ site.hfgjjkrewjk.com
 site.jiancai008.com
 solar-glide-moss-flaeo.pro
 spellmarketplace.club
+spotifycareerswebsite.com
 spotifypremiummodapk.com.co
 src.img-codes-cloude.info
 ss-web.whatsappapk.org
-ssh.cloud.google.arroz.site
 static.docs-helper.top
 steamcommunity.ing
 steuerquimica.cl
@@ -672,14 +664,13 @@ trdenizmobilekayit.vercel.app
 trezo.shop
 trezoorr--thego.gitbook.io/us
 trezor-eo-startd.pages.dev
-trezorstart.net
 trezrhiwanlt.gitbook.io/us
 truegamefishing.com
 trustwallet-ownership.net
 tthcsslread21.cc
 tunishopia.tn
+turfchokehold.info
 twnic.top
-ubbrobccheck20.cc
 ubuntulivepatch.com
 ultimategrillhub.com
 uncvlizd.com
@@ -700,19 +691,20 @@ velmontriq.net
 veriearth.xyz
 verify-google-app.netlify.app
 verify.coinbase-invest.com
-verifyidentrob01.cc
 version.ydns.eu
 videohostinginsort.net
 vine-96.com
+vinted.8245x129n9.top/konsola-playstation-5-pro-i-2-pa/1oyv2bgkncnq
 vvapi.googlemapp.com
 w1-whatsapp.com.cn
 wahat-ipp.sa-onedrive.com
-wallets-trezor-cloud-topology.vercel.app
 wallpapersengine.com
 web-trezor-io-start-us.vercel.app
+web3.outlook1.cc
 webdisk.8331202-coinbase.com
 webffoo002.cc
 webmail.glovonetwork.com
+webmail.icloud-io.com
 webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
