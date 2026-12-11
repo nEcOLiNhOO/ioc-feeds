@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-11 00:23:37 UTC
-# Total: 585 URLs
+# Última atualização: 2026-12-11 15:32:02 UTC
+# Total: 586 URLs
 13d.pw
 1688360.cc
 1688360.cc/track.js
@@ -106,7 +106,6 @@ cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cazar.cc
 cdm.binance-web.com
-cheatseller.com
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ci1.binance-web.com
@@ -117,7 +116,7 @@ claudehr.anthropic-hub.com
 cloaderx.sytes.net
 cloflare-codes.beer
 cloude.ai
-cloudfiare-verification.app
+cloudflare2protection.com
 cloudvault-app.com/api/upload
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
@@ -152,7 +151,6 @@ dofpod.com
 domae-trs.club
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
 dpdicz.top
-dpdvipr.click
 dr.binance-web.com
 dtefbcee.buttonapebaby.com
 dwp.binance-web.com
@@ -164,8 +162,6 @@ ee.binance-web.com
 eil786npto9u5bq.icu
 ekmt.tw
 elcorteingles-eucom.sbs
-elitecheatsx.live
-elitemods.shop
 elwqelwqele.duckdns.org
 employeecapture.com
 emqx.supbox.net
@@ -182,8 +178,10 @@ facebook-5645464.blogspot.com/?m=1
 facebook-account-login-page.blogspot.com
 facebook-alpha.blogspot.com
 facebook-benjamin.blogspot.com
+facebook-carol.blogspot.com/?m=1
 facebook-community.blogspot.com
 facebook-eu.blogspot.com/?m=1
+facebook-fansdanssapage.blogspot.com/?m=1
 facebook-five-gamma.vercel.app
 facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
@@ -193,12 +191,14 @@ facebook-login-pages.blogspot.com
 facebook-logo.blogspot.com/?m=1
 facebook-ng.blogspot.com
 facebook-official-page.blogspot.com/?m=1
+facebook-profile-login.blogspot.com
+facebook-rus.blogspot.com
 facebook-services-login.blogspot.com/?m=1
 facebook-support-secure.vercel.app
-facebook-theta.vercel.app
 facebook-vn-com.blogspot.com/?m=1
 facebook1019key.blogspot.com/?m=1
 facebookaccountsmanager.blogspot.com/?m=1
+facebookbusiines.github.io/recovery/
 facebookctf.vercel.app
 facebookfakelogin.blogspot.com
 facebooklivepage.blogspot.com
@@ -217,7 +217,9 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
+fedex1.rest
 fedexairline.shop
+fedexvia.click
 files.catbox.moe/zzfqc1.msi
 flippingscriptelaine.xyz
 florabrocuisine.com
@@ -237,12 +239,12 @@ github.pw
 githublabs.com
 gl-inet.top:8899/api/v2/sync
 gm38duxoihbmy5o.icu
-go.outlooksmnail.top
 google-apk.com
 google-drive-jp.com
 google-drive-login-acces-video-viral-barabai-terbaru.daily-reward.com
 google-meet-app.com
 googleapps.lk
+googledatalogin.github.io/google-account-security.github.io/
 googleepkay.com
 googleeppay.com
 googleeptay.com
@@ -261,12 +263,14 @@ gskill.cfd
 hardener33.opik.net
 help.kraken-tor.co.com
 hitchinson6.com
+home-suite-trezor-io.pages.dev/robots.txt/
 homehearthcooks.com
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
 hsbc-sec.com
 hsbcgivemeoffer.win
+hsbcukswift.net
 hunkoufer.com
 hunoenwf.com
 hunslfa.com
@@ -281,6 +285,7 @@ instagram-account-verify.vercel.app
 instagram-cam.vercel.app
 instagram-chi.vercel.app
 instagram-coin.org
+instagram-login-account.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
 instagramfollowersfake.blogspot.com
@@ -371,7 +376,6 @@ monjaro-amazon.com
 mooner.icu
 moonstream-instagram-com.vercel.app
 moooooooooooops.cv
-movistar-recaudo-epayc.com
 msi.swadeshcomputer.com
 mta-sts.google-alerter.com
 multimedia-penetration-gba-perry.trycloudflare.com/d/76029ad983ad/Install_Adobe_PDF_setup.msi
@@ -386,7 +390,6 @@ netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dashboard-login.8-219-97-148.cpanel.site
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
-netflix-update.employmentlawyerlongisland.com
 netflix-updatepayment.com
 netflix-web-site-three.vercel.app
 netflix.surf
@@ -434,7 +437,6 @@ portalpasskey.com
 postu.cloud
 pre.hifive.net.au
 privatel11ayer.com
-prodev-whatsapp.com
 progrillguide.com
 protectedviewer.linkpc.net
 psy.flise-mesteren.dk
@@ -455,13 +457,10 @@ redjaxfire.com
 remote-helpdesk.com/sc.ps1
 reoddium-thistle.pro
 reserveringenavonturenboerderij.nl
-resight-cheats.net
 rkbot.houtzkvaternik.workers.dev
 roro2016.linkpc.net
-royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev/hhohi
 ruthaiv.com
 samplel-ks6yxvur5-instagramm.vercel.app
-satano.xyz
 satdevinfo.org
 sbobet.uspsstampcollectors.com
 schubert-kamphausen.de/bankofamerica/?entity=28139406
@@ -477,6 +476,7 @@ signsafe.xyz
 simplegastronomy.com
 site.hfgjjkrewjk.com
 site.jiancai008.com
+smallyu.us.ci
 solar-glide-moss-flaeo.pro
 spellmarketplace.club
 spotifycareerswebsite.com
@@ -513,12 +513,12 @@ truegamefishing.com
 tthcsslread21.cc
 turfchokehold.info
 twnic.top
-ubuntulivepatch.com
 ultimategrillhub.com
 uncvlizd.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 uspsstampcollectors.com
+uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
 v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
@@ -547,6 +547,7 @@ whatsapp-dp-images.in
 whatsapp11-cnj.pages.dev
 whatsapp2233.com
 whatsappcampaign.online
+whatsappsd.com
 whatsappsdzuan.cfd
 whatsappzen.com
 whoowc.com
