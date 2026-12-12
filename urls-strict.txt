@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-11 15:32:02 UTC
-# Total: 586 URLs
+# Última atualização: 2026-12-12 08:19:02 UTC
+# Total: 594 URLs
 13d.pw
 1688360.cc
 1688360.cc/track.js
@@ -20,10 +20,11 @@
 6nc060821.co
 6nc110821hdb.co
 6nc220721.co
+888317.xyz
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
-account.microsoft.signin.resetting.password.21512121.dogsitters.ie
+aawwf.hkg.bcebos.com/shiade/A03.bin
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.search.er.in
 activatepasskey.com
@@ -35,9 +36,7 @@ ads-edge.com
 ai.binance-web.com
 ai.stacklab.bid
 akc.binance-web.com
-allegro.8245x129n9.top/konsola-playstation-5-pro-plus-g/1v6n94zvwyv6
 allegro.pl-6435523432.shop
-allegrolokalnie.8245x129n9.top/konsola-playstation-5-pro-plus-g/1v6n94zvwyv6
 alphanoob.com
 amazon-game-online.life
 amazon-order-service.us
@@ -58,7 +57,6 @@ api.gamsterb.ink
 api.globalgamingplatform.com
 api.nailproxy.space
 app-api.embervault.cc
-app-trezor-starts.pages.dev/robots.txt/
 app.googleoa.com
 app.probref.com
 app81-facebook.blogspot.com
@@ -66,6 +64,8 @@ appleid-icloudmac.com
 appleinc-support.info
 appweb-wetransfer-assurances.world
 aqua04.tattoo
+asiscontact.ru
+asisgov.ru
 ask.shurimaster.com
 at.binance-web.com
 att-mail-108282.square.site
@@ -109,6 +109,7 @@ cdm.binance-web.com
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ci1.binance-web.com
+ciagovform.ru
 claude.anthropic-globals.com
 claude.anthropic-hub.com
 claudehr.anthropic-globals.com
@@ -118,19 +119,20 @@ cloflare-codes.beer
 cloude.ai
 cloudflare2protection.com
 cloudvault-app.com/api/upload
-cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-help.onrender.com
 coinbaseassets.com
 coinbaseprotect.com
+coinbases-support.vercel.app
 coolcams.duckdns.org/s
 copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40
 correosncr.cc
 cp.ketts.online
-cp.s158.as.paypal-com-aspi-dll.us
 cpanel.glovonetwork.com
 cpanel.icloud-io.com
 cs18-ord.paypal-com-aspi-dll.us
+csis-scrs.ru
+csiscontact.ru
 ctl.it-bd.com
 culpablecommuting.info
 cyberleakgta6.net
@@ -161,7 +163,6 @@ ebay-seller-center-managedpayments.vercel.app
 ee.binance-web.com
 eil786npto9u5bq.icu
 ekmt.tw
-elcorteingles-eucom.sbs
 elwqelwqele.duckdns.org
 employeecapture.com
 emqx.supbox.net
@@ -185,6 +186,7 @@ facebook-fansdanssapage.blogspot.com/?m=1
 facebook-five-gamma.vercel.app
 facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
+facebook-in.blogspot.com
 facebook-login-be.blogspot.com
 facebook-login-page-kappa.vercel.app
 facebook-login-pages.blogspot.com
@@ -195,6 +197,7 @@ facebook-profile-login.blogspot.com
 facebook-rus.blogspot.com
 facebook-services-login.blogspot.com/?m=1
 facebook-support-secure.vercel.app
+facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
 facebook1019key.blogspot.com/?m=1
 facebookaccountsmanager.blogspot.com/?m=1
@@ -220,6 +223,7 @@ fcdnbovres.cc
 fedex1.rest
 fedexairline.shop
 fedexvia.click
+filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/zzfqc1.msi
 flippingscriptelaine.xyz
 florabrocuisine.com
@@ -241,7 +245,6 @@ gl-inet.top:8899/api/v2/sync
 gm38duxoihbmy5o.icu
 google-apk.com
 google-drive-jp.com
-google-drive-login-acces-video-viral-barabai-terbaru.daily-reward.com
 google-meet-app.com
 googleapps.lk
 googledatalogin.github.io/google-account-security.github.io/
@@ -288,6 +291,7 @@ instagram-coin.org
 instagram-login-account.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
+instagram-seven-xi.vercel.app
 instagramfollowersfake.blogspot.com
 instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
@@ -344,6 +348,7 @@ loofns.com
 lovefive-facebook.blogspot.com/?m=1
 lovelybake.googlecloudservices.com
 lunnar.icu
+m--whatsapp.com
 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
@@ -406,6 +411,8 @@ nexttools2022.com
 ns.mo7sen.dev
 ns1.az/c6/alibaba/
 nsgggg.com
+nzsis.ru
+nzsiscontact.ru
 oddtoysstore.com
 ojnfndv.com
 oob.jlns.site
@@ -434,7 +441,6 @@ pir.rapidphonebuyer.co.uk
 play-amazon.site
 plume-compass.com
 portalpasskey.com
-postu.cloud
 pre.hifive.net.au
 privatel11ayer.com
 progrillguide.com
@@ -473,6 +479,7 @@ setupsso.com
 shaftgaft.click
 signin.google-k12-alert.com
 signsafe.xyz
+silent-courier.ru
 simplegastronomy.com
 site.hfgjjkrewjk.com
 site.jiancai008.com
@@ -505,6 +512,7 @@ tefhvibe.com
 thegrillbible.com
 tlschssl22read.cc
 top.service-host.icu
+travel-js-ns.beer
 trdenizmobilekayit.vercel.app
 trezo.shop
 trezoorr--thego.gitbook.io/us
@@ -513,6 +521,7 @@ truegamefishing.com
 tthcsslread21.cc
 turfchokehold.info
 twnic.top
+ukrineis.great-site.net
 ultimategrillhub.com
 uncvlizd.com
 updpkg.net
@@ -531,7 +540,6 @@ verify.coinbase-invest.com
 version.ydns.eu
 videohostinginsort.net
 vine-96.com
-vinted.8245x129n9.top/konsola-playstation-5-pro-i-2-pa/1oyv2bgkncnq
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 webdisk.8331202-coinbase.com
