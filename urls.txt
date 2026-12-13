@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-12 08:19:02 UTC
-# Total: 781 URLs
+# Última atualização: 2026-12-13 00:16:53 UTC
+# Total: 786 URLs
 13d.pw
 1688360.cc
 1688360.cc/track.js
@@ -24,6 +24,7 @@
 6nc220721.co
 838328-coinbase.com
 888317.xyz
+a.fifa-careerhub.com
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
@@ -66,10 +67,11 @@ amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f
 amazon.support24h.app
 americanexpresstransportation.com
 anthropic-console.com
+anthropic-globals.com
+anthropic-hub.com
 apapg.com
 apexrecoveryconsulting.com.glovonetwork.com
 api-com.cfd
-api.8331202-coinbase.com
 api.aavcareer.ink
 api.cerysoi.ink
 api.failproxy.space
@@ -90,6 +92,7 @@ asiscontact.ru
 asisgov.ru
 ask.shurimaster.com
 at.binance-web.com
+att-mail-107819.weeblysite.com
 att-mail-108282.square.site
 audit.bitfetch.cc
 auto.chatgptown.cn
@@ -108,9 +111,9 @@ bill-netflix-dashboard-account.03-022-22-000.cpanel.site
 binance-channel.com
 binance-register.blogspot.com
 binance-shuttle.com
+binance-trends.com
 binanceii.com
 binancezhongwenguanwangdd.org.cn/udjs.js
-blog.8331202-coinbase.com
 blog.ww6.icloudhelp.com
 bloonspace.com
 bold-surf-424f.abdullahscofield34.workers.dev
@@ -118,14 +121,12 @@ boost-coinbase-verify.web.app
 bossbeycity.click
 bradesco-conviteprincipal.com
 bradesco-principalconvite.world
-bradescoblackconvite.world
 bradescochat.com
 bradescoconviteblackclub.world
 bradescodigital-american.express
 bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 browse-login.info
-browser-architecture-sync.com
 buggergame.onl
 bugsolve.net
 buscarmi-icloud.app
@@ -138,7 +139,6 @@ captcha.kraken--17att.net
 captcha.kraken-cc.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
-cazar.cc
 cdm.binance-web.com
 centre-google.com
 chatgpt-vwas-us.com
@@ -345,6 +345,8 @@ hardener33.opik.net
 hawkinsinc.microsoft-alerts.org
 help.kraken-tor.co.com
 hitchinson6.com
+hk-whatsapp-live.com
+hk-whatsapp-now.com
 home-suite-trezor-io.pages.dev/robots.txt/
 homehearthcooks.com
 hor.kaitorinihon.jp
@@ -352,10 +354,12 @@ horizonlauncher.net
 horizonlauncher.net/install.ps1
 hsbc-sec.com
 hsbcgivemeoffer.win
+hsbcnetlivechathelp.com
 hsbcukswift.net
 hunkoufer.com
 hunoenwf.com
 hunslfa.com
+ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
@@ -363,13 +367,14 @@ icloud-io.com
 icloud.delacion.com
 icloud.you
 img-codes-cloude.info
+img.yahool.com.cn
 info-facebook.blogspot.com
+info.fifa-careerpath.com
 ingdirect-accesoweb-login.com
 ingdirect-incidencias-app.com
 ingdirect-portal-cliente.com
 ingdirect-portal-ingreso.com
 instagram-account-verify.vercel.app
-instagram-cam.vercel.app
 instagram-chi.vercel.app
 instagram-coin.org
 instagram-frontpage.vercel.app
@@ -433,7 +438,6 @@ link.m365cloud-microsoft.com
 linkedin-verificatio-oknf.bolt.host
 litlesun.com
 lmomimro.barclaysea.com
-localhost.8331202-coinbase.com
 location.pansy.pw
 login-appleid.info
 login-coinbase.net
@@ -549,7 +553,6 @@ opengraph.vip
 openseadeals.shop
 opoad.com
 outagerestored.sbs
-outlook-8.onrender.com
 outlook-notifications.com
 outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-ce86e8d0d81a
 outlookmails.de
@@ -604,10 +607,10 @@ recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 redjaxfire.com
 remboursement-confirmation-vinted.bolt.host
-remote-helpdesk.com/sc.ps1
 reoddium-thistle.pro
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
+roblox-account.com
 roblox.com.sy/users/5307849914/profile
 roro2016.linkpc.net
 rubrique-souscription-chatgpt.com
@@ -624,6 +627,7 @@ secureapi-connect.xyz
 securefileproof.date
 security.email-microsoft.com/diyc_smavt1av3ltaq
 serv.mevserver.cfd
+setrak.com.tr/adobe/
 setupsso.com
 seur-paquete.zapto.org
 seurexpress.wpenginepowered.com
@@ -649,10 +653,10 @@ steuerquimica.cl
 storageprofiler.com
 suarhprqy.com
 sue-wellsfargo.com
-suite-trezr-hub.onrender.com
 support-apple.help
 support-appleld.info
 support-barclays-inc.info
+support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support.google.com.search.er.in
 support.microsoftonline-sharepoint.online
 support.mobassistance.com
@@ -664,7 +668,6 @@ swiftops7.com
 swissnet711911.top
 t4-kraken.com
 taiyan8866jituan.com
-tap.microsoftonline-auth.com
 tara-facebook.blogspot.com/?m=1
 tb-facebook.blogspot.com
 teachschool.up.railway.app/wp-content/plugins/Seurnation/seur/page/index.php/
@@ -697,27 +700,28 @@ usdt.hotmail666.com
 uspsstampcollectors.com
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
-v1-coinbase.com
 v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
 v3.p9a.xyz
 v5.p9a.xyz
 velmontriq.net
+venmola.cfd
 veriearth.xyz
 verify-google-app.netlify.app
 verify.coinbase-invest.com
 version.ydns.eu
 videohostinginsort.net
+vietnam852.com
 vine-96.com
 vinted.pl-oferta748294820.shop
+vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
+vinted.pl111226.shop/rtx-3080-ti-gaming-oc-gigabyte/cir6y0tiqd3y
 vvapi.googlemapp.com
-w1-whatsapp.com.cn
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
 web-trezor-io-start-us.vercel.app
 web3.outlook1.cc
-webdisk.8331202-coinbase.com
 webffoo002.cc
 webmail.glovonetwork.com
 webmail.icloud-io.com
@@ -725,6 +729,7 @@ webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
 webshell.lol
+wed3-coinbase.com
 weedstealer.xyz
 wellsfargobanking.app
 whatsapp-dp-images.in
