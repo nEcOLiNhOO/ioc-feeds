@@ -2,8 +2,9 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-13 00:16:53 UTC
-# Total: 595 URLs
+# Última atualização: 2026-12-13 13:39:19 UTC
+# Total: 596 URLs
+0691323-coinbase.com
 13d.pw
 1688360.cc
 1688360.cc/track.js
@@ -38,6 +39,8 @@ ai.binance-web.com
 ai.stacklab.bid
 akc.binance-web.com
 allegro.pl-6435523432.shop
+allegro.posthost.cyou/samsung-galaxy-s24-ultra-256gb/7qjns57s4dwr
+allegrolokalnie.hoferta.shop/oferta/id-1vvmregox-nowa-konsola-xbox-series-x-galaxy-black-special-edition-2tb/
 allegrolokalnie.pl-oferta748294820.shop
 alphanoob.com
 amazon-game-online.life
@@ -60,6 +63,7 @@ api.gamsterb.ink
 api.globalgamingplatform.com
 api.nailproxy.space
 app-api.embervault.cc
+app-facebook.vercel.app
 app.googleoa.com
 app.probref.com
 app81-facebook.blogspot.com
@@ -84,7 +88,6 @@ bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
 bloonspace.com
 bold-surf-424f.abdullahscofield34.workers.dev
-bossbeycity.click
 bradesco-conviteprincipal.com
 bradesco-principalconvite.world
 bradescochat.com
@@ -153,7 +156,9 @@ domae-trs.club
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
 dpdicz.top
 dr.binance-web.com
+drive-google.org
 dtefbcee.buttonapebaby.com
+dude-understand-oem-its.trycloudflare.com
 dwp.binance-web.com
 dxsw.cc
 dy.binance-web.com
@@ -166,7 +171,6 @@ elwqelwqele.duckdns.org
 employeecapture.com
 emqx.supbox.net
 ene.binance-web.com
-enfejar.casino
 epicgenetics.com
 epicgtx.com
 esora.top
@@ -201,7 +205,6 @@ facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
 facebook1019key.blogspot.com/?m=1
 facebookaccountsmanager.blogspot.com/?m=1
-facebookbusiines.github.io/recovery/
 facebookctf.vercel.app
 facebookfakelogin.blogspot.com
 facebooklivepage.blogspot.com
@@ -220,7 +223,6 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
-fedex1.rest
 fedexairline.shop
 fedexvia.click
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
@@ -236,7 +238,6 @@ gamsterb.ink
 gar.binance-web.com
 gemscocl.com
 geoveral.online
-get-googlemeet.com
 github.com/Thaeudt-11/t/raw/main/udt.bat
 github.com/meta1-911/11thh/raw/main/MT.zip
 github.pw
@@ -245,7 +246,6 @@ gl-inet.top:8899/api/v2/sync
 gm38duxoihbmy5o.icu
 google-apk.com
 google-drive-jp.com
-google-meet-app.com
 googleapps.lk
 googledatalogin.github.io/google-account-security.github.io/
 googleepkay.com
@@ -272,7 +272,6 @@ hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
 hsbc-sec.com
-hsbcgivemeoffer.win
 hsbcukswift.net
 hunkoufer.com
 hunoenwf.com
@@ -348,6 +347,7 @@ lovefive-facebook.blogspot.com/?m=1
 lovelybake.googlecloudservices.com
 lunnar.icu
 m--whatsapp.com
+mail-verify-center.com
 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
@@ -374,7 +374,6 @@ microsoftjk.eu.org
 microsoftsignin.azurewebsites.net
 minernewage.com
 mirror-google.com
-mofa-gov-np.donwloaad-file.org
 moggydaytrainer.com
 monjaro-amazon.com
 mooner.icu
@@ -387,6 +386,7 @@ multiroblox.cc
 multiroblox.cc/multiroblox.zip
 multiroblox.cc/runtime
 my-coinbase.vercel.app
+nab.mail-verify-center.com
 nailproxy.space
 name-chatgpt.com
 nbox48.dothome.co.kr
@@ -407,7 +407,6 @@ new-netflix-eight.vercel.app
 newblackage.com
 newminersage.com
 nexttools2022.com
-ns.mo7sen.dev
 ns1.az/c6/alibaba/
 nsgggg.com
 nzsis.ru
@@ -474,6 +473,7 @@ securefileproof.date
 serv.mevserver.cfd
 setrak.com.tr/adobe/
 setupsso.com
+sfiegy.surf
 shaftgaft.click
 signin.google-k12-alert.com
 signsafe.xyz
@@ -514,7 +514,6 @@ trdenizmobilekayit.vercel.app
 trezo.shop
 trezoorr--thego.gitbook.io/us
 trezor-io--guide-us.pages.dev/robots.txt/
-trezrhiwanlt.gitbook.io/us
 truegamefishing.com
 tthcsslread21.cc
 turfchokehold.info
@@ -535,12 +534,14 @@ velmontriq.net
 venmola.cfd
 veriearth.xyz
 verify-google-app.netlify.app
+verify-instagram-account.vercel.app
 verify.coinbase-invest.com
 version.ydns.eu
 videohostinginsort.net
 vietnam852.com
 vine-96.com
 vinted.pl-oferta748294820.shop
+vinted.posthost.cyou/samsung-galaxy-s24-ultra-256gb/7qjns57s4dwr
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 webffoo002.cc

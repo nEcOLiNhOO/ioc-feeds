@@ -2,8 +2,9 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-13 00:16:53 UTC
-# Total: 786 URLs
+# Última atualização: 2026-12-13 13:39:19 UTC
+# Total: 790 URLs
+0691323-coinbase.com
 13d.pw
 1688360.cc
 1688360.cc/track.js
@@ -30,6 +31,7 @@ a2d.pw
 a6c.binance-web.com
 aawwf.hkg.bcebos.com/shiade/A03.bin
 abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html?hl=en/
+accounts-appleid.com
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
@@ -50,10 +52,12 @@ alibabasauce.com
 allegro-lokalnie.267-65.top
 allegro.perfamoria1847.world
 allegro.pl-6435523432.shop
+allegro.posthost.cyou/samsung-galaxy-s24-ultra-256gb/7qjns57s4dwr
 allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
+allegrolokalnie.hoferta.shop/oferta/id-1vvmregox-nowa-konsola-xbox-series-x-galaxy-black-special-edition-2tb/
 allegrolokalnie.pl-oferta748294820.shop
 alphanoob.com
 amazon-game-online.life
@@ -81,6 +85,7 @@ api.globalgamingplatform.com
 api.hotmail666.com
 api.nailproxy.space
 app-api.embervault.cc
+app-facebook.vercel.app
 app.googleoa.com
 app.probref.com
 app81-facebook.blogspot.com
@@ -118,7 +123,6 @@ blog.ww6.icloudhelp.com
 bloonspace.com
 bold-surf-424f.abdullahscofield34.workers.dev
 boost-coinbase-verify.web.app
-bossbeycity.click
 bradesco-conviteprincipal.com
 bradesco-principalconvite.world
 bradescochat.com
@@ -200,8 +204,10 @@ domain.onedrive-live-shared-folder-attachment-microsoft365.com
 dpd-packages.club
 dpdicz.top
 dr.binance-web.com
+drive-google.org
 dropboxpdf.com
 dtefbcee.buttonapebaby.com
+dude-understand-oem-its.trycloudflare.com
 dwp.binance-web.com
 dxsw.cc
 dy.binance-web.com
@@ -217,7 +223,6 @@ employeecapture.com
 emqx.supbox.net
 en-whatsapp.com
 ene.binance-web.com
-enfejar.casino
 epicgenetics.com
 epicgtx.com
 esora.top
@@ -276,7 +281,6 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
-fedex1.rest
 fedexairline.shop
 fedexsv.com
 fedexvia.click
@@ -296,7 +300,6 @@ gar.binance-web.com
 gemscocl.com
 geoveral.online
 gestorweb.cl
-get-googlemeet.com
 ggzh-google.com.cn
 github.com/Thaeudt-11/t/raw/main/udt.bat
 github.com/meta1-911/11thh/raw/main/MT.zip
@@ -310,7 +313,6 @@ google-apk.com
 google-contacts.email
 google-drive-jp.com
 google-drive-login-acces-video-viral-barabai-terbaru.daily-reward.com
-google-meet-app.com
 google.drive03.com
 google1208.com
 google1308.com
@@ -347,13 +349,13 @@ help.kraken-tor.co.com
 hitchinson6.com
 hk-whatsapp-live.com
 hk-whatsapp-now.com
+hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
 homehearthcooks.com
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
 hsbc-sec.com
-hsbcgivemeoffer.win
 hsbcnetlivechathelp.com
 hsbcukswift.net
 hunkoufer.com
@@ -380,6 +382,7 @@ instagram-coin.org
 instagram-frontpage.vercel.app
 instagram-login-account.vercel.app
 instagram-login-pi-seven.vercel.app
+instagram-security-alerts.com.celalnuriakgun.com
 instagram-services.com
 instagram-seven-xi.vercel.app
 instagramaccount.info
@@ -414,7 +417,6 @@ kraken-cc.com
 kraken-v2tor.info
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kucoinapp.pages.dev/index.html/
-kucoinblock.com
 kucoindeep.com
 kucoinspro.com
 l7bcsnwc7nzr3uo.icu
@@ -457,6 +459,7 @@ m--whatsapp.com
 m-facebookk.com.vn
 m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 ma-amazon.com
+mail-verify-center.com
 mail.bankofamerica-tx.com
 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
@@ -494,7 +497,6 @@ microsoftjk.eu.org
 microsoftsignin.azurewebsites.net
 minernewage.com
 mirror-google.com
-mofa-gov-np.donwloaad-file.org
 moggydaytrainer.com
 monjaro-amazon.com
 mooner.icu
@@ -510,6 +512,7 @@ my-coinbase.vercel.app
 my-kraken.com
 mydhlapp.com
 mylogin-microsoftonline.com
+nab.mail-verify-center.com
 nailproxy.space
 name-chatgpt.com
 nbox48.dothome.co.kr
@@ -537,7 +540,6 @@ newblackage.com
 newminersage.com
 nexttools2022.com
 noreply-icloud.app
-ns.mo7sen.dev
 ns1.az/c6/alibaba/
 nsgggg.com
 nzsis.ru
@@ -631,6 +633,7 @@ setrak.com.tr/adobe/
 setupsso.com
 seur-paquete.zapto.org
 seurexpress.wpenginepowered.com
+sfiegy.surf
 shaftgaft.click
 signin.google-k12-alert.com
 signsafe.xyz
@@ -682,7 +685,6 @@ trezo.shop
 trezoorr--thego.gitbook.io/us
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev/robots.txt/
-trezrhiwanlt.gitbook.io/us
 truegamefishing.com
 trustwallet-ownership.net
 tthcsslread21.cc
@@ -708,6 +710,7 @@ velmontriq.net
 venmola.cfd
 veriearth.xyz
 verify-google-app.netlify.app
+verify-instagram-account.vercel.app
 verify.coinbase-invest.com
 version.ydns.eu
 videohostinginsort.net
@@ -716,6 +719,7 @@ vine-96.com
 vinted.pl-oferta748294820.shop
 vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
 vinted.pl111226.shop/rtx-3080-ti-gaming-oc-gigabyte/cir6y0tiqd3y
+vinted.posthost.cyou/samsung-galaxy-s24-ultra-256gb/7qjns57s4dwr
 vvapi.googlemapp.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
