@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-13 13:39:19 UTC
-# Total: 596 URLs
+# Última atualização: 2026-12-14 05:10:54 UTC
+# Total: 598 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -22,7 +22,6 @@
 6nc110821hdb.co
 6nc220721.co
 888317.xyz
-a.fifa-careerhub.com
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
@@ -40,6 +39,7 @@ ai.stacklab.bid
 akc.binance-web.com
 allegro.pl-6435523432.shop
 allegro.posthost.cyou/samsung-galaxy-s24-ultra-256gb/7qjns57s4dwr
+allegro.postop.top/google-pixel-9-pro-xl-256gb-stan/xmvh2gchazzg
 allegrolokalnie.hoferta.shop/oferta/id-1vvmregox-nowa-konsola-xbox-series-x-galaxy-black-special-edition-2tb/
 allegrolokalnie.pl-oferta748294820.shop
 alphanoob.com
@@ -50,7 +50,6 @@ amazon-section-opal.vercel.app
 amazon-slots.digital
 amazon-slots.rest
 americanexpresstransportation.com
-anthropic-console.com
 anthropic-globals.com
 anthropic-hub.com
 apapg.com
@@ -126,10 +125,12 @@ coinbase-help.onrender.com
 coinbaseassets.com
 coinbaseprotect.com
 coinbases-support.vercel.app
+connect-trezorr-io-start-us.pages.dev/robots.txt/
 coolcams.duckdns.org/s
 copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40
 correosncr.cc
 cp.ketts.online
+cpa.freeopenai.me
 cpanel.glovonetwork.com
 cpanel.icloud-io.com
 cs18-ord.paypal-com-aspi-dll.us
@@ -137,6 +138,7 @@ csis-scrs.ru
 csiscontact.ru
 ctl.it-bd.com
 culpablecommuting.info
+customernew.pivotino.com
 cyberleakgta6.net
 d19v1tntmz2i98.cloudfront.net
 d35htktbyt7nxc.cloudfront.net
@@ -154,7 +156,6 @@ doc.pdf-unico.lat/d/abpod6
 dofpod.com
 domae-trs.club
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
-dpdicz.top
 dr.binance-web.com
 drive-google.org
 dtefbcee.buttonapebaby.com
@@ -200,6 +201,7 @@ facebook-profile-login.blogspot.com
 facebook-rus.blogspot.com
 facebook-services-login.blogspot.com/?m=1
 facebook-seven-xi.vercel.app
+facebook-six-delta.vercel.app
 facebook-support-secure.vercel.app
 facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
@@ -363,6 +365,7 @@ mastergrillrecipes.com
 mastermyrecipe.com
 mb-facebook.blogspot.com
 meet-googlee46347975696.pages.dev
+meets-google.app
 mercadonagpt-pt.fyi
 merio.top
 metamaskemailverification.com
@@ -555,7 +558,6 @@ weedstealer.xyz
 wellsfargobanking.app
 whatsapp-dp-images.in
 whatsapp11-cnj.pages.dev
-whatsapp2233.com
 whatsappcampaign.online
 whatsappsd.com
 whatsappsdzuan.cfd
