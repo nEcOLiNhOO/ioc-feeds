@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-14 05:10:54 UTC
-# Total: 793 URLs
+# Última atualização: 2026-12-14 22:58:10 UTC
+# Total: 786 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -46,7 +46,6 @@ ai.binance-web.com
 ai.stacklab.bid
 akc.binance-web.com
 alibabamobaile.ir
-alibabasauce.com
 allegro-lokalnie.267-65.top
 allegro.perfamoria1847.world
 allegro.pl-6435523432.shop
@@ -56,7 +55,6 @@ allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
-allegrolokalnie.hoferta.shop/oferta/id-1vvmregox-nowa-konsola-xbox-series-x-galaxy-black-special-edition-2tb/
 allegrolokalnie.pl-oferta748294820.shop
 allegrolokalnie.postop.top/amd-ryzen-7-5800x3d/9xtfz4fdpxzc
 alphanoob.com
@@ -118,6 +116,7 @@ binance-shuttle.com
 binance-trends.com
 binanceii.com
 binancezhongwenguanwangdd.org.cn/udjs.js
+bleakmidnight.com
 blog.ww6.icloudhelp.com
 bloonspace.com
 bold-surf-424f.abdullahscofield34.workers.dev
@@ -222,7 +221,6 @@ ekmt.tw
 elwqelwqele.duckdns.org
 employeecapture.com
 emqx.supbox.net
-en-whatsapp.com
 ene.binance-web.com
 epicgenetics.com
 epicgtx.com
@@ -263,7 +261,6 @@ facebook-vn-com.blogspot.com/?m=1
 facebook.com.securedacess.group.zsoon.eu
 facebook1019key.blogspot.com/?m=1
 facebookaccountsmanager.blogspot.com/?m=1
-facebookbusiines.github.io/recovery/
 facebookctf.vercel.app
 facebookfakelogin.blogspot.com
 facebooklivepage.blogspot.com
@@ -292,6 +289,7 @@ flippingscriptelaine.xyz
 florabrocuisine.com
 fnamazon.com
 fotos-icloud.info
+freescanonline.com
 ft.binance-web.com
 fudcomcheck.art
 fw.binance-web.com
@@ -532,6 +530,7 @@ netflix.surf
 netflix.vpnuse.eu.org
 netflix6.com
 netflixa.shop
+netflixapp.com.cn
 netflixbymanoj.vercel.app
 netflixfeitoaqui.com.br
 netflixgpt-sigma.vercel.app
@@ -542,6 +541,7 @@ new-netflix-eight.vercel.app
 newblackage.com
 newminersage.com
 nexttools2022.com
+node.elloryai.com
 noreply-icloud.app
 ns1.az/c6/alibaba/
 nsgggg.com
@@ -580,7 +580,6 @@ paypall.shop
 pcupdate.click
 perfectgrillguide.com
 perfectpitmaster.com
-pharaohkit.cloud
 php-intesasanpaolo-assistenza.wasmer.app
 pir.rapidphonebuyer.co.uk
 platform-kraken.cc
@@ -645,10 +644,7 @@ silent-courier.ru
 simplegastronomy.com
 site.com-microsoftonline-ondrive.ca
 site.com-onedrive-folder.com
-site.hfgjjkrewjk.com
-site.jiancai008.com
 smallyu.us.ci
-solar-glide-moss-flaeo.pro
 spellmarketplace.club
 spotifycareerswebsite.com
 spotifypremiummodapk.com.co
@@ -722,7 +718,6 @@ vietnam852.com
 vine-96.com
 vinted.pl-oferta748294820.shop
 vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
-vinted.pl111226.shop/rtx-3080-ti-gaming-oc-gigabyte/cir6y0tiqd3y
 vinted.posthost.cyou/samsung-galaxy-s24-ultra-256gb/7qjns57s4dwr
 vvapi.googlemapp.com
 wahat-ipp.sa-onedrive.com
@@ -746,11 +741,9 @@ whatsapp11-cnj.pages.dev
 whatsappcampaign.online
 whatsappjeni.online
 whatsappsd.com
-whatsappsdzuan.cfd
 whatsappzen.com
 whoowc.com
 windows-ledger-live.typedream.app
-winne.mynetav.net
 wise-transfer.com
 wo-dzwdozw.rest
 wocdj.com
