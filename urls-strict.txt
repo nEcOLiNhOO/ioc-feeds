@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-14 22:58:10 UTC
-# Total: 593 URLs
+# Última atualização: 2026-12-15 16:53:36 UTC
+# Total: 586 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -38,13 +38,9 @@ ai.binance-web.com
 ai.stacklab.bid
 akc.binance-web.com
 allegro.pl-6435523432.shop
-allegro.posthost.cyou/samsung-galaxy-s24-ultra-256gb/7qjns57s4dwr
-allegro.postop.top/google-pixel-9-pro-xl-256gb-stan/xmvh2gchazzg
-allegrolokalnie.pl-oferta748294820.shop
 alphanoob.com
 amazon-game-online.life
 amazon-order-service.us
-amazon-revss.com
 amazon-section-opal.vercel.app
 amazon-slots.digital
 amazon-slots.rest
@@ -111,6 +107,7 @@ chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ci1.binance-web.com
 ciagovform.ru
+claim-metamask-airdrop.com
 claude.anthropic-globals.com
 claude.anthropic-hub.com
 claudehr.anthropic-globals.com
@@ -200,9 +197,9 @@ facebook-official-page.blogspot.com/?m=1
 facebook-profile-login.blogspot.com
 facebook-rus.blogspot.com
 facebook-services-login.blogspot.com/?m=1
+facebook-seven-lovat.vercel.app
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
-facebook-support-secure.vercel.app
 facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
 facebook1019key.blogspot.com/?m=1
@@ -250,7 +247,6 @@ gm38duxoihbmy5o.icu
 google-apk.com
 google-drive-jp.com
 googleapps.lk
-googledatalogin.github.io/google-account-security.github.io/
 googleepkay.com
 googleeppay.com
 googleeptay.com
@@ -289,7 +285,6 @@ ingdirect-incidencias-app.com
 ingdirect-portal-ingreso.com
 instagram-account-verify.vercel.app
 instagram-chi.vercel.app
-instagram-coin.org
 instagram-login-account.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
@@ -303,7 +298,6 @@ iot.pansy.pw
 ipfly.supbox.xyz
 itau-cassino.com
 itau-snowy.vercel.app
-itcserv.net
 iyegjb.cc
 joinalephzero.ink
 joinalephzero.online
@@ -383,7 +377,6 @@ mooner.icu
 moonstream-instagram-com.vercel.app
 moooooooooooops.cv
 msi.swadeshcomputer.com
-mta-sts.google-alerter.com
 multimedia-penetration-gba-perry.trycloudflare.com/d/76029ad983ad/Install_Adobe_PDF_setup.msi
 multiroblox.cc
 multiroblox.cc/multiroblox.zip
@@ -411,7 +404,6 @@ newblackage.com
 newminersage.com
 nexttools2022.com
 node.elloryai.com
-ns1.az/c6/alibaba/
 nsgggg.com
 nzsis.ru
 nzsiscontact.ru
@@ -457,6 +449,7 @@ radpal.publicvm.com
 randomrandomicanseeyou.com
 rarer.top
 ratedbronzecrafts.com
+rbxprime.vip
 recipebistro.com
 recover-paypal-p73809.com
 redjaxfire.com
@@ -481,6 +474,7 @@ shaftgaft.click
 signin.google-k12-alert.com
 signsafe.xyz
 silent-courier.ru
+silverbullet.icu
 simplegastronomy.com
 smallyu.us.ci
 spellmarketplace.club
@@ -494,6 +488,7 @@ storageprofiler.com
 suarhprqy.com
 support-apple.help
 support-barclays-inc.info
+support-coinbase-help.vercel.app
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support.google.com.search.er.in
 support.microsoftonline-sharepoint.online
@@ -517,6 +512,7 @@ trezor-io--guide-us.pages.dev/robots.txt/
 truegamefishing.com
 tthcsslread21.cc
 turfchokehold.info
+twitterkk.com
 twnic.top
 ukrineis.great-site.net
 ultimategrillhub.com
@@ -531,7 +527,6 @@ v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
 v3.p9a.xyz
 v5.p9a.xyz
 velmontriq.net
-venmola.cfd
 veriearth.xyz
 verify-google-app.netlify.app
 verify-instagram-account.vercel.app
@@ -541,7 +536,6 @@ videohostinginsort.net
 vietnam852.com
 vine-96.com
 vinted.pl-oferta748294820.shop
-vinted.posthost.cyou/samsung-galaxy-s24-ultra-256gb/7qjns57s4dwr
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 webffoo002.cc
@@ -550,7 +544,6 @@ webmail.icloud-io.com
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
 webshell.lol
-wed3-coinbase.com
 weedstealer.xyz
 wellsfargobanking.app
 whatsapp-dp-images.in

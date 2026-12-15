@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-14 22:58:10 UTC
-# Total: 786 URLs
+# Última atualização: 2026-12-15 16:53:36 UTC
+# Total: 783 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -29,7 +29,6 @@ a2d.pw
 a6c.binance-web.com
 aawwf.hkg.bcebos.com/shiade/A03.bin
 abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html?hl=en/
-accounts-appleid.com
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
@@ -49,18 +48,13 @@ alibabamobaile.ir
 allegro-lokalnie.267-65.top
 allegro.perfamoria1847.world
 allegro.pl-6435523432.shop
-allegro.posthost.cyou/samsung-galaxy-s24-ultra-256gb/7qjns57s4dwr
-allegro.postop.top/google-pixel-9-pro-xl-256gb-stan/xmvh2gchazzg
 allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
-allegrolokalnie.pl-oferta748294820.shop
-allegrolokalnie.postop.top/amd-ryzen-7-5800x3d/9xtfz4fdpxzc
 alphanoob.com
 amazon-game-online.life
 amazon-order-service.us
-amazon-revss.com
 amazon-section-opal.vercel.app
 amazon-slots.buzz
 amazon-slots.digital
@@ -101,7 +95,6 @@ auto.chatgptown.cn
 autoconfig.glovonetwork.com
 autoconfig.icloud-io.com
 aztechires.online
-back.amazon-revss.com
 bankofamericatreasury.info
 basequill9.com
 bbvalues.uk
@@ -115,6 +108,7 @@ binance-register.blogspot.com
 binance-shuttle.com
 binance-trends.com
 binanceii.com
+binanceviplevel.com
 binancezhongwenguanwangdd.org.cn/udjs.js
 bleakmidnight.com
 blog.ww6.icloudhelp.com
@@ -148,6 +142,7 @@ chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ci1.binance-web.com
 ciagovform.ru
+claim-metamask-airdrop.com
 claude.anthropic-globals.com
 claude.anthropic-hub.com
 claudehr.anthropic-globals.com
@@ -202,6 +197,7 @@ docusign.com.myfolder.secure-docusign.preview.smallflyingarts.net
 dofpod.com
 domae-trs.club
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
+dpd-lalnira.click
 dpd-packages.club
 dr.binance-web.com
 drive-google.org
@@ -252,9 +248,9 @@ facebook-photo5.blogspot.com/?m=1
 facebook-profile-login.blogspot.com
 facebook-rus.blogspot.com
 facebook-services-login.blogspot.com/?m=1
+facebook-seven-lovat.vercel.app
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
-facebook-support-secure.vercel.app
 facebook-theta.vercel.app
 facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
@@ -322,7 +318,6 @@ google32.m4ntapaset.ink
 googleapps.lk
 googlecloudservices.com
 googlecontacts.email
-googledatalogin.github.io/google-account-security.github.io/
 googleepkay.com
 googleeppay.com
 googleeptay.com
@@ -368,6 +363,7 @@ icloud-fotos.app
 icloud-io.com
 icloud.delacion.com
 icloud.you
+icloud0411.com
 img-codes-cloude.info
 img.yahool.com.cn
 info-facebook.blogspot.com
@@ -378,7 +374,6 @@ ingdirect-portal-cliente.com
 ingdirect-portal-ingreso.com
 instagram-account-verify.vercel.app
 instagram-chi.vercel.app
-instagram-coin.org
 instagram-frontpage.vercel.app
 instagram-login-account.vercel.app
 instagram-login-pi-seven.vercel.app
@@ -397,7 +392,6 @@ ipfly.supbox.xyz
 itau-cassino.com
 itau-snowy.vercel.app
 itau.granometrics.io
-itcserv.net
 iyegjb.cc
 joinalephzero.ink
 joinalephzero.online
@@ -543,7 +537,6 @@ newminersage.com
 nexttools2022.com
 node.elloryai.com
 noreply-icloud.app
-ns1.az/c6/alibaba/
 nsgggg.com
 nzsis.ru
 nzsiscontact.ru
@@ -607,6 +600,7 @@ radpal.publicvm.com
 randomrandomicanseeyou.com
 rarer.top
 ratedbronzecrafts.com
+rbxprime.vip
 recipebistro.com
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
@@ -641,6 +635,7 @@ shaftgaft.click
 signin.google-k12-alert.com
 signsafe.xyz
 silent-courier.ru
+silverbullet.icu
 simplegastronomy.com
 site.com-microsoftonline-ondrive.ca
 site.com-onedrive-folder.com
@@ -659,6 +654,8 @@ sue-wellsfargo.com
 support-apple.help
 support-appleld.info
 support-barclays-inc.info
+support-coinbase-help.vercel.app
+support-netflix-konto.com
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support.google.com.search.er.in
 support.microsoftonline-sharepoint.online
@@ -669,6 +666,7 @@ support.zoom.us.vless.d165.dpdns.org
 supporte-icloud.com
 swiftops7.com
 swissnet711911.top
+t229849-coinbase.com
 t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
@@ -686,10 +684,10 @@ trezoorr--thego.gitbook.io/us
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev/robots.txt/
 truegamefishing.com
-trustwallet-ownership.net
 tthcsslread21.cc
 tunishopia.tn
 turfchokehold.info
+twitterkk.com
 twnic.top
 ukrineis.great-site.net
 ultimategrillhub.com
@@ -698,6 +696,7 @@ update-your-paypal.com.gruposuplidores.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 us35zoom.us
+us44zoom.us
 usdt.hotmail666.com
 uspsstampcollectors.com
 uspstamps.top
@@ -707,7 +706,6 @@ v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
 v3.p9a.xyz
 v5.p9a.xyz
 velmontriq.net
-venmola.cfd
 veriearth.xyz
 verify-google-app.netlify.app
 verify-instagram-account.vercel.app
@@ -718,7 +716,6 @@ vietnam852.com
 vine-96.com
 vinted.pl-oferta748294820.shop
 vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
-vinted.posthost.cyou/samsung-galaxy-s24-ultra-256gb/7qjns57s4dwr
 vvapi.googlemapp.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
@@ -732,7 +729,6 @@ webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
 webshell.lol
-wed3-coinbase.com
 weedstealer.xyz
 wellsfargobanking.app
 whatsapp-dp-images.in
@@ -789,4 +785,5 @@ zgrongbo.com
 zh-google-chrome.com
 zh.cnw-binance.com.cn
 zoom-schedule-meeting.click
+zoorm-lives.info/zoom.us/
 zsdrt67ki834567.mypressonline.com/setting.php
