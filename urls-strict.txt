@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-16 08:07:33 UTC
-# Total: 607 URLs
+# Última atualização: 2026-12-16 19:00:24 UTC
+# Total: 622 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -24,6 +24,7 @@
 6nc220721.co
 888317.xyz
 8skw.com
+a.trezorbackend.com
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
@@ -41,7 +42,10 @@ ads-edge.com
 ai.binance-web.com
 ai.stacklab.bid
 akc.binance-web.com
+allegro-lokalni383247288.sbs
+allegro-lokalni3843734831.sbs
 allegro.pl-6435523432.shop
+allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 alphanoob.com
 amazon-game-online.life
 amazon-order-service.us
@@ -65,6 +69,7 @@ app-api.embervault.cc
 app-facebook.vercel.app
 app.googleoa.com
 app.probref.com
+app.trezorbackend.com
 app81-facebook.blogspot.com
 appleid-icloudmac.com
 appleinc-support.info
@@ -80,6 +85,7 @@ autoconfig.glovonetwork.com
 autoconfig.icloud-io.com
 aztechires.online
 b.000445.com
+baroihamachi1-dev.github.io/update-facebook/
 basequill9.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
@@ -109,9 +115,9 @@ captcha.kraken-cc.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cdm.binance-web.com
+chatgpt-breaf.com
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
-ci1.binance-web.com
 ciagovform.ru
 claim-metamask-airdrop.com
 claude.anthropic-globals.com
@@ -120,12 +126,12 @@ claudehr.anthropic-globals.com
 claudehr.anthropic-hub.com
 cloaderx.sytes.net
 cloflare-codes.beer
-cloude.ai
 cloudflare2protection.com
 cloudvault-app.com/api/upload
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-help.onrender.com
 coinbaseassets.com
+coinbasehelpmgmt.com
 coinbaseprotect.com
 coinbases-support.vercel.app
 connect-trezorr-io-start-us.pages.dev/robots.txt/
@@ -133,9 +139,9 @@ coolcams.duckdns.org/s
 copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40
 correosncr.cc
 cp.ketts.online
-cpa.freeopenai.me
 cpanel.glovonetwork.com
 cpanel.icloud-io.com
+cr.trezorbackend.com
 cs18-ord.paypal-com-aspi-dll.us
 csis-scrs.ru
 csiscontact.ru
@@ -209,6 +215,7 @@ facebook-services-login.blogspot.com/?m=1
 facebook-seven-lovat.vercel.app
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
+facebook-theta.vercel.app
 facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
 facebook1019key.blogspot.com/?m=1
@@ -232,7 +239,6 @@ failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
 fedexairline.shop
-fedexvia.click
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/zzfqc1.msi
 flippingscriptelaine.xyz
@@ -273,6 +279,7 @@ grove-satin.com
 gskill.cfd
 hardener33.opik.net
 help.kraken-tor.co.com
+help.trezorbackend.com
 hitchinson6.com
 home-suite-trezor-io.pages.dev/robots.txt/
 homehearthcooks.com
@@ -290,9 +297,6 @@ icloud-io.com
 icloud.delacion.com
 img-codes-cloude.info
 info-facebook.blogspot.com
-info.fifa-careerpath.com
-ingdirect-incidencias-app.com
-ingdirect-portal-ingreso.com
 instagram-account-verify.vercel.app
 instagram-chi.vercel.app
 instagram-login-account.vercel.app
@@ -382,6 +386,7 @@ microsoft-cloudplatform.com
 microsoft-cloudresources.com
 microsoft-online.gr
 microsoft-vpshosting.com
+microsoft.enterprisesupportcenter.com/?k=pQTn2VZ
 microsoft.updata.net.cn
 microsoftjk.eu.org
 microsoftsignin.azurewebsites.net
@@ -407,6 +412,7 @@ nbox48.dothome.co.kr
 netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dashboard-login.8-219-97-148.cpanel.site
+netflix-lab.vercel.app
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-updatepayment.com
 netflix-web-site-three.vercel.app
@@ -423,6 +429,7 @@ newminersage.com
 nexttools2022.com
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
+notexistswww.trezorbackend.com
 nsgggg.com
 nzsis.ru
 nzsiscontact.ru
@@ -461,6 +468,7 @@ pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 q1ls1ho9x7wsxlu.icu
 quickkitchendishes.com
+qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
 r2.supbox.net
 rad2016.publicvm.com
 radnewage.com
@@ -486,6 +494,7 @@ searedrecipes.com
 secureapi-connect.xyz
 securefileproof.date
 serv.mevserver.cfd
+server.chatgpt-breaf.com
 setrak.com.tr/adobe/
 setupsso.com
 sfiegy.surf
@@ -509,10 +518,12 @@ suarhprqy.com
 support-apple.help
 support-barclays-inc.info
 support-coinbase-help.vercel.app
+support-konto-netflix.com/antibot/captcha.php
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support.google.com.search.er.in
 support.microsoftonline-sharepoint.online
 support.mobassistance.com
+support.trezorbackend.com
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
 swiftops7.com
@@ -536,7 +547,6 @@ twitterkk.com
 twnic.top
 ukrineis.great-site.net
 ultimategrillhub.com
-uncvlizd.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 uspsstampcollectors.com
@@ -589,24 +599,29 @@ www.chefstablehub.com
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
 www.grillchefsecrets.com
+www.help.trezorbackend.com
 www.kitchensecretbook.com
 www.mastergrillrecipes.com
 www.netflix-dashboard-login.03-022-22-000.cpanel.site
 www.searedrecipes.com
+www.support.trezorbackend.com
 www.ultimategrillhub.com
+www.www.cr.trezorbackend.com
+www.www.support.trezorbackend.com
 www.www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 www.www.www.dwiylwkp.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpanel.site
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
-www.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 xeffstealer.xyz/api/ingest
+xt.trezorbackend.com
 xzx1.com
 yahoo888.xyz
 yfcnamcdu.com
 yummyhomebase.com
 yumrecipebox.com
+yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 zdazs.com
 zeta-facebook.blogspot.com
 zgrongbo.com
