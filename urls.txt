@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-15 16:53:36 UTC
-# Total: 783 URLs
+# Última atualização: 2026-12-16 08:07:33 UTC
+# Total: 810 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -13,6 +13,7 @@
 1y69gy2mdzaltz1.icu
 2x1.xyz
 3-trustwallet.com
+34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3gi8r.sbs
 3z4.xyz
 45.156.87.102.sslip.io/s
@@ -24,11 +25,14 @@
 6nc220721.co
 838328-coinbase.com
 888317.xyz
+8skw.com
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
 aawwf.hkg.bcebos.com/shiade/A03.bin
 abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html?hl=en/
+account-o365.office365.lab.cybersecure.vip
+account.outlook.lab.cybersecure.vip
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
@@ -39,6 +43,7 @@ admin.google-amazon-tesla.com
 admin.google-amazon-ultraman.cc
 admin.santandercitas.com
 adobegivesthanks.com
+ador.n3ws.net
 adorefashionaccessories.com
 ads-edge.com
 ai.binance-web.com
@@ -52,13 +57,14 @@ allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
+allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 alphanoob.com
 amazon-game-online.life
 amazon-order-service.us
+amazon-promo.one
 amazon-section-opal.vercel.app
 amazon-slots.buzz
 amazon-slots.digital
-amazon-slots.rest
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 americanexpresstransportation.com
@@ -75,8 +81,10 @@ api.gamsterb.ink
 api.globalgamingplatform.com
 api.hotmail666.com
 api.nailproxy.space
+api.nvalt-manager.com
 app-api.embervault.cc
 app-facebook.vercel.app
+app-whatsapp-hl.com
 app.googleoa.com
 app.probref.com
 app81-facebook.blogspot.com
@@ -95,6 +103,7 @@ auto.chatgptown.cn
 autoconfig.glovonetwork.com
 autoconfig.icloud-io.com
 aztechires.online
+b.000445.com
 bankofamericatreasury.info
 basequill9.com
 bbvalues.uk
@@ -103,9 +112,7 @@ best-pc-softs.top
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
-binance-channel.com
 binance-register.blogspot.com
-binance-shuttle.com
 binance-trends.com
 binanceii.com
 binanceviplevel.com
@@ -159,6 +166,7 @@ coinbase-vault.onrender.com/register.html
 coinbase.am.in
 coinbase.securelinkvault.com
 coinbaseassets.com
+coinbasehelpmgmt.com
 coinbaseprotect.com
 coinbases-support.vercel.app
 coinbasevault.onrender.com/register.html
@@ -181,6 +189,7 @@ customernew.pivotino.com
 cyberleakgta6.net
 d19v1tntmz2i98.cloudfront.net
 d35htktbyt7nxc.cloudfront.net
+daili.n3ws.net
 dailychefrecipe.com
 de-paypal-sec.com
 de.binance-web.com
@@ -201,6 +210,7 @@ dpd-lalnira.click
 dpd-packages.club
 dr.binance-web.com
 drive-google.org
+drivewindows.com
 dropboxpdf.com
 dtefbcee.buttonapebaby.com
 dude-understand-oem-its.trycloudflare.com
@@ -214,6 +224,7 @@ ebaybroadway.com
 ee.binance-web.com
 eil786npto9u5bq.icu
 ekmt.tw
+elloryai.com
 elwqelwqele.duckdns.org
 employeecapture.com
 emqx.supbox.net
@@ -287,6 +298,7 @@ fnamazon.com
 fotos-icloud.info
 freescanonline.com
 ft.binance-web.com
+ftp.vietnam852.com
 fudcomcheck.art
 fw.binance-web.com
 fy.binance-web.com
@@ -356,6 +368,7 @@ hsbcukswift.net
 hunkoufer.com
 hunoenwf.com
 hunslfa.com
+i.jiancai008.com
 ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
@@ -393,11 +406,13 @@ itau-cassino.com
 itau-snowy.vercel.app
 itau.granometrics.io
 iyegjb.cc
+jiancai008.com
 joinalephzero.ink
 joinalephzero.online
 jp.videoyyy.com
 js-static.world
 jszjissd.ph-whatsapp.com
+kefu.n3ws.net
 kg5.04d.mytemp.website
 kidscollage128.live
 kiingxross.com
@@ -424,6 +439,7 @@ ld-icloud.com
 ld-icloud.info
 ld-me.cfd
 ld-me.sbs
+ledgerlivehelpdesk.com
 legal-amd.com
 legal-creditkarma.com
 legal-paychex.com
@@ -431,7 +447,6 @@ legal-pepsico.com
 legal-twitch.tv
 leia-santander.vercel.app
 link.m365cloud-microsoft.com
-linkedin-verificatio-oknf.bolt.host
 litlesun.com
 lmomimro.barclaysea.com
 location.pansy.pw
@@ -442,6 +457,8 @@ login-facebookaccount.blogspot.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.icloudhelp.com
 login.m-microsoft.com
+login.outlook.lab.cybersecure.vip
+logincdn.office365.lab.cybersecure.vip
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
@@ -454,6 +471,7 @@ m-facebookk.com.vn
 m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 ma-amazon.com
 mail-verify-center.com
+mail.amazon-publishers.co
 mail.bankofamerica-tx.com
 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
@@ -465,15 +483,16 @@ mail.icloud-io.com
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.outlookmails.de
 mail.swift-hsbc.com
+mailgoogle.app
 mainsearchtools.com
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
+map.hopkinstrusted-onedrive.com
 mastergrillhub.com
 mastergrillrecipes.com
 mastermyrecipe.com
 mb-facebook.blogspot.com
 meet-googlee46347975696.pages.dev
 meet-googlee7823629056.pages.dev
-meets-google.app
 meraksoul.com/docv/Adobe_Installer.html
 mercadonagpt-pt.fyi
 merio.top
@@ -483,8 +502,16 @@ metamaskextensionnn.gitbook.io/us
 mfgcschedule.com
 mi-santander.com
 mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
+microsoft-cloudinfra.com
+microsoft-cloudplatform.com
+microsoft-cloudresources.com
+microsoft-computeservices.com
 microsoft-online.gr
 microsoft-telemetry.at
+microsoft-virtualcompute.com
+microsoft-virtualservers.com
+microsoft-vpshosting.com
+microsoft.enterprisesupportcenter.com/?k=pQTn2VZ
 microsoft.updata.net.cn
 microsoft365businessbasic.com
 microsoft365updates.com
@@ -507,6 +534,8 @@ my-coinbase.vercel.app
 my-kraken.com
 mydhlapp.com
 mylogin-microsoftonline.com
+n3ws.net
+n3ws.net/coretax/
 nab.mail-verify-center.com
 nailproxy.space
 name-chatgpt.com
@@ -536,6 +565,7 @@ newblackage.com
 newminersage.com
 nexttools2022.com
 node.elloryai.com
+node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
 noreply-icloud.app
 nsgggg.com
 nzsis.ru
@@ -561,7 +591,6 @@ owna.loveslife.biz
 p55abnw2pnsz0bo.icu
 page-instagram.vercel.app
 paimon.alldata.cc
-parentlinkportal.com
 passkeyhelpdesk.com
 passkeyportal.com
 paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com
@@ -612,10 +641,8 @@ rkbot.houtzkvaternik.workers.dev
 roblox-account.com
 roblox.com.sy/users/5307849914/profile
 roro2016.linkpc.net
-rubrique-souscription-chatgpt.com
 ruthaiv.com
 samplel-ks6yxvur5-instagramm.vercel.app
-santander2026.dothome.co.kr
 saque-instagram.com
 satdevinfo.org
 sbobet.uspsstampcollectors.com
@@ -639,6 +666,7 @@ silverbullet.icu
 simplegastronomy.com
 site.com-microsoftonline-ondrive.ca
 site.com-onedrive-folder.com
+site.jiancai008.com
 smallyu.us.ci
 spellmarketplace.club
 spotifycareerswebsite.com
@@ -731,8 +759,10 @@ webrobt.org
 webshell.lol
 weedstealer.xyz
 wellsfargobanking.app
+whatsapp-ccd.top
 whatsapp-dp-images.in
 whatsapp-iamsuyash.vercel.app
+whatsapp-mdd.top
 whatsapp11-cnj.pages.dev
 whatsappcampaign.online
 whatsappjeni.online
@@ -746,11 +776,9 @@ wocdj.com
 wodcass.com
 woohals.com
 workstation0422.com
-worldtk-whatsapp.com.cn
 wovplaying.help
 wowowcow.dns.army/s
 wwodaghjhg.com
-www-binance-us.com
 www.100kinks.com
 www.chefstablehub.com
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
@@ -784,6 +812,5 @@ zeta-facebook.blogspot.com
 zgrongbo.com
 zh-google-chrome.com
 zh.cnw-binance.com.cn
-zoom-schedule-meeting.click
 zoorm-lives.info/zoom.us/
 zsdrt67ki834567.mypressonline.com/setting.php
