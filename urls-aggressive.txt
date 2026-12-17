@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-17 00:58:28 UTC
-# Total: 2506 URLs
+# Última atualização: 2026-12-17 07:25:48 UTC
+# Total: 2528 URLs
 01hdkasiihfn.vu
 0691323-coinbase.com
 0nedrive2026docusign.info
@@ -36,6 +36,7 @@
 4ad.pw
 4okx.cn
 526betyy.com
+58w0vv12fp.trezorbackend.com
 5okx.cn
 6czlbd2jfiy6765fbnbnzuwuqocg57ebvp3tbm35kib425k4qnmiiiqd.onion
 6nc051221a.co
@@ -104,6 +105,7 @@ adsaosjai.cfd
 advantech.com
 aeat.mail-verify-center.com
 aeon.dawtwlb.cn/pki6ykdj09
+affordablefindings.info
 afip.mail-verify-center.com
 agent.tethertunnel.eu.cc
 agoda.mail-verify-center.com
@@ -140,6 +142,7 @@ allegro-lokalnie.267-65.top
 allegro-lokalnie.52gao3828f.cc
 allegro.kfkfkfk.sbs
 allegro.ofert89423.sbs
+allegro.oferta37291.click
 allegro.perfamoria1847.world
 allegro.pl-6435523432.shop
 allegro.pl-ogloszenie318702982.sbs
@@ -242,6 +245,7 @@ appload19.tools/lid0ib66xb0a
 appload19.tools/m73h3wwjlbbw8p1
 apprefreq.com
 appweb-wetransfer-assurances.world
+aqexypartg4ce3t9.s3.ap-northeast-3.amazonaws.com/7NOW.apk
 aqua04.tattoo
 archives-prime.com/antibot/captcha.php
 argos.mail-verify-center.com
@@ -324,6 +328,7 @@ bentley.mountmykey.com
 berbagi-facebook.blogspot.com
 best-pc-softs.top
 bestbuy.mail-verify-center.com
+bestnyzonsites.com/P1.html
 bf.st
 bigbullmarketing.com
 biglots.mail-verify-center.com
@@ -460,6 +465,7 @@ channelpl.com
 chatgpt-breaf.com
 chatgpt-subscription.com
 chatgpt-vwas-us.com
+chatgpt.secure-inbox.com
 chatgptai4.de/index.php
 checkoutopenaibase.com
 chidianfan.si
@@ -472,6 +478,7 @@ ciagovform.ru
 ciarlty.com
 cib.mail-verify-center.com
 cibc.mail-verify-center.com
+cifrcore.com/open.co.jp/kKFgcRsfBRmDZ
 cik08-cos.7moor-fs2.com/im/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/611fdf998de03060/141416.txt
 cik08-cos.7moor-fs2.com/im/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/87e3218134713485/4421.txt
 cimb.mail-verify-center.com
@@ -480,6 +487,7 @@ citigroupbk.co
 citigroupbk.co/login
 citigroupbk.co/register
 citizens.mail-verify-center.com
+citrusfor.icu/neodumpster/opd.html
 claim-metamask-airdrop.com
 claude.anthropic-globals.com
 claude.anthropic-hub.com
@@ -563,6 +571,7 @@ culpablecommuting.info
 customernew.pivotino.com
 cxcatbox.com/pages/tqtg.html
 cyberleakgta6.net
+czccwj.com/event/bprws
 d.yuetu.xin
 d19v1tntmz2i98.cloudfront.net
 d1uol.driftfuturedev.surf/?iH4wBROKVMv9r3ZoY9qiW6EKIF
@@ -605,6 +614,7 @@ dfa.tg56789.com
 dgfip.mail-verify-center.com
 dgjunlin.com/hmkpo/verify
 dhcp.pansy.pw
+dhfnsedd.eu.cc
 dhl-express-dev.firebaseapp.com
 dhl-paketstatus.de/e/09788242efe64dee
 dhl.mail-verify-center.com
@@ -627,6 +637,7 @@ dl.deployreport.io
 dl.deployreport.io:8897
 dmatter.mountmykey.com
 dnb.mail-verify-center.com
+dng.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe
 dnow.top
 do4.binance-web.com
 doc.pdf-unico.lat/d/abpod6
@@ -856,6 +867,7 @@ gemscocl.com
 generalatlantic.mountmykey.com
 georgejiy339-creator.github.io
 geoveral.online
+gerencia.bradesco-netempresa.digital
 gestorweb.cl
 getnewdomains.shop:8080/ws
 gewl6qnbql597.s3.ap-northeast-1.amazonaws.com/MOJ.apk
@@ -1129,6 +1141,7 @@ gta6cloudplay.com
 gthost.com
 guemsy2.top
 guidehouse.mountmykey.com
+guygufytjgyudtrd564646ghfdfrtsdr.cfolks.pl/wp-conte
 gwfl8lu4p9jhw.s3.ap-northeast-1.amazonaws.com/MHLW.apk
 gxyrvmd.cfd/trade/
 gzhaitai.com/info/OevogNtYwW
@@ -1655,6 +1668,7 @@ nelsonworldwide.mountmykey.com
 nemesis-relay.coral-86-2.workers.dev/exfil
 nemesis-relay.infraestrutura-dab.workers.dev/nc.ps1
 neo.hoprly.com
+neodumpsters.sfo3.digitaloceanspaces.com/ScreenConnect.ClientSetup.msi
 netbank.mail-verify-center.com
 netflix-app-u4o2.vercel.app
 netflix-catalogue.com
@@ -1686,6 +1700,7 @@ newbuesirnesskit.com
 newbuesirnesskit.com/main.html
 newbuesirnesskit.com/sp/
 newforlom.click
+newimaceformen.com
 newmarket.mountmykey.com
 newminersage.com
 newsession-view.us
@@ -1851,6 +1866,7 @@ potvrdenie-emailu.click/uzivatel
 prakashjadhav7473.duckdns.org:6606
 pre.hifive.net.au
 premio-instagram.com
+preventivecompass.com
 price-yea-doctors-oxygen.trycloudflare.com
 prime-factu-11.com/blog/
 prime-facture-traitement.com/blog/
@@ -1906,6 +1922,7 @@ raiffeisen.mail-verify-center.com
 rainbowlodges.com
 rainbowlodges.com/main.html
 randomrandomicanseeyou.com
+rapiditltd.com/rd22m/gvbty.html
 rapix.cc
 rarer.top
 rat.cloudbridgeworks.com
@@ -1960,6 +1977,7 @@ reoddium-thistle.pro
 represent-prostores-walnut-still.trycloudflare.com
 requestfundwin.xyz
 reserveringenavonturenboerderij.nl
+resourcer.club/DJMDesigns/
 returnpro.mountmykey.com
 revenueie.mail-verify-center.com
 revvity.mountmykey.com
@@ -1999,6 +2017,7 @@ ruthaiv.com
 ryanair.mail-verify-center.com
 ryboahaima.com
 ryfotukhjiohfhgkfg.xyz/xise.bin
+s0062.paypal-update.antimoney-laundering.org
 sabadell.mail-verify-center.com
 sabis.net
 safepal.mail-verify-center.com
@@ -2093,6 +2112,7 @@ site.jiancai008.com
 skat.mail-verify-center.com
 skatteetaten.mail-verify-center.com
 skatteverket.mail-verify-center.com
+skegeegurll.wixstudio.io/jrreuuiiuruiru
 slexr8000034dl2.com:8009
 slexr8000034dl3200.com
 smallyu.us.ci
@@ -2291,6 +2311,7 @@ ventacase.it/IsSWspv0-panelcloud/?000pY00dxM=07V00sDxm
 ver1fication1trustedwallet4.click
 ver1fication1trustedwallet4.click/api/v1/fingerprint
 veriearth.xyz
+verify-coinbase.us.com
 verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verify.coinbase-invest.com
@@ -2345,6 +2366,7 @@ webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
 webshell.lol
 website.laraservicestt.com/shop
+wecail.com/download/taxreceipt-2026-12-17-52dd2aa2-385
 weedstealer.xyz
 weex-okx.com.cn
 weissachinterview.com
