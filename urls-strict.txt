@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-17 15:56:28 UTC
-# Total: 656 URLs
+# Última atualização: 2026-12-17 19:49:04 UTC
+# Total: 646 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -63,8 +63,6 @@ api-com.cfd
 api.aavcareer.ink
 api.cerysoi.ink
 api.failproxy.space
-api.fallgamsterb.ink
-api.gamsterb.ink
 api.globalgamingplatform.com
 api.nailproxy.space
 api.nvalt-manager.com
@@ -272,7 +270,6 @@ geoveral.online
 gerencia.bradesco-netempresa.digital
 github.com/Thaeudt-11/t/raw/main/udt.bat
 github.com/meta1-911/11thh/raw/main/MT.zip
-github.pw
 githublabs.com
 gl-inet.top:8899/api/v2/sync
 gm38duxoihbmy5o.icu
@@ -370,7 +367,6 @@ leia-santander.vercel.app
 litlesun.com
 location.pansy.pw
 login-appleid.info
-login-coinbase.net
 login-dev.instagram-services.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.m-microsoft.com
@@ -436,7 +432,6 @@ nbox48.dothome.co.kr
 netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dashboard-login.8-219-97-148.cpanel.site
-netflix-lab.vercel.app
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-updatepayment.com
 netflix-web-site-three.vercel.app
@@ -462,11 +457,9 @@ oddtoysstore.com
 ojnfndv.com
 oob.jlns.site
 ooe.myserver.com.bd
-opengraph.vip
 openseadeals.shop
 opoad.com
 oq3bsn3p59.trezorbackend.com
-outagerestored.sbs
 outlookmails.de
 overlord.milky1337.ru
 owna.loveslife.biz
@@ -520,7 +513,6 @@ searchtag.top
 searedrecipes.com
 secureapi-connect.xyz
 securefileproof.date
-serv.mevserver.cfd
 server.chatgpt-breaf.com
 setrak.com.tr/adobe/
 setupsso.com
@@ -595,12 +587,10 @@ videohostinginsort.net
 vietnam852.com
 vine-96.com
 vinted.oferta37291.click
-vinted.pl-oferta748294820.shop
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
 wapstatic--whatsapp.com
-webffoo002.cc
 webmail.glovonetwork.com
 webmail.icloud-io.com
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/

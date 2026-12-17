@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-17 15:56:28 UTC
-# Total: 859 URLs
+# Última atualização: 2026-12-17 19:49:04 UTC
+# Total: 849 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -84,8 +84,6 @@ api-com.cfd
 api.aavcareer.ink
 api.cerysoi.ink
 api.failproxy.space
-api.fallgamsterb.ink
-api.gamsterb.ink
 api.globalgamingplatform.com
 api.hotmail666.com
 api.nailproxy.space
@@ -333,7 +331,6 @@ gestorweb.cl
 ggzh-google.com.cn
 github.com/Thaeudt-11/t/raw/main/udt.bat
 github.com/meta1-911/11thh/raw/main/MT.zip
-github.pw
 githublabs.com
 gl-inet.top:8899/api/v2/sync
 gls-protect.pro
@@ -401,7 +398,6 @@ icloud-fotos.app
 icloud-io.com
 icloud.delacion.com
 icloud.you
-icloud0411.com
 img-codes-cloude.info
 img.yahool.com.cn
 info-facebook.blogspot.com
@@ -572,7 +568,6 @@ netflix-app-u4o2.vercel.app
 netflix-catalogue.com
 netflix-clown-blush.vercel.app
 netflix-dashboard-login.8-219-97-148.cpanel.site
-netflix-lab.vercel.app
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-updateinfo.com
 netflix-updatepayment.com
@@ -608,12 +603,10 @@ ojnfndv.com
 oob.jlns.site
 ooe.myserver.com.bd
 openanthropic.com
-opengraph.vip
 openseadeals.shop
 opoad.com
 oq3bsn3p59.trezorbackend.com
 orientethanol.com/htlm/linkedin.html
-outagerestored.sbs
 outlook-notifications.com
 outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-ce86e8d0d81a
 outlookmails.de
@@ -686,7 +679,6 @@ searedrecipes.com
 secureapi-connect.xyz
 securefileproof.date
 security.email-microsoft.com/diyc_smavt1av3ltaq
-serv.mevserver.cfd
 server.chatgpt-breaf.com
 setrak.com.tr/adobe/
 setupsso.com
@@ -783,7 +775,6 @@ videohostinginsort.net
 vietnam852.com
 vine-96.com
 vinted.oferta37291.click
-vinted.pl-oferta748294820.shop
 vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
 vvapi.googlemapp.com
 wahat-ipp.sa-onedrive.com
@@ -793,7 +784,6 @@ wapstatic--whatsapp.com
 web-trezor-io-start-us.vercel.app
 web3.outlook1.cc
 web5.outlook1.cc
-webffoo002.cc
 webmail.glovonetwork.com
 webmail.icloud-io.com
 webpage-edge-start-trezo.pages.dev/robots.txt/
