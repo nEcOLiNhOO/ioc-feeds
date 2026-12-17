@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-16 19:00:24 UTC
-# Total: 817 URLs
+# Última atualização: 2026-12-17 00:58:28 UTC
+# Total: 827 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -103,6 +103,7 @@ at.binance-web.com
 att-mail-107819.weeblysite.com
 att-mail-108282.square.site
 audit.bitfetch.cc
+auth-scotiabank.com
 auto.chatgptown.cn
 autoconfig.glovonetwork.com
 autoconfig.icloud-io.com
@@ -141,6 +142,7 @@ buscarmi-icloud.app
 bv.binance-web.com
 cache-provider.com
 canada.com-microsoft-onedrive.ca
+canadadaddadadadaa.github.io/https-drive.google.com-file-d-1GqM2d8Y9Z3xK4wR7vN6bH5jL0pQ8sU4t-view-usp-sharing-
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 captcha.kraken--17att.net
@@ -210,8 +212,10 @@ docusign.com.myfolder.secure-docusign.preview.smallflyingarts.net
 dofpod.com
 domae-trs.club
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
+downloads-outlook.com
 dpd-lalnira.click
 dpd-packages.club
+dpd-polnexa.com
 dr.binance-web.com
 drive-google.org
 drivewindows.com
@@ -305,6 +309,7 @@ ftp.vietnam852.com
 fudcomcheck.art
 fw.binance-web.com
 fy.binance-web.com
+g.nasfilms.com/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1714237748:1797415027005536
 g5k.xyz
 gamsterb.ink
 gar.binance-web.com
@@ -319,6 +324,7 @@ githublabs.com
 gl-inet.top:8899/api/v2/sync
 gls-protect.pro
 gm38duxoihbmy5o.icu
+google-accountrecovery.bidimensionalstudios.com
 google-advertising.co.za
 google-apk.com
 google-contacts.email
@@ -570,6 +576,7 @@ notexistswww.trezorbackend.com
 nsgggg.com
 nzsis.ru
 nzsiscontact.ru
+oauth-accounts-google.arbisoft.pk
 oddtoysstore.com
 office365.internal-alerts.com/i/d5b9af0d256f14c03ab8396a78d3687bf
 office365licensingsupport.com
@@ -728,6 +735,7 @@ update-your-paypal.com.gruposuplidores.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 us35zoom.us
+us50zoom.us
 usdt.hotmail666.com
 uspsstampcollectors.com
 uspstamps.top
@@ -751,6 +759,7 @@ vvapi.googlemapp.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
+wapstatic--whatsapp.com
 web-trezor-io-start-us.vercel.app
 web3.outlook1.cc
 webffoo002.cc
@@ -762,6 +771,7 @@ webrobt.org
 webshell.lol
 weedstealer.xyz
 wellsfargobanking.app
+whats-web-whatsapp.com
 whatsapp-ccd.top
 whatsapp-dp-images.in
 whatsapp-iamsuyash.vercel.app

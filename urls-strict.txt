@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-16 19:00:24 UTC
-# Total: 622 URLs
+# Última atualização: 2026-12-17 00:58:28 UTC
+# Total: 630 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -67,6 +67,7 @@ api.nailproxy.space
 api.nvalt-manager.com
 app-api.embervault.cc
 app-facebook.vercel.app
+app-whatsapp-hl.com
 app.googleoa.com
 app.probref.com
 app.trezorbackend.com
@@ -108,6 +109,7 @@ bugsolve.net
 bv.binance-web.com
 cache-provider.com
 canada.com-microsoft-onedrive.ca
+canadadaddadadadaa.github.io/https-drive.google.com-file-d-1GqM2d8Y9Z3xK4wR7vN6bH5jL0pQ8sU4t-view-usp-sharing-
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 captcha.kraken--17att.net
@@ -166,6 +168,7 @@ doc.pdf-unico.lat/d/abpod6
 dofpod.com
 domae-trs.club
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
+dpd-polnexa.com
 dr.binance-web.com
 drive-google.org
 drivewindows.com
@@ -249,6 +252,7 @@ ftp.vietnam852.com
 fudcomcheck.art
 fw.binance-web.com
 fy.binance-web.com
+g.nasfilms.com/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1714237748:1797415027005536
 g5k.xyz
 gamsterb.ink
 gar.binance-web.com
@@ -359,6 +363,7 @@ loofns.com
 lovefive-facebook.blogspot.com/?m=1
 lovelybake.googlecloudservices.com
 lunnar.icu
+m--whatsapp.com
 mail-verify-center.com
 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
@@ -568,6 +573,8 @@ vine-96.com
 vinted.pl-oferta748294820.shop
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
+wap--whatsapp.com
+wapstatic--whatsapp.com
 webffoo002.cc
 webmail.glovonetwork.com
 webmail.icloud-io.com
@@ -576,6 +583,7 @@ webrobt.org
 webshell.lol
 weedstealer.xyz
 wellsfargobanking.app
+whats-web-whatsapp.com
 whatsapp-ccd.top
 whatsapp-dp-images.in
 whatsapp-mdd.top

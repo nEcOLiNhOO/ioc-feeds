@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-16 19:00:24 UTC
-# Total: 2484 URLs
+# Última atualização: 2026-12-17 00:58:28 UTC
+# Total: 2506 URLs
 01hdkasiihfn.vu
 0691323-coinbase.com
 0nedrive2026docusign.info
@@ -44,6 +44,7 @@
 6nc110821hdb.co
 6nc220721.co
 73hdl2.com
+7aujo55uvg.trezorbackend.com
 7k-202.casino
 7k-427.fun
 7k-838.online
@@ -138,6 +139,7 @@ allegro-lokalni3843734831.sbs
 allegro-lokalnie.267-65.top
 allegro-lokalnie.52gao3828f.cc
 allegro.kfkfkfk.sbs
+allegro.ofert89423.sbs
 allegro.perfamoria1847.world
 allegro.pl-6435523432.shop
 allegro.pl-ogloszenie318702982.sbs
@@ -152,6 +154,7 @@ allegrolokalnie.aukcja112.shop
 allegrolokalnie.dk-oferta8047.sbs
 allegrolokalnie.id-vjfh8fh2f.rest
 allegrolokalnie.jesienne-okazj385389.cfd
+allegrolokalnie.o903221.sbs
 allegrolokalnie.o98041.sbs
 allegrolokalnie.oferty.lat
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
@@ -436,6 +439,7 @@ carelon.mountmykey.com
 carislifesciences.mountmykey.com
 carltonfields.secureappsettings.com
 casdqadca.ccwu.cc/1566df6c
+case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 catalystcr.mountmykey.com
@@ -652,6 +656,7 @@ doucuments.sbs
 downloads-outlook.com
 dpaste.com
 dpd-lalnira.click
+dpd-norvexa.com
 dpd-packages.club
 dpd-polnexa.com
 dpr.mountmykey.com
@@ -700,6 +705,7 @@ enhancetherapies.mountmykey.com
 enrolmall.com/code/vhiu/activate
 enverus.mountmykey.com
 envio19-11.duckdns.org:4782
+ep4ynxjw6j.trezorbackend.com
 epicgenetics.com
 epicgtx.com
 eprime-clients-privileges.com/white.php
@@ -790,6 +796,7 @@ fedex.mail-verify-center.com
 fedexairline.shop
 fedexsv.com
 feilong365.com/AqE3N3gpuN.ad.jp
+fg8el2lr3d.trezorbackend.com
 fidelity.mail-verify-center.com
 fifththird.mail-verify-center.com
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
@@ -836,6 +843,7 @@ gamesec.live
 gamsterb.ink
 gar.binance-web.com
 gate.mail-verify-center.com
+gb5uemmmjg.trezorbackend.com
 gdnkdl.eu.cc/files/ahfayui.eu.cc.bin
 gdt.mail-verify-center.com
 gdtrvzk.cfd/trade/
@@ -1149,6 +1157,7 @@ helpdeskregisterkey.com
 helpdesksso.com
 helpdesksynckey.com
 hermes.mail-verify-center.com
+hesenexinvest.com
 hgnklghtu.top
 hgs.mountmykey.com
 hhedn.top
@@ -1269,6 +1278,7 @@ itm.ebay.co.uk.6e960cfc01e049.de/aw/eBayISAPIdll/01KGJ6AGTEYS8VNABTAH1DE3YS/7d2a
 iudfhjiortjhiurjtshjiortsjh0ipoerwjf.com
 iudfhjiortjhiurjtshjiortsjh0ipoerwjf.com:8443
 iyegjb.cc
+j3n08irmd9.trezorbackend.com
 j7track.xyz
 janssen.mountmykey.com
 japan-wind-1.com
@@ -1340,9 +1350,12 @@ kraken-v2tor.info
 kraken.mail-verify-center.com
 kroll.mountmykey.com
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
+kuc0inlgin2.gitbook.io
 kucoin.mail-verify-center.com
 kucoinapp.pages.dev/index.html/
 kucoindeep.com
+kucoinnxlogis.gitbook.io
+kucoinprologin.gitbook.io/us
 kucoinspro.com
 kuvvaitsecure.com
 l7bcsnwc7nzr3uo.icu
@@ -1505,9 +1518,14 @@ merio.top
 mesaccesstreaming.com/captcha
 mesfilmstreamings.com/captcha
 metal.airdns.org
+metamask-walent.gitbook.io
 metamask.mail-verify-center.com
+metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
 metamaskextensionnn.gitbook.io/us
+metamaskiologii.gitbook.io/us
+metamaskrlmxten.gitbook.io
+metamasksdiohrome.gitbook.io/es
 metro.mail-verify-center.com
 metroca.mail-verify-center.com
 mexc.mail-verify-center.com
@@ -1713,6 +1731,7 @@ nwrz0h.onlinewebshop.net
 nxlydz.com/Buk55dFWJe.gunma.jp
 nzsis.ru
 nzsiscontact.ru
+o7srw0mwfm.trezorbackend.com
 oauth-accounts-google.arbisoft.pk
 oblivane.com
 oddtoysstore.com
@@ -1742,6 +1761,7 @@ openseadeals.shop
 opoad.com
 optonline49.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe
 optus.mail-verify-center.com
+oq3bsn3p59.trezorbackend.com
 orientethanol.com/htlm/linkedin.html
 otto.mail-verify-center.com
 ouegw.org.cn
@@ -1870,6 +1890,7 @@ qaveldgainatm.biz
 qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html
 qdfzmy.com/bI5CCrHmQb.music
 qdyzkj.com/open.co.jp/eecrfl
+qjou7fghqi.trezorbackend.com
 qomirel.shop/ric/index.html
 quanbiwang.com/5oGgK00Ea3.expert
 quickkitchendishes.com
@@ -2364,6 +2385,7 @@ workwithdymension.space
 wovplaying.help
 wowowcow.dns.army/s
 ws.evora.lol
+wscg45tvro.trezorbackend.com
 wwodaghjhg.com
 www.100kinks.com
 www.3z9oi6ksnc1uifi.icu
