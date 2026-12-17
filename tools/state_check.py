@@ -29,7 +29,7 @@ def list_ips(path: Path) -> set:
     out = set()
     for line in path.read_text(encoding="utf-8").splitlines():
         s = line.strip()
-        if s and not s.startswith("#"):
+        if s and not s.startswith("#") and "/" not in s:  # redes CIDR do DROP nao sao estado por IP
             out.add(str(ipaddress.ip_address(s)))
     return out
 

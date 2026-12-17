@@ -524,5 +524,12 @@
         }
       ]
     }
+  },
+  "nets": {
+    "_comment": "Redes CIDR das listas 'network' (Spamhaus DROP) publicadas por nivel. Regra: um bloco entra num nivel se esse nivel ja lista pelo menos um IP dentro do bloco (o DROP nunca qualifica sozinho, como nos IPs). allowlist, falsos-positivos e listas de exclusao sao recortados do bloco. output: 'inline' = redes no fim de ips*.txt (exige um objeto que aceite CIDR, ex.: Check Point Network Feed); 'files' = nets*.txt ao lado de cada ips*.txt (ips.txt -> nets.txt). Blocos mais largos que max_prefix sao ignorados.",
+    "enabled": true,
+    "output": "inline",
+    "max_prefix_v4": 8,
+    "max_prefix_v6": 19
   }
 }

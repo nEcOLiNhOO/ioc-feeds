@@ -250,6 +250,33 @@ class PrefixIndex:
         return i >= 0 and self._ranges[ver][i][0] <= int(ip) <= self._ranges[ver][i][1]
 
 
+def index_overlaps(idx: PrefixIndex, net) -> list:
+    """Partes de `net` cobertas por um PrefixIndex (intervalos colapsados e ordenados)."""
+    starts, ranges = idx._starts[net.version], idx._ranges[net.version]
+    lo, hi = int(net.network_address), int(net.broadcast_address)
+    cls = ipaddress.IPv4Address if net.version == 4 else ipaddress.IPv6Address
+    out = []
+    j = bisect.bisect_right(starts, hi) - 1
+    while j >= 0 and ranges[j][1] >= lo:
+        out.extend(ipaddress.summarize_address_range(cls(max(ranges[j][0], lo)), cls(min(ranges[j][1], hi))))
+        j -= 1
+    return out
+
+
+def carve_net(net, holes: list) -> list:
+    """Remove `holes` de `net` (address_exclude) e devolve as sub-redes que sobram."""
+    remaining = [net]
+    for h in holes:
+        nxt = []
+        for r in remaining:
+            if not r.overlaps(h):
+                nxt.append(r)
+            elif not r.subnet_of(h):
+                nxt.extend(r.address_exclude(h))
+        remaining = nxt
+    return list(ipaddress.collapse_addresses(remaining))
+
+
 def nets_from_strings(items) -> list:
     nets = []
     for x in items:
@@ -439,6 +466,7 @@ def collect_sources(cfg: dict, fetcher):
                 info["valid"] = len(public)
                 info["dropped_non_public"] = len(nets) - len(public)
                 networks[name] = PrefixIndex(public)
+                networks[name].blocks = public  # blocos originais (para publicar redes por nivel)
             elif role == "scored":
                 parsed = parse_scored(text)
                 info["raw"] = len(parsed)
@@ -710,6 +738,60 @@ def ptr_scan(candidates, cache: dict, fails: dict, pcfg: dict, resolver, now_ts:
 
 def kind_of(reason: str) -> str:
     return reason.split(":", 1)[0]
+
+
+def tier_networks(cfg: dict, tiers: list, results: dict, networks: dict, guards: list, tier_stats: dict) -> dict:
+    """Blocos CIDR das listas "network" (Spamhaus DROP) a publicar em cada nivel.
+
+    Mesma regra das listas de IPs: um bloco nunca qualifica sozinho. Entra num nivel se esse nivel ja lista
+    pelo menos um IP dentro do bloco (IP que cumpriu as regras do nivel, a exclusao, a persistencia, etc.).
+    O aninhamento estrito ⊂ equilibrado ⊂ agressivo herda-se dos IPs. allowlist, falsos-positivos e listas de
+    exclusao sao recortados do bloco (a parte coberta nunca e publicada). Devolve {nivel: [cidr str]}."""
+    ncfg = cfg.get("nets") or {}
+    out = {t["name"]: [] for t in tiers}
+    if not ncfg.get("enabled", False):
+        return out
+    max_v4, max_v6 = ncfg.get("max_prefix_v4", 8), ncfg.get("max_prefix_v6", 19)
+    blocks = set()
+    for idx in networks.values():
+        for b in getattr(idx, "blocks", []):
+            if b.prefixlen >= (max_v4 if b.version == 4 else max_v6):
+                blocks.add(b)
+    by_ver = {4: sorted((b for b in blocks if b.version == 4), key=lambda b: int(b.network_address)),
+              6: sorted((b for b in blocks if b.version == 6), key=lambda b: int(b.network_address))}
+    starts = {v: [int(b.network_address) for b in lst] for v, lst in by_ver.items()}
+
+    span = {v: max((b.num_addresses for b in lst), default=0) for v, lst in by_ver.items()}
+
+    def containing(ip) -> list:
+        """Blocos que contem o IP: candidatos com inicio <= IP e a menos de um bloco maximo de distancia."""
+        lst, st, x = by_ver[ip.version], starts[ip.version], int(ip)
+        i = bisect.bisect_right(st, x) - 1
+        found = []
+        while i >= 0 and st[i] > x - span[ip.version]:
+            if ip in lst[i]:
+                found.append(lst[i])
+            i -= 1
+        return found
+
+    carved_cache: dict = {}
+    for t in tiers:
+        active = set()
+        for ip_s in results[t["name"]]:
+            active.update(containing(ipaddress.ip_address(ip_s)))
+        lines, n_carved = set(), 0
+        for b in active:
+            if b not in carved_cache:
+                holes = [h for g in guards for h in index_overlaps(g, b)]
+                carved_cache[b] = (carve_net(b, holes) if holes else [b], bool(holes))
+            parts, was_carved = carved_cache[b]
+            lines.update(parts)
+            n_carved += was_carved
+        out[t["name"]] = [str(n) for n in sorted(lines, key=lambda n: (n.version, int(n.network_address), n.prefixlen))]
+        tier_stats[t["name"]]["redes"] = {"blocos_ativos": len(active), "blocos_recortados": n_carved,
+                                          "linhas": len(out[t["name"]]),
+                                          "enderecos_ipv4": sum(n.num_addresses for n in lines if n.version == 4)}
+    return out
 
 
 def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=None,
@@ -992,6 +1074,8 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
         st_stats["total"] = len(results[name])
         st_stats["em_cooldown"] = len(ts["cool"])
 
+    tier_nets = tier_networks(cfg, tiers, results, networks, [allow_idx, fp_idx, *excl.values()], tier_stats)
+
     default = next((t for t in tiers if t.get("default")), tiers[0])
     default_final = {ipaddress.ip_address(x) for x in results[default["name"]]}
     info_overlap: dict = {}
@@ -1055,6 +1139,7 @@ def build(cfg: dict, fetcher=fetch, prev_state: dict | None = None, resolver=Non
             "last_evidence": max(e[1] for e in ents) if ents else None,
         })
     stats["_details"] = details
+    stats["_nets"] = tier_nets
     return results, stats, new_state
 
 
@@ -1064,9 +1149,11 @@ def count_ip_lines(text: str) -> int:
 
 
 def previous_count(path: Path) -> int:
+    """N.o de IPs individuais do ficheiro anterior (as redes CIDR do modo "inline" nao contam)."""
     if not path.exists():
         return 0
-    return count_ip_lines(path.read_text(encoding="utf-8"))
+    return sum(1 for line in path.read_text(encoding="utf-8").splitlines()
+               if line.strip() and not line.lstrip().startswith("#") and "/" not in line)
 
 
 def migrate_v3(data: dict) -> dict:
@@ -1123,8 +1210,27 @@ def format_header(ips: list, cfg: dict, tier: dict | None = None, now: datetime.
     )
 
 
-def render_ips_file(ips: list, cfg: dict, tier: dict | None = None, now: datetime.datetime | None = None) -> str:
-    return format_header(ips, cfg, tier, now) + "".join(ip + "\n" for ip in ips)
+def render_ips_file(ips: list, cfg: dict, tier: dict | None = None, now: datetime.datetime | None = None,
+                    nets: list | None = None) -> str:
+    """Cabecalho + IPs; com `nets` (modo "inline"), as redes CIDR do DROP seguem-se aos IPs."""
+    head = format_header(ips, cfg, tier, now)
+    if nets:
+        head += (f"# Redes: {len(nets)} blocos CIDR do Spamhaus DROP com pelo menos um IP deste nível "
+                 "((c) The Spamhaus Project SLU)\n")
+    return head + "".join(ip + "\n" for ip in ips) + "".join(n + "\n" for n in (nets or []))
+
+
+def render_nets_file(nets: list, cfg: dict, tier: dict, now: datetime.datetime | None = None) -> str:
+    """Ficheiro so de redes (modo "files"): mesmo cabecalho, uma rede CIDR por linha."""
+    head = format_header([], cfg, tier, now).replace("# Lista de IPs maliciosos", "# Redes CIDR maliciosas")
+    head = re.sub(r"^# Total: .*$", f"# Total: {len(nets)} redes (Spamhaus DROP com pelo menos um IP deste nível; "
+                  "(c) The Spamhaus Project SLU)", head, flags=re.M)
+    return head + "".join(n + "\n" for n in nets)
+
+
+def nets_file_for(tier: dict) -> str:
+    """ips.txt -> nets.txt, ips-strict.txt -> nets-strict.txt (ou o campo `nets_file` do nivel)."""
+    return tier.get("nets_file") or re.sub(r"^ips", "nets", tier["file"])
 
 
 DETAILS_FILE = ROOT / "ioc-details.csv"
@@ -1338,18 +1444,28 @@ def main(argv=None) -> int:
 
     removals = stats.pop("_removals")
     details = stats.pop("_details")
+    tier_nets = stats.pop("_nets", {})
+    nets_mode = (cfg.get("nets") or {}).get("output", "inline") if (cfg.get("nets") or {}).get("enabled") else None
     if args.dry_run:
         return 0
 
     changed = []
     for t in tiers:
         path = ROOT / t["file"]
-        content = render_ips_file(results[t["name"]], cfg, t, now)
+        nets = tier_nets.get(t["name"], [])
+        content = render_ips_file(results[t["name"]], cfg, t, now, nets if nets_mode == "inline" else None)
         old_text = path.read_text(encoding="utf-8") if path.exists() else ""
         # Ignora a linha da data: so reescreve se os IPs (ou o resto do cabecalho) mudarem.
         if content_without_timestamp(old_text) != content_without_timestamp(content):
             write_atomic(path, content)
             changed.append(t["file"])
+        if nets_mode == "files":
+            npath = ROOT / nets_file_for(t)
+            ncontent = render_nets_file(nets, cfg, t, now)
+            nold = npath.read_text(encoding="utf-8") if npath.exists() else ""
+            if content_without_timestamp(nold) != content_without_timestamp(ncontent):
+                write_atomic(npath, ncontent)
+                changed.append(npath.name)
     write_atomic(DETAILS_FILE, render_details_csv(details))
     append_removals(removals, now)
     stats["falsos_positivos"]["remocoes_por_motivo"] = removal_frequency(REMOVALS_FILE, now)

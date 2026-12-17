@@ -235,6 +235,32 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(st["sources"]["drop"]["raw"], 2)
         self.assertIn("drop", a.format_header([], cfg, cfg["tiers"][0]))
 
+    def test_nets_follow_tier_ips_and_never_qualify_alone(self):
+        cfg, data = self.drop_cfg_data()
+        data["https://ipsum"] += "\n9.9.1.1\t1"     # dentro de 9.9.0.0/16 mas nao qualifica em nivel nenhum
+        cfg["nets"] = {"enabled": True, "output": "inline"}
+        res, st, _ = self.run_at(0, cfg=cfg, data=data)
+        nets = st["_nets"]
+        for t in ("strict", "balanced", "aggressive"):
+            self.assertIn("1.1.1.0/28", nets[t])     # o nivel lista IPs dentro do bloco
+            self.assertNotIn("9.9.0.0/16", nets[t])  # nenhum IP listado no bloco -> nao entra
+            self.assertEqual(st["niveis"][t]["redes"]["blocos_ativos"], 1)
+        # aninhamento herdado dos IPs
+        self.assertTrue(set(nets["strict"]) <= set(nets["balanced"]) <= set(nets["aggressive"]))
+
+    def test_nets_carve_allowlist_and_disabled_by_default(self):
+        cfg, data = self.drop_cfg_data()
+        res, st, _ = self.run_at(0, cfg=cfg, data=data)
+        self.assertEqual(st["_nets"]["balanced"], [])        # sem bloco "nets" ativo nao publica redes
+        a.ALLOW_FILE.write_text("1.1.1.1\n")
+        cfg["nets"] = {"enabled": True}
+        res, st, _ = self.run_at(0, cfg=cfg, data=data)
+        got = [ipaddress.ip_network(x) for x in st["_nets"]["balanced"]]
+        self.assertTrue(got)
+        self.assertFalse(any(ipaddress.ip_address("1.1.1.1") in n for n in got))
+        self.assertEqual(sum(n.num_addresses for n in got), 15)
+        self.assertEqual(st["niveis"]["balanced"]["redes"]["blocos_recortados"], 1)
+
     def test_network_source_failure_is_not_fatal(self):
         cfg, data = self.drop_cfg_data(drop=None)       # fetcher falha para https://drop
         res, st, _ = self.run_at(0, cfg=cfg, data=data)
@@ -762,6 +788,26 @@ class Header(unittest.TestCase):
         self.assertNotEqual(a_file, b_same)
         self.assertEqual(a.content_without_timestamp(a_file), a.content_without_timestamp(b_same))
         self.assertNotEqual(a.content_without_timestamp(a_file), a.content_without_timestamp(c_diff))
+
+    def test_render_inline_nets_and_previous_count_ignores_them(self):
+        now = datetime.datetime(2026, 12, 17, 15, 0, tzinfo=datetime.timezone.utc)
+        text = a.render_ips_file(["1.2.3.4"], self.cfg(), self.TIER, now, ["5.6.0.0/16"])
+        self.assertTrue(text.endswith("1.2.3.4\n5.6.0.0/16\n"))
+        self.assertIn("# Redes: 1 blocos", text)
+        p = Path(tempfile.mkdtemp(), "ips.txt")
+        p.write_text(text)
+        self.assertEqual(a.previous_count(p), 1)
+        nets = a.render_nets_file(["5.6.0.0/16"], self.cfg(), {**self.TIER, "file": "ips.txt"}, now)
+        self.assertEqual(a.count_ip_lines(nets), 1)
+        self.assertIn("# Total: 1 redes", nets)
+        self.assertEqual(a.nets_file_for({"file": "ips-strict.txt"}), "nets-strict.txt")
+
+    def test_carve_and_overlaps(self):
+        idx = a.PrefixIndex([ipaddress.ip_network("10.0.1.0/24")])
+        self.assertEqual(a.index_overlaps(idx, ipaddress.ip_network("10.0.0.0/22")), [ipaddress.ip_network("10.0.1.0/24")])
+        self.assertEqual(a.index_overlaps(idx, ipaddress.ip_network("10.0.4.0/22")), [])
+        parts = a.carve_net(ipaddress.ip_network("10.0.0.0/22"), [ipaddress.ip_network("10.0.1.0/24")])
+        self.assertEqual(sum(n.num_addresses for n in parts), 768)
 
     def test_count_ip_lines_skips_comments(self):
         now = datetime.datetime(2026, 12, 4, 10, 30, 0, tzinfo=UTC)
