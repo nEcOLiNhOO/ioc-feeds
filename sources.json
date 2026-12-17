@@ -524,5 +524,26 @@
         }
       ]
     }
+  },
+  "nets": {
+    "_comment": "Gerado por aggregate_nets.py -> nets-drop.txt (redes CIDR, para um objeto de rede separado no firewall). Blocos mais largos que max_prefix sao descartados; allowlist, falsos-positivos e exclusoes MISP sao recortados do bloco. Salvaguardas: min_total, max_drop, max_growth face ao ficheiro anterior.",
+    "file": "nets-drop.txt",
+    "sources": [
+      {
+        "name": "spamhaus-drop",
+        "url": "https://www.spamhaus.org/drop/drop.txt",
+        "min_entries": 500
+      },
+      {
+        "name": "spamhaus-drop-v6",
+        "url": "https://www.spamhaus.org/drop/drop_v6.json",
+        "min_entries": 10
+      }
+    ],
+    "max_prefix_v4": 8,
+    "max_prefix_v6": 19,
+    "min_total": 500,
+    "max_drop": 0.4,
+    "max_growth": 3.0
   }
 }

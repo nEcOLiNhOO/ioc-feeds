@@ -1187,8 +1187,10 @@ def preserve_urls_block(stats: dict, path: Path | None = None) -> dict:
     path = path or STATS_FILE
     try:
         old = json.loads(path.read_text(encoding="utf-8"))
-        if isinstance(old, dict) and "urls" in old:
-            stats["urls"] = old["urls"]
+        if isinstance(old, dict):
+            for key in ("urls", "redes_drop"):  # blocos escritos por aggregate_urls.py / aggregate_nets.py
+                if key in old:
+                    stats[key] = old[key]
     except (OSError, ValueError):
         pass
     return stats

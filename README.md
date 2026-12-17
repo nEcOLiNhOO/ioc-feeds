@@ -24,6 +24,7 @@ As três são **aninhadas** (estrito ⊂ equilibrado ⊂ agressivo) e têm exata
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips.txt             (equilibrado, recomendado)
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-strict.txt      (estrito)
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-aggressive.txt   (agressivo)
+https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/nets-drop.txt        (redes CIDR do Spamhaus DROP, objeto separado)
 
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls.txt             (URLs, equilibrado, recomendado)
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls-strict.txt      (URLs, estrito)
@@ -349,6 +350,20 @@ Pontos a confirmar no seu equipamento:
 
 Exceções: use [`allowlist.txt`](allowlist.txt) neste repositório (o IP nunca chega ao equipamento) e/ou a função de exceções do próprio produto.
 
+### Redes CIDR do Spamhaus DROP (`nets-drop.txt`)
+
+As listas `ips*.txt` têm só IPs individuais e usam o Spamhaus DROP apenas como confirmação. O [`nets-drop.txt`](nets-drop.txt) publica os **próprios blocos DROP** (redes sequestradas ou entregues a operações criminosas, ~1 850 blocos, ~15 milhões de endereços IPv4, mais IPv6), para bloquear toda a rede e não só os IPs que já foram vistos a atacar. É uma das listas públicas com menos falsos positivos: a Spamhaus só lista blocos que não estão sob controlo de nenhuma rede legítima.
+
+```
+https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/nets-drop.txt
+```
+
+- **Mesmo formato** das outras listas (cabeçalho `#`, depois uma rede CIDR por linha). Use-a num **objeto separado** do `ips.txt`: Check Point *Network Feed* (R81.20+; o *IoC Feed* em Custom CSV não aceita CIDR), FortiGate *Threat Feed* tipo IP, Palo Alto *EDL* tipo IP.
+- **Filtros:** só blocos públicos e não mais largos que /8 (IPv4) ou /19 (IPv6). Se um bloco intersetar a [`allowlist.txt`](allowlist.txt), o [`falsos-positivos.txt`](falsos-positivos.txt) ou uma lista de exclusão (as mesmas MISP warninglists das listas de IPs), o bloco é **recortado** e essa parte nunca é publicada. Em 17/12/2026 foram recortados 27 blocos (17 por DNS público, o resto por scanners), o que dá ~2 600 linhas.
+- **Salvaguardas:** mínimo de 500 redes, queda máxima de 40 % e crescimento máximo de 3x face ao ficheiro anterior. Se falharem, o `nets-drop.txt` anterior fica intacto e o motivo vai para `stats.json` (`redes_drop`). Este passo nunca afeta as listas de IPs.
+- Gerado por [`aggregate_nets.py`](aggregate_nets.py) no mesmo workflow, com a mesma cache HTTP (o DROP continua a ser descarregado no máximo 1x/dia). Configuração no bloco `nets` de [`sources.json`](sources.json).
+- Crédito obrigatório: Spamhaus DROP (c) The Spamhaus Project SLU ([termos](https://www.spamhaus.org/drop/terms/)).
+
 ## Utilização local
 
 ```bash
@@ -357,6 +372,7 @@ python3 aggregate.py --dry-run  # só mostra contagens
 python3 aggregate.py --force    # ignora as salvaguardas de tamanho
 python3 -m unittest -v tests/test_aggregate.py
 python3 aggregate_urls.py          # gera/atualiza as listas de URLs (--dry-run, --force)
+python3 aggregate_nets.py          # gera/atualiza nets-drop.txt (--dry-run, --force)
 python3 tools/calibrate.py --ptr  # recalcula a tabela de calibração (usa rede; demora)
 ```
 
@@ -370,6 +386,8 @@ Listas de IPs
   ips-strict.txt        nível estrito
   ips-aggressive.txt    nível agressivo
   ioc-details.csv       informativo: 1 linha por IP do nível agressivo (nível mais estrito, fontes, score IPsum, first_seen, last_evidence)
+Redes CIDR
+  nets-drop.txt         redes do Spamhaus DROP (cabeçalho # + 1 CIDR por linha), para um objeto de rede separado
 Listas de URLs
   urls.txt              nível equilibrado (recomendado): cabeçalho # + 1 URL por linha, sem esquema
   urls-strict.txt       nível estrito
@@ -380,13 +398,14 @@ Falsos positivos e exceções
   allowlist.txt              IPs/CIDRs a excluir sempre
   manual.txt                 IPs a incluir sempre
 Monitorização
-  stats.json            funil de validação (IPs e, no bloco "urls", URLs), taxas de FP e rotação da última atualização
+  stats.json            funil de validação (IPs; no bloco "urls", URLs; no bloco "redes_drop", nets-drop.txt), taxas de FP e rotação da última atualização
   history.csv           uma linha por execução (totais, rotação, remoções, % benignos, idade média)
   removals.csv          registo rotativo das remoções (IP, nível, motivo, horas listado)
 Código e configuração
   sources.json          fontes, níveis (regras de evidência, persistência), PTR, listas de exclusão e bloco "urls"
   aggregate.py          agregador das listas de IPs
   aggregate_urls.py     agregador das listas de URLs (passo separado; nunca afeta os IPs)
+  aggregate_nets.py     gera nets-drop.txt (passo separado; nunca afeta os IPs)
   tools/report_fp.py    validação e aplicação de falsos positivos (IPs e URLs) reportados por issue
   tools/calibrate.py    calibração das políticas de IPs com dados reais
   tools/state_check.py  verifica se o estado bate certo com as listas publicadas (usado na migração do estado)
