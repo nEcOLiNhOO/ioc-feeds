@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-17 15:13:30 UTC
-# Total: 2522 URLs
+# Última atualização: 2026-12-17 15:56:28 UTC
+# Total: 2524 URLs
 01hdkasiihfn.vu
 0691323-coinbase.com
 0ps52ec8.onlinewebshop.net
@@ -61,6 +61,7 @@
 9181586.shop
 9okx.cn
 a-zpoliticsurvey.com/edr
+a-zpoliticsurvey.com/edr/pathG/
 a.trezorbackend.com
 a2.xlopz.cn
 a2d.pw
@@ -1840,6 +1841,7 @@ pnc.mail-verify-center.com
 pncpinaclehelpdesk.com
 pokerdom515.fun
 pokerdom773.fun
+politicsurvey.com
 polygon.api.onfinality.io/public
 polyhub.pro
 pond.knsiyl.asia/tLyGDyhl/

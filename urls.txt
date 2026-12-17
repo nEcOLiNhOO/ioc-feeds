@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-17 15:13:30 UTC
-# Total: 848 URLs
+# Última atualização: 2026-12-17 15:56:28 UTC
+# Total: 859 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -64,6 +64,7 @@ allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
+allegrolokalnie.pl-oferta91063360.icu/oferta/wahoo-kickr-core-2-ze-zwift-cog-click/77036
 alphanoob.com
 amazon-game-online.life
 amazon-order-service.us
@@ -71,6 +72,7 @@ amazon-promo.one
 amazon-section-opal.vercel.app
 amazon-slots.buzz
 amazon-slots.digital
+amazon.162574-ledger.com
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 americanexpresstransportation.com
@@ -88,6 +90,7 @@ api.globalgamingplatform.com
 api.hotmail666.com
 api.nailproxy.space
 api.nvalt-manager.com
+api.rorun.org/v1/session
 app-api.embervault.cc
 app-facebook.vercel.app
 app-whatsapp-hl.com
@@ -99,6 +102,7 @@ appleid-icloudmac.com
 appleinc-support.info
 appweb-wetransfer-assurances.world
 aqua04.tattoo
+aramazon.yachts
 asiscontact.ru
 asisgov.ru
 ask.shurimaster.com
@@ -212,6 +216,7 @@ dist-cdn.net
 dnow.top
 do4.binance-web.com
 doc.pdf-unico.lat/d/abpod6
+docs-ledgrr-eng.square.site
 docusign.com.myfolder.secure-docusign.preview.smallflyingarts.net
 dofpod.com
 domae-trs.club
@@ -311,6 +316,7 @@ fnamazon.com
 fotos-icloud.info
 freescanonline.com
 ft.binance-web.com
+ftp.jiancai008.com
 ftp.vietnam852.com
 fudcomcheck.art
 fw.binance-web.com
@@ -698,6 +704,7 @@ site.com-onedrive-folder.com
 site.jiancai008.com
 smallyu.us.ci
 spellmarketplace.club
+spotify.162574-ledger.com
 spotifycareerswebsite.com
 spotifypremiummodapk.com.co
 src.img-codes-cloude.info
@@ -726,6 +733,7 @@ supporte-icloud.com
 swatantradisha.com/xxx/xfinity/
 swiftops7.com
 swissnet711911.top
+syncm.eu.cc/Microsoft-account-locked-ja.html
 t229849-coinbase.com
 t4-kraken.com
 taiyan8866jituan.com
@@ -743,6 +751,7 @@ trezo.shop
 trezoorr--thego.gitbook.io/us
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev/robots.txt/
+tronecan.io
 truegamefishing.com
 tthcsslread21.cc
 tunishopia.tn
@@ -773,6 +782,7 @@ version.ydns.eu
 videohostinginsort.net
 vietnam852.com
 vine-96.com
+vinted.oferta37291.click
 vinted.pl-oferta748294820.shop
 vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
 vvapi.googlemapp.com
@@ -782,6 +792,7 @@ wap--whatsapp.com
 wapstatic--whatsapp.com
 web-trezor-io-start-us.vercel.app
 web3.outlook1.cc
+web5.outlook1.cc
 webffoo002.cc
 webmail.glovonetwork.com
 webmail.icloud-io.com

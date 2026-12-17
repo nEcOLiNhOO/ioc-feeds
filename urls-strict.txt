@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-17 15:13:30 UTC
-# Total: 649 URLs
+# Última atualização: 2026-12-17 15:56:28 UTC
+# Total: 656 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -48,6 +48,7 @@ allegro-lokalni3843734831.sbs
 allegro.oferta37291.click
 allegro.pl-6435523432.shop
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
+allegrolokalnie.pl-oferta91063360.icu/oferta/wahoo-kickr-core-2-ze-zwift-cog-click/77036
 alphanoob.com
 amazon-game-online.life
 amazon-order-service.us
@@ -67,6 +68,7 @@ api.gamsterb.ink
 api.globalgamingplatform.com
 api.nailproxy.space
 api.nvalt-manager.com
+api.rorun.org/v1/session
 app-api.embervault.cc
 app-facebook.vercel.app
 app-whatsapp-hl.com
@@ -168,6 +170,7 @@ dist-cdn.net
 dnow.top
 do4.binance-web.com
 doc.pdf-unico.lat/d/abpod6
+docs-ledgrr-eng.square.site
 dofpod.com
 domae-trs.club
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
@@ -254,6 +257,7 @@ flippingscriptelaine.xyz
 florabrocuisine.com
 freescanonline.com
 ft.binance-web.com
+ftp.jiancai008.com
 ftp.vietnam852.com
 fudcomcheck.art
 fw.binance-web.com
@@ -551,6 +555,7 @@ support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
 swiftops7.com
 swissnet711911.top
+syncm.eu.cc/Microsoft-account-locked-ja.html
 t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
@@ -563,6 +568,7 @@ trdenizmobilekayit.vercel.app
 trezo.shop
 trezoorr--thego.gitbook.io/us
 trezor-io--guide-us.pages.dev/robots.txt/
+tronecan.io
 truegamefishing.com
 tthcsslread21.cc
 turfchokehold.info
@@ -588,6 +594,7 @@ version.ydns.eu
 videohostinginsort.net
 vietnam852.com
 vine-96.com
+vinted.oferta37291.click
 vinted.pl-oferta748294820.shop
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
