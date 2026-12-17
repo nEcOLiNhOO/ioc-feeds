@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-17 19:49:04 UTC
-# Total: 646 URLs
+# Última atualização: 2026-12-17 23:41:47 UTC
+# Total: 660 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -14,6 +14,7 @@
 3-trustwallet.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3gi8r.sbs
+3t3n2qscv2.trezorbackend.com
 3z4.xyz
 45.156.87.102.sslip.io/s
 4ad.pw
@@ -31,6 +32,7 @@ a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
 aawwf.hkg.bcebos.com/shiade/A03.bin
+account.hopkintrusted-onedrive.com
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.search.er.in
 activatepasskey.com
@@ -47,6 +49,7 @@ allegro-lokalni383247288.sbs
 allegro-lokalni3843734831.sbs
 allegro.oferta37291.click
 allegro.pl-6435523432.shop
+allegrolokalnie.oferta37291.click/dewalt-dcn890n-xj-akumulatorowa/ayyc8w9rmgn2
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 allegrolokalnie.pl-oferta91063360.icu/oferta/wahoo-kickr-core-2-ze-zwift-cog-click/77036
 alphanoob.com
@@ -86,8 +89,10 @@ att-mail-108282.square.site
 audit.bitfetch.cc
 autoconfig.glovonetwork.com
 autoconfig.icloud-io.com
+autologon.hopkintrusted-onedrive.com
 aztechires.online
 b.000445.com
+b739aeshoodaifaequof.6e24xohngookahabeewu.paypal-recovery-limited-account-centre.airbnbb.de
 baroihamachi1-dev.github.io/update-facebook/
 basequill9.com
 bbvalues.uk
@@ -298,6 +303,7 @@ hesenexinvest.com
 hitchinson6.com
 home-suite-trezor-io.pages.dev/robots.txt/
 homehearthcooks.com
+hopkintrusted-onedrive.com
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -327,6 +333,7 @@ iot.pansy.pw
 ipfly.supbox.xyz
 itau-cassino.com
 itau-snowy.vercel.app
+itauuruguay.netlify.app
 iyegjb.cc
 j3n08irmd9.trezorbackend.com
 jiancai008.com
@@ -454,12 +461,14 @@ nzsis.ru
 nzsiscontact.ru
 o7srw0mwfm.trezorbackend.com
 oddtoysstore.com
+office.hopkintrusted-onedrive.com
 ojnfndv.com
 oob.jlns.site
 ooe.myserver.com.bd
 openseadeals.shop
 opoad.com
 oq3bsn3p59.trezorbackend.com
+outlook.hopkintrusted-onedrive.com
 outlookmails.de
 overlord.milky1337.ru
 owna.loveslife.biz
@@ -497,6 +506,7 @@ randomrandomicanseeyou.com
 rarer.top
 ratedbronzecrafts.com
 rbxprime.vip
+react.hopkintrusted-onedrive.com
 recipebistro.com
 recover-paypal-p73809.com
 redjaxfire.com
@@ -572,6 +582,7 @@ updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 uspsstampcollectors.com
 uspstamps.top
+uswhjasri7.trezorbackend.com
 v0-rebrand-to-coinbase.vercel.app
 v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
@@ -587,6 +598,7 @@ videohostinginsort.net
 vietnam852.com
 vine-96.com
 vinted.oferta37291.click
+vn3hg.hopkintrusted-onedrive.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
@@ -598,6 +610,7 @@ webrobt.org
 webshell.lol
 weedstealer.xyz
 wellsfargobanking.app
+wellsfargopayments.com
 whats-web-whatsapp.com
 whatsapp-ccd.top
 whatsapp-dp-images.in
@@ -646,6 +659,7 @@ yfcnamcdu.com
 yummyhomebase.com
 yumrecipebox.com
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
+ywnjb.hopkintrusted-onedrive.com
 zdazs.com
 zeta-facebook.blogspot.com
 zgrongbo.com

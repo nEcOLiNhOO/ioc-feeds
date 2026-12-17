@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-17 19:49:04 UTC
-# Total: 2531 URLs
+# Última atualização: 2026-12-17 23:41:47 UTC
+# Total: 2544 URLs
 01hdkasiihfn.vu
 0691323-coinbase.com
 0ps52ec8.onlinewebshop.net
@@ -60,6 +60,7 @@
 8okx.cn
 8skw.com
 8x7973.com
+8zk31smwmh.trezorbackend.com
 9181586.shop
 9okx.cn
 a-zpoliticsurvey.com/edr
@@ -98,6 +99,7 @@ admin.google-amazon-ultraman.cc
 admin.santandercitas.com
 admins-booking.vercel.app
 adobegivesthanks.com
+adobepdfronline.lat
 ador.n3ws.net
 ador.n3ws.net/api/ws/
 adorefashionaccessories.com
@@ -149,6 +151,7 @@ allegrolokalne.nebulaoffers.sbs
 allegrolokalnie.6710014.cc
 allegrolokalnie.93418283717218181.sbs
 allegrolokalnie.allegro-lokalni3843734831.sbs
+allegrolokalnie.aukcja-74526142.cfd/oferta/quad-suzuki-polaris-atp-330/13582
 allegrolokalnie.aukcja112.shop
 allegrolokalnie.dk-oferta8047.sbs
 allegrolokalnie.jesienne-okazj385389.cfd
@@ -673,6 +676,7 @@ drive.google.com/file/d/invoice_202610.pdf
 drive.google.com/uc?export=download&id=1AtTd3y5K6ala-9Bw_N5TY0F8xM2aYqkT
 drivewindows.com
 dropboxpdf.com
+dropboxpdf.com/Paspoort_M_Weijzig_uittreksel_handelsregister_08129259_8-10-2025_engels.pdf.pif
 dtefbcee.buttonapebaby.com
 dtek.info
 dtvpp42hfuyb2.cloudfront.net
@@ -1220,6 +1224,7 @@ icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
 icloud-io.com
+icloud-maps.ec-apple.com
 icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
@@ -1590,6 +1595,7 @@ modahealth.mountmykey.com
 modanisa.com
 modaycalzadofemenino.com/fukuoku
 moggydaytrainer.com
+mondialtransporteur.com
 monerohash.com:3333
 monjaro-amazon.com
 monzo.mail-verify-center.com
@@ -2016,12 +2022,15 @@ sabadell.mail-verify-center.com
 sabis.net
 safepal.mail-verify-center.com
 sagawa-exp10g.club
+sagawa-expalm.club
 sagawa-expcpo.club
 sagawa-expduc.club
 sagawa-expg6b.club
 sagawa-expigl.club
 sagawa-expiin.club
 sagawa-expntc.club
+sagawa-expqnf.club
+sagawa-expxgh.club
 sagefoundry.live
 salarisanatate.com
 salvador.ba.gov.br
@@ -2147,6 +2156,7 @@ strineofpeacec.com/main.html
 stroke120.com/7yuoZHL9Rs.xhtml
 stryker.mountmykey.com
 suarhprqy.com
+subwayman82.duckdns.org
 subwayman82.duckdns.org:8020
 subwayman82.duckdns.org:8030
 sue-wellsfargo.com
@@ -2214,6 +2224,7 @@ terumobct.mountmykey.com
 tesco.mail-verify-center.com
 testssl.sh
 tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion
+tg.deviceauthorize.com/267ba914ef0cbaf898054f097745b81e
 thegrillbible.com
 thymeslipway.live
 tlschssl22read.cc
@@ -2277,6 +2288,7 @@ ur.aouhewo.cfd
 us-trezr-start.pages.dev/robots.txt/
 us35zoom.us
 us50zoom.us
+us54zoom.us
 usaa.mail-verify-center.com
 usablelife.mountmykey.com
 usaidexposed.org
@@ -2380,6 +2392,7 @@ whats-web-whatsapp.com
 whatsapp-ccd.top
 whatsapp-dp-images.in
 whatsapp-iamsuyash.vercel.app
+whatsapp-india.com
 whatsapp-mdd.top
 whatsapp11-cnj.pages.dev
 whatsappcampaign.online

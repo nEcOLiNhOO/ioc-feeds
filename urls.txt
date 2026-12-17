@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-17 19:49:04 UTC
-# Total: 849 URLs
+# Última atualização: 2026-12-17 23:41:47 UTC
+# Total: 872 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -15,6 +15,7 @@
 3-trustwallet.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3gi8r.sbs
+3t3n2qscv2.trezorbackend.com
 3z4.xyz
 45.156.87.102.sslip.io/s
 4ad.pw
@@ -35,6 +36,7 @@ a6c.binance-web.com
 aawwf.hkg.bcebos.com/shiade/A03.bin
 abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html?hl=en/
 account-o365.office365.lab.cybersecure.vip
+account.hopkintrusted-onedrive.com
 account.outlook.lab.cybersecure.vip
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
@@ -51,11 +53,13 @@ adorefashionaccessories.com
 ads-edge.com
 ai.binance-web.com
 ai.stacklab.bid
+ai021.openanthropic.com
 akc.binance-web.com
 alibabamobaile.ir
 allegro-lokalni383247288.sbs
 allegro-lokalni3843734831.sbs
 allegro-lokalnie.267-65.top
+allegro-lokalnie.oreon.sbs
 allegro.oferta37291.click
 allegro.perfamoria1847.world
 allegro.pl-6435523432.shop
@@ -63,6 +67,8 @@ allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
+allegrolokalnie.oferta37291.click/dewalt-dcn890n-xj-akumulatorowa/ayyc8w9rmgn2
+allegrolokalnie.oreon.sbs
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 allegrolokalnie.pl-oferta91063360.icu/oferta/wahoo-kickr-core-2-ze-zwift-cog-click/77036
 alphanoob.com
@@ -112,8 +118,11 @@ auth-scotiabank.com
 auto.chatgptown.cn
 autoconfig.glovonetwork.com
 autoconfig.icloud-io.com
+autologon.hopkintrusted-onedrive.com
+avolut-google.sso-auth-login.net
 aztechires.online
 b.000445.com
+b739aeshoodaifaequof.6e24xohngookahabeewu.paypal-recovery-limited-account-centre.airbnbb.de
 bankofamericatreasury.info
 baroihamachi1-dev.github.io/update-facebook/
 basequill9.com
@@ -381,6 +390,7 @@ hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
 homehearthcooks.com
+hopkintrusted-onedrive.com
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -397,6 +407,7 @@ icloud-finm.com
 icloud-fotos.app
 icloud-io.com
 icloud.delacion.com
+icloud.map-findmy-signin.live
 icloud.you
 img-codes-cloude.info
 img.yahool.com.cn
@@ -422,6 +433,7 @@ ipfly.supbox.xyz
 itau-cassino.com
 itau-snowy.vercel.app
 itau.granometrics.io
+itauuruguay.netlify.app
 iyegjb.cc
 j3n08irmd9.trezorbackend.com
 jiancai008.com
@@ -483,6 +495,7 @@ lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
 loofns.com
+looks.openanthropic.com
 lovefive-facebook.blogspot.com/?m=1
 lovelybake.googlecloudservices.com
 lunnar.icu
@@ -597,6 +610,7 @@ nzsiscontact.ru
 o7srw0mwfm.trezorbackend.com
 oauth-accounts-google.arbisoft.pk
 oddtoysstore.com
+office.hopkintrusted-onedrive.com
 office365.internal-alerts.com/i/d5b9af0d256f14c03ab8396a78d3687bf
 office365licensingsupport.com
 ojnfndv.com
@@ -608,6 +622,7 @@ opoad.com
 oq3bsn3p59.trezorbackend.com
 orientethanol.com/htlm/linkedin.html
 outlook-notifications.com
+outlook.hopkintrusted-onedrive.com
 outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-ce86e8d0d81a
 outlookmails.de
 overlord.milky1337.ru
@@ -618,6 +633,7 @@ page-instagram.vercel.app
 paimon.alldata.cc
 passkeyhelpdesk.com
 passkeyportal.com
+paypal-security-center.com.christchapel.org.ng
 paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com
 paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu
 paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com
@@ -657,6 +673,7 @@ randomrandomicanseeyou.com
 rarer.top
 ratedbronzecrafts.com
 rbxprime.vip
+react.hopkintrusted-onedrive.com
 recipebistro.com
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
@@ -695,6 +712,7 @@ site.com-microsoftonline-ondrive.ca
 site.com-onedrive-folder.com
 site.jiancai008.com
 smallyu.us.ci
+speakfun.openanthropic.com
 spellmarketplace.club
 spotify.162574-ledger.com
 spotifycareerswebsite.com
@@ -715,6 +733,7 @@ support-konto-netflix.com/antibot/captcha.php
 support-netflix-konto.com
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support.google.com.search.er.in
+support.hopkintrusted-onedrive.com
 support.microsoftonline-sharepoint.online
 support.mobassistance.com
 support.trezorbackend.com
@@ -760,6 +779,7 @@ us50zoom.us
 usdt.hotmail666.com
 uspsstampcollectors.com
 uspstamps.top
+uswhjasri7.trezorbackend.com
 v0-rebrand-to-coinbase.vercel.app
 v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
@@ -776,6 +796,7 @@ vietnam852.com
 vine-96.com
 vinted.oferta37291.click
 vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
+vn3hg.hopkintrusted-onedrive.com
 vvapi.googlemapp.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
@@ -792,6 +813,7 @@ webrobt.org
 webshell.lol
 weedstealer.xyz
 wellsfargobanking.app
+wellsfargopayments.com
 whats-web-whatsapp.com
 whatsapp-ccd.top
 whatsapp-dp-images.in
@@ -845,6 +867,7 @@ ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token
 yummyhomebase.com
 yumrecipebox.com
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
+ywnjb.hopkintrusted-onedrive.com
 z-facebook.blogspot.com
 zdazs.com
 zeta-facebook.blogspot.com
