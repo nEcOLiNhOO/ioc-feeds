@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-17 07:25:48 UTC
-# Total: 846 URLs
+# Última atualização: 2026-12-17 15:13:30 UTC
+# Total: 848 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -18,6 +18,7 @@
 3z4.xyz
 45.156.87.102.sslip.io/s
 4ad.pw
+58w0vv12fp.trezorbackend.com
 6nc051221a.co
 6nc051221c.co
 6nc060821.co
@@ -55,6 +56,7 @@ alibabamobaile.ir
 allegro-lokalni383247288.sbs
 allegro-lokalni3843734831.sbs
 allegro-lokalnie.267-65.top
+allegro.oferta37291.click
 allegro.perfamoria1847.world
 allegro.pl-6435523432.shop
 allegro.support24h.app
@@ -122,7 +124,6 @@ bill-netflix-dashboard-account.03-022-22-000.cpanel.site
 binance-register.blogspot.com
 binance-trends.com
 binanceii.com
-binanceviplevel.com
 binancezhongwenguanwangdd.org.cn/udjs.js
 bleakmidnight.com
 blog.ww6.icloudhelp.com
@@ -155,6 +156,7 @@ cdm.binance-web.com
 centre-google.com
 chatgpt-breaf.com
 chatgpt-vwas-us.com
+chatgpt.secure-inbox.com
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ciagovform.ru
@@ -229,7 +231,6 @@ dwp.binance-web.com
 dxsw.cc
 dy.binance-web.com
 ebay-app.com
-ebay-globalmall.vip
 ebay-seller-center-managedpayments.vercel.app
 ebaybroadway.com
 ee.binance-web.com
@@ -321,6 +322,7 @@ gar.binance-web.com
 gb5uemmmjg.trezorbackend.com
 gemscocl.com
 geoveral.online
+gerencia.bradesco-netempresa.digital
 gestorweb.cl
 ggzh-google.com.cn
 github.com/Thaeudt-11/t/raw/main/udt.bat
@@ -369,6 +371,7 @@ hardener33.opik.net
 hawkinsinc.microsoft-alerts.org
 help.kraken-tor.co.com
 help.trezorbackend.com
+hesenexinvest.com
 hitchinson6.com
 hk-whatsapp-live.com
 hk-whatsapp-now.com
@@ -433,7 +436,6 @@ klarnaplayes.shop
 klenna.top
 knal2wa.com
 konfdsv.com
-kora-office365.com
 kraken--17att.net
 kraken-cc.com
 kraken-v2tor.info

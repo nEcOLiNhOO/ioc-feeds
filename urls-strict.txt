@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-17 07:25:48 UTC
-# Total: 643 URLs
+# Última atualização: 2026-12-17 15:13:30 UTC
+# Total: 649 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -17,6 +17,7 @@
 3z4.xyz
 45.156.87.102.sslip.io/s
 4ad.pw
+58w0vv12fp.trezorbackend.com
 6nc051221a.co
 6nc051221c.co
 6nc060821.co
@@ -31,7 +32,6 @@ a2d.pw
 a6c.binance-web.com
 aawwf.hkg.bcebos.com/shiade/A03.bin
 accounts.binanceuz.co/ru/login/password
-accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
 activatepasskey.com
 adeccohr-jobs.com
@@ -45,6 +45,7 @@ ai.stacklab.bid
 akc.binance-web.com
 allegro-lokalni383247288.sbs
 allegro-lokalni3843734831.sbs
+allegro.oferta37291.click
 allegro.pl-6435523432.shop
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 alphanoob.com
@@ -264,6 +265,7 @@ gar.binance-web.com
 gb5uemmmjg.trezorbackend.com
 gemscocl.com
 geoveral.online
+gerencia.bradesco-netempresa.digital
 github.com/Thaeudt-11/t/raw/main/udt.bat
 github.com/meta1-911/11thh/raw/main/MT.zip
 github.pw
@@ -272,6 +274,7 @@ gl-inet.top:8899/api/v2/sync
 gm38duxoihbmy5o.icu
 google-apk.com
 google-drive-jp.com
+googleapps.lk
 googleepkay.com
 googleeppay.com
 googleeptay.com
@@ -290,6 +293,7 @@ gskill.cfd
 hardener33.opik.net
 help.kraken-tor.co.com
 help.trezorbackend.com
+hesenexinvest.com
 hitchinson6.com
 home-suite-trezor-io.pages.dev/robots.txt/
 homehearthcooks.com
@@ -339,6 +343,9 @@ kraken--17att.net
 kraken-cc.com
 kraken-v2tor.info
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
+kuc0inlgin2.gitbook.io
+kucoinnxlogis.gitbook.io
+kucoinprologin.gitbook.io/us
 kucoinspro.com
 l7bcsnwc7nzr3uo.icu
 l9t.xyz
@@ -380,7 +387,6 @@ mail.epicgtx.com
 mail.icloud-io.com
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.outlookmails.de
-mail.swift-hsbc.com
 mailgoogle.app
 mainsearchtools.com
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
