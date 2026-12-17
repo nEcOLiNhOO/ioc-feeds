@@ -100,16 +100,6 @@ jobs:
         continue-on-error: true
         run: python3 aggregate_urls.py
 
-      - name: Gerar redes CIDR (Spamhaus DROP)
-        # Passo independente (como o das URLs): gera nets-drop.txt e NUNCA afeta as listas de IPs. Usa a cache
-        # HTTP (o DROP continua a ser descarregado no maximo 1x/dia). Se uma salvaguarda disparar, o
-        # nets-drop.txt anterior fica intacto e o motivo vai para stats.json (redes_drop.estado/motivo).
-        id: nets
-        continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: python3 aggregate_nets.py
-
       - name: Guardar cache HTTP
         uses: actions/cache/save@v6
         with:
@@ -132,7 +122,6 @@ jobs:
         run: |
           git add ips.txt ips-strict.txt ips-aggressive.txt
           git add urls.txt urls-strict.txt urls-aggressive.txt 2>/dev/null || true
-          git add nets-drop.txt 2>/dev/null || true
           if git diff --cached --quiet; then
             if [ "$(date -u +%H)" != "03" ]; then
               echo "Sem alteracoes de IPs nem de URLs."
@@ -147,7 +136,7 @@ jobs:
           count() { grep -cvE '^[[:space:]]*(#|$)' "$1" || true; }
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: atualiza listas (equilibrado $(count ips.txt), estrito $(count ips-strict.txt), agressivo $(count ips-aggressive.txt); URLs $(count urls.txt)/$(count urls-strict.txt)/$(count urls-aggressive.txt); redes $(count nets-drop.txt)) $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git commit -m "chore: atualiza listas (equilibrado $(count ips.txt), estrito $(count ips-strict.txt), agressivo $(count ips-aggressive.txt); URLs $(count urls.txt)/$(count urls-strict.txt)/$(count urls-aggressive.txt)) $(date -u +'%Y-%m-%d %H:%M UTC')"
           git pull --rebase
           git push
 

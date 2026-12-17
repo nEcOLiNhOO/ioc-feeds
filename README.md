@@ -24,7 +24,6 @@ As três são **aninhadas** (estrito ⊂ equilibrado ⊂ agressivo) e têm exata
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips.txt             (equilibrado, recomendado)
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-strict.txt      (estrito)
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/ips-aggressive.txt   (agressivo)
-https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/nets-drop.txt        (redes CIDR do Spamhaus DROP, objeto separado)
 
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls.txt             (URLs, equilibrado, recomendado)
 https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/urls-strict.txt      (URLs, estrito)
@@ -103,7 +102,7 @@ O IPsum **já agrega** o blocklist.de, o CINS Army, o Emerging Threats `compromi
 - blocklist.de (48 h), CINS Army e ET são usados **apenas como confirmação ao vivo** (o IP está lá *agora*, não só num snapshot diário do IPsum) e **nunca somam votos**;
 - **Fontes desligadas e revalidação imediata**: uma fonte com `"enabled": false` deixa de contar (não entra no cabeçalho `# Fontes:` nem no número de fontes OK). Se tiver também `"retired": true`, essa lista é descarregada só para saber que IPs eram seus: um IP listado dessa fonte que **não** qualifica hoje com as fontes restantes (em nenhum nível) perde a tolerância e sai **nesta** execução, com o motivo `fonte-retirada:<fonte>` em `removals.csv` (sem cooldown). Se outras fontes ainda o qualificam pelas regras normais, mantém-se. Se não for possível descarregar a fonte desligada, nada é revalidado e aplica-se a tolerância normal. Foi assim que o Feodo Tracker foi retirado em 09/12/2026.
 - o IPsum é rejeitado se o cabeçalho indicar mais de 72 h (lista desatualizada) ou tiver menos de 50 000 entradas;
-- o **Spamhaus DROP** (blocos de rede sequestrados ou entregues a operações criminosas) entra como **mais uma confirmação**, igual a um feed ao vivo: um IP que o IPsum já reporta e que está dentro de um bloco DROP ganha 1 confirmação. Os blocos **nunca são expandidos** em IPs nem publicados (as listas continuam a ter só IPs individuais) e um IP que só está no DROP, sem o IPsum o ver, **nunca entra**. Decisão: o DROP não qualifica um IP sozinho porque é uma lista de redes (milhões de endereços, a maioria sem atividade observada); como confirmação é muito fiável, porque a Spamhaus só lista blocos que não estão sob controlo de nenhuma rede legítima.
+- o **Spamhaus DROP** (blocos de rede sequestrados ou entregues a operações criminosas) entra como **mais uma confirmação**, igual a um feed ao vivo: um IP que o IPsum já reporta e que está dentro de um bloco DROP ganha 1 confirmação. Os blocos **nunca são expandidos** em IPs e um IP que só está no DROP, sem o IPsum o ver, **nunca entra**. Com o bloco `nets` ativo, os próprios blocos são publicados por nível com a mesma lógica (ver [Redes CIDR do Spamhaus DROP por nível](#redes-cidr-do-spamhaus-drop-por-nível)). Decisão: o DROP não qualifica um IP sozinho porque é uma lista de redes (milhões de endereços, a maioria sem atividade observada); como confirmação é muito fiável, porque a Spamhaus só lista blocos que não estão sob controlo de nenhuma rede legítima.
 
 Nota honesta: as listas subjacentes também partilham sensores e dados entre si; a independência total não existe em listas públicas.
 
@@ -340,7 +339,7 @@ Exemplos (resumo; os nomes dos menus e as opções variam com a versão, confirm
 | **Fortinet FortiGate** | *Security Fabric → External Connectors → Threat Feeds*, tipo *IP Address*, com o URL da lista | Texto simples, um IP por linha; as linhas que começam por `#` são comentários ([documentação](https://docs.fortinet.com/document/fortigate/latest/administration-guide/9463/external-feeds)). Depois use o feed como origem/destino numa política. |
 | **Palo Alto Networks** | *Objects → External Dynamic Lists*, tipo *IP List*, com o URL da lista | Um IP por linha. Antes de bloquear, veja na firewall se há entradas ignoradas ([guia de formato](https://docs.paloaltonetworks.com/network-security/security-policy/administration/objects/external-dynamic-lists/formatting-guidelines-for-an-external-dynamic-list)). |
 | **pfSense / OPNsense** | *Firewall → Aliases*, tipo *URL Table (IPs)*, com o URL da lista e um intervalo de atualização | Alias atualizado periodicamente, usado numa regra de bloqueio ([documentação pfSense](https://docs.netgate.com/pfsense/en/latest/firewall/aliases-types.html)). |
-| **Check Point** | *Threat Prevention → Indicators → New IoC Feed*; formato *Custom CSV* com `value:1`, `type:ip` e comentário `#` ([sk132193](https://support.checkpoint.com/results/sk/sk132193)) | Suportado a partir do R80.30. Os IoC Feeds de IP são aplicados de forma *stateless* (também no tráfego de retorno); se não for isso que quer, use objetos *Network Feed* na rulebase. |
+| **Check Point** | Com redes DROP inline: *Objects → Network Feed*, formato *Flat List*, tipo *IP Address*, ignorar `#`. Sem redes (ou `nets.output: files`): *Threat Prevention → Indicators → New IoC Feed*; formato *Custom CSV* com `value:1`, `type:ip` e comentário `#` ([sk132193](https://support.checkpoint.com/results/sk/sk132193)) | Suportado a partir do R80.30. Os IoC Feeds de IP são aplicados de forma *stateless* (também no tráfego de retorno); se não for isso que quer, use objetos *Network Feed* na rulebase. |
 | **SIEM** (Splunk, Elastic, Microsoft Sentinel, ...) | Importar o URL/ficheiro como *lookup* / *watchlist* de IPs, ignorando as linhas `#`, e cruzar com os logs | Para deteção e correlação, sem bloquear. O [`ioc-details.csv`](ioc-details.csv) dá o contexto de cada IP (nível, fontes, datas). |
 
 Pontos a confirmar no seu equipamento:
@@ -350,19 +349,19 @@ Pontos a confirmar no seu equipamento:
 
 Exceções: use [`allowlist.txt`](allowlist.txt) neste repositório (o IP nunca chega ao equipamento) e/ou a função de exceções do próprio produto.
 
-### Redes CIDR do Spamhaus DROP (`nets-drop.txt`)
+### Redes CIDR do Spamhaus DROP por nível
 
-As listas `ips*.txt` têm só IPs individuais e usam o Spamhaus DROP apenas como confirmação. O [`nets-drop.txt`](nets-drop.txt) publica os **próprios blocos DROP** (redes sequestradas ou entregues a operações criminosas, ~1 850 blocos, ~15 milhões de endereços IPv4, mais IPv6), para bloquear toda a rede e não só os IPs que já foram vistos a atacar. É uma das listas públicas com menos falsos positivos: a Spamhaus só lista blocos que não estão sob controlo de nenhuma rede legítima.
+Além dos IPs, cada nível publica os **blocos do Spamhaus DROP** onde esse nível já tem atividade, para bloquear a rede sequestrada inteira e não só os IPs vistos a atacar. A regra segue a dos IPs: o DROP **nunca qualifica nada sozinho**.
 
-```
-https://raw.githubusercontent.com/nEcOLiNhOO/ioc-feeds/main/nets-drop.txt
-```
-
-- **Mesmo formato** das outras listas (cabeçalho `#`, depois uma rede CIDR por linha). Use-a num **objeto separado** do `ips.txt`: Check Point *Network Feed* (R81.20+; o *IoC Feed* em Custom CSV não aceita CIDR), FortiGate *Threat Feed* tipo IP, Palo Alto *EDL* tipo IP.
-- **Filtros:** só blocos públicos e não mais largos que /8 (IPv4) ou /19 (IPv6). Se um bloco intersetar a [`allowlist.txt`](allowlist.txt), o [`falsos-positivos.txt`](falsos-positivos.txt) ou uma lista de exclusão (as mesmas MISP warninglists das listas de IPs), o bloco é **recortado** e essa parte nunca é publicada. Em 17/12/2026 foram recortados 27 blocos (17 por DNS público, o resto por scanners), o que dá ~2 600 linhas.
-- **Salvaguardas:** mínimo de 500 redes, queda máxima de 40 % e crescimento máximo de 3x face ao ficheiro anterior. Se falharem, o `nets-drop.txt` anterior fica intacto e o motivo vai para `stats.json` (`redes_drop`). Este passo nunca afeta as listas de IPs.
-- Gerado por [`aggregate_nets.py`](aggregate_nets.py) no mesmo workflow, com a mesma cache HTTP (o DROP continua a ser descarregado no máximo 1x/dia). Configuração no bloco `nets` de [`sources.json`](sources.json).
-- Crédito obrigatório: Spamhaus DROP (c) The Spamhaus Project SLU ([termos](https://www.spamhaus.org/drop/terms/)).
+- **Regra:** um bloco DROP entra num nível se esse nível **já lista pelo menos um IP dentro do bloco** (IP que cumpriu as regras de evidência, a exclusão, o PTR e a persistência desse nível). O aninhamento estrito ⊂ equilibrado ⊂ agressivo herda-se dos IPs.
+- **Recorte:** se um bloco intersetar a [`allowlist.txt`](allowlist.txt), o [`falsos-positivos.txt`](falsos-positivos.txt) ou uma lista de exclusão, essa parte é retirada do bloco e nunca publicada. Blocos mais largos que /8 (IPv4) ou /19 (IPv6) são ignorados.
+- **Medido a 17/12/2026:** estrito 76 blocos (429 linhas após recorte, ~126 000 endereços), equilibrado 77 (430 linhas), agressivo 99 (466 linhas). Contagens atuais em [`stats.json`](stats.json) (`niveis.<nível>.redes`).
+- **Onde ficam** (`nets.output` em [`sources.json`](sources.json)):
+  - `inline` (por omissão): no fim de cada `ips*.txt`, depois dos IPs, com uma linha `# Redes:` no cabeçalho. Um só link por nível, mas o objeto tem de aceitar CIDR: Check Point **Network Feed** (o IoC Feed em Custom CSV não aceita CIDR), FortiGate Threat Feed, Palo Alto EDL.
+  - `files`: ficheiros `nets*.txt` ao lado de cada lista (`ips.txt` → `nets.txt`, `ips-strict.txt` → `nets-strict.txt`), para quem usa o IoC Feed e quer as redes noutro objeto.
+- As salvaguardas de tamanho e o estado contam só IPs; as linhas CIDR não entram nessas contagens.
+- `nets.enabled: false` desliga a publicação das redes (o DROP continua a contar como confirmação).
+- Crédito: Spamhaus DROP (c) The Spamhaus Project SLU ([termos](https://www.spamhaus.org/drop/terms/)).
 
 ## Utilização local
 
@@ -372,7 +371,6 @@ python3 aggregate.py --dry-run  # só mostra contagens
 python3 aggregate.py --force    # ignora as salvaguardas de tamanho
 python3 -m unittest -v tests/test_aggregate.py
 python3 aggregate_urls.py          # gera/atualiza as listas de URLs (--dry-run, --force)
-python3 aggregate_nets.py          # gera/atualiza nets-drop.txt (--dry-run, --force)
 python3 tools/calibrate.py --ptr  # recalcula a tabela de calibração (usa rede; demora)
 ```
 
@@ -382,12 +380,10 @@ Apenas biblioteca standard do Python 3.10+.
 
 ```
 Listas de IPs
-  ips.txt               nível equilibrado (recomendado): cabeçalho # + 1 IP por linha
+  ips.txt               nível equilibrado (recomendado): cabeçalho # + 1 IP por linha (+ redes DROP no fim, modo inline)
   ips-strict.txt        nível estrito
   ips-aggressive.txt    nível agressivo
   ioc-details.csv       informativo: 1 linha por IP do nível agressivo (nível mais estrito, fontes, score IPsum, first_seen, last_evidence)
-Redes CIDR
-  nets-drop.txt         redes do Spamhaus DROP (cabeçalho # + 1 CIDR por linha), para um objeto de rede separado
 Listas de URLs
   urls.txt              nível equilibrado (recomendado): cabeçalho # + 1 URL por linha, sem esquema
   urls-strict.txt       nível estrito
@@ -398,14 +394,13 @@ Falsos positivos e exceções
   allowlist.txt              IPs/CIDRs a excluir sempre
   manual.txt                 IPs a incluir sempre
 Monitorização
-  stats.json            funil de validação (IPs; no bloco "urls", URLs; no bloco "redes_drop", nets-drop.txt), taxas de FP e rotação da última atualização
+  stats.json            funil de validação (IPs e, no bloco "urls", URLs), taxas de FP e rotação da última atualização
   history.csv           uma linha por execução (totais, rotação, remoções, % benignos, idade média)
   removals.csv          registo rotativo das remoções (IP, nível, motivo, horas listado)
 Código e configuração
   sources.json          fontes, níveis (regras de evidência, persistência), PTR, listas de exclusão e bloco "urls"
   aggregate.py          agregador das listas de IPs
   aggregate_urls.py     agregador das listas de URLs (passo separado; nunca afeta os IPs)
-  aggregate_nets.py     gera nets-drop.txt (passo separado; nunca afeta os IPs)
   tools/report_fp.py    validação e aplicação de falsos positivos (IPs e URLs) reportados por issue
   tools/calibrate.py    calibração das políticas de IPs com dados reais
   tools/state_check.py  verifica se o estado bate certo com as listas publicadas (usado na migração do estado)

@@ -46,5 +46,13 @@ class StateCheck(unittest.TestCase):
         self.assertTrue(any("balanced: nivel ausente" in e for e in errors))
 
 
+
+class ListIps(unittest.TestCase):
+    def test_skips_inline_cidr_lines(self):
+        p = Path(tempfile.mkdtemp(), "ips.txt")
+        p.write_text("# c\n1.1.1.1\n5.6.0.0/16\n", encoding="utf-8")
+        self.assertEqual(sc.list_ips(p), {"1.1.1.1"})
+
+
 if __name__ == "__main__":
     unittest.main()
