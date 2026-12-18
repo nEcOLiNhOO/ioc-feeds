@@ -2,9 +2,10 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-18 05:39:26 UTC
-# Total: 659 URLs
+# Última atualização: 2026-12-18 13:02:25 UTC
+# Total: 664 URLs
 0691323-coinbase.com
+07srw0mwfm.trezorbackend.com
 13d.pw
 1688360.cc
 1688360.cc/track.js
@@ -29,6 +30,7 @@
 8skw.com
 8zk31smwmh.trezorbackend.com
 a.trezorbackend.com
+a0auth.com
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
@@ -44,6 +46,7 @@ adobepdfronline.lat
 ador.n3ws.net
 adorefashionaccessories.com
 ads-edge.com
+afsdsa.com
 ai.binance-web.com
 ai.stacklab.bid
 akc.binance-web.com
@@ -178,6 +181,7 @@ docs-ledgrr-eng.square.site
 dofpod.com
 domae-trs.club
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
+dpbhe6zypq.trezorbackend.com
 dpd-norvexa.com
 dpd-polnexa.com
 dr.binance-web.com
@@ -265,7 +269,6 @@ ftp.vietnam852.com
 fudcomcheck.art
 fw.binance-web.com
 fy.binance-web.com
-g.nasfilms.com/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1714237748:1797415027005536
 g5k.xyz
 gamsterb.ink
 gar.binance-web.com
@@ -278,6 +281,7 @@ github.com/meta1-911/11thh/raw/main/MT.zip
 githublabs.com
 gl-inet.top:8899/api/v2/sync
 gm38duxoihbmy5o.icu
+google-accountrecovery.bidimensionalstudios.com
 google-apk.com
 google-drive-jp.com
 googleapps.lk
@@ -550,6 +554,7 @@ support-barclays-inc.info
 support-coinbase-help.vercel.app
 support-konto-netflix.com/antibot/captcha.php
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
+support-wallet-ledger-live-logincdn.vercel.app
 support.google.com.search.er.in
 support.microsoftonline-sharepoint.online
 support.mobassistance.com

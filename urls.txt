@@ -2,9 +2,10 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-18 05:39:26 UTC
-# Total: 875 URLs
+# Última atualização: 2026-12-18 13:02:25 UTC
+# Total: 879 URLs
 0691323-coinbase.com
+07srw0mwfm.trezorbackend.com
 13d.pw
 1688360.cc
 1688360.cc/track.js
@@ -31,6 +32,7 @@
 8skw.com
 8zk31smwmh.trezorbackend.com
 a.trezorbackend.com
+a0auth.com
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
@@ -53,6 +55,7 @@ adobepdfronline.lat
 ador.n3ws.net
 adorefashionaccessories.com
 ads-edge.com
+afsdsa.com
 ai.binance-web.com
 ai.stacklab.bid
 ai021.openanthropic.com
@@ -131,6 +134,7 @@ basequill9.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
 best-pc-softs.top
+betterhomeorganization.com/xfinity/
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
@@ -230,6 +234,7 @@ dofpod.com
 domae-trs.club
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
 downloads-outlook.com
+dpbhe6zypq.trezorbackend.com
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
@@ -245,7 +250,6 @@ dxsw.cc
 dy.binance-web.com
 ebay-app.com
 ebay-seller-center-managedpayments.vercel.app
-ebaybroadway.com
 ee.binance-web.com
 eil786npto9u5bq.icu
 ekmt.tw
@@ -329,7 +333,6 @@ ftp.vietnam852.com
 fudcomcheck.art
 fw.binance-web.com
 fy.binance-web.com
-g.nasfilms.com/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1714237748:1797415027005536
 g5k.xyz
 gamsterb.ink
 gar.binance-web.com
@@ -444,6 +447,7 @@ joinalephzero.online
 jp.videoyyy.com
 js-static.world
 jszjissd.ph-whatsapp.com
+kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
 kidscollage128.live
 kiingxross.com
@@ -735,6 +739,7 @@ support-coinbase-help.vercel.app
 support-konto-netflix.com/antibot/captcha.php
 support-netflix-konto.com
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
+support-wallet-ledger-live-logincdn.vercel.app
 support.google.com.search.er.in
 support.hopkintrusted-onedrive.com
 support.microsoftonline-sharepoint.online
@@ -778,7 +783,6 @@ update-your-paypal.com.gruposuplidores.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 us35zoom.us
-us50zoom.us
 us54zoom.us
 usdt.hotmail666.com
 uspsstampcollectors.com
