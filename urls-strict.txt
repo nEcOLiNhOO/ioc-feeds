@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-18 18:15:52 UTC
-# Total: 663 URLs
+# Última atualização: 2026-12-18 22:12:49 UTC
+# Total: 672 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -165,6 +165,7 @@ d35htktbyt7nxc.cloudfront.net
 daili.n3ws.net
 dailychefrecipe.com
 de.binance-web.com
+delivery-js-static.com
 developdatum.com
 dfa.tg56789.com
 dhcp.pansy.pw
@@ -315,6 +316,7 @@ hunkoufer.com
 hunoenwf.com
 hunslfa.com
 i.jiancai008.com
+i.vietnam852.com
 icloud-a-in.com
 icloud-io.com
 icloud.delacion.com
@@ -343,6 +345,7 @@ joinalephzero.ink
 joinalephzero.online
 jp.videoyyy.com
 js-static.world
+js-staticdelivery.com
 kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
 kidscollage128.live
@@ -353,8 +356,10 @@ konfdsv.com
 kraken--17att.net
 kraken-cc.com
 kraken-v2tor.info
+kraken.plat-forme.com/app/connexion
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kuc0inlgin2.gitbook.io
+kucoin.org.in
 kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io/us
 kucoinspro.com
@@ -419,6 +424,7 @@ microsoft-vpshosting.com
 microsoft.enterprisesupportcenter.com/?k=pQTn2VZ
 microsoft.updata.net.cn
 microsoftjk.eu.org
+microsoftsafety.com
 microsoftsignin.azurewebsites.net
 minernewage.com
 mirror-google.com
@@ -466,6 +472,7 @@ o7srw0mwfm.trezorbackend.com
 oddtoysstore.com
 office.hopkintrusted-onedrive.com
 ojnfndv.com
+omnirbx.cc
 oob.jlns.site
 ooe.myserver.com.bd
 openseadeals.shop
@@ -474,6 +481,7 @@ oq3bsn3p59.trezorbackend.com
 outlook.hopkintrusted-onedrive.com
 outlookmails.de
 overlord.milky1337.ru
+owa.trezorbackend.com
 owna.loveslife.biz
 p55abnw2pnsz0bo.icu
 paimon.alldata.cc
@@ -570,6 +578,7 @@ tefhvibe.com
 thegrillbible.com
 tlschssl22read.cc
 top.service-host.icu
+topadi.com
 travel-js-ns.beer
 trdenizmobilekayit.vercel.app
 trezo.shop

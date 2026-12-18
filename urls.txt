@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-18 18:15:52 UTC
-# Total: 879 URLs
+# Última atualização: 2026-12-18 22:12:49 UTC
+# Total: 894 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -121,6 +121,7 @@ att-mail-107819.weeblysite.com
 att-mail-108282.square.site
 audit.bitfetch.cc
 auth-scotiabank.com
+authaccess-control.com
 auto.chatgptown.cn
 autoconfig.glovonetwork.com
 autoconfig.icloud-io.com
@@ -218,6 +219,7 @@ daili.n3ws.net
 dailychefrecipe.com
 de-paypal-sec.com
 de.binance-web.com
+delivery-js-static.com
 developdatum.com
 dfa.tg56789.com
 dhcp.pansy.pw
@@ -404,6 +406,7 @@ hunkoufer.com
 hunoenwf.com
 hunslfa.com
 i.jiancai008.com
+i.vietnam852.com
 ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
@@ -430,6 +433,8 @@ instagramfollowersfake.blogspot.com
 instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
 internet-speed-check.com
+intesa365erix.net
+intesa365erixai.com
 inv2bullish.xyz
 io-trezostarts.pages.dev/robots.txt/
 iot.pansy.pw
@@ -445,6 +450,7 @@ joinalephzero.ink
 joinalephzero.online
 jp.videoyyy.com
 js-static.world
+js-staticdelivery.com
 jszjissd.ph-whatsapp.com
 kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
@@ -458,8 +464,10 @@ konfdsv.com
 kraken--17att.net
 kraken-cc.com
 kraken-v2tor.info
+kraken.plat-forme.com/app/connexion
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kuc0inlgin2.gitbook.io
+kucoin.org.in
 kucoinapp.pages.dev/index.html/
 kucoindeep.com
 kucoinnxlogis.gitbook.io
@@ -557,6 +565,7 @@ microsoft.updata.net.cn
 microsoft365businessbasic.com
 microsoft365updates.com
 microsoftjk.eu.org
+microsoftsafety.com
 microsoftsignin.azurewebsites.net
 minernewage.com
 mirror-google.com
@@ -619,6 +628,7 @@ office.hopkintrusted-onedrive.com
 office365.internal-alerts.com/i/d5b9af0d256f14c03ab8396a78d3687bf
 office365licensingsupport.com
 ojnfndv.com
+omnirbx.cc
 oob.jlns.site
 ooe.myserver.com.bd
 openanthropic.com
@@ -632,6 +642,7 @@ outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-
 outlookmails.de
 overlord.milky1337.ru
 ovh.chatgptuser.cloud
+owa.trezorbackend.com
 owna.loveslife.biz
 p55abnw2pnsz0bo.icu
 page-instagram.vercel.app
@@ -691,6 +702,7 @@ rkbot.houtzkvaternik.workers.dev
 roblox-account.com
 roblox.com.sy/users/5307849914/profile
 roro2016.linkpc.net
+russia-icloud.com
 ruthaiv.com
 samplel-ks6yxvur5-instagramm.vercel.app
 saque-instagram.com
@@ -724,6 +736,7 @@ spellmarketplace.club
 spotify.162574-ledger.com
 spotifycareerswebsite.com
 spotifypremiummodapk.com.co
+spotifyzonepro-dl.fwh.is
 src.img-codes-cloude.info
 ss-web.whatsappapk.org
 static.docs-helper.top
@@ -764,6 +777,7 @@ tefhvibe.com
 thegrillbible.com
 tlschssl22read.cc
 top.service-host.icu
+topadi.com
 travel-js-ns.beer
 trdenizmobilekayit.vercel.app
 trezo.shop
@@ -830,6 +844,7 @@ whatsapp11-cnj.pages.dev
 whatsappcampaign.online
 whatsappjeni.online
 whatsappsd.com
+whatsappseprint.shop
 whatsappzen.com
 whoowc.com
 windows-ledger-live.typedream.app

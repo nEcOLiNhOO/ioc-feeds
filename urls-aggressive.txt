@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-18 18:15:52 UTC
-# Total: 2380 URLs
+# Última atualização: 2026-12-18 22:12:49 UTC
+# Total: 2374 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 0ps52ec8.onlinewebshop.net
@@ -115,6 +115,7 @@ ai.binance-web.com
 ai.lofy.cloud
 ai.stacklab.bid
 ai021.openanthropic.com
+aidkit.org
 airbnb.mail-verify-center.com
 airc.cn
 airconalgarve.com/ftx
@@ -144,7 +145,6 @@ allegrolokalnie.93418283717218181.sbs
 allegrolokalnie.allegro-lokalni3843734831.sbs
 allegrolokalnie.aukcja-74526142.cfd/oferta/quad-suzuki-polaris-atp-330/13582
 allegrolokalnie.aukcja112.shop
-allegrolokalnie.dk-oferta8047.sbs
 allegrolokalnie.jesienne-okazj385389.cfd
 allegrolokalnie.o903221.sbs
 allegrolokalnie.o98041.sbs
@@ -414,7 +414,6 @@ cayenne.to/threads/1025-breached-st-database-leak
 cc-okx.net.cn
 cc-okx.sh.cn
 ccb.mail-verify-center.com
-cctv-update.top
 cdm.binance-web.com
 cdn-gmail.com
 cdn.luuserjup.live
@@ -1107,6 +1106,7 @@ hogantyading.com
 hogantyading.com/sp/
 home-suite-trezor-io.pages.dev/robots.txt/
 homehearthcooks.com
+honolulu.gov
 hopkintrusted-onedrive.com
 hor.kaitorinihon.jp
 horizonlauncher.net
@@ -1213,8 +1213,6 @@ jfrszvm.cfd/auth/
 jiancai008.com
 jinankaitai.com
 jjcux-2a02-4780-c-85c7--1.run.pinggy-free.link/boot
-jlrsyii.vu/9307edf8d92d
-jlrsyii.vu/EPtzz34567876yzzz./index.php
 johnlewis.mail-verify-center.com
 joinalephzero.ink
 joinalephzero.online
@@ -1740,7 +1738,6 @@ pre.hifive.net.au
 premio-instagram.com
 premium-soldier-eur-paperback.trycloudflare.com
 preventivecompass.com
-price-yea-doctors-oxygen.trycloudflare.com
 prime-factu-11.com/blog/
 prime-facture-traitement.com/blog/
 prime-restitution.com/blog/
@@ -1749,8 +1746,6 @@ prims-facturations.com
 privatel11ayer.com
 programovanit.com/main.html
 progrillguide.com
-promoedescontos.com/produto/5432143
-propdoculincoolbid.icu/Container/
 protect47.org
 protectedviewer.linkpc.net
 protrack.neeco.com
@@ -1773,7 +1768,6 @@ qantas.mail-verify-center.com
 qatar.mail-verify-center.com
 qaveldgainatm.biz
 qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html
-qdfzmy.com/bI5CCrHmQb.music
 qdyzkj.com/open.co.jp/eecrfl
 qjou7fghqi.trezorbackend.com
 qomirel.shop/ric/index.html
@@ -2052,7 +2046,6 @@ swiftops7.com
 swissnet711911.top
 synb5ygfhwvuth3po6jg24dd5ngbiftqftfea5phvv4yuqew2kqbebid.onion
 syncm.eu.cc/Microsoft-account-locked-ja.html
-systemd.cfd
 szd-psi.vercel.app/iMIS_Mobile_Verification_Approval_Issues_Details(.)iso
 szzhenhaowei.com/web/mojh.do
 t.me/Office_Log365_Bot
@@ -2080,6 +2073,7 @@ testssl.sh
 tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion
 tg.deviceauthorize.com/267ba914ef0cbaf898054f097745b81e
 thegrillbible.com
+thiverval-grignon.com
 tinyurl.com/pdx68
 tinyurl.com/udm121026
 tlschssl22read.cc
@@ -2243,7 +2237,6 @@ whatsjsme.com
 whisperingjessie.com/ftx
 wholesomedirect.com
 whoowc.com
-willywonkaschocolatefactory.top
 windows-ledger-live.typedream.app
 winterproof.center
 wise-transfer.com
@@ -2366,6 +2359,7 @@ zerion.mail-verify-center.com
 zeta-facebook.blogspot.com
 zgrongbo.com
 zh-google-chrome.com
+zh.ch/de/baudirektion.html
 zh.cnw-binance.com.cn
 zhz-binance.com.cn
 zinsmehrmorketse.net
