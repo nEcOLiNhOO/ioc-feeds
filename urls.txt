@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-17 23:41:47 UTC
-# Total: 872 URLs
+# Última atualização: 2026-12-18 05:39:26 UTC
+# Total: 875 URLs
 0691323-coinbase.com
 13d.pw
 1688360.cc
@@ -29,6 +29,7 @@
 838328-coinbase.com
 888317.xyz
 8skw.com
+8zk31smwmh.trezorbackend.com
 a.trezorbackend.com
 a2.xlopz.cn
 a2d.pw
@@ -48,6 +49,7 @@ admin.google-amazon-tesla.com
 admin.google-amazon-ultraman.cc
 admin.santandercitas.com
 adobegivesthanks.com
+adobepdfronline.lat
 ador.n3ws.net
 adorefashionaccessories.com
 ads-edge.com
@@ -56,7 +58,6 @@ ai.stacklab.bid
 ai021.openanthropic.com
 akc.binance-web.com
 alibabamobaile.ir
-allegro-lokalni383247288.sbs
 allegro-lokalni3843734831.sbs
 allegro-lokalnie.267-65.top
 allegro-lokalnie.oreon.sbs
@@ -67,6 +68,7 @@ allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
+allegrolokalnie.aukcja-74526142.cfd/oferta/quad-suzuki-polaris-atp-330/13582
 allegrolokalnie.oferta37291.click/dewalt-dcn890n-xj-akumulatorowa/ayyc8w9rmgn2
 allegrolokalnie.oreon.sbs
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
@@ -171,7 +173,6 @@ chatgpt.secure-inbox.com
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ciagovform.ru
-claim-metamask-airdrop.com
 claude.anthropic-globals.com
 claude.anthropic-hub.com
 claudehr.anthropic-globals.com
@@ -406,6 +407,7 @@ icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
 icloud-io.com
+icloud-maps.ec-apple.com
 icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
@@ -724,6 +726,7 @@ steamcommunity.ing
 steuerquimica.cl
 storageprofiler.com
 suarhprqy.com
+subwayman82.duckdns.org
 sue-wellsfargo.com
 support-apple.help
 support-appleld.info
@@ -776,6 +779,7 @@ updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 us35zoom.us
 us50zoom.us
+us54zoom.us
 usdt.hotmail666.com
 uspsstampcollectors.com
 uspstamps.top
@@ -815,10 +819,9 @@ weedstealer.xyz
 wellsfargobanking.app
 wellsfargopayments.com
 whats-web-whatsapp.com
-whatsapp-ccd.top
 whatsapp-dp-images.in
 whatsapp-iamsuyash.vercel.app
-whatsapp-mdd.top
+whatsapp-india.com
 whatsapp11-cnj.pages.dev
 whatsappcampaign.online
 whatsappjeni.online
