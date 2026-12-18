@@ -2,7 +2,7 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-18 13:02:25 UTC
+# Última atualização: 2026-12-18 18:15:52 UTC
 # Total: 879 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
@@ -46,6 +46,7 @@ accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
 acct-goog1e.com
 activatepasskey.com
+add-tx2-kraken.com
 adeccohr-jobs.com
 admin.google-amazon-tesla.com
 admin.google-amazon-ultraman.cc
@@ -59,9 +60,9 @@ afsdsa.com
 ai.binance-web.com
 ai.stacklab.bid
 ai021.openanthropic.com
+akalabar.com.br/securedocs/open.adobe.html
 akc.binance-web.com
 alibabamobaile.ir
-allegro-lokalni3843734831.sbs
 allegro-lokalnie.267-65.top
 allegro-lokalnie.oreon.sbs
 allegro.oferta37291.click
@@ -129,7 +130,6 @@ aztechires.online
 b.000445.com
 b739aeshoodaifaequof.6e24xohngookahabeewu.paypal-recovery-limited-account-centre.airbnbb.de
 bankofamericatreasury.info
-baroihamachi1-dev.github.io/update-facebook/
 basequill9.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
@@ -164,7 +164,6 @@ canada.com-microsoft-onedrive.ca
 canadadaddadadadaa.github.io/https-drive.google.com-file-d-1GqM2d8Y9Z3xK4wR7vN6bH5jL0pQ8sU4t-view-usp-sharing-
 capcha-cloudflareflash.com
 capcha-cloudflash.com
-captcha.kraken--17att.net
 captcha.kraken-cc.com
 case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
@@ -684,6 +683,7 @@ recipebistro.com
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 redjaxfire.com
+referencement-google-gratuit.com
 remboursement-confirmation-vinted.bolt.host
 reoddium-thistle.pro
 reserveringenavonturenboerderij.nl
@@ -700,6 +700,7 @@ schubert-kamphausen.de/bankofamerica/?entity=28139406
 searchtag.top
 searedrecipes.com
 secureapi-connect.xyz
+securedsupport-coinbase.com
 securefileproof.date
 security.email-microsoft.com/diyc_smavt1av3ltaq
 server.chatgpt-breaf.com
@@ -752,7 +753,6 @@ supporte-icloud.com
 swatantradisha.com/xxx/xfinity/
 swiftops7.com
 swissnet711911.top
-syncm.eu.cc/Microsoft-account-locked-ja.html
 t229849-coinbase.com
 t4-kraken.com
 taiyan8866jituan.com

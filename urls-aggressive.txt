@@ -2,9 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-18 13:02:25 UTC
-# Total: 2397 URLs
-01hdkasiihfn.vu
+# Última atualização: 2026-12-18 18:15:52 UTC
+# Total: 2380 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 0ps52ec8.onlinewebshop.net
@@ -50,9 +49,6 @@
 6nc220721.co
 73hdl2.com
 7aujo55uvg.trezorbackend.com
-7k-202.casino
-7k-427.fun
-7k-838.online
 7okx.cn
 7sb5ygowkggxwi4foynm2jrn5u0ucdxu.lambda-url.ap-northeast-1.on.aws/MYNA
 7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion
@@ -132,7 +128,6 @@ aldogroup.com
 alibaba.mail-verify-center.com
 alibabamobaile.ir
 aliexpress.mail-verify-center.com
-allegro-lokalni3843734831.sbs
 allegro-lokalnie.267-65.top
 allegro-lokalnie.oreon.sbs
 allegro.kfkfkfk.sbs
@@ -159,7 +154,6 @@ allegrolokalnie.oreon.sbs
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 allegrolokalnie.pl-oferta91063360.icu/oferta/wahoo-kickr-core-2-ze-zwift-cog-click/77036
 allegrolokalnie.pl-ogloszezenie1248911.shop
-allegrolokalnie.prod24.top
 alphanoob.com
 amazon-6aa.pages.dev
 amazon-game-online.life
@@ -259,6 +253,7 @@ asrqd.com/fukuoku
 assetmaplewood.com
 assurance-career-coordinated-cohen.trycloudflare.com
 at.binance-web.com
+atacar.sh
 ato.mail-verify-center.com
 att-mail-107819.weeblysite.com
 att-mail-108282.square.site
@@ -267,6 +262,7 @@ audit.bitfetch.cc
 aurelio-store.cfd
 auspost.mail-verify-center.com
 auth-scotiabank.com
+authaccess-control.com
 auto.chatgptown.cn
 autoc.net/captcha.php
 autoc.net/captcha.php?verify=1
@@ -280,7 +276,6 @@ avciemlak.net/dhl/login.htm
 avolut-google.sso-auth-login.net
 axinn.secureappsettings.com
 axisbankcreditcards.com
-azino777-784.fun
 aztechires.online
 azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion
 b.000445.com
@@ -294,7 +289,6 @@ bankofamericatreasury.info
 bankwest.mail-verify-center.com
 barclays.mail-verify-center.com
 barclayshelpdeskchat.com
-baroihamachi1-dev.github.io/update-facebook/
 basequill9.com
 bbiqianbaoapp.com.cn
 bbva.mail-verify-center.com
@@ -408,7 +402,6 @@ cancel-renew-sub.com
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 capitalone.mail-verify-center.com
-captcha.kraken--17att.net
 captcha.kraken-cc.com
 card.zzshu.pro
 cardapioweb.com
@@ -519,6 +512,7 @@ customernew.pivotino.com
 cvshealth.com
 cxcatbox.com/pages/tqtg.html
 cyberleakgta6.net
+czcaaacca.ccwu.cc/dbe2baf2
 czccwj.com/event/bprws
 d.yuetu.xin
 d19v1tntmz2i98.cloudfront.net
@@ -542,7 +536,6 @@ de-paypal-sec.com
 de.binance-web.com
 de.vpn-magren.digital
 debt-concern.com
-deck-luck.com
 defegggeg.com
 deliveroo.mail-verify-center.com
 delivery-js-static.com
@@ -608,8 +601,6 @@ dollar.mail-verify-center.com
 domae-trs.club
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
 dontcry.lat
-doocsf.nyc3.digitaloceanspaces.com/docu/DocuSign_Setup.msi
-doocsf.nyc3.digitaloceanspaces.com/docu/index.html
 doordash.mail-verify-center.com
 dordola.com
 doucuments.sbs
@@ -665,7 +656,6 @@ ep4ynxjw6j.trezorbackend.com
 epicgenetics.com
 epicgtx.com
 eprime-clients-privileges.com/white.php
-er.zgzj.eu.cc
 erfgvse.eu.cc
 erotiksatv.eu.cc
 ertyhj.com/fukuoku
@@ -817,6 +807,7 @@ gewl6qnbql597.s3.ap-northeast-1.amazonaws.com/MOJ.apk
 ggzh-google.com.cn
 gigarush.com/ftx
 github.com/BoardCrawler/robloxteammate-loader/archive/refs/heads/main.zip
+github.com/Phantom-C2
 github.com/Thaeudt-11/t/raw/main/udt.bat
 github.com/appInstallercloud/docusigninstaller/releases/download/v9.0.6/Docusign.bat
 github.com/appcloudinstaller/Docusign/releases/download/v4.9.0/Docusign.bat
@@ -1184,6 +1175,8 @@ instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
 institutoinfantil.com.br/wp-admin/acrbtinstall.html
 internet-speed-check.com
+intesa365erix.net
+intesa365erixai.com
 intesasanpaolo.mail-verify-center.com
 inv2026121010651.zip
 inv2bullish.xyz
@@ -1274,9 +1267,11 @@ kraken--17att.net
 kraken-cc.com
 kraken-v2tor.info
 kraken.mail-verify-center.com
+kraken.plat-forme.com/app/connexion
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kuc0inlgin2.gitbook.io
 kucoin.mail-verify-center.com
+kucoin.org.in
 kucoinapp.pages.dev/index.html/
 kucoindeep.com
 kucoinnxlogis.gitbook.io
@@ -1287,7 +1282,6 @@ kuhl.com
 kuvvaitsecure.com
 l7bcsnwc7nzr3uo.icu
 l9t.xyz
-la121.fun
 lalaks.com
 lamz34cyea25fkfqhn5533gg4ghmf2jwardzhwb4qs453syjy46o3xyd.onion
 larasel5.com
@@ -1327,6 +1321,7 @@ libertyshoppe.com
 libgyjka.top
 lichun168.com/1M7C9IhpvL.gr.jp
 lifemerovia.com
+lifestylevaluepoint.info
 link.m365cloud-microsoft.com
 linkedin-verificatio-oknf.bolt.host
 links.githubsecure.com
@@ -1414,7 +1409,6 @@ mailgoogle.app
 mainsearchtools.com
 malwrhunterteamvisualcreates3.s3.us-east-1.amazonaws.com
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
-manlivep.org
 map.hopkinstrusted-onedrive.com
 marksandspencer.mail-verify-center.com
 mastergrillhub.com
@@ -1432,7 +1426,6 @@ medvyplaty.com
 meet-googlee46347975696.pages.dev
 meet-googlee7823629056.pages.dev
 megabizarro.net
-mellstroy190.fun
 meraksoul.com/docv/Adobe_Installer.html
 mercadolibre.mail-verify-center.com
 mercadonagpt-pt.fyi
@@ -1482,6 +1475,7 @@ microsoftjk.eu.org
 microsoftonlne.com
 microsoftrecover.com
 microsoftreset.com
+microsoftsafety.com
 microsoftsignin.azurewebsites.net
 mijn.overheid.berichtenbox.nl.bc1qqxg2n52zmawfxer0sqmlv5wfulcm08r5edqf4u.psrsteels.com/berichtenbox.html?ongel
 milawz.sfiegy.surf
@@ -1513,7 +1507,6 @@ mopsteam.app
 morganlewis.legal-setup.com
 morganstanley.mail-verify-center.com
 morrisons.mail-verify-center.com
-mostbet508.fun
 moyanpro.com/pass/eweq/entry
 mpmjs.com
 mrmoney-docs.com
@@ -1605,7 +1598,6 @@ newforlom.click
 newimaceformen.com
 newminersage.com
 newocean.sfo3.digitaloceanspaces.com
-nexs.my
 nexs.my/api/client/
 nexs.my/p/fda29c2d0d9e988aeae5dc888df4909f.bin
 nexs.my/ws
@@ -1614,6 +1606,7 @@ nhis.wuaze.com
 nike.mail-verify-center.com
 nimbuskeep.com
 nimbuskeep.com/api/bootstrap
+ninanesrandfar.com/main.html
 nishpay-help.freehosting.dev
 njau4mnf7nk23u2pxp56pjibdu0lpvcl.lambda-url.ap-northeast-1.on.aws/MHLW
 njfrnjnruf.top
@@ -1647,7 +1640,6 @@ oddtoysstore.com
 office.hopkintrusted-onedrive.com
 office365.internal-alerts.com/i/d5b9af0d256f14c03ab8396a78d3687bf
 office365licensingsupport.com
-officialpinco770.com
 ojnfndv.com
 ojo7nnjskoaamfqvhv5lsffc5m0vbteg.lambda-url.ap-northeast-1.on.aws/MYNA
 okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion
@@ -1681,6 +1673,7 @@ outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-
 outlookmails.de
 overlord.milky1337.ru
 ovh.chatgptuser.cloud
+owa.trezorbackend.com
 owna.loveslife.biz
 p55abnw2pnsz0bo.icu
 padmaelectricals.com/ftx
@@ -1720,13 +1713,6 @@ phemex.mail-verify-center.com
 phengius.mpwrs.cn
 phoenix.mail-verify-center.com
 php-intesasanpaolo-assistenza.wasmer.app
-pinco159.fun
-pinco188.fun
-pinco342.fun
-pinco500.fun
-pinco680.fun
-pinco860.fun
-pincogo.casino
 pingspacespot.com
 pir.rapidphonebuyer.co.uk
 pisangagkawi.com
@@ -1741,8 +1727,6 @@ plotzytv.eu.cc
 plume-compass.com
 pnc.mail-verify-center.com
 pncpinaclehelpdesk.com
-pokerdom515.fun
-pokerdom773.fun
 politicsurvey.com
 polygon.api.onfinality.io/public
 polyhub.pro
@@ -1897,6 +1881,7 @@ roshade.app
 royalmail.mail-verify-center.com
 rq2y6pilrjlid2w2udi46vqdiu0ppyhs.lambda-url.ap-northeast-1.on.aws/kenpo
 rqhheoe2iw5ppth3vjuk2glrdq0gptys.lambda-url.ap-northeast-3.on.aws/7NOW
+russia-icloud.com
 rustadmin.czh-productions.site
 ruthaiv.com
 ryanair.mail-verify-center.com
@@ -1933,6 +1918,7 @@ saturn.mail-verify-center.com
 sbobet.uspsstampcollectors.com
 sc-cloudservices.com
 scaacsnet.com/RB/
+scan-vizinhos.sh
 schubert-kamphausen.de/bankofamerica/?entity=28139406
 schwab.mail-verify-center.com
 scotiabank.mail-verify-center.com
@@ -1946,7 +1932,6 @@ securedocumentaccess.sfo3.digitaloceanspaces.com
 securedsupport-coinbase.com
 securefileproof.date
 security.email-microsoft.com/diyc_smavt1av3ltaq
-selector691.fun
 semetioseptiembre202220222022.duckdns.org:3009
 seputaewisata.com
 server.chatgpt-breaf.com
@@ -1969,7 +1954,6 @@ sfiegy.surf
 shaftgaft.click
 shandongdongzhi.com
 shankerinternational.in/cgsi/index.html
-share.google/PYQa9AHRtPuADi0Ep
 shares.prunepayment.com/doc/doc
 shc24dl22v.com
 shein.mail-verify-center.com
@@ -2019,6 +2003,7 @@ spellmarketplace.club
 spotify.162574-ledger.com
 spotifycareerswebsite.com
 spotifypremiummodapk.com.co
+spotifyzonepro-dl.fwh.is
 sprightlynotes.com/nfront.php
 src.img-codes-cloude.info
 ss-web.whatsappapk.org
@@ -2044,7 +2029,6 @@ sukabasdumihonda.com
 summer.vpzfup.asia/NmSWcgGq/
 suncorp.mail-verify-center.com
 sunsdesk.com
-supewormgpt84a.mysynology.net:3585
 support-apple.help
 support-appleld.info
 support-barclays-inc.info
@@ -2212,7 +2196,6 @@ vodafoner.top
 vpn-magren.digital
 vpn.estore.ua/owa/auth/logon.aspx?url=https%3a%2f%2fvpn.estore.ua%2fowa%2f&reason=0
 vsdhjjt.club
-vulkan591.fun
 vvapi.googlemapp.com
 vycatwuta.eu.cc/d/39414bad7e3b/
 w8xrpmn6teo4.s3.ap-northeast-1.amazonaws.com/MHLW.apk
@@ -2254,6 +2237,7 @@ whatsapp11-cnj.pages.dev
 whatsappcampaign.online
 whatsappjeni.online
 whatsappsd.com
+whatsappseprint.shop
 whatsappzen.com
 whatsjsme.com
 whisperingjessie.com/ftx
@@ -2316,7 +2300,6 @@ www.netflix-dashboard-login.03-022-22-000.cpanel.site
 www.netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site
 www.qrptnfjltch.com/upgradeapp/android_84140458.apk
 www.quvanel.sbs
-www.rbsg9jsad.com
 www.renditorwenki.net
 www.scaacsnet.com/RB/
 www.scaacsnet.com/RB/%E7%A8%8E%E5%8B%99%E7%95%B0%E5%B8%B8%E9%80%9A%E7%9F%A5%E6%9B%B81.zip

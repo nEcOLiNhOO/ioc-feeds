@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-18 13:02:25 UTC
-# Total: 664 URLs
+# Última atualização: 2026-12-18 18:15:52 UTC
+# Total: 663 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -50,7 +50,6 @@ afsdsa.com
 ai.binance-web.com
 ai.stacklab.bid
 akc.binance-web.com
-allegro-lokalni3843734831.sbs
 allegro.oferta37291.click
 allegro.pl-6435523432.shop
 allegrolokalnie.aukcja-74526142.cfd/oferta/quad-suzuki-polaris-atp-330/13582
@@ -98,7 +97,6 @@ autologon.hopkintrusted-onedrive.com
 aztechires.online
 b.000445.com
 b739aeshoodaifaequof.6e24xohngookahabeewu.paypal-recovery-limited-account-centre.airbnbb.de
-baroihamachi1-dev.github.io/update-facebook/
 basequill9.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
@@ -124,7 +122,6 @@ canada.com-microsoft-onedrive.ca
 canadadaddadadadaa.github.io/https-drive.google.com-file-d-1GqM2d8Y9Z3xK4wR7vN6bH5jL0pQ8sU4t-view-usp-sharing-
 capcha-cloudflareflash.com
 capcha-cloudflash.com
-captcha.kraken--17att.net
 captcha.kraken-cc.com
 case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
@@ -234,6 +231,7 @@ facebook-services-login.blogspot.com/?m=1
 facebook-seven-lovat.vercel.app
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
+facebook-theta.vercel.app
 facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
 facebook1019key.blogspot.com/?m=1
@@ -345,6 +343,7 @@ joinalephzero.ink
 joinalephzero.online
 jp.videoyyy.com
 js-static.world
+kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
 kidscollage128.live
 kiingxross.com
@@ -514,6 +513,7 @@ react.hopkintrusted-onedrive.com
 recipebistro.com
 recover-paypal-p73809.com
 redjaxfire.com
+referencement-google-gratuit.com
 reoddium-thistle.pro
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
@@ -563,7 +563,6 @@ support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
 swiftops7.com
 swissnet711911.top
-syncm.eu.cc/Microsoft-account-locked-ja.html
 t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
