@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 12:41:25 UTC
-# Total: 614 URLs
+# Última atualização: 2026-12-19 14:22:29 UTC
+# Total: 607 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -45,9 +45,7 @@ afsdsa.com
 ai.binance-web.com
 ai.stacklab.bid
 akc.binance-web.com
-allegro.oferta37291.click
 allegro.pl-6435523432.shop
-allegrolokalnie.oferta37291.click/dewalt-dcn890n-xj-akumulatorowa/ayyc8w9rmgn2
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 amazon-game-online.life
 amazon-order-service.us
@@ -55,8 +53,6 @@ amazon-promo.one
 amazon-section-opal.vercel.app
 amazon-slots.digital
 americanexpresstransportation.com
-anthropic-globals.com
-anthropic-hub.com
 apapg.com
 api-com.cfd
 api.aavcareer.ink
@@ -114,10 +110,6 @@ chatgpt-breaf.com
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ciagovform.ru
-claude.anthropic-globals.com
-claude.anthropic-hub.com
-claudehr.anthropic-globals.com
-claudehr.anthropic-hub.com
 cloaderx.sytes.net
 cloflare-codes.beer
 cloudvault-app.com/api/upload
@@ -262,7 +254,6 @@ githublabs.com
 gl-inet.top:8899/api/v2/sync
 google-accountrecovery.bidimensionalstudios.com
 google-apk.com
-google-drive-jp.com
 googleapps.lk
 googleepkay.com
 googleeppay.com
@@ -284,6 +275,9 @@ help.kraken-tor.co.com
 help.trezorbackend.com
 hesenexinvest.com
 hitchinson6.com
+hk-whatsapp-live.com
+hk-whatsapp-now.com
+hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
 homehearthcooks.com
 hor.kaitorinihon.jp
@@ -564,7 +558,6 @@ version.ydns.eu
 videohostinginsort.net
 vietnam852.com
 vine-96.com
-vinted.oferta37291.click
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com

@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 12:41:25 UTC
-# Total: 858 URLs
+# Última atualização: 2026-12-19 14:22:29 UTC
+# Total: 845 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -60,14 +60,11 @@ akalabar.com.br/securedocs/open.adobe.html
 akc.binance-web.com
 alibabamobaile.ir
 allegro-lokalnie.267-65.top
-allegro.oferta37291.click
-allegro.perfamoria1847.world
 allegro.pl-6435523432.shop
 allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
-allegrolokalnie.oferta37291.click/dewalt-dcn890n-xj-akumulatorowa/ayyc8w9rmgn2
 allegrolokalnie.oreon.sbs
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 amazon-game-online.life
@@ -81,8 +78,6 @@ amazon.162574-ledger.com
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 americanexpresstransportation.com
-anthropic-globals.com
-anthropic-hub.com
 apapg.com
 apexrecoveryconsulting.com.glovonetwork.com
 api-com.cfd
@@ -111,7 +106,6 @@ at.binance-web.com
 att-mail-107819.weeblysite.com
 att-mail-108282.square.site
 australterrenos.cl
-auth-scotiabank.com
 authaccess-control.com
 auto.chatgptown.cn
 autoconfig.glovonetwork.com
@@ -123,7 +117,6 @@ basequill9.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
 best-pc-softs.top
-betterhomeorganization.com/xfinity/
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
@@ -166,10 +159,6 @@ chatgpt.secure-inbox.com
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ciagovform.ru
-claude.anthropic-globals.com
-claude.anthropic-hub.com
-claudehr.anthropic-globals.com
-claudehr.anthropic-hub.com
 cloaderx.sytes.net
 cloflare-codes.beer
 cloudvault-app.com/api/upload
@@ -340,7 +329,6 @@ google-accountrecovery.bidimensionalstudios.com
 google-advertising.co.za
 google-apk.com
 google-contacts.email
-google-drive-jp.com
 google-drive-login-acces-video-viral-barabai-terbaru.daily-reward.com
 google.drive03.com
 google1208.com
@@ -784,7 +772,6 @@ version.ydns.eu
 videohostinginsort.net
 vietnam852.com
 vine-96.com
-vinted.oferta37291.click
 vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
 vvapi.googlemapp.com
 wahat-ipp.sa-onedrive.com
