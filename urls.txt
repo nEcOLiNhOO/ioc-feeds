@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 18:39:12 UTC
-# Total: 859 URLs
+# Última atualização: 2026-12-19 22:20:20 UTC
+# Total: 858 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -18,6 +18,7 @@
 45.156.87.102.sslip.io/s
 4ad.pw
 58w0vv12fp.trezorbackend.com
+5bt8dieq8c.trezorbackend.com
 6nc051221a.co
 6nc051221c.co
 6nc060821.co
@@ -28,6 +29,7 @@
 888317.xyz
 8skw.com
 8zk31smwmh.trezorbackend.com
+9tnhubshie.trezorbackend.com
 a.trezorbackend.com
 a0auth.com
 a2.xlopz.cn
@@ -36,7 +38,6 @@ a6c.binance-web.com
 aawwf.hkg.bcebos.com/shiade/A03.bin
 abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html?hl=en/
 account-o365.office365.lab.cybersecure.vip
-account.outlook.lab.cybersecure.vip
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
@@ -245,6 +246,7 @@ epicgenetics.com
 epicgtx.com
 esora.top
 eu-facebook.blogspot.com
+event-googlecloud.com
 f1r.binance-web.com
 f8.binance-web.com
 facebook--br.blogspot.com/?m=1
@@ -423,7 +425,6 @@ itau-cassino.com
 itau-snowy.vercel.app
 itau.granometrics.io
 itauuruguay.netlify.app
-iyegjb.cc
 j3n08irmd9.trezorbackend.com
 jiancai008.com
 jp.videoyyy.com
@@ -441,7 +442,6 @@ konfdsv.com
 kraken--17att.net
 kraken-cc.com
 kraken-v2tor.info
-kraken.plat-forme.com/app/connexion
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kuc0inlgin2.gitbook.io
 kucoin.org.in
@@ -478,7 +478,6 @@ login-facebookaccount.blogspot.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.icloudhelp.com
 login.m-microsoft.com
-login.outlook.lab.cybersecure.vip
 logincdn.office365.lab.cybersecure.vip
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
@@ -538,7 +537,6 @@ microsoft-telemetry.at
 microsoft-virtualcompute.com
 microsoft-virtualservers.com
 microsoft-vpshosting.com
-microsoft.enterprisesupportcenter.com/?k=pQTn2VZ
 microsoft.updata.net.cn
 microsoft365businessbasic.com
 microsoft365updates.com
@@ -631,7 +629,6 @@ paypall.shop
 pcupdate.click
 perfectgrillguide.com
 perfectpitmaster.com
-php-intesasanpaolo-assistenza.wasmer.app
 pir.rapidphonebuyer.co.uk
 platform-kraken.cc
 play-amazon.site
@@ -686,6 +683,7 @@ securedsupport-coinbase.com
 securefileproof.date
 security.email-microsoft.com/diyc_smavt1av3ltaq
 server.chatgpt-breaf.com
+service-microsoft.info
 setupsso.com
 seur-paquete.zapto.org
 seurexpress.wpenginepowered.com
@@ -704,6 +702,7 @@ speakfun.openanthropic.com
 spellmarketplace.club
 spotify.162574-ledger.com
 spotifycareerswebsite.com
+spotifypremium.sh
 spotifypremiummodapk.com.co
 spotifyzonepro-dl.fwh.is
 src.img-codes-cloude.info
@@ -801,7 +800,6 @@ webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
 webshell.lol
-weedstealer.xyz
 wellsfargobanking.app
 wellsfargopayments.com
 whats-web-whatsapp.com
@@ -848,6 +846,7 @@ www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 xr-amazon.com
 xt.trezorbackend.com
+y6p9av9e29.trezorbackend.com
 yahoo888.xyz
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art

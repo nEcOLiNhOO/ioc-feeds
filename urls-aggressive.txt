@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 18:39:12 UTC
-# Total: 2302 URLs
+# Última atualização: 2026-12-19 22:20:20 UTC
+# Total: 2296 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 0ps52ec8.onlinewebshop.net
@@ -62,7 +62,6 @@ abdosensixpack.com
 abehraznia.com
 accoun.gxqxjvi.cn/xse6o62tq1
 account-o365.office365.lab.cybersecure.vip
-account.outlook.lab.cybersecure.vip
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
@@ -129,9 +128,9 @@ allegrolokalnie.93418283717218181.sbs
 allegrolokalnie.allegro-lokalni3843734831.sbs
 allegrolokalnie.o903221.sbs
 allegrolokalnie.o98041.sbs
-allegrolokalnie.oferty.lat
 allegrolokalnie.oreon.sbs
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
+allegrolokalnie.pl-oferta01967044.icu/oferta/motocykl-simson-s51/87496
 amazon-6aa.pages.dev
 amazon-game-online.life
 amazon-order-service.us
@@ -185,7 +184,6 @@ apidatalive.com
 apk-virtualt.com/a/
 apollo.legal-setup.com
 app-facebook.vercel.app
-app-okx.net.cn
 app-whatsapp-hl.com
 app.googleoa.com
 app.probref.com
@@ -234,6 +232,7 @@ aurelio-store.cfd
 auspost.mail-verify-center.com
 australterrenos.cl
 authaccess-control.com
+authmail8781.net
 auto.chatgptown.cn
 autoc.net/captcha.php
 autoc.net/captcha.php?verify=1
@@ -297,8 +296,8 @@ bitmart.mail-verify-center.com
 bitrue.mail-verify-center.com
 bitso.mail-verify-center.com
 bitstamp.mail-verify-center.com
-bjorbittrtytwilight.com
 bki-soft.com
+blackon.rest
 blackstone.legal-setup.com
 bleakmidnight.com
 bleakmidnight.com/handle/exe
@@ -353,6 +352,7 @@ c2.resolvify.xyz
 cache-provider.com
 campaignbuildery.com/P1.html
 campaignbuildery.com/main.html
+camper.com
 canada.com-microsoft-onedrive.ca
 canadadaddadadadaa.github.io/https-drive.google.com-file-d-1GqM2d8Y9Z3xK4wR7vN6bH5jL0pQ8sU4t-view-usp-sharing-
 canadapost.mail-verify-center.com
@@ -371,11 +371,11 @@ cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cbsnews.date
 cbumshop.com
-cc-okx.net.cn
 ccb.mail-verify-center.com
 cdm.binance-web.com
 cdn-gmail.com
 cdn.luuserjup.live
+cdnbox7258.com
 cduserly.com
 centre-google.com
 cfghvbjknmk.com
@@ -1038,6 +1038,7 @@ hana.mail-verify-center.com
 happycamperevents.com/Qya4Y68l/
 hardener33.opik.net
 haritrade.rs
+hawaiiprize.com/akpbel/
 hawkinsinc.microsoft-alerts.org
 hbxgqy.com/NfpAoPMxZi.company
 hclsdr.duckdns.org:8001
@@ -1104,6 +1105,7 @@ icloud.map-findmy-signin.live
 icloud.you
 idpassgoogle.com
 ig-gaming.mom
+igszb.icu
 ih3byxdnpxjarft.onlinewebshop.net
 ihealthnmnlink.com
 ikea.mail-verify-center.com
@@ -1153,7 +1155,6 @@ itau.mail-verify-center.com
 itauuruguay.netlify.app
 itm.ebay.co.uk.6e960cfc01e049.de/aw/eBayISAPIdll/01KGJ6AGTEYS8VNABTAH1DE3YS/7d2a13a39cbe24380978f354290c0/1
 itm.ebay.co.uk.6e960cfc01e049.de/aw/eBayISAPIdll/01KGJ6AGTEYS8VNABTAH1DE3YS/7d2a13a39cbe24380978f354290c0/1/
-iyegjb.cc
 j3n08irmd9.trezorbackend.com
 j7track.xyz
 japan-ja.gwingspassaic.com/landing_1.html
@@ -1167,9 +1168,7 @@ jersyasonji.com
 jfrszvm.cfd/auth/
 jiancai008.com
 jinankaitai.com
-jjcux-2a02-4780-c-85c7--1.run.pinggy-free.link/boot
 johnlewis.mail-verify-center.com
-jondymuesuc.com
 jp.mocwyl.com/landing_4.html
 jp.ntago-jp.cyou/landing_5.html
 jp.videoyyy.com
@@ -1217,7 +1216,6 @@ kraken--17att.net
 kraken-cc.com
 kraken-v2tor.info
 kraken.mail-verify-center.com
-kraken.plat-forme.com/app/connexion
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kuc0inlgin2.gitbook.io
 kucoin.mail-verify-center.com
@@ -1295,7 +1293,6 @@ login-facebookaccount.blogspot.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.icloudhelp.com
 login.m-microsoft.com
-login.outlook.lab.cybersecure.vip
 login.pec-aruba.icu/auth/
 login.pral-com-pk-483.workers.dev/api/login
 logincardshiipmoney.com
@@ -1430,7 +1427,6 @@ mineiicancry10june2026w2limilims.blogspot.com
 ministryofsound2026.digital/rra/v1/tunnel
 mirkendell.cfd/trade/
 mirror-google.com
-mitxcqvwnhj.com/join/
 mizuho.mail-verify-center.com
 mncacompany.com/ftx
 modanisa.com
@@ -1532,9 +1528,7 @@ new-netflix-eight.vercel.app
 new-zone.club:3333/3334
 new.corelabs.at
 new.corelabs.vg
-newbuesirnesskit.com
 newbuesirnesskit.com/main.html
-newbuesirnesskit.com/sp/
 newforlom.click
 newimaceformen.com
 newocean.sfo3.digitaloceanspaces.com
@@ -1712,6 +1706,7 @@ qzmxui.com
 r-facebook.blogspot.com/?m=1
 r2.supbox.net
 rabobank.mail-verify-center.com
+racetopprint.com
 raiffeisen.mail-verify-center.com
 rainbowlodges.com/main.html
 randomrandomicanseeyou.com
@@ -1858,11 +1853,13 @@ securedocumentaccess.sfo3.digitaloceanspaces.com
 securedsupport-coinbase.com
 securefileproof.date
 security.email-microsoft.com/diyc_smavt1av3ltaq
+seed1.xyzandthehomebois.com:7777
+seed2.xyzandthehomebois.com:7777
+seed3.xyzandthehomebois.com:7777
 semetioseptiembre202220222022.duckdns.org:3009
 seputaewisata.com
 server.chatgpt-breaf.com
 service-microsoft.info
-setappdlw.bdcqqm.cn
 setrak.com.tr
 setrak.com.tr/adobe.zip
 setrak.com.tr/adobe/
@@ -1981,9 +1978,9 @@ supporte-icloud.com
 swatantradisha.com/xxx/xfinity/
 swiftops7.com
 synb5ygfhwvuth3po6jg24dd5ngbiftqftfea5phvv4yuqew2kqbebid.onion
+syncjob4080.com
 syncm.eu.cc/Microsoft-account-locked-ja.html
 szd-psi.vercel.app/iMIS_Mobile_Verification_Approval_Issues_Details(.)iso
-szzhenhaowei.com/web/mojh.do
 t.me/Office_Log365_Bot
 t.yookme.cc
 t229849-coinbase.com
@@ -2045,7 +2042,6 @@ tyhdfbvd.eu.cc
 uber.mail-verify-center.com
 ubereats.mail-verify-center.com
 ubs.mail-verify-center.com
-ucnze366kjlfj36slyyx5kef3i0fokfe.lambda-url.ap-northeast-1.on.aws/Myna
 udnanwr.eu.cc
 udupafoundation.com
 ujs.cx
@@ -2111,6 +2107,7 @@ viasmonline.com
 videohostinginsort.net
 vidzzzsbmg.starplayland.com
 vietnam852.com
+vijaysales.com
 vine-96.com
 vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
 virginmoney.mail-verify-center.com
@@ -2136,7 +2133,6 @@ wap--whatsapp.com
 wapstatic--whatsapp.com
 warma.org.zm
 weaveportlabs.com
-web-okx.com
 web-trezor-io-start-us.vercel.app
 web3.outlook1.cc
 web5.outlook1.cc
@@ -2147,12 +2143,11 @@ webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
 webshell.lol
 website.laraservicestt.com/shop
+webupdate6281.net
 wecail.com/download/taxaudit-2026-12-17-13f55987-fec
 wecail.com/download/taxaudit-2026-12-17-c5d6476f-260
 wecail.com/download/taxledger-2026-12-17-7f4d1bd9-3f3
 wecail.com/download/taxreceipt-2026-12-17-52dd2aa2-385
-weedstealer.xyz
-weex-okx.com.cn
 weiyongguang.com/special/RlxSAG
 wellsfargobanking.app
 wellsfargopayments.com
@@ -2289,7 +2284,6 @@ zgrongbo.com
 zh-google-chrome.com
 zh.ch/de/baudirektion.html
 zh.cnw-binance.com.cn
-zhz-binance.com.cn
 zinsmehrmorketse.net
 ziticawamego.fun/uvyutomw
 zmodrelay.com
