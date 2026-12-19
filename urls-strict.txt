@@ -2,15 +2,13 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-18 22:12:49 UTC
-# Total: 672 URLs
+# Última atualização: 2026-12-19 01:25:33 UTC
+# Total: 607 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
 1688360.cc
-1688360.cc/track.js
 1f46k.sbs
-1y69gy2mdzaltz1.icu
 2x1.xyz
 3-trustwallet.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
@@ -35,7 +33,6 @@ a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
 aawwf.hkg.bcebos.com/shiade/A03.bin
-account.hopkintrusted-onedrive.com
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.search.er.in
 activatepasskey.com
@@ -55,8 +52,6 @@ allegro.pl-6435523432.shop
 allegrolokalnie.aukcja-74526142.cfd/oferta/quad-suzuki-polaris-atp-330/13582
 allegrolokalnie.oferta37291.click/dewalt-dcn890n-xj-akumulatorowa/ayyc8w9rmgn2
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
-allegrolokalnie.pl-oferta91063360.icu/oferta/wahoo-kickr-core-2-ze-zwift-cog-click/77036
-alphanoob.com
 amazon-game-online.life
 amazon-order-service.us
 amazon-promo.one
@@ -68,13 +63,11 @@ anthropic-hub.com
 apapg.com
 api-com.cfd
 api.aavcareer.ink
-api.cerysoi.ink
 api.failproxy.space
 api.globalgamingplatform.com
 api.nailproxy.space
 api.nvalt-manager.com
 api.rorun.org/v1/session
-app-api.embervault.cc
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app.googleoa.com
@@ -90,19 +83,13 @@ asisgov.ru
 ask.shurimaster.com
 at.binance-web.com
 att-mail-108282.square.site
-audit.bitfetch.cc
 autoconfig.glovonetwork.com
 autoconfig.icloud-io.com
-autologon.hopkintrusted-onedrive.com
-aztechires.online
 b.000445.com
 b739aeshoodaifaequof.6e24xohngookahabeewu.paypal-recovery-limited-account-centre.airbnbb.de
 basequill9.com
-bbvalues.uk
 berbagi-facebook.blogspot.com
 best-pc-softs.top
-bill-account-netflix-dashboard.8-219-97-148.cpanel.site
-bill-netflix-dashboard-account.03-022-22-000.cpanel.site
 bleakmidnight.com
 bloonspace.com
 bold-surf-424f.abdullahscofield34.workers.dev
@@ -124,8 +111,6 @@ capcha-cloudflareflash.com
 capcha-cloudflash.com
 captcha.kraken-cc.com
 case-1346247-coinbase.com
-cashapp-account-recovery-verify.165-154-255-254.cpanel.site
-cashapp-account-security-check.165-154-255-254.cpanel.site
 cdm.binance-web.com
 chatgpt-breaf.com
 chidianfan.si
@@ -137,7 +122,6 @@ claudehr.anthropic-globals.com
 claudehr.anthropic-hub.com
 cloaderx.sytes.net
 cloflare-codes.beer
-cloudflare2protection.com
 cloudvault-app.com/api/upload
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-help.onrender.com
@@ -193,8 +177,6 @@ dy.binance-web.com
 ebay-app.com
 ebay-seller-center-managedpayments.vercel.app
 ee.binance-web.com
-eil786npto9u5bq.icu
-ekmt.tw
 elloryai.com
 elwqelwqele.duckdns.org
 employeecapture.com
@@ -273,13 +255,10 @@ gamsterb.ink
 gar.binance-web.com
 gb5uemmmjg.trezorbackend.com
 gemscocl.com
-geoveral.online
 gerencia.bradesco-netempresa.digital
 github.com/Thaeudt-11/t/raw/main/udt.bat
-github.com/meta1-911/11thh/raw/main/MT.zip
 githublabs.com
 gl-inet.top:8899/api/v2/sync
-gm38duxoihbmy5o.icu
 google-accountrecovery.bidimensionalstudios.com
 google-apk.com
 google-drive-jp.com
@@ -306,7 +285,6 @@ hesenexinvest.com
 hitchinson6.com
 home-suite-trezor-io.pages.dev/robots.txt/
 homehearthcooks.com
-hopkintrusted-onedrive.com
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -331,8 +309,6 @@ instagram-seven-xi.vercel.app
 instagramfollowersfake.blogspot.com
 instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
-internet-speed-check.com
-inv2bullish.xyz
 iot.pansy.pw
 ipfly.supbox.xyz
 itau-cassino.com
@@ -341,8 +317,6 @@ itauuruguay.netlify.app
 iyegjb.cc
 j3n08irmd9.trezorbackend.com
 jiancai008.com
-joinalephzero.ink
-joinalephzero.online
 jp.videoyyy.com
 js-static.world
 js-staticdelivery.com
@@ -353,7 +327,6 @@ kiingxross.com
 klenna.top
 knal2wa.com
 konfdsv.com
-kraken--17att.net
 kraken-cc.com
 kraken-v2tor.info
 kraken.plat-forme.com/app/connexion
@@ -363,7 +336,6 @@ kucoin.org.in
 kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io/us
 kucoinspro.com
-l7bcsnwc7nzr3uo.icu
 l9t.xyz
 lalaks.com
 larasel5.com
@@ -394,17 +366,11 @@ lovelybake.googlecloudservices.com
 lunnar.icu
 m--whatsapp.com
 mail-verify-center.com
-mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
-mail.cashapp-account-security-check.165-154-255-254.cpanel.site
-mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
-mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 mail.epicgtx.com
 mail.icloud-io.com
-mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.outlookmails.de
 mailgoogle.app
 mainsearchtools.com
-manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mastergrillhub.com
 mastergrillrecipes.com
 mastermyrecipe.com
@@ -426,7 +392,6 @@ microsoft.updata.net.cn
 microsoftjk.eu.org
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
-minernewage.com
 mirror-google.com
 moggydaytrainer.com
 monjaro-amazon.com
@@ -447,8 +412,6 @@ name-chatgpt.com
 nbox48.dothome.co.kr
 netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
-netflix-dashboard-login.8-219-97-148.cpanel.site
-netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-updatepayment.com
 netflix-web-site-three.vercel.app
 netflix.surf
@@ -459,8 +422,6 @@ netflixgpt-sigma.vercel.app
 netflixsupport.help
 netflixzap.com
 new-netflix-eight.vercel.app
-newblackage.com
-newminersage.com
 nexttools2022.com
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
@@ -470,7 +431,6 @@ nzsis.ru
 nzsiscontact.ru
 o7srw0mwfm.trezorbackend.com
 oddtoysstore.com
-office.hopkintrusted-onedrive.com
 ojnfndv.com
 omnirbx.cc
 oob.jlns.site
@@ -478,12 +438,9 @@ ooe.myserver.com.bd
 openseadeals.shop
 opoad.com
 oq3bsn3p59.trezorbackend.com
-outlook.hopkintrusted-onedrive.com
 outlookmails.de
 overlord.milky1337.ru
 owa.trezorbackend.com
-owna.loveslife.biz
-p55abnw2pnsz0bo.icu
 paimon.alldata.cc
 passkeyhelpdesk.com
 passkeyportal.com
@@ -505,19 +462,14 @@ protectedviewer.linkpc.net
 psy.flise-mesteren.dk
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
-q1ls1ho9x7wsxlu.icu
 qjou7fghqi.trezorbackend.com
 quickkitchendishes.com
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
 r2.supbox.net
-rad2016.publicvm.com
-radnewage.com
-radpal.publicvm.com
 randomrandomicanseeyou.com
 rarer.top
 ratedbronzecrafts.com
 rbxprime.vip
-react.hopkintrusted-onedrive.com
 recipebistro.com
 recover-paypal-p73809.com
 redjaxfire.com
@@ -525,7 +477,6 @@ referencement-google-gratuit.com
 reoddium-thistle.pro
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
-roro2016.linkpc.net
 ruthaiv.com
 samplel-ks6yxvur5-instagramm.vercel.app
 satdevinfo.org
@@ -536,7 +487,6 @@ searedrecipes.com
 secureapi-connect.xyz
 securefileproof.date
 server.chatgpt-breaf.com
-setrak.com.tr/adobe/
 setupsso.com
 sfiegy.surf
 shaftgaft.click
@@ -570,7 +520,6 @@ support.trezorbackend.com
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
 swiftops7.com
-swissnet711911.top
 t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
@@ -589,7 +538,6 @@ truegamefishing.com
 tthcsslread21.cc
 turfchokehold.info
 twitterkk.com
-twnic.top
 ukrineis.great-site.net
 ultimategrillhub.com
 updpkg.net
@@ -603,7 +551,6 @@ v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
 v3.p9a.xyz
 v5.p9a.xyz
 velmontriq.net
-veriearth.xyz
 verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verify.coinbase-invest.com
@@ -612,7 +559,6 @@ videohostinginsort.net
 vietnam852.com
 vine-96.com
 vinted.oferta37291.click
-vn3hg.hopkintrusted-onedrive.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
@@ -645,33 +591,22 @@ wscg45tvro.trezorbackend.com
 wwodaghjhg.com
 www.100kinks.com
 www.chefstablehub.com
-www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
 www.grillchefsecrets.com
 www.help.trezorbackend.com
 www.kitchensecretbook.com
 www.mastergrillrecipes.com
-www.netflix-dashboard-login.03-022-22-000.cpanel.site
 www.searedrecipes.com
 www.support.trezorbackend.com
 www.ultimategrillhub.com
 www.www.cr.trezorbackend.com
 www.www.support.trezorbackend.com
-www.www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
-www.www.www.dwiylwkp.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
-www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpanel.site
-www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
-www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
-www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
-xeffstealer.xyz/api/ingest
 xt.trezorbackend.com
-xzx1.com
 yahoo888.xyz
 yfcnamcdu.com
 yummyhomebase.com
 yumrecipebox.com
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
-ywnjb.hopkintrusted-onedrive.com
 zdazs.com
 zeta-facebook.blogspot.com
 zgrongbo.com

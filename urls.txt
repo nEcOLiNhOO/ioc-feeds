@@ -2,16 +2,14 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-18 22:12:49 UTC
-# Total: 894 URLs
+# Última atualização: 2026-12-19 01:25:33 UTC
+# Total: 849 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
 1688360.cc
-1688360.cc/track.js
 19349144-coinbase.com
 1f46k.sbs
-1y69gy2mdzaltz1.icu
 2x1.xyz
 3-trustwallet.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
@@ -39,7 +37,6 @@ a6c.binance-web.com
 aawwf.hkg.bcebos.com/shiade/A03.bin
 abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html?hl=en/
 account-o365.office365.lab.cybersecure.vip
-account.hopkintrusted-onedrive.com
 account.outlook.lab.cybersecure.vip
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
@@ -64,7 +61,6 @@ akalabar.com.br/securedocs/open.adobe.html
 akc.binance-web.com
 alibabamobaile.ir
 allegro-lokalnie.267-65.top
-allegro-lokalnie.oreon.sbs
 allegro.oferta37291.click
 allegro.perfamoria1847.world
 allegro.pl-6435523432.shop
@@ -76,8 +72,6 @@ allegrolokalnie.aukcja-74526142.cfd/oferta/quad-suzuki-polaris-atp-330/13582
 allegrolokalnie.oferta37291.click/dewalt-dcn890n-xj-akumulatorowa/ayyc8w9rmgn2
 allegrolokalnie.oreon.sbs
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
-allegrolokalnie.pl-oferta91063360.icu/oferta/wahoo-kickr-core-2-ze-zwift-cog-click/77036
-alphanoob.com
 amazon-game-online.life
 amazon-order-service.us
 amazon-promo.one
@@ -94,14 +88,12 @@ apapg.com
 apexrecoveryconsulting.com.glovonetwork.com
 api-com.cfd
 api.aavcareer.ink
-api.cerysoi.ink
 api.failproxy.space
 api.globalgamingplatform.com
 api.hotmail666.com
 api.nailproxy.space
 api.nvalt-manager.com
 api.rorun.org/v1/session
-app-api.embervault.cc
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app.googleoa.com
@@ -119,15 +111,12 @@ ask.shurimaster.com
 at.binance-web.com
 att-mail-107819.weeblysite.com
 att-mail-108282.square.site
-audit.bitfetch.cc
 auth-scotiabank.com
 authaccess-control.com
 auto.chatgptown.cn
 autoconfig.glovonetwork.com
 autoconfig.icloud-io.com
-autologon.hopkintrusted-onedrive.com
 avolut-google.sso-auth-login.net
-aztechires.online
 b.000445.com
 b739aeshoodaifaequof.6e24xohngookahabeewu.paypal-recovery-limited-account-centre.airbnbb.de
 bankofamericatreasury.info
@@ -183,7 +172,6 @@ claudehr.anthropic-globals.com
 claudehr.anthropic-hub.com
 cloaderx.sytes.net
 cloflare-codes.beer
-cloudflare2protection.com
 cloudvault-app.com/api/upload
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
@@ -252,8 +240,6 @@ dy.binance-web.com
 ebay-app.com
 ebay-seller-center-managedpayments.vercel.app
 ee.binance-web.com
-eil786npto9u5bq.icu
-ekmt.tw
 elloryai.com
 elwqelwqele.duckdns.org
 employeecapture.com
@@ -339,16 +325,13 @@ gamsterb.ink
 gar.binance-web.com
 gb5uemmmjg.trezorbackend.com
 gemscocl.com
-geoveral.online
 gerencia.bradesco-netempresa.digital
 gestorweb.cl
 ggzh-google.com.cn
 github.com/Thaeudt-11/t/raw/main/udt.bat
-github.com/meta1-911/11thh/raw/main/MT.zip
 githublabs.com
 gl-inet.top:8899/api/v2/sync
 gls-protect.pro
-gm38duxoihbmy5o.icu
 google-accountrecovery.bidimensionalstudios.com
 google-advertising.co.za
 google-apk.com
@@ -395,7 +378,6 @@ hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
 homehearthcooks.com
-hopkintrusted-onedrive.com
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -432,10 +414,8 @@ instagramaccount.info
 instagramfollowersfake.blogspot.com
 instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
-internet-speed-check.com
 intesa365erix.net
 intesa365erixai.com
-inv2bullish.xyz
 io-trezostarts.pages.dev/robots.txt/
 iot.pansy.pw
 ipfly.supbox.xyz
@@ -446,8 +426,6 @@ itauuruguay.netlify.app
 iyegjb.cc
 j3n08irmd9.trezorbackend.com
 jiancai008.com
-joinalephzero.ink
-joinalephzero.online
 jp.videoyyy.com
 js-static.world
 js-staticdelivery.com
@@ -457,7 +435,6 @@ kefu.n3ws.net
 kidscollage128.live
 kiingxross.com
 klarna-suprt.zapto.org
-klarnaplayes.shop
 klenna.top
 knal2wa.com
 konfdsv.com
@@ -473,7 +450,6 @@ kucoindeep.com
 kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io/us
 kucoinspro.com
-l7bcsnwc7nzr3uo.icu
 l9t.xyz
 lalaks.com
 larasel5.com
@@ -567,7 +543,6 @@ microsoft365updates.com
 microsoftjk.eu.org
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
-minernewage.com
 mirror-google.com
 moggydaytrainer.com
 monjaro-amazon.com
@@ -611,8 +586,6 @@ netflixmedia.com
 netflixsupport.help
 netflixzap.com
 new-netflix-eight.vercel.app
-newblackage.com
-newminersage.com
 nexttools2022.com
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
@@ -624,7 +597,6 @@ nzsiscontact.ru
 o7srw0mwfm.trezorbackend.com
 oauth-accounts-google.arbisoft.pk
 oddtoysstore.com
-office.hopkintrusted-onedrive.com
 office365.internal-alerts.com/i/d5b9af0d256f14c03ab8396a78d3687bf
 office365licensingsupport.com
 ojnfndv.com
@@ -637,14 +609,11 @@ opoad.com
 oq3bsn3p59.trezorbackend.com
 orientethanol.com/htlm/linkedin.html
 outlook-notifications.com
-outlook.hopkintrusted-onedrive.com
 outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-ce86e8d0d81a
 outlookmails.de
 overlord.milky1337.ru
 ovh.chatgptuser.cloud
 owa.trezorbackend.com
-owna.loveslife.biz
-p55abnw2pnsz0bo.icu
 page-instagram.vercel.app
 paimon.alldata.cc
 passkeyhelpdesk.com
@@ -676,20 +645,15 @@ psy.flise-mesteren.dk
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
-q1ls1ho9x7wsxlu.icu
 qjou7fghqi.trezorbackend.com
 quickkitchendishes.com
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
 r-facebook.blogspot.com/?m=1
 r2.supbox.net
-rad2016.publicvm.com
-radnewage.com
-radpal.publicvm.com
 randomrandomicanseeyou.com
 rarer.top
 ratedbronzecrafts.com
 rbxprime.vip
-react.hopkintrusted-onedrive.com
 recipebistro.com
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
@@ -701,7 +665,6 @@ reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
 roblox-account.com
 roblox.com.sy/users/5307849914/profile
-roro2016.linkpc.net
 russia-icloud.com
 ruthaiv.com
 samplel-ks6yxvur5-instagramm.vercel.app
@@ -716,7 +679,6 @@ securedsupport-coinbase.com
 securefileproof.date
 security.email-microsoft.com/diyc_smavt1av3ltaq
 server.chatgpt-breaf.com
-setrak.com.tr/adobe/
 setupsso.com
 seur-paquete.zapto.org
 seurexpress.wpenginepowered.com
@@ -765,7 +727,6 @@ support.zoom.us.vless.d165.dpdns.org
 supporte-icloud.com
 swatantradisha.com/xxx/xfinity/
 swiftops7.com
-swissnet711911.top
 t229849-coinbase.com
 t4-kraken.com
 taiyan8866jituan.com
@@ -790,7 +751,6 @@ tthcsslread21.cc
 tunishopia.tn
 turfchokehold.info
 twitterkk.com
-twnic.top
 ukrineis.great-site.net
 ultimategrillhub.com
 update-your-paypal.com.gruposuplidores.com
@@ -808,7 +768,6 @@ v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
 v3.p9a.xyz
 v5.p9a.xyz
 velmontriq.net
-veriearth.xyz
 verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verify.coinbase-invest.com
@@ -818,7 +777,6 @@ vietnam852.com
 vine-96.com
 vinted.oferta37291.click
 vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
-vn3hg.hopkintrusted-onedrive.com
 vvapi.googlemapp.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
@@ -879,17 +837,14 @@ www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
-xeffstealer.xyz/api/ingest
 xr-amazon.com
 xt.trezorbackend.com
-xzx1.com
 yahoo888.xyz
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
 yummyhomebase.com
 yumrecipebox.com
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
-ywnjb.hopkintrusted-onedrive.com
 z-facebook.blogspot.com
 zdazs.com
 zeta-facebook.blogspot.com
