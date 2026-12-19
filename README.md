@@ -102,7 +102,7 @@ O IPsum **já agrega** o blocklist.de, o CINS Army, o Emerging Threats `compromi
 - blocklist.de (48 h), CINS Army e ET são usados **apenas como confirmação ao vivo** (o IP está lá *agora*, não só num snapshot diário do IPsum) e **nunca somam votos**;
 - **Fontes desligadas e revalidação imediata**: uma fonte com `"enabled": false` deixa de contar (não entra no cabeçalho `# Fontes:` nem no número de fontes OK). Se tiver também `"retired": true`, essa lista é descarregada só para saber que IPs eram seus: um IP listado dessa fonte que **não** qualifica hoje com as fontes restantes (em nenhum nível) perde a tolerância e sai **nesta** execução, com o motivo `fonte-retirada:<fonte>` em `removals.csv` (sem cooldown). Se outras fontes ainda o qualificam pelas regras normais, mantém-se. Se não for possível descarregar a fonte desligada, nada é revalidado e aplica-se a tolerância normal. Foi assim que o Feodo Tracker foi retirado em 09/12/2026.
 - o IPsum é rejeitado se o cabeçalho indicar mais de 72 h (lista desatualizada) ou tiver menos de 50 000 entradas;
-- o **Spamhaus DROP** (blocos de rede sequestrados ou entregues a operações criminosas) entra como **mais uma confirmação**, igual a um feed ao vivo: um IP que o IPsum já reporta e que está dentro de um bloco DROP ganha 1 confirmação. Os blocos **nunca são expandidos** em IPs e um IP que só está no DROP, sem o IPsum o ver, **nunca entra**. Com o bloco `nets` ativo, os próprios blocos são publicados por nível com a mesma lógica (ver [Redes CIDR do Spamhaus DROP por nível](#redes-cidr-do-spamhaus-drop-por-nível)). Decisão: o DROP não qualifica um IP sozinho porque é uma lista de redes (milhões de endereços, a maioria sem atividade observada); como confirmação é muito fiável, porque a Spamhaus só lista blocos que não estão sob controlo de nenhuma rede legítima.
+- o **Spamhaus DROP** (blocos de rede sequestrados ou entregues a operações criminosas) entra como **mais uma confirmação**, igual a um feed ao vivo: um IP que o IPsum já reporta e que está dentro de um bloco DROP ganha 1 confirmação. Os blocos **nunca são expandidos** em IPs nem publicados (as listas continuam a ter só IPs individuais) e um IP que só está no DROP, sem o IPsum o ver, **nunca entra**. Decisão: o DROP não qualifica um IP sozinho porque é uma lista de redes (milhões de endereços, a maioria sem atividade observada); como confirmação é muito fiável, porque a Spamhaus só lista blocos que não estão sob controlo de nenhuma rede legítima.
 
 Nota honesta: as listas subjacentes também partilham sensores e dados entre si; a independência total não existe em listas públicas.
 
@@ -339,7 +339,7 @@ Exemplos (resumo; os nomes dos menus e as opções variam com a versão, confirm
 | **Fortinet FortiGate** | *Security Fabric → External Connectors → Threat Feeds*, tipo *IP Address*, com o URL da lista | Texto simples, um IP por linha; as linhas que começam por `#` são comentários ([documentação](https://docs.fortinet.com/document/fortigate/latest/administration-guide/9463/external-feeds)). Depois use o feed como origem/destino numa política. |
 | **Palo Alto Networks** | *Objects → External Dynamic Lists*, tipo *IP List*, com o URL da lista | Um IP por linha. Antes de bloquear, veja na firewall se há entradas ignoradas ([guia de formato](https://docs.paloaltonetworks.com/network-security/security-policy/administration/objects/external-dynamic-lists/formatting-guidelines-for-an-external-dynamic-list)). |
 | **pfSense / OPNsense** | *Firewall → Aliases*, tipo *URL Table (IPs)*, com o URL da lista e um intervalo de atualização | Alias atualizado periodicamente, usado numa regra de bloqueio ([documentação pfSense](https://docs.netgate.com/pfsense/en/latest/firewall/aliases-types.html)). |
-| **Check Point** | Com redes DROP inline: *Objects → Network Feed*, formato *Flat List*, tipo *IP Address*, ignorar `#`. Sem redes (ou `nets.output: files`): *Threat Prevention → Indicators → New IoC Feed*; formato *Custom CSV* com `value:1`, `type:ip` e comentário `#` ([sk132193](https://support.checkpoint.com/results/sk/sk132193)) | Suportado a partir do R80.30. Os IoC Feeds de IP são aplicados de forma *stateless* (também no tráfego de retorno); se não for isso que quer, use objetos *Network Feed* na rulebase. |
+| **Check Point** | *Threat Prevention → Indicators → New IoC Feed*; formato *Custom CSV* com `value:1`, `type:ip` e comentário `#` ([sk132193](https://support.checkpoint.com/results/sk/sk132193)) | Suportado a partir do R80.30. Os IoC Feeds de IP são aplicados de forma *stateless* (também no tráfego de retorno); se não for isso que quer, use objetos *Network Feed* na rulebase. |
 | **SIEM** (Splunk, Elastic, Microsoft Sentinel, ...) | Importar o URL/ficheiro como *lookup* / *watchlist* de IPs, ignorando as linhas `#`, e cruzar com os logs | Para deteção e correlação, sem bloquear. O [`ioc-details.csv`](ioc-details.csv) dá o contexto de cada IP (nível, fontes, datas). |
 
 Pontos a confirmar no seu equipamento:
@@ -348,20 +348,6 @@ Pontos a confirmar no seu equipamento:
 - o limite de entradas por lista (as listas têm hoje ~2 000 a ~9 000 IPs, muito abaixo dos limites habituais).
 
 Exceções: use [`allowlist.txt`](allowlist.txt) neste repositório (o IP nunca chega ao equipamento) e/ou a função de exceções do próprio produto.
-
-### Redes CIDR do Spamhaus DROP por nível
-
-Além dos IPs, cada nível publica os **blocos do Spamhaus DROP** onde esse nível já tem atividade, para bloquear a rede sequestrada inteira e não só os IPs vistos a atacar. A regra segue a dos IPs: o DROP **nunca qualifica nada sozinho**.
-
-- **Regra:** um bloco DROP entra num nível se esse nível **já lista pelo menos um IP dentro do bloco** (IP que cumpriu as regras de evidência, a exclusão, o PTR e a persistência desse nível). O aninhamento estrito ⊂ equilibrado ⊂ agressivo herda-se dos IPs.
-- **Recorte:** se um bloco intersetar a [`allowlist.txt`](allowlist.txt), o [`falsos-positivos.txt`](falsos-positivos.txt) ou uma lista de exclusão, essa parte é retirada do bloco e nunca publicada. Blocos mais largos que /8 (IPv4) ou /19 (IPv6) são ignorados.
-- **Medido a 17/12/2026:** estrito 76 blocos (429 linhas após recorte, ~126 000 endereços), equilibrado 77 (430 linhas), agressivo 99 (466 linhas). Contagens atuais em [`stats.json`](stats.json) (`niveis.<nível>.redes`).
-- **Onde ficam** (`nets.output` em [`sources.json`](sources.json)):
-  - `inline` (por omissão): no fim de cada `ips*.txt`, depois dos IPs, com uma linha `# Redes:` no cabeçalho. Um só link por nível, mas o objeto tem de aceitar CIDR: Check Point **Network Feed** (o IoC Feed em Custom CSV não aceita CIDR), FortiGate Threat Feed, Palo Alto EDL.
-  - `files`: ficheiros `nets*.txt` ao lado de cada lista (`ips.txt` → `nets.txt`, `ips-strict.txt` → `nets-strict.txt`), para quem usa o IoC Feed e quer as redes noutro objeto.
-- As salvaguardas de tamanho e o estado contam só IPs; as linhas CIDR não entram nessas contagens.
-- `nets.enabled: false` desliga a publicação das redes (o DROP continua a contar como confirmação).
-- Crédito: Spamhaus DROP (c) The Spamhaus Project SLU ([termos](https://www.spamhaus.org/drop/terms/)).
 
 ## Utilização local
 
@@ -380,7 +366,7 @@ Apenas biblioteca standard do Python 3.10+.
 
 ```
 Listas de IPs
-  ips.txt               nível equilibrado (recomendado): cabeçalho # + 1 IP por linha (+ redes DROP no fim, modo inline)
+  ips.txt               nível equilibrado (recomendado): cabeçalho # + 1 IP por linha
   ips-strict.txt        nível estrito
   ips-aggressive.txt    nível agressivo
   ioc-details.csv       informativo: 1 linha por IP do nível agressivo (nível mais estrito, fontes, score IPsum, first_seen, last_evidence)

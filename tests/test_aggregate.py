@@ -235,31 +235,53 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(st["sources"]["drop"]["raw"], 2)
         self.assertIn("drop", a.format_header([], cfg, cfg["tiers"][0]))
 
-    def test_nets_follow_tier_ips_and_never_qualify_alone(self):
+    def test_never_publishes_cidrs_even_with_drop_and_nets_cfg(self):
         cfg, data = self.drop_cfg_data()
-        data["https://ipsum"] += "\n9.9.1.1\t1"     # dentro de 9.9.0.0/16 mas nao qualifica em nivel nenhum
-        cfg["nets"] = {"enabled": True, "output": "inline"}
+        cfg["nets"] = {"enabled": True, "output": "inline"}  # legado: nunca pode publicar CIDR
         res, st, _ = self.run_at(0, cfg=cfg, data=data)
-        nets = st["_nets"]
-        for t in ("strict", "balanced", "aggressive"):
-            self.assertIn("1.1.1.0/28", nets[t])     # o nivel lista IPs dentro do bloco
-            self.assertNotIn("9.9.0.0/16", nets[t])  # nenhum IP listado no bloco -> nao entra
-            self.assertEqual(st["niveis"][t]["redes"]["blocos_ativos"], 1)
-        # aninhamento herdado dos IPs
-        self.assertTrue(set(nets["strict"]) <= set(nets["balanced"]) <= set(nets["aggressive"]))
+        self.assertNotIn("_nets", st)
+        # DROP continua a corroborar IPs, mas nunca publica blocos em nenhum nivel nem em ioc-details.csv
+        self.assertIn("1.1.1.11", res["balanced"])
+        for t in cfg["tiers"]:
+            name = t["name"]
+            self.assertNotIn("redes", st["niveis"][name])
+            for entry in res[name]:
+                self.assertNotIn("/", entry)
+                ipaddress.ip_address(entry)
+            text = a.render_ips_file(res[name], cfg, t)
+            for line in text.splitlines():
+                if line.strip() and not line.lstrip().startswith("#"):
+                    self.assertNotIn("/", line)
+                    ipaddress.ip_address(line.strip())
+        csv_text = a.render_details_csv(st["_details"])
+        for line in csv_text.splitlines()[1:]:
+            ip_col = line.split(",", 1)[0]
+            self.assertNotIn("/", ip_col)
+            ipaddress.ip_address(ip_col)
 
-    def test_nets_carve_allowlist_and_disabled_by_default(self):
+    def test_legacy_cidrs_in_state_are_cleaned_without_error(self):
         cfg, data = self.drop_cfg_data()
-        res, st, _ = self.run_at(0, cfg=cfg, data=data)
-        self.assertEqual(st["_nets"]["balanced"], [])        # sem bloco "nets" ativo nao publica redes
-        a.ALLOW_FILE.write_text("1.1.1.1\n")
-        cfg["nets"] = {"enabled": True}
-        res, st, _ = self.run_at(0, cfg=cfg, data=data)
-        got = [ipaddress.ip_network(x) for x in st["_nets"]["balanced"]]
-        self.assertTrue(got)
-        self.assertFalse(any(ipaddress.ip_address("1.1.1.1") in n for n in got))
-        self.assertEqual(sum(n.num_addresses for n in got), 15)
-        self.assertEqual(st["niveis"]["balanced"]["redes"]["blocos_recortados"], 1)
+        _, _, st0 = self.run_at(0, cfg=cfg, data=data)
+        # Injeta CIDRs legados em todos os mapas de estado (listed, streak, cool, ptr, ptr_fail)
+        for name in ("strict", "balanced", "aggressive"):
+            st0["tiers"][name]["listed"]["2.57.122.0/24"] = [st0["updated"], st0["updated"]]
+            st0["tiers"][name]["streak"]["43.228.156.0/22"] = 1
+            st0["tiers"][name]["cool"]["45.94.31.0/24"] = [st0["updated"] + 86400, "expirou"]
+        st0["ptr"]["2.57.122.0/24"] = ["bad.example", st0["updated"]]
+        st0["ptr_fail"]["43.228.156.0/22"] = st0["updated"]
+        res, st1, new_st = self.run_at(1, cfg=cfg, data=data, state=st0)
+        for name in ("strict", "balanced", "aggressive"):
+            self.assertFalse(any("/" in x for x in res[name]))
+            for bucket in ("listed", "streak", "cool"):
+                self.assertFalse(any("/" in k for k in new_st["tiers"][name][bucket]))
+        self.assertFalse(any("/" in k for k in new_st["ptr"]))
+        self.assertFalse(any("/" in k for k in new_st["ptr_fail"]))
+        self.assertIn("1.1.1.11", res["balanced"])
+
+    def test_sources_json_does_not_enable_nets(self):
+        import json
+        real_cfg = json.loads((a.ROOT / "sources.json").read_text(encoding="utf-8"))
+        self.assertFalse((real_cfg.get("nets") or {}).get("enabled", False))
 
     def test_network_source_failure_is_not_fatal(self):
         cfg, data = self.drop_cfg_data(drop=None)       # fetcher falha para https://drop
@@ -789,25 +811,19 @@ class Header(unittest.TestCase):
         self.assertEqual(a.content_without_timestamp(a_file), a.content_without_timestamp(b_same))
         self.assertNotEqual(a.content_without_timestamp(a_file), a.content_without_timestamp(c_diff))
 
-    def test_render_inline_nets_and_previous_count_ignores_them(self):
-        now = datetime.datetime(2026, 12, 17, 15, 0, tzinfo=datetime.timezone.utc)
-        text = a.render_ips_file(["1.2.3.4"], self.cfg(), self.TIER, now, ["5.6.0.0/16"])
-        self.assertTrue(text.endswith("1.2.3.4\n5.6.0.0/16\n"))
-        self.assertIn("# Redes: 1 blocos", text)
-        p = Path(tempfile.mkdtemp(), "ips.txt")
-        p.write_text(text)
-        self.assertEqual(a.previous_count(p), 1)
-        nets = a.render_nets_file(["5.6.0.0/16"], self.cfg(), {**self.TIER, "file": "ips.txt"}, now)
-        self.assertEqual(a.count_ip_lines(nets), 1)
-        self.assertIn("# Total: 1 redes", nets)
-        self.assertEqual(a.nets_file_for({"file": "ips-strict.txt"}), "nets-strict.txt")
+    def test_render_ips_and_details_reject_cidrs(self):
+        now = datetime.datetime(2026, 12, 19, 12, 0, tzinfo=UTC)
+        with self.assertRaises(ValueError):
+            a.render_ips_file(["1.2.3.4", "2.57.122.0/24"], self.cfg(), self.TIER, now)
+        with self.assertRaises(ValueError):
+            a.render_details_csv([{"ip": "2.57.122.0/24", "tier": "strict", "sources": ["ipsum"],
+                                   "ipsum_score": 5, "first_seen": None, "last_evidence": None}])
 
-    def test_carve_and_overlaps(self):
-        idx = a.PrefixIndex([ipaddress.ip_network("10.0.1.0/24")])
-        self.assertEqual(a.index_overlaps(idx, ipaddress.ip_network("10.0.0.0/22")), [ipaddress.ip_network("10.0.1.0/24")])
-        self.assertEqual(a.index_overlaps(idx, ipaddress.ip_network("10.0.4.0/22")), [])
-        parts = a.carve_net(ipaddress.ip_network("10.0.0.0/22"), [ipaddress.ip_network("10.0.1.0/24")])
-        self.assertEqual(sum(n.num_addresses for n in parts), 768)
+    def test_previous_count_ignores_legacy_cidr_lines(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d, "ips.txt")
+            p.write_text("# cabecalho\n1.2.3.4\n2.57.122.0/24\n43.228.156.0/22\n", encoding="utf-8")
+            self.assertEqual(a.previous_count(p), 1)
 
     def test_count_ip_lines_skips_comments(self):
         now = datetime.datetime(2026, 12, 4, 10, 30, 0, tzinfo=UTC)

@@ -48,10 +48,18 @@ class StateCheck(unittest.TestCase):
 
 
 class ListIps(unittest.TestCase):
-    def test_skips_inline_cidr_lines(self):
-        p = Path(tempfile.mkdtemp(), "ips.txt")
-        p.write_text("# c\n1.1.1.1\n5.6.0.0/16\n", encoding="utf-8")
-        self.assertEqual(sc.list_ips(p), {"1.1.1.1"})
+    def test_flags_cidr_lines_as_invalid(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "s.txt").write_text("# c\n1.1.1.1\n5.6.0.0/16\n", encoding="utf-8")
+            (root / "b.txt").write_text("# c\n1.1.1.1\n2.2.2.2\n", encoding="utf-8")
+            self.assertEqual(sc.list_ips(root / "s.txt"), {"1.1.1.1"})
+            self.assertEqual(sc.list_invalid_entries(root / "s.txt"), ["5.6.0.0/16"])
+            state = {"version": 4, "tiers": {
+                "strict": {"listed": {"1.1.1.1": [1.8e9, 1.8e9]}},
+                "balanced": {"listed": {"1.1.1.1": [1.8e9, 1.8e9], "2.2.2.2": [1.8e9, 1.8e9]}}}}
+            errors, _, _ = sc.check(state, CFG, root)
+            self.assertTrue(any("CIDR" in e for e in errors))
 
 
 if __name__ == "__main__":

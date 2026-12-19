@@ -29,9 +29,32 @@ def list_ips(path: Path) -> set:
     out = set()
     for line in path.read_text(encoding="utf-8").splitlines():
         s = line.strip()
-        if s and not s.startswith("#") and "/" not in s:  # redes CIDR do DROP nao sao estado por IP
+        if not s or s.startswith("#") or "/" in s:
+            continue
+        try:
             out.add(str(ipaddress.ip_address(s)))
+        except ValueError:
+            continue
     return out
+
+
+def list_invalid_entries(path: Path) -> list:
+    """Linhas nao-comentario que contem CIDR ('/') ou nao sao IPs individuais validos."""
+    if not path.exists():
+        return []
+    bad = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        s = line.strip()
+        if not s or s.startswith("#"):
+            continue
+        if "/" in s:
+            bad.append(s)
+            continue
+        try:
+            ipaddress.ip_address(s)
+        except ValueError:
+            bad.append(s)
+    return bad
 
 
 def check(state: dict | None, cfg: dict, root: Path = ROOT) -> tuple[list, list, dict]:
@@ -53,6 +76,10 @@ def check(state: dict | None, cfg: dict, root: Path = ROOT) -> tuple[list, list,
         if not listed:
             errors.append(f"{name}: estado sem IPs listados")
             continue
+        invalid = list_invalid_entries(root / t["file"])
+        if invalid:
+            errors.append(f"{name}: {len(invalid)} entradas CIDR ou invalidas na lista publicada "
+                          f"(ex.: {', '.join(invalid[:3])})")
         published = list_ips(root / t["file"])
         missing = published - manual - listed
         extra = listed - published
