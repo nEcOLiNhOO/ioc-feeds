@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 08:10:04 UTC
-# Total: 607 URLs
+# Última atualização: 2026-12-19 12:41:25 UTC
+# Total: 614 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -80,6 +80,7 @@ asisgov.ru
 ask.shurimaster.com
 at.binance-web.com
 att-mail-108282.square.site
+authaccess-control.com
 autoconfig.glovonetwork.com
 autoconfig.icloud-io.com
 b.000445.com
@@ -96,6 +97,7 @@ bradescoconviteblackclub.world
 bradescodigital-american.express
 bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
+bridgertonvalley.com
 browse-login.info
 buggergame.onl
 bugsolve.net
@@ -179,6 +181,7 @@ elloryai.com
 elwqelwqele.duckdns.org
 employeecapture.com
 emqx.supbox.net
+en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
 ene.binance-web.com
 ep4ynxjw6j.trezorbackend.com
 epicgenetics.com
@@ -294,6 +297,7 @@ hunslfa.com
 i.jiancai008.com
 i.vietnam852.com
 icloud-a-in.com
+icloud-hook.accounts-recovery.workers.dev/icloud/signin?sid=56f56c74-6c22-4499-affd-1ebb84f3937e
 icloud-io.com
 icloud.delacion.com
 img-codes-cloude.info
@@ -389,6 +393,7 @@ microsoft-vpshosting.com
 microsoft.enterprisesupportcenter.com/?k=pQTn2VZ
 microsoft.updata.net.cn
 microsoftjk.eu.org
+microsoftonlinesecurity.com
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
 mirror-google.com
@@ -541,6 +546,7 @@ twitterkk.com
 ukrineis.great-site.net
 ultimategrillhub.com
 updpkg.net
+uq0ynn2nta.trezorbackend.com
 us-trezr-start.pages.dev/robots.txt/
 uspsstampcollectors.com
 uspstamps.top
@@ -609,5 +615,6 @@ yumrecipebox.com
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 zdazs.com
 zeta-facebook.blogspot.com
+zf.trezorbackend.com
 zgrongbo.com
 zsdrt67ki834567.mypressonline.com/setting.php

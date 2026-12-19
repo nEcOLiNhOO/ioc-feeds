@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 08:10:04 UTC
-# Total: 851 URLs
+# Última atualização: 2026-12-19 12:41:25 UTC
+# Total: 858 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -74,6 +74,7 @@ amazon-game-online.life
 amazon-order-service.us
 amazon-promo.one
 amazon-section-opal.vercel.app
+amazon-slot.live
 amazon-slots.buzz
 amazon-slots.digital
 amazon.162574-ledger.com
@@ -109,6 +110,7 @@ ask.shurimaster.com
 at.binance-web.com
 att-mail-107819.weeblysite.com
 att-mail-108282.square.site
+australterrenos.cl
 auth-scotiabank.com
 authaccess-control.com
 auto.chatgptown.cn
@@ -141,6 +143,7 @@ bradescoconviteblackclub.world
 bradescodigital-american.express
 bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
+bridgertonvalley.com
 browse-login.info
 buggergame.onl
 bugsolve.net
@@ -544,6 +547,7 @@ microsoft.updata.net.cn
 microsoft365businessbasic.com
 microsoft365updates.com
 microsoftjk.eu.org
+microsoftonlinesecurity.com
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
 mirror-google.com
@@ -616,6 +620,7 @@ outlookmails.de
 overlord.milky1337.ru
 ovh.chatgptuser.cloud
 owa.trezorbackend.com
+padmaelectricals.com
 page-instagram.vercel.app
 paimon.alldata.cc
 passkeyhelpdesk.com
@@ -758,6 +763,7 @@ ukrineis.great-site.net
 ultimategrillhub.com
 update-your-paypal.com.gruposuplidores.com
 updpkg.net
+uq0ynn2nta.trezorbackend.com
 us-trezr-start.pages.dev/robots.txt/
 us35zoom.us
 us54zoom.us
@@ -850,6 +856,7 @@ yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 z-facebook.blogspot.com
 zdazs.com
 zeta-facebook.blogspot.com
+zf.trezorbackend.com
 zgrongbo.com
 zh-google-chrome.com
 zh.cnw-binance.com.cn
