@@ -2,7 +2,7 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 01:25:33 UTC
+# Última atualização: 2026-12-19 08:10:04 UTC
 # Total: 607 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
@@ -10,7 +10,6 @@
 1688360.cc
 1f46k.sbs
 2x1.xyz
-3-trustwallet.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3gi8r.sbs
 3t3n2qscv2.trezorbackend.com
@@ -39,7 +38,6 @@ activatepasskey.com
 adeccohr-jobs.com
 admin.google-amazon-ultraman.cc
 admin.santandercitas.com
-adobepdfronline.lat
 ador.n3ws.net
 adorefashionaccessories.com
 ads-edge.com
@@ -49,7 +47,6 @@ ai.stacklab.bid
 akc.binance-web.com
 allegro.oferta37291.click
 allegro.pl-6435523432.shop
-allegrolokalnie.aukcja-74526142.cfd/oferta/quad-suzuki-polaris-atp-330/13582
 allegrolokalnie.oferta37291.click/dewalt-dcn890n-xj-akumulatorowa/ayyc8w9rmgn2
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 amazon-game-online.life
@@ -86,7 +83,6 @@ att-mail-108282.square.site
 autoconfig.glovonetwork.com
 autoconfig.icloud-io.com
 b.000445.com
-b739aeshoodaifaequof.6e24xohngookahabeewu.paypal-recovery-limited-account-centre.airbnbb.de
 basequill9.com
 berbagi-facebook.blogspot.com
 best-pc-softs.top
@@ -166,6 +162,8 @@ domain.onedrive-live-shared-folder-attachment-microsoft365.com
 dpbhe6zypq.trezorbackend.com
 dpd-norvexa.com
 dpd-polnexa.com
+dpdteamac.click
+dpdteamat.click
 dr.binance-web.com
 drive-google.org
 drivewindows.com
@@ -307,6 +305,7 @@ instagram-login-pi-seven.vercel.app
 instagram-services.com
 instagram-seven-xi.vercel.app
 instagramfollowersfake.blogspot.com
+instagramfollowersfree786.blogspot.com
 instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
 iot.pansy.pw
@@ -532,6 +531,7 @@ travel-js-ns.beer
 trdenizmobilekayit.vercel.app
 trezo.shop
 trezoorr--thego.gitbook.io/us
+trezor-bridge--sso.pages.dev/appeals/submit-appeal-form/return
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com

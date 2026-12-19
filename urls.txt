@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 01:25:33 UTC
-# Total: 849 URLs
+# Última atualização: 2026-12-19 08:10:04 UTC
+# Total: 851 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -11,7 +11,6 @@
 19349144-coinbase.com
 1f46k.sbs
 2x1.xyz
-3-trustwallet.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3gi8r.sbs
 3t3n2qscv2.trezorbackend.com
@@ -49,7 +48,7 @@ admin.google-amazon-tesla.com
 admin.google-amazon-ultraman.cc
 admin.santandercitas.com
 adobegivesthanks.com
-adobepdfronline.lat
+adobeinthepalms.com
 ador.n3ws.net
 adorefashionaccessories.com
 ads-edge.com
@@ -68,7 +67,6 @@ allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
-allegrolokalnie.aukcja-74526142.cfd/oferta/quad-suzuki-polaris-atp-330/13582
 allegrolokalnie.oferta37291.click/dewalt-dcn890n-xj-akumulatorowa/ayyc8w9rmgn2
 allegrolokalnie.oreon.sbs
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
@@ -118,7 +116,6 @@ autoconfig.glovonetwork.com
 autoconfig.icloud-io.com
 avolut-google.sso-auth-login.net
 b.000445.com
-b739aeshoodaifaequof.6e24xohngookahabeewu.paypal-recovery-limited-account-centre.airbnbb.de
 bankofamericatreasury.info
 basequill9.com
 bbvalues.uk
@@ -228,6 +225,8 @@ dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
 dpd-polnexa.com
+dpdteamac.click
+dpdteamat.click
 dr.binance-web.com
 drive-google.org
 drivewindows.com
@@ -239,11 +238,13 @@ dxsw.cc
 dy.binance-web.com
 ebay-app.com
 ebay-seller-center-managedpayments.vercel.app
+ebayoverseaonline.shop
 ee.binance-web.com
 elloryai.com
 elwqelwqele.duckdns.org
 employeecapture.com
 emqx.supbox.net
+en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
 ene.binance-web.com
 ep4ynxjw6j.trezorbackend.com
 epicgenetics.com
@@ -393,6 +394,7 @@ ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
+icloud-hook.accounts-recovery.workers.dev/icloud/signin?sid=56f56c74-6c22-4499-affd-1ebb84f3937e
 icloud-io.com
 icloud-maps.ec-apple.com
 icloud.delacion.com
@@ -412,6 +414,7 @@ instagram-services.com
 instagram-seven-xi.vercel.app
 instagramaccount.info
 instagramfollowersfake.blogspot.com
+instagramfollowersfree786.blogspot.com
 instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
 intesa365erix.net
@@ -578,7 +581,6 @@ netflix.surf
 netflix.vpnuse.eu.org
 netflix6.com
 netflixa.shop
-netflixapp.com.cn
 netflixbymanoj.vercel.app
 netflixfeitoaqui.com.br
 netflixgpt-sigma.vercel.app
@@ -623,7 +625,6 @@ paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3fa
 paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu
 paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com
 paypal.com.cgi-bin.cmd.login-submit.dispatch.5885d80a13c0db1f8e263663d3faee8db2b24fervtvtb45n7b84f.rodjagalli.com
-paypal.com.us-cgi-bin.webscr-cmd-login-run.telar.cl
 paypall.shop
 pcupdate.click
 perfectgrillguide.com
@@ -664,6 +665,7 @@ reoddium-thistle.pro
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
 roblox-account.com
+roblox.com.gr/users/731759431437/profile
 roblox.com.sy/users/5307849914/profile
 russia-icloud.com
 ruthaiv.com
@@ -743,6 +745,7 @@ travel-js-ns.beer
 trdenizmobilekayit.vercel.app
 trezo.shop
 trezoorr--thego.gitbook.io/us
+trezor-bridge--sso.pages.dev/appeals/submit-appeal-form/return
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
@@ -797,7 +800,6 @@ wellsfargopayments.com
 whats-web-whatsapp.com
 whatsapp-dp-images.in
 whatsapp-iamsuyash.vercel.app
-whatsapp-india.com
 whatsapp11-cnj.pages.dev
 whatsappcampaign.online
 whatsappjeni.online
