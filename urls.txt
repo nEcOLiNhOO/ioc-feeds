@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 14:22:29 UTC
-# Total: 845 URLs
+# Última atualização: 2026-12-19 18:39:12 UTC
+# Total: 859 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -151,6 +151,7 @@ captcha.kraken-cc.com
 case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
+cbsnews.date
 cdm.binance-web.com
 centre-google.com
 chatgpt-breaf.com
@@ -196,6 +197,7 @@ daili.n3ws.net
 dailychefrecipe.com
 de-paypal-sec.com
 de.binance-web.com
+deck-luck.com
 delivery-js-static.com
 developdatum.com
 dfa.tg56789.com
@@ -253,6 +255,7 @@ facebook-alpha.blogspot.com
 facebook-benjamin.blogspot.com
 facebook-carol.blogspot.com/?m=1
 facebook-community.blogspot.com
+facebook-eight-orcin.vercel.app
 facebook-eu.blogspot.com/?m=1
 facebook-fansdanssapage.blogspot.com/?m=1
 facebook-five-gamma.vercel.app
@@ -260,6 +263,7 @@ facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
 facebook-in.blogspot.com
 facebook-login-be.blogspot.com
+facebook-login-center.vercel.app
 facebook-login-page-kappa.vercel.app
 facebook-login-pages.blogspot.com
 facebook-logo.blogspot.com/?m=1
@@ -391,6 +395,7 @@ icloud-maps.ec-apple.com
 icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
+ig-gaming.mom
 img-codes-cloude.info
 img.yahool.com.cn
 info-facebook.blogspot.com
@@ -403,6 +408,7 @@ instagram-login-pi-seven.vercel.app
 instagram-security-alerts.com.celalnuriakgun.com
 instagram-services.com
 instagram-seven-xi.vercel.app
+instagram-teal.vercel.app
 instagramaccount.info
 instagramfollowersfake.blogspot.com
 instagramfollowersfree786.blogspot.com
@@ -501,6 +507,7 @@ mail.swift-hsbc.com
 mailgoogle.app
 mainsearchtools.com
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
+manlivep.org
 map.hopkinstrusted-onedrive.com
 mastergrillhub.com
 mastergrillrecipes.com
@@ -508,6 +515,7 @@ mastermyrecipe.com
 mb-facebook.blogspot.com
 meet-googlee46347975696.pages.dev
 meet-googlee7823629056.pages.dev
+meet.atlanticcouncil.co
 meraksoul.com/docv/Adobe_Installer.html
 mercadonagpt-pt.fyi
 merio.top
@@ -595,6 +603,7 @@ office365.internal-alerts.com/i/d5b9af0d256f14c03ab8396a78d3687bf
 office365licensingsupport.com
 ojnfndv.com
 omnirbx.cc
+onedrive-microsoft.1lets3.com/?rid=SVSWeZn
 oob.jlns.site
 ooe.myserver.com.bd
 openanthropic.com
@@ -629,6 +638,7 @@ play-amazon.site
 playstore-google.click
 playstore-google.info
 plume-compass.com
+politicsurvey.com
 portalpasskey.com
 pre.hifive.net.au
 premio-instagram.com
@@ -660,6 +670,7 @@ rkbot.houtzkvaternik.workers.dev
 roblox-account.com
 roblox.com.gr/users/731759431437/profile
 roblox.com.sy/users/5307849914/profile
+romulti.app
 russia-icloud.com
 ruthaiv.com
 samplel-ks6yxvur5-instagramm.vercel.app
@@ -669,6 +680,7 @@ sbobet.uspsstampcollectors.com
 schubert-kamphausen.de/bankofamerica/?entity=28139406
 searchtag.top
 searedrecipes.com
+secure-paypal.netlify.app
 secureapi-connect.xyz
 securedsupport-coinbase.com
 securefileproof.date
@@ -696,6 +708,7 @@ spotifypremiummodapk.com.co
 spotifyzonepro-dl.fwh.is
 src.img-codes-cloude.info
 ss-web.whatsappapk.org
+start-faq-trezr.pages.dev/robots.txt
 static.docs-helper.top
 steamcommunity.ing
 steuerquimica.cl
@@ -738,6 +751,7 @@ travel-js-ns.beer
 trdenizmobilekayit.vercel.app
 trezo.shop
 trezoorr--thego.gitbook.io/us
+trezor---hardwar-wallet.pages.dev/favicon.ico/
 trezor-bridge--sso.pages.dev/appeals/submit-appeal-form/return
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev/robots.txt/

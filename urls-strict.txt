@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 14:22:29 UTC
-# Total: 607 URLs
+# Última atualização: 2026-12-19 18:39:12 UTC
+# Total: 618 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -105,6 +105,7 @@ capcha-cloudflareflash.com
 capcha-cloudflash.com
 captcha.kraken-cc.com
 case-1346247-coinbase.com
+cbsnews.date
 cdm.binance-web.com
 chatgpt-breaf.com
 chidianfan.si
@@ -139,6 +140,7 @@ d35htktbyt7nxc.cloudfront.net
 daili.n3ws.net
 dailychefrecipe.com
 de.binance-web.com
+deck-luck.com
 delivery-js-static.com
 developdatum.com
 dfa.tg56789.com
@@ -189,6 +191,7 @@ facebook-alpha.blogspot.com
 facebook-benjamin.blogspot.com
 facebook-carol.blogspot.com/?m=1
 facebook-community.blogspot.com
+facebook-eight-orcin.vercel.app
 facebook-eu.blogspot.com/?m=1
 facebook-fansdanssapage.blogspot.com/?m=1
 facebook-five-gamma.vercel.app
@@ -196,6 +199,7 @@ facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
 facebook-in.blogspot.com
 facebook-login-be.blogspot.com
+facebook-login-center.vercel.app
 facebook-login-page-kappa.vercel.app
 facebook-login-pages.blogspot.com
 facebook-logo.blogspot.com/?m=1
@@ -294,6 +298,7 @@ icloud-a-in.com
 icloud-hook.accounts-recovery.workers.dev/icloud/signin?sid=56f56c74-6c22-4499-affd-1ebb84f3937e
 icloud-io.com
 icloud.delacion.com
+ig-gaming.mom
 img-codes-cloude.info
 info-facebook.blogspot.com
 instagram-account-verify.vercel.app
@@ -302,6 +307,7 @@ instagram-login-account.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
 instagram-seven-xi.vercel.app
+instagram-teal.vercel.app
 instagramfollowersfake.blogspot.com
 instagramfollowersfree786.blogspot.com
 instagramlogin08.blogspot.com
@@ -368,11 +374,13 @@ mail.icloud-io.com
 mail.outlookmails.de
 mailgoogle.app
 mainsearchtools.com
+manlivep.org
 mastergrillhub.com
 mastergrillrecipes.com
 mastermyrecipe.com
 mb-facebook.blogspot.com
 meet-googlee46347975696.pages.dev
+meet.atlanticcouncil.co
 mercadonagpt-pt.fyi
 merio.top
 metamask-walent.gitbook.io
@@ -452,6 +460,7 @@ php-intesasanpaolo-assistenza.wasmer.app
 pir.rapidphonebuyer.co.uk
 play-amazon.site
 plume-compass.com
+politicsurvey.com
 portalpasskey.com
 pre.hifive.net.au
 privatel11ayer.com
@@ -475,6 +484,7 @@ referencement-google-gratuit.com
 reoddium-thistle.pro
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
+romulti.app
 ruthaiv.com
 samplel-ks6yxvur5-instagramm.vercel.app
 satdevinfo.org
@@ -530,6 +540,7 @@ travel-js-ns.beer
 trdenizmobilekayit.vercel.app
 trezo.shop
 trezoorr--thego.gitbook.io/us
+trezor---hardwar-wallet.pages.dev/favicon.ico/
 trezor-bridge--sso.pages.dev/appeals/submit-appeal-form/return
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io

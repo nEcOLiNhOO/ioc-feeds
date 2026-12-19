@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 14:22:29 UTC
-# Total: 2291 URLs
+# Última atualização: 2026-12-19 18:39:12 UTC
+# Total: 2302 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 0ps52ec8.onlinewebshop.net
@@ -14,6 +14,7 @@
 1egrbt.com
 1f46k.sbs
 2027-dataleaks.at
+24357.6skw.com:24357
 2kky2l5dvu.onlinewebshop.net
 2x1.xyz
 3463.lol
@@ -28,6 +29,7 @@
 4ad.pw
 526betyy.com
 58w0vv12fp.trezorbackend.com
+5bt8dieq8c.trezorbackend.com
 677767736363webmaillsuppoooortcontrol7474747883823922.s3.eu-central-3.ionoscloud.com/index.html?data=aW9kQHBrb2JwLnBs
 6czlbd2jfiy6765fbnbnzuwuqocg57ebvp3tbm35kib425k4qnmiiiqd.onion
 6nc051221a.co
@@ -45,6 +47,7 @@
 8skw.com
 8x232fd.com
 8zk31smwmh.trezorbackend.com
+9tnhubshie.trezorbackend.com
 a-zpoliticsurvey.com/edr
 a-zpoliticsurvey.com/edr/pathG/
 a.trezorbackend.com
@@ -124,7 +127,6 @@ allegrolokalne.nebulaoffers.sbs
 allegrolokalnie.6710014.cc
 allegrolokalnie.93418283717218181.sbs
 allegrolokalnie.allegro-lokalni3843734831.sbs
-allegrolokalnie.jesienne-okazj385389.cfd
 allegrolokalnie.o903221.sbs
 allegrolokalnie.o98041.sbs
 allegrolokalnie.oferty.lat
@@ -411,6 +413,7 @@ cloudvault-app.com/api/upload
 cmb.mail-verify-center.com
 cmbc.mail-verify-center.com
 cnhrhh.com
+cnpj-sistema-sim.mywire.org
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-help.onrender.com
@@ -484,6 +487,8 @@ de.binance-web.com
 de.vpn-magren.digital
 debt-concern.com
 deck-luck.com
+deep-seek-welcome.kozow.com
+deep-seek-welcome.kozow.com:8001/login
 defegggeg.com
 deliveroo.mail-verify-center.com
 delivery-js-static.com
@@ -615,6 +620,7 @@ etruscaia.it
 etsy.mail-verify-center.com
 etwjnkga.gamer.gd
 eu-facebook.blogspot.com
+event-googlecloud.com
 events.teams.microsoft.com/event/ae028d35-c08c-4982-b48d-5c0e64e67318@29d913d7-7224-4354-9878-4ba22fe76929
 everydayrewards.mail-verify-center.com
 evora.cx
@@ -685,6 +691,7 @@ facebookshops.best
 facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fakerat.site
+faktura.pl
 fallgamsterb.ink
 fang57.com/IEpKw5SjSl.co.jp.net
 fatalpoint.didns.ru
@@ -1192,7 +1199,6 @@ kfqtmr.com/secure/access/jwuy
 kidscollage128.live
 kiingxross.com
 kilkiksdeda.com
-kipo123.duckdns.org
 kit.zip
 kland.75511.site
 klarna-suprt.zapto.org
@@ -1310,6 +1316,7 @@ lrzbmsk.cfd/auth/
 ltikes-e.jnzxgg.com/login-e.php
 ltikes-e.jnzxgg.com/verify.php?next=%2Flogin-e.php
 luabakcuopnew2026.blogspot.com
+lubodomdlya.com
 lufthansa.mail-verify-center.com
 lunexx.live
 lunnar.icu
@@ -1491,6 +1498,8 @@ nanoribar.ink
 nationwide.mail-verify-center.com
 natwest.mail-verify-center.com
 navyfederal.mail-verify-center.com
+nbnb.fadada.me/load.exe
+nbnb.fadada.me:49178
 nbox48.dothome.co.kr
 nec-reforms-cottage-norman.trycloudflare.com
 neda-facebook.blogspot.com
@@ -1655,6 +1664,9 @@ politicsurvey.com
 polygon.api.onfinality.io/public
 pond.knsiyl.asia/tLyGDyhl/
 portaal-stpmex.icu/speii/login/
+portal-apps1.mywire.org
+portal-apps1.mywire.org//1.exe
+portal-apps1.mywire.org/1.exe
 portalpasskey.com
 postfinance.mail-verify-center.com
 potvrdenie-emailu.click/uzivatel
@@ -1849,6 +1861,7 @@ security.email-microsoft.com/diyc_smavt1av3ltaq
 semetioseptiembre202220222022.duckdns.org:3009
 seputaewisata.com
 server.chatgpt-breaf.com
+service-microsoft.info
 setappdlw.bdcqqm.cn
 setrak.com.tr
 setrak.com.tr/adobe.zip
@@ -1917,6 +1930,7 @@ spellmarketplace.club
 sportosurfy.info
 spotify.162574-ledger.com
 spotifycareerswebsite.com
+spotifypremium.sh
 spotifypremiummodapk.com.co
 spotifyzonepro-dl.fwh.is
 src.img-codes-cloude.info
@@ -2100,10 +2114,6 @@ vietnam852.com
 vine-96.com
 vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
 virginmoney.mail-verify-center.com
-virtual-transfer.net
-virtual-transfer.net/pages/
-virtual-transfer.online
-virtual-transfer.online/pages/
 virtualfasditagent.com/main.html
 virtualsheetmusic.com
 visualcreates3.s3.us-east-1.amazonaws.com
@@ -2246,6 +2256,7 @@ xt.trezorbackend.com
 xyj121.com/vC35EKxDZ2.jp
 xz367243872487487438.gettinginto.work
 y2c3zz3k6pohcmjr24d54bovwm522gzzkqnlpc55ker2hrpaodoonfqd.onion
+y6p9av9e29.trezorbackend.com
 y91edu.com/main.html
 yahoo888.xyz
 ybm4gfeuzt3n5megdnqa3wcr5i0blkyz.lambda-url.ap-northeast-3.on.aws/kuronekoyamato

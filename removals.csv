@@ -1,5 +1,4 @@
 timestamp_utc,nivel,ip,motivo,horas_listado
-2026-12-18 13:01:51 UTC,balanced,213.33.182.183,expirou:sem-evidencia-12h,21.8
 2026-12-18 13:01:51 UTC,balanced,213.101.138.172,expirou:sem-evidencia-12h,21.8
 2026-12-18 13:01:51 UTC,balanced,216.51.185.177,expirou:sem-evidencia-12h,21.8
 2026-12-18 13:01:51 UTC,balanced,216.82.138.45,expirou:sem-evidencia-12h,21.8
@@ -4999,3 +4998,4 @@ timestamp_utc,nivel,ip,motivo,horas_listado
 2026-12-19 14:22:05 UTC,aggressive,119.45.236.191,expirou:sem-evidencia-12h,12.9
 2026-12-19 14:22:05 UTC,aggressive,176.123.6.128,expirou:sem-evidencia-12h,12.9
 2026-12-19 14:22:05 UTC,aggressive,208.98.50.195,expirou:sem-evidencia-12h,12.9
+2026-12-19 18:38:36 UTC,aggressive,62.210.142.64,ptr:monet-32.crawler.deepfield.net,4.3
