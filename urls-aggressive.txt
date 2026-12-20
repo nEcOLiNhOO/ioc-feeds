@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 22:20:20 UTC
-# Total: 2296 URLs
+# Última atualização: 2026-12-20 01:10:29 UTC
+# Total: 2311 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 0ps52ec8.onlinewebshop.net
@@ -47,6 +47,7 @@
 8skw.com
 8x232fd.com
 8zk31smwmh.trezorbackend.com
+95110-kraken.com
 9tnhubshie.trezorbackend.com
 a-zpoliticsurvey.com/edr
 a-zpoliticsurvey.com/edr/pathG/
@@ -62,6 +63,7 @@ abdosensixpack.com
 abehraznia.com
 accoun.gxqxjvi.cn/xse6o62tq1
 account-o365.office365.lab.cybersecure.vip
+account.microsoft.com.go.fivestarpf.com
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
@@ -116,7 +118,9 @@ alibaba.mail-verify-center.com
 alibabamobaile.ir
 aliexpress.mail-verify-center.com
 allegro-lokalnie.267-65.top
+allegro-lokalnie.5447l.cc
 allegro.kfkfkfk.sbs
+allegro.lunanews.xyz
 allegro.ofert89423.sbs
 allegro.pl-6435523432.shop
 allegro.support24h.app
@@ -125,6 +129,7 @@ allegrolokalne.1056804.com
 allegrolokalne.nebulaoffers.sbs
 allegrolokalnie.6710014.cc
 allegrolokalnie.93418283717218181.sbs
+allegrolokalnie.adawd.top/oferta/Rtx-4070-ti-super-oc-Gigabyte-16gb/132507818
 allegrolokalnie.allegro-lokalni3843734831.sbs
 allegrolokalnie.o903221.sbs
 allegrolokalnie.o98041.sbs
@@ -365,6 +370,9 @@ captcha.kraken-cc.com
 card.zzshu.pro
 cardapioweb.com
 carltonfields.secureappsettings.com
+cart-registration-payment-1492725479.asarico21.com
+cart-registration-payment-6267786202.asarico21.com
+cart-registration-payment-6793916890.asarico21.com
 casdqadca.ccwu.cc/1566df6c
 case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
@@ -377,6 +385,7 @@ cdn-gmail.com
 cdn.luuserjup.live
 cdnbox7258.com
 cduserly.com
+cedarbrook.space
 centre-google.com
 cfghvbjknmk.com
 chalengercable.com/XO7A8J
@@ -699,6 +708,7 @@ fbr.mail-verify-center.com
 fbtgibbons.secureappsettings.com
 fcdnbovres.cc
 fedex-jp.com
+fedex-offer-sherbiny.pages.dev
 fedex.mail-verify-center.com
 fedexairline.shop
 fedexsv.com
@@ -1091,6 +1101,7 @@ i.jiancai008.com
 i.jiancai008.com/sys/iis.exe
 i.vietnam852.com
 i.zhzy999.net/sys/iis.exe
+iapi.kraken-app.xyz
 ic1oud-id.click
 icbc.mail-verify-center.com
 icefozomd2irxtl7ozyycevs4ggvffxmyvecninrczdv3j2vpmx23tad.onion
@@ -1141,6 +1152,7 @@ intesasanpaolo.mail-verify-center.com
 inv2026121010651.zip
 investclub.otiohuli.com.br/wp-admin/css/colors/blue/65/wait/as/captcha.php
 io-trezostarts.pages.dev/robots.txt/
+ios-binance.cn
 iosusclient.icu
 iot.pansy.pw
 ipfly.supbox.xyz
@@ -1293,6 +1305,7 @@ login-facebookaccount.blogspot.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.icloudhelp.com
 login.m-microsoft.com
+login.microsoft.com.go.fivestarpf.com
 login.pec-aruba.icu/auth/
 login.pral-com-pk-483.workers.dev/api/login
 logincardshiipmoney.com
@@ -1323,6 +1336,7 @@ lyhdyzj.com/store/wbpq
 m--whatsapp.com
 m-facebookk.com.vn
 m.526betyy.com
+m.ios-binance.cn
 ma-amazon.com
 macquarie.mail-verify-center.com
 maddyseaproom.com
@@ -2038,6 +2052,7 @@ tunishopia.tn
 turfchokehold.info
 turkish.mail-verify-center.com
 twitterkk.com
+ty14mp3c9f.trezorbackend.com
 tyhdfbvd.eu.cc
 uber.mail-verify-center.com
 ubereats.mail-verify-center.com

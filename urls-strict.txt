@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-19 22:20:20 UTC
-# Total: 621 URLs
+# Última atualização: 2026-12-20 01:10:29 UTC
+# Total: 622 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -49,6 +49,7 @@ ai.stacklab.bid
 akc.binance-web.com
 allegro.pl-6435523432.shop
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
+allegrolokalnie.pl-oferta01967044.icu/oferta/motocykl-simson-s51/87496
 amazon-game-online.life
 amazon-order-service.us
 amazon-promo.one
