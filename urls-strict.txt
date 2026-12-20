@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-20 06:38:32 UTC
-# Total: 624 URLs
+# Última atualização: 2026-12-20 13:34:38 UTC
+# Total: 625 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -82,7 +82,6 @@ at.binance-web.com
 att-mail-108282.square.site
 authaccess-control.com
 autoconfig.glovonetwork.com
-autoconfig.icloud-io.com
 b.000445.com
 basequill9.com
 berbagi-facebook.blogspot.com
@@ -130,7 +129,6 @@ copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a
 correosncr.cc
 cp.ketts.online
 cpanel.glovonetwork.com
-cpanel.icloud-io.com
 cr.trezorbackend.com
 cs18-ord.paypal-com-aspi-dll.us
 csis-scrs.ru
@@ -162,8 +160,6 @@ domain.onedrive-live-shared-folder-attachment-microsoft365.com
 dpbhe6zypq.trezorbackend.com
 dpd-norvexa.com
 dpd-polnexa.com
-dpdteamac.click
-dpdteamat.click
 dr.binance-web.com
 drive-google.org
 drivewindows.com
@@ -172,7 +168,6 @@ dude-understand-oem-its.trycloudflare.com
 dwp.binance-web.com
 dxsw.cc
 dy.binance-web.com
-ebay-app.com
 ebay-seller-center-managedpayments.vercel.app
 ee.binance-web.com
 elloryai.com
@@ -195,6 +190,7 @@ facebook-account-login-page.blogspot.com
 facebook-alpha.blogspot.com
 facebook-benjamin.blogspot.com
 facebook-carol.blogspot.com/?m=1
+facebook-check.vercel.app
 facebook-community.blogspot.com
 facebook-eight-orcin.vercel.app
 facebook-eu.blogspot.com/?m=1
@@ -279,6 +275,7 @@ grillrecipespro.com
 grove-satin.com
 gskill.cfd
 hardener33.opik.net
+help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
 help.trezorbackend.com
 hesenexinvest.com
@@ -300,7 +297,6 @@ i.jiancai008.com
 i.vietnam852.com
 icloud-a-in.com
 icloud-hook.accounts-recovery.workers.dev/icloud/signin?sid=56f56c74-6c22-4499-affd-1ebb84f3937e
-icloud-io.com
 icloud.delacion.com
 ig-gaming.mom
 img-codes-cloude.info
@@ -313,7 +309,6 @@ instagram-services.com
 instagram-seven-xi.vercel.app
 instagram-teal.vercel.app
 instagramfollowersfake.blogspot.com
-instagramfollowersfree786.blogspot.com
 instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
 ios-binance.cn
@@ -329,6 +324,7 @@ js-static.world
 js-staticdelivery.com
 kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
+key-release.sbs
 kidscollage128.live
 kiingxross.com
 klenna.top
@@ -364,6 +360,7 @@ login-dev.instagram-services.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.m-microsoft.com
 login.microsoft.com.go.fivestarpf.com
+login.microsoftonline.com.go.fivestarpf.com
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
@@ -374,7 +371,6 @@ lunnar.icu
 m--whatsapp.com
 mail-verify-center.com
 mail.epicgtx.com
-mail.icloud-io.com
 mail.outlookmails.de
 mailgoogle.app
 mainsearchtools.com
@@ -418,9 +414,11 @@ n3ws.net/coretax/
 nab.mail-verify-center.com
 nailproxy.space
 name-chatgpt.com
+nbnb.fadada.me/load.exe
 nbox48.dothome.co.kr
 netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
+netflix-dev.vercel.app/login?next=%2Fbrowse
 netflix-updatepayment.com
 netflix-web-site-three.vercel.app
 netflix.surf
@@ -451,6 +449,7 @@ oq3bsn3p59.trezorbackend.com
 outlookmails.de
 overlord.milky1337.ru
 owa.trezorbackend.com
+pagina-facebook.vercel.app
 paimon.alldata.cc
 passkeyhelpdesk.com
 passkeyportal.com
@@ -487,6 +486,7 @@ referencement-google-gratuit.com
 reoddium-thistle.pro
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
+roblox-log-inn.github.io/login
 romulti.app
 ruthaiv.com
 samplel-ks6yxvur5-instagramm.vercel.app
@@ -579,8 +579,8 @@ wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
 wapstatic--whatsapp.com
+web-ledger-live-desktop-cdn.typedream.app
 webmail.glovonetwork.com
-webmail.icloud-io.com
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
 webshell.lol
@@ -617,6 +617,7 @@ www.ultimategrillhub.com
 www.www.cr.trezorbackend.com
 www.www.support.trezorbackend.com
 xt.trezorbackend.com
+xyzandthehomebois.com
 y6p9av9e29.trezorbackend.com
 yahoo888.xyz
 yfcnamcdu.com
