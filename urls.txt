@@ -2,8 +2,9 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-20 13:34:38 UTC
-# Total: 864 URLs
+# Última atualização: 2026-12-20 18:38:01 UTC
+# Total: 861 URLs
+02-facebook-login-page.vercel.app
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -70,7 +71,6 @@ allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
 allegrolokalnie.adawd.top/oferta/Rtx-4070-ti-super-oc-Gigabyte-16gb/132507818
 allegrolokalnie.oreon.sbs
-allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 allegrolokalnie.pl-oferta01967044.icu/oferta/motocykl-simson-s51/87496
 amazon-game-online.life
 amazon-order-service.us
@@ -391,7 +391,6 @@ ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
-icloud-hook.accounts-recovery.workers.dev/icloud/signin?sid=56f56c74-6c22-4499-affd-1ebb84f3937e
 icloud-maps.ec-apple.com
 icloud.ag
 icloud.delacion.com
@@ -445,7 +444,6 @@ kraken-cc.com
 kraken-v2tor.info
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kuc0inlgin2.gitbook.io
-kucoin.org.in
 kucoinapp.pages.dev/index.html/
 kucoindeep.com
 kucoinnxlogis.gitbook.io
@@ -489,10 +487,12 @@ loofns.com
 looks.openanthropic.com
 lovefive-facebook.blogspot.com/?m=1
 lovelybake.googlecloudservices.com
+lubodomdlya.com
 lunnar.icu
 m--whatsapp.com
 m-facebookk.com.vn
 m.ios-binance.cn
+m365.cloud.microsoft.go.fivestarpf.com/?trysignin=0
 ma-amazon.com
 mail-verify-center.com
 mail.amazon-publishers.co
@@ -664,13 +664,11 @@ recipebistro.com
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 redjaxfire.com
-referencement-google-gratuit.com
 remboursement-confirmation-vinted.bolt.host
 reoddium-thistle.pro
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
 roblox-log-inn.github.io/login
-roblox.com.gr/users/731759431437/profile
 roblox.com.sy/users/5307849914/profile
 romulti.app
 russia-icloud.com
@@ -739,7 +737,6 @@ support.zoom.us.vless.d165.dpdns.org
 supporte-icloud.com
 swatantradisha.com/xxx/xfinity/
 swiftops7.com
-t229849-coinbase.com
 t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
@@ -772,7 +769,6 @@ updpkg.net
 uq0ynn2nta.trezorbackend.com
 us-trezr-start.pages.dev/robots.txt/
 us35zoom.us
-us54zoom.us
 usdt.hotmail666.com
 uspsstampcollectors.com
 uspstamps.top
@@ -790,7 +786,6 @@ version.ydns.eu
 videohostinginsort.net
 vietnam852.com
 vine-96.com
-vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
 vvapi.googlemapp.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
@@ -812,10 +807,10 @@ whatsapp-dp-images.in
 whatsapp-iamsuyash.vercel.app
 whatsapp11-cnj.pages.dev
 whatsappcampaign.online
-whatsappjeni.online
 whatsappsd.com
 whatsappseprint.shop
 whatsappzen.com
+whatsjsme.com
 whoowc.com
 windows-ledger-live.typedream.app
 wise-transfer.com
@@ -849,6 +844,7 @@ www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
+wwwroblox.com.pl/users/1404470313/profile
 xr-amazon.com
 xt.trezorbackend.com
 xyzandthehomebois.com
@@ -856,6 +852,7 @@ y6p9av9e29.trezorbackend.com
 yahoo888.xyz
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
+ypnfeo.cc
 yummyhomebase.com
 yumrecipebox.com
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk

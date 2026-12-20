@@ -2,8 +2,9 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-20 13:34:38 UTC
-# Total: 625 URLs
+# Última atualização: 2026-12-20 18:38:01 UTC
+# Total: 626 URLs
+02-facebook-login-page.vercel.app
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -33,6 +34,7 @@ a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
 aawwf.hkg.bcebos.com/shiade/A03.bin
+account-g00gle-docsign-views.com
 account.microsoft.com.go.fivestarpf.com
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.search.er.in
@@ -49,7 +51,6 @@ ai.stacklab.bid
 akc.binance-web.com
 allegro.pl-6435523432.shop
 allegrolokalnie.adawd.top/oferta/Rtx-4070-ti-super-oc-Gigabyte-16gb/132507818
-allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 allegrolokalnie.pl-oferta01967044.icu/oferta/motocykl-simson-s51/87496
 amazon-game-online.life
 amazon-order-service.us
@@ -296,7 +297,6 @@ hunslfa.com
 i.jiancai008.com
 i.vietnam852.com
 icloud-a-in.com
-icloud-hook.accounts-recovery.workers.dev/icloud/signin?sid=56f56c74-6c22-4499-affd-1ebb84f3937e
 icloud.delacion.com
 ig-gaming.mom
 img-codes-cloude.info
@@ -334,7 +334,6 @@ kraken-cc.com
 kraken-v2tor.info
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kuc0inlgin2.gitbook.io
-kucoin.org.in
 kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io/us
 kucoinspro.com
@@ -367,6 +366,7 @@ longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-vi
 loofns.com
 lovefive-facebook.blogspot.com/?m=1
 lovelybake.googlecloudservices.com
+lubodomdlya.com
 lunnar.icu
 m--whatsapp.com
 mail-verify-center.com
@@ -482,7 +482,6 @@ rbxprime.vip
 recipebistro.com
 recover-paypal-p73809.com
 redjaxfire.com
-referencement-google-gratuit.com
 reoddium-thistle.pro
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
@@ -592,6 +591,7 @@ whatsapp11-cnj.pages.dev
 whatsappcampaign.online
 whatsappsd.com
 whatsappzen.com
+whatsjsme.com
 whoowc.com
 windows-ledger-live.typedream.app
 wise-transfer.com
@@ -621,6 +621,7 @@ xyzandthehomebois.com
 y6p9av9e29.trezorbackend.com
 yahoo888.xyz
 yfcnamcdu.com
+ypnfeo.cc
 yummyhomebase.com
 yumrecipebox.com
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk

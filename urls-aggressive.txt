@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-20 13:34:38 UTC
-# Total: 2256 URLs
+# Última atualização: 2026-12-20 18:38:01 UTC
+# Total: 2222 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
@@ -42,7 +42,6 @@
 7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion
 838328-coinbase.com
 888317.xyz
-8nr.driftfuturedev.surf/?HQNcqi5LuZ1zrgW8AuojxwQ
 8skw.com
 8x232fd.com
 8zk31smwmh.trezorbackend.com
@@ -64,6 +63,7 @@ account-g00gle-docsign-views.com
 account-o365.office365.lab.cybersecure.vip
 account.microsoft.com.go.fivestarpf.com
 accounts.binanceuz.co/ru/login/password
+accounts.google.a.eeelivee.site
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
 accounts.usnbweb.blue
@@ -72,7 +72,6 @@ accucratetruck.com
 accucratetruck.com/sp/
 activatepasskey.com
 actuarylife.com
-acwapower.com
 add-tx2-kraken.com
 adeccohr-jobs.com
 adfsgv.eu.cc
@@ -87,9 +86,7 @@ ador.n3ws.net
 ador.n3ws.net/api/ws/
 adorefashionaccessories.com
 ads-edge.com
-advantech.com
 aeat.mail-verify-center.com
-aecid.es
 aeon.dawtwlb.cn/pki6ykdj09
 affordablefindings.info
 afip.mail-verify-center.com
@@ -104,7 +101,6 @@ ai.binance-web.com
 ai.lofy.cloud
 ai.stacklab.bid
 ai021.openanthropic.com
-aidkit.org
 airbnb.mail-verify-center.com
 airc.cn
 airconalgarve.com/ftx
@@ -114,12 +110,12 @@ akalabar.com.br/securedocs/open.adobe.html
 akc.binance-web.com
 akingump.secureappsettings.com
 alby.mail-verify-center.com
-aldogroup.com
 alibaba.mail-verify-center.com
 alibabamobaile.ir
 aliexpress.mail-verify-center.com
 allegro-lokalnie.267-65.top
 allegro-lokalnie.5447l.cc
+allegro.kategoria-43556.cfd
 allegro.kfkfkfk.sbs
 allegro.lunanews.xyz
 allegro.ofert89423.sbs
@@ -134,7 +130,6 @@ allegrolokalnie.allegro-lokalni3843734831.sbs
 allegrolokalnie.o903221.sbs
 allegrolokalnie.o98041.sbs
 allegrolokalnie.oreon.sbs
-allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 allegrolokalnie.pl-oferta01967044.icu/oferta/motocykl-simson-s51/87496
 amazon-6aa.pages.dev
 amazon-game-online.life
@@ -226,7 +221,6 @@ asrqd.com/fukuoku
 assetmaplewood.com
 assurance-career-coordinated-cohen.trycloudflare.com
 at.binance-web.com
-atacar.sh
 ato.mail-verify-center.com
 att-mail-107819.weeblysite.com
 att-mail-108282.square.site
@@ -248,9 +242,7 @@ avolut-google.sso-auth-login.net
 axinn.secureappsettings.com
 azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion
 b.000445.com
-bahri.sa
 baincapital.legal-setup.com
-bancosantacruz.com
 banking.westpac.mail-verify-center.com
 bankofamericatreasury.info
 bankwest.mail-verify-center.com
@@ -283,8 +275,6 @@ binanceii.com
 binancezh.info
 binancezhongwenguanwangdd.org.cn/udjs.js
 bingx.mail-verify-center.com
-biocatch.com
-biolab.jo
 birchhillsresort.com
 biryanispeciald.com
 biryanispeciald.com/main.html
@@ -351,6 +341,7 @@ buywineonlinecanada.ca
 bv.binance-web.com
 bx.legal-setup.com
 bybit.mail-verify-center.com
+c2.0tx.bar
 c2.rcx38wltshq2gbdz.lofy.cloud
 c2.resolvify.xyz
 cache-provider.com
@@ -381,6 +372,7 @@ cbumshop.com
 ccb.mail-verify-center.com
 cdm.binance-web.com
 cdn-gmail.com
+cdn.coredelivr.com/smpackage.js
 cdn.luuserjup.live
 cdnbox7258.com
 cduserly.com
@@ -467,14 +459,12 @@ csiscontact.ru
 ctl.it-bd.com
 culpablecommuting.info
 customernew.pivotino.com
-cvshealth.com
 cxcatbox.com/pages/tqtg.html
 cyberleakgta6.net
 czcaaacca.ccwu.cc/dbe2baf2
 czccwj.com/event/bprws
 d.yuetu.xin
 d19v1tntmz2i98.cloudfront.net
-d1uol.driftfuturedev.surf/?iH4wBROKVMv9r3ZoY9qiW6EKIF
 d2ce2gk9c44c73fcuo6g.onrender.com
 d35htktbyt7nxc.cloudfront.net
 daili.n3ws.net
@@ -528,7 +518,6 @@ diablonet.fun
 diablonet.sbs
 diablonet.space
 diablonet.xyz
-digitec.ch
 discord.com/api/webhooks/1577497283006570606/6-F5SYVYp4KyWRy2rxbTKfZWmwj4xZdeb4b9hFFtK0B_XUGRuVySxladcd1gh5-1DJWE
 discord.com/api/webhooks/1580163808368795728/y-rWoI_Ly6sFkbR_UsCnAJtSen97qQNk8jFrvKjPIh3khWV1XjC52jCflVKVb5XJociV
 discover.mail-verify-center.com
@@ -563,7 +552,6 @@ domain.onedrive-live-shared-folder-attachment-microsoft365.com
 dontcry.lat
 doordash.mail-verify-center.com
 downloads-outlook.com
-dpaste.com
 dpbhe6zypq.trezorbackend.com
 dpd-lalnira.click
 dpd-norvexa.com
@@ -586,7 +574,6 @@ dwp.binance-web.com
 dxsw.cc
 dy.binance-web.com
 eaeasarra.com
-eastgreenwichri.com
 easyjet.mail-verify-center.com
 easysend.co/d/50357
 ebay-seller-center-managedpayments.vercel.app
@@ -684,7 +671,6 @@ facebooklogin19.blogspot.com
 facebooklogin21.blogspot.com/?m=1
 facebooklogin99999.blogspot.com
 facebooklogincc.blogspot.com/?m=1
-facebooklogininn.blogspot.com
 facebookloginpage2025.blogspot.com
 facebookloginsignub.blogspot.com
 facebookpagemanagement.com
@@ -720,13 +706,12 @@ flipkart.mail-verify-center.com
 flippingscriptelaine.xyz
 florabrocuisine.com
 flybuys.mail-verify-center.com
-flyflair.com
 fnamazon.com
-fnz.de
 foley.secureappsettings.com
 footlocker.mail-verify-center.com
 forticlient-vpn.org
 fotos-icloud.info
+france-registre.com
 freeapzpshacks.com
 freescanonline.com
 freshgardenhours.live/2.zip
@@ -744,7 +729,6 @@ funyme.com/prelanders/clickbox-gta
 fw.binance-web.com
 fy.binance-web.com
 g5k.xyz
-galaxus.ch
 gamsterb.ink
 ganeny.site
 gar.binance-web.com
@@ -997,6 +981,7 @@ google29.m4ntapaset.ink
 google32.m4ntapaset.ink
 googleapps.lk
 googlebytestream.com
+googlecloudportal.com
 googlecloudservices.com
 googlecontacts.email
 googleepkay.com
@@ -1018,19 +1003,18 @@ gp3qt-1dq-8.ertooo174-riseup-net-5-c00e-b0c6bca5.workers.dev
 gqxz42l5sfskbyvs3wag3hsqgu0gtwgt.lambda-url.ap-northeast-3.on.aws/denshishakensho
 green-hill-f815.litle1750.workers.dev
 green-hill-f815.rinacampbell96-sippotrans-com-5f1628e8.workers.dev
-grifols.com
 grillchefsecrets.com
 grillgastronomy.com
 grillmastersrecipes.com
 grillrecipespro.com
 grove-satin.com
-growfuturedev.surf
 gskill.cfd
 gthost.com
 guygufytjgyudtrd564646ghfdfrtsdr.cfolks.pl/wp-conte
 gxyrvmd.cfd/trade/
 gzhaitai.com/info/OevogNtYwW
 h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com/7NOW.apk
+haiyu2006.com
 hana.mail-verify-center.com
 hardener33.opik.net
 haritrade.rs
@@ -1038,7 +1022,6 @@ hawaiiprize.com/akpbel/
 hawkinsinc.microsoft-alerts.org
 hbxgqy.com/NfpAoPMxZi.company
 hclsdr.duckdns.org:8001
-hekrondal.sbs
 help-team.zendesk.com/attachments/token/087aNIuvCcG7uvtXHiO3fbGFL/?name=CFD_261211_762.pdf.7z
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
@@ -1063,7 +1046,6 @@ hogantyading.com
 hogantyading.com/sp/
 home-suite-trezor-io.pages.dev/robots.txt/
 homehearthcooks.com
-honolulu.gov
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -1081,9 +1063,7 @@ human-checker.com
 hunkoufer.com
 hunoenwf.com
 hunslfa.com
-hunt.io
 huntington.mail-verify-center.com
-hypernotepad.com
 i.jiancai008.com
 i.jiancai008.com/sys/iis.exe
 i.vietnam852.com
@@ -1095,7 +1075,6 @@ icefozomd2irxtl7ozyycevs4ggvffxmyvecninrczdv3j2vpmx23tad.onion
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
-icloud-hook.accounts-recovery.workers.dev/icloud/signin?sid=56f56c74-6c22-4499-affd-1ebb84f3937e
 icloud-maps.ec-apple.com
 icloud.ag
 icloud.delacion.com
@@ -1147,7 +1126,6 @@ ipfly.supbox.xyz
 irctc.mail-verify-center.com
 irsus.mail-verify-center.com
 is.gd/0YuHWH
-isc.sans.edu/api_diarypage_7_100000_handler_json.json
 itau-cassino.com
 itau-snowy.vercel.app
 itau.granometrics.io
@@ -1215,18 +1193,17 @@ kraken.mail-verify-center.com
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kuc0inlgin2.gitbook.io
 kucoin.mail-verify-center.com
-kucoin.org.in
 kucoinapp.pages.dev/index.html/
 kucoindeep.com
 kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io/us
 kucoinspro.com
 kuhl.bigbullmarketing.com
-kuhl.com
 kuvvaitsecure.com
 l9t.xyz
 lacasarossa.net:8041
 lalaks.com
+land.k8n8.shop/js/lp-router2.js
 larasel5.com
 larases.com
 larastan.org
@@ -1346,7 +1323,6 @@ mail.sabineriverbook.com
 mail.swift-hsbc.com
 mailgoogle.app
 mainsearchtools.com
-malwrhunterteamvisualcreates3.s3.us-east-1.amazonaws.com
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 manlivep.org
 map.hopkinstrusted-onedrive.com
@@ -1388,7 +1364,6 @@ mfaregistration.com
 mfgcschedule.com
 mgajajw7zqj-14f.11dortooll22-a30.workers.dev
 mgmagaji.com
-mgrmpinnacle.com
 mi-santander.com
 mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
 micniwth.com
@@ -1482,7 +1457,6 @@ nbnb.fadada.me:49178
 nbox48.dothome.co.kr
 nec-reforms-cottage-norman.trycloudflare.com
 neda-facebook.blogspot.com
-nelsonmullins.com
 nemesis-relay.coral-86-2.workers.dev/exfil
 nemesis-relay.infraestrutura-dab.workers.dev/nc.ps1
 neo.hoprly.com
@@ -1525,6 +1499,7 @@ nishpay-help.freehosting.dev
 njfrnjnruf.top
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
+noinomad.hu/newssa/ScreenConnect.ClientSetup%20(8).msi
 nonpay-helpr.gamer.gd
 noomihealthstore.com
 nordea.mail-verify-center.com
@@ -1533,12 +1508,10 @@ noreply-icloud.app
 notexistswww.trezorbackend.com
 novalinkra.xyz
 nsgggg.com
-nshealth.ca
 nta.mail-verify-center.com
 nts.mail-verify-center.com
 nubank.mail-verify-center.com
 numiszmaticom.com/P1.html
-nurse.com
 nwrz0h.onlinewebshop.net
 nxlydz.com/Buk55dFWJe.gunma.jp
 nzsis.ru
@@ -1603,7 +1576,6 @@ patient-recipe-e9ce.wertooo174.workers.dev
 pattwhitney.com
 paulhastings.secureappsettings.com
 pay.hub.la/rf7auoQ3VdMcKMNSaGnx
-payfort.com
 paypal-security-center.com.christchapel.org.ng
 paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com
 paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu
@@ -1635,7 +1607,6 @@ plume-compass.com
 pnc.mail-verify-center.com
 pncpinaclehelpdesk.com
 politicsurvey.com
-polygon.api.onfinality.io/public
 pond.knsiyl.asia/tLyGDyhl/
 portaal-stpmex.icu/speii/login/
 portal-apps1.mywire.org
@@ -1654,6 +1625,7 @@ prime-facture-traitement.com/blog/
 prime-restitution.com/blog/
 prims-facturations.com
 privatel11ayer.com
+procore.so
 programovanit.com/main.html
 progrillguide.com
 prostartfinancialconsulting.com
@@ -1707,14 +1679,11 @@ recipebistro.com
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 red.iwfdtu.cn/NmSWcgGq/
-redacted.com
 redhouzsespace.com
 redjaxfire.com
-referencement-google-gratuit.com
 regions.mail-verify-center.com
 registermypasskey.com
 rekgoias.freehosting.dev
-relias.com
 remboursement-confirmation-vinted.bolt.host
 reoddium-thistle.pro
 represent-prostores-walnut-still.trycloudflare.com
@@ -1734,8 +1703,8 @@ rllvjtklmxq3asyukcdc6de7vm0cneaa.lambda-url.ap-northeast-1.on.aws/MHLW
 rmkindfsurance.com
 rnicrosoft--365.com
 rnicrosoftonline-auth.com
+robbyxs.duckdns.org/login
 roblox-log-inn.github.io/login
-roblox.com.gr/users/731759431437/profile
 roblox.com.sy/users/5307849914/profile
 romulti.app
 roots.mail-verify-center.com
@@ -1747,7 +1716,6 @@ russia-icloud.com
 rustadmin.czh-productions.site
 ruthaiv.com
 ryanair.mail-verify-center.com
-ryboahaima.com
 ryfotukhjiohfhgkfg.xyz/xise.bin
 s3.sa-east-1.amazonaws.com/taalijlesfukah.co/
 s3.us-east-1.amazonaws.com/quietbase.westspring.canyon/
@@ -1759,10 +1727,16 @@ saddestcry.lat
 safefile-edocu.innovaagencia.com.co
 safepal.mail-verify-center.com
 sagawa-exp10g.club
+sagawa-exp1jj7m.club
+sagawa-exp8whpr.club
 sagawa-expalm.club
+sagawa-expaqpus.club
+sagawa-expawy99.club
 sagawa-expcpo.club
 sagawa-expduc.club
+sagawa-expe9jbh.club
 sagawa-expex780.club
+sagawa-expf2far.club
 sagawa-expf2uo5.club
 sagawa-expg6b.club
 sagawa-expigl.club
@@ -1770,8 +1744,8 @@ sagawa-expiin.club
 sagawa-expntc.club
 sagawa-expqnf.club
 sagawa-expxgh.club
+sagawa-expxkbcj.club
 salarisanatate.com
-salvador.ba.gov.br
 samplel-ks6yxvur5-instagramm.vercel.app
 santanderbr.mail-verify-center.com
 santanderes.mail-verify-center.com
@@ -1785,7 +1759,6 @@ saturn.mail-verify-center.com
 sbobet.uspsstampcollectors.com
 sc-cloudservices.com
 scaacsnet.com/RB/
-scan-vizinhos.sh
 schubert-kamphausen.de/bankofamerica/?entity=28139406
 schwab.mail-verify-center.com
 scotiabank.mail-verify-center.com
@@ -1846,6 +1819,7 @@ sii.mail-verify-center.com
 silent-courier.ru
 silverbullet.icu
 simplegastronomy.com
+singin-gogin.duckdns.org/cswmgurw
 site.com-microsoftonline-ondrive.ca
 site.com-onedrive-folder.com
 site.jiancai008.com
@@ -1918,6 +1892,7 @@ support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support-wallet-ledger-live-logincdn.vercel.app
 support.google.com.search.er.in
 support.hopkintrusted-onedrive.com
+support.microsoft.com.go.fivestarpf.com
 support.microsoftonline-sharepoint.online
 support.mobassistance.com
 support.trezorbackend.com
@@ -1933,7 +1908,6 @@ syncm.eu.cc/Microsoft-account-locked-ja.html
 szd-psi.vercel.app/iMIS_Mobile_Verification_Approval_Issues_Details(.)iso
 t.me/Office_Log365_Bot
 t.yookme.cc
-t229849-coinbase.com
 t4-kraken.com
 taiyan8866jituan.com
 takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion
@@ -1943,6 +1917,7 @@ taxationmaipijk.com/download.php?slug=tax-documentse
 tb-facebook.blogspot.com
 tdbank.mail-verify-center.com
 tdssecure.beer/my
+tdssecure.beer/std
 teachschool.up.railway.app/wp-content/plugins/Seurnation/seur/page/index.php/
 teams-google.com
 tefhvibe.com
@@ -1953,13 +1928,11 @@ tenwriter.com
 terrastation.mail-verify-center.com
 tesco.mail-verify-center.com
 testmacher.de
-testssl.sh
 tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion
 tg.deviceauthorize.com/267ba914ef0cbaf898054f097745b81e
 tgvcsw65243.eu.cc
 thegrillbible.com
 theholidaymarkets.com/sign/
-thiverval-grignon.com
 tinyurl.com/pdx68
 tinyurl.com/udm121026
 tlschssl22read.cc
@@ -2023,7 +1996,6 @@ upgrade-passkey.com
 uq0ynn2nta.trezorbackend.com
 us-trezr-start.pages.dev/robots.txt/
 us35zoom.us
-us54zoom.us
 usaa.mail-verify-center.com
 usaidexposed.org
 usdt.hotmail666.com
@@ -2038,8 +2010,6 @@ v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
 v3.p9a.xyz
 v5.p9a.xyz
-vale.com
-valmet.com
 vamosplas.skin/?gad_source=1&amp;gad_campaignid=24621692083&amp;gbraid=0AAAABFYopPRFCspQhiicHSflt7VYWblhv&amp;gclid=EAIaIQobChM
 vanguard.mail-verify-center.com
 vdfxcgb.cfd/ntcCsAZx/
@@ -2064,7 +2034,6 @@ vidzzzsbmg.starplayland.com
 vietnam852.com
 vijaysales.com
 vine-96.com
-vinted.pl-ogloszenie697382133.shop/karta-graficzna-msi-rtx-3070-ti/1dc95v0vqldy
 virginmoney.mail-verify-center.com
 virtualfasditagent.com/main.html
 virtualsheetmusic.com
@@ -2072,7 +2041,6 @@ visualcreates3.s3.us-east-1.amazonaws.com
 visualcreates3.s3.us-east-1.amazonaws.com/NovaEngine.exe
 vkywndhumm.al0yoga.com
 vma75-ckyvdz1.rotexweer-riseup-net-5-ffe3-eb2923.workers.dev
-vodafoner.top
 vpn-magren.digital
 vpn.estore.ua/owa/auth/logon.aspx?url=https%3a%2f%2fvpn.estore.ua%2fowa%2f&reason=0
 vsdhjjt.club
@@ -2086,7 +2054,7 @@ wallpapersengine.com
 walmartca.mail-verify-center.com
 wap--whatsapp.com
 wapstatic--whatsapp.com
-warma.org.zm
+wblezhi.com
 weaveportlabs.com
 web-ledger-live-desktop-cdn.typedream.app
 web-trezor-io-start-us.vercel.app
@@ -2111,8 +2079,8 @@ whats-web-whatsapp.com
 whatsapp-dp-images.in
 whatsapp-iamsuyash.vercel.app
 whatsapp11-cnj.pages.dev
+whatsappai.co.il
 whatsappcampaign.online
-whatsappjeni.online
 whatsappsd.com
 whatsappseprint.shop
 whatsappzen.com
@@ -2159,11 +2127,9 @@ www.feylog.com/5dsb
 www.flowwpipe.com/d6bz
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
 www.grillchefsecrets.com
-www.hanssak.co.kr
 www.help.trezorbackend.com
 www.idpassgoogle.com
 www.ihunong.com
-www.ipdeny.com
 www.kitchensecretbook.com
 www.lu-userapi.live
 www.mastergrillrecipes.com
@@ -2220,6 +2186,7 @@ yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
 yonataxi.at/ftx
 yorkyokrk.sfo3.digitaloceanspaces.com
+youtube-accounts.google.a.eeelivee.site
 yozlzngp2et4.lv117wvkvj8ix.workers.dev/9VSrOjfhuKyj90NeJjJXodYO
 ypnfeo.cc
 yqjwpsxgijy25jsg6h7trxuacm0pycwx.lambda-url.ap-northeast-1.on.aws/kenpo
@@ -2242,7 +2209,6 @@ zeta-facebook.blogspot.com
 zf.trezorbackend.com
 zgrongbo.com
 zh-google-chrome.com
-zh.ch/de/baudirektion.html
 zh.cnw-binance.com.cn
 zinsmehrmorketse.net
 ziticawamego.fun/uvyutomw
