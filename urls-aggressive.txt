@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-20 01:10:29 UTC
-# Total: 2311 URLs
+# Última atualização: 2026-12-20 06:38:32 UTC
+# Total: 2327 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 0ps52ec8.onlinewebshop.net
@@ -52,7 +52,6 @@
 a-zpoliticsurvey.com/edr
 a-zpoliticsurvey.com/edr/pathG/
 a.trezorbackend.com
-a0auth.com
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
@@ -62,6 +61,7 @@ abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html?hl=en/
 abdosensixpack.com
 abehraznia.com
 accoun.gxqxjvi.cn/xse6o62tq1
+account-g00gle-docsign-views.com
 account-o365.office365.lab.cybersecure.vip
 account.microsoft.com.go.fivestarpf.com
 accounts.binanceuz.co/ru/login/password
@@ -93,6 +93,7 @@ aecid.es
 aeon.dawtwlb.cn/pki6ykdj09
 affordablefindings.info
 afip.mail-verify-center.com
+afkmacro.com
 afsdsa.com
 agenciagrowupdigital.com.br
 agent.tethertunnel.eu.cc
@@ -128,7 +129,6 @@ allegro.works
 allegrolokalne.1056804.com
 allegrolokalne.nebulaoffers.sbs
 allegrolokalnie.6710014.cc
-allegrolokalnie.93418283717218181.sbs
 allegrolokalnie.adawd.top/oferta/Rtx-4070-ti-super-oc-Gigabyte-16gb/132507818
 allegrolokalnie.allegro-lokalni3843734831.sbs
 allegrolokalnie.o903221.sbs
@@ -193,6 +193,7 @@ app-whatsapp-hl.com
 app.googleoa.com
 app.probref.com
 app.trezorbackend.com
+app.wap-bianance.cn
 app81-facebook.blogspot.com
 apple-account-check.com/app/As9qwqvKHH68eD9ngibLkb
 apple.621uou-kaiyun.cyou/OQlZJoLK/
@@ -647,12 +648,12 @@ f1r.binance-web.com
 f8.binance-web.com
 facebook--br.blogspot.com/?m=1
 facebook-2-0-dun.vercel.app
-facebook-3-em3.pages.dev
 facebook-5645464.blogspot.com/?m=1
 facebook-account-login-page.blogspot.com
 facebook-alpha.blogspot.com
 facebook-benjamin.blogspot.com
 facebook-carol.blogspot.com/?m=1
+facebook-check.vercel.app
 facebook-community.blogspot.com
 facebook-eight-orcin.vercel.app
 facebook-eu.blogspot.com/?m=1
@@ -991,11 +992,11 @@ goandrozidapk.com
 goibibo.mail-verify-center.com
 goldsolana.shop
 gooddaybelt.com/EwIStAekef.name.jp
+google-account-alerts.com
 google-accountrecovery.bidimensionalstudios.com
 google-advertising.co.za
 google-apk.com
 google-contacts.email
-google-drive-login-acces-video-viral-barabai-terbaru.daily-reward.com
 google-paly-store-pakistani-dating-love.pages.dev
 google-passkeycare.com
 google.drive03.com
@@ -1035,7 +1036,6 @@ grillrecipespro.com
 grove-satin.com
 growfuturedev.surf
 gskill.cfd
-gskill.com
 gta6cloud.nexus
 gta6cloudplay.com
 gthost.com
@@ -1045,7 +1045,6 @@ gxyrvmd.cfd/trade/
 gzhaitai.com/info/OevogNtYwW
 h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com/7NOW.apk
 hana.mail-verify-center.com
-happycamperevents.com/Qya4Y68l/
 hardener33.opik.net
 haritrade.rs
 hawaiiprize.com/akpbel/
@@ -1054,6 +1053,7 @@ hbxgqy.com/NfpAoPMxZi.company
 hclsdr.duckdns.org:8001
 hekrondal.sbs
 help-team.zendesk.com/attachments/token/087aNIuvCcG7uvtXHiO3fbGFL/?name=CFD_261211_762.pdf.7z
+help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
 help.trezorbackend.com
 helpdesk-coinbase.com
@@ -1111,6 +1111,7 @@ icloud-fotos.app
 icloud-hook.accounts-recovery.workers.dev/icloud/signin?sid=56f56c74-6c22-4499-affd-1ebb84f3937e
 icloud-io.com
 icloud-maps.ec-apple.com
+icloud.ag
 icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
@@ -1241,13 +1242,14 @@ kuhl.bigbullmarketing.com
 kuhl.com
 kuvvaitsecure.com
 l9t.xyz
+lacasarossa.net:8041
 lalaks.com
-lamz34cyea25fkfqhn5533gg4ghmf2jwardzhwb4qs453syjy46o3xyd.onion
 larasel5.com
 larases.com
 larastan.org
 laswoo.com
 lat.sodstreams.com
+latam-oab.cd-brasil.com/entrar/?volta=%2F&gm_stay=1
 latestversion.live
 latestversion.online
 lazada.mail-verify-center.com
@@ -1306,6 +1308,7 @@ login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&f
 login.icloudhelp.com
 login.m-microsoft.com
 login.microsoft.com.go.fivestarpf.com
+login.microsoftonline.com.go.fivestarpf.com
 login.pec-aruba.icu/auth/
 login.pral-com-pk-483.workers.dev/api/login
 logincardshiipmoney.com
@@ -1494,7 +1497,6 @@ mydhlapp.com
 myetherwallet.mail-verify-center.com
 mygov.mail-verify-center.com
 myguardstep.click
-mylogin-microsoftonline.com
 mymobilephysio.com.au
 myntra.mail-verify-center.com
 mypasskeyenroll.com
@@ -1523,6 +1525,7 @@ netflix-app-u4o2.vercel.app
 netflix-catalogue.com
 netflix-clown-blush.vercel.app
 netflix-dashboard-login.8-219-97-148.cpanel.site
+netflix-dev.vercel.app/login?next=%2Fbrowse
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-updateinfo.com
 netflix-updatepayment.com
@@ -1585,6 +1588,7 @@ oasis.621vow-kaiyun.cyou/xpvlbDwy/
 oauth-accounts-google.arbisoft.pk
 oblivane.com
 oddtoysstore.com
+office365-secure.com
 office365.internal-alerts.com/i/d5b9af0d256f14c03ab8396a78d3687bf
 office365licensingsupport.com
 ojnfndv.com
@@ -1621,6 +1625,7 @@ owa.trezorbackend.com
 padmaelectricals.com
 padmaelectricals.com/ftx
 page-instagram.vercel.app
+pagina-facebook.vercel.app
 paimon.alldata.cc
 pakmofa.com
 panel.diablo-net.top
@@ -1632,6 +1637,7 @@ passkeyhelpdesk.com
 passkeyportal.com
 paste.c-net.org/LeatherBlending
 paste.c-net.org/PasadenaDeepest
+patialaviioffice365-secure.com
 patient-recipe-e9ce.wertooo174.workers.dev
 pattwhitney.com
 paulhastings.secureappsettings.com
@@ -1700,6 +1706,7 @@ pt-relay.himatinoorcikiw.workers.dev
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
 pub-0f00789f1c724b34be97398aa1db8e64.r2.dev/ScreenConnect.ClientSetup.msi
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
+pub-4b98e0053fc04072acd20c5dacb111ad.r2.dev/Acrobat_installer.vbs
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 puhomu.com
 purolator.mail-verify-center.com
@@ -1795,8 +1802,8 @@ rnicrosoft--365.com
 rnicrosoftonline-auth.com
 roblocl.pro
 roblots.xyz
-roblox-account.com
 roblox-kit.com
+roblox-log-inn.github.io/login
 roblox.com.gr/users/731759431437/profile
 roblox.com.sy/users/5307849914/profile
 robloxmulti.com
@@ -1825,11 +1832,14 @@ sabineriverbook.com
 sabineriverbook.wesferguson.net
 sabis.net
 saddestcry.lat
+safefile-edocu.innovaagencia.com.co
 safepal.mail-verify-center.com
 sagawa-exp10g.club
 sagawa-expalm.club
 sagawa-expcpo.club
 sagawa-expduc.club
+sagawa-expex780.club
+sagawa-expf2uo5.club
 sagawa-expg6b.club
 sagawa-expigl.club
 sagawa-expiin.club
@@ -1903,6 +1913,7 @@ shopee.mail-verify-center.com
 shopify.mail-verify-center.com
 shumaker.secureappsettings.com
 shwab-insured.agstoreindia.com/76269dd80dd4
+shwdll.eu.cc
 sidley.secureappsettings.com
 signin.google-k12-alert.com
 signsafe.xyz
@@ -2020,7 +2031,9 @@ testmacher.de
 testssl.sh
 tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion
 tg.deviceauthorize.com/267ba914ef0cbaf898054f097745b81e
+tgvcsw65243.eu.cc
 thegrillbible.com
+theholidaymarkets.com/sign/
 thiverval-grignon.com
 tinyurl.com/pdx68
 tinyurl.com/udm121026
@@ -2074,6 +2087,7 @@ uob.mail-verify-center.com
 upbit.mail-verify-center.com
 update-your-paypal.com.gruposuplidores.com
 update.cavaservice.net/update/check?v=WtpK4HVyioQym94u34dLwA&r=SAMO
+updatemy-subscription.com/captcha
 updateversion.online
 updateversion.site
 updpkg.net
@@ -2105,7 +2119,6 @@ vdfxcgb.cfd/ntcCsAZx/
 velmontriq.net
 velorantis34.org
 velvetspire63112.vercel.app/anchorcalm817.msi
-ventacase.it/IsSWspv0-panelcloud/?000pY00dxM=07V00sDxm
 ver1fication1trustedwallet4.click
 ver1fication1trustedwallet4.click/api/v1/fingerprint
 verify-google-app.netlify.app
@@ -2148,6 +2161,7 @@ wap--whatsapp.com
 wapstatic--whatsapp.com
 warma.org.zm
 weaveportlabs.com
+web-ledger-live-desktop-cdn.typedream.app
 web-trezor-io-start-us.vercel.app
 web3.outlook1.cc
 web5.outlook1.cc
@@ -2264,6 +2278,7 @@ xn--megasoftcomputaci-wyb.shop/?gad_source=1&amp;gad_campaignid=24587968742&amp;
 xr-amazon.com
 xt.trezorbackend.com
 xyj121.com/vC35EKxDZ2.jp
+xyzandthehomebois.com
 xz367243872487487438.gettinginto.work
 y2c3zz3k6pohcmjr24d54bovwm522gzzkqnlpc55ker2hrpaodoonfqd.onion
 y6p9av9e29.trezorbackend.com
@@ -2302,6 +2317,7 @@ zh.cnw-binance.com.cn
 zinsmehrmorketse.net
 ziticawamego.fun/uvyutomw
 zmodrelay.com
+zoomcalls.live
 zoorm-lives.info/zoom.us/
 zqjkx.com/out/rjcs
 zsder56y0okdv98.atwebpages.com/setting.php?aaaaaa=DESKTOP-ET51AJO&bbbbbb=Bruno&cccccc=alpha

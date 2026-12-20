@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-20 01:10:29 UTC
-# Total: 859 URLs
+# Última atualização: 2026-12-20 06:38:32 UTC
+# Total: 860 URLs
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 13d.pw
@@ -31,13 +31,13 @@
 8zk31smwmh.trezorbackend.com
 9tnhubshie.trezorbackend.com
 a.trezorbackend.com
-a0auth.com
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
 aawwf.hkg.bcebos.com/shiade/A03.bin
 abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html?hl=en/
 account-o365.office365.lab.cybersecure.vip
+account.microsoft.com.go.fivestarpf.com
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
@@ -66,6 +66,7 @@ allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
+allegrolokalnie.adawd.top/oferta/Rtx-4070-ti-super-oc-Gigabyte-16gb/132507818
 allegrolokalnie.oreon.sbs
 allegrolokalnie.pl-oferta-zakupteraz56125.shop/konsola-xbox-series-x-1-tb-2-pad/qepxjeilndq7
 allegrolokalnie.pl-oferta01967044.icu/oferta/motocykl-simson-s51/87496
@@ -336,7 +337,6 @@ google-accountrecovery.bidimensionalstudios.com
 google-advertising.co.za
 google-apk.com
 google-contacts.email
-google-drive-login-acces-video-viral-barabai-terbaru.daily-reward.com
 google.drive03.com
 google1208.com
 google1308.com
@@ -420,6 +420,7 @@ instagramsupporte.vercel.app
 intesa365erix.net
 intesa365erixai.com
 io-trezostarts.pages.dev/robots.txt/
+ios-binance.cn
 iot.pansy.pw
 ipfly.supbox.xyz
 itau-cassino.com
@@ -479,6 +480,7 @@ login-facebookaccount.blogspot.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.icloudhelp.com
 login.m-microsoft.com
+login.microsoft.com.go.fivestarpf.com
 logincdn.office365.lab.cybersecure.vip
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
@@ -490,6 +492,7 @@ lovelybake.googlecloudservices.com
 lunnar.icu
 m--whatsapp.com
 m-facebookk.com.vn
+m.ios-binance.cn
 ma-amazon.com
 mail-verify-center.com
 mail.amazon-publishers.co
@@ -560,7 +563,6 @@ multiroblox.cc/runtime
 my-coinbase.vercel.app
 my-kraken.com
 mydhlapp.com
-mylogin-microsoftonline.com
 n3ws.net
 n3ws.net/coretax/
 nab.mail-verify-center.com
@@ -665,7 +667,6 @@ remboursement-confirmation-vinted.bolt.host
 reoddium-thistle.pro
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
-roblox-account.com
 roblox.com.gr/users/731759431437/profile
 roblox.com.sy/users/5307849914/profile
 romulti.app
