@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-20 18:38:01 UTC
-# Total: 626 URLs
+# Última atualização: 2026-12-20 22:34:53 UTC
+# Total: 600 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
@@ -37,6 +37,7 @@ aawwf.hkg.bcebos.com/shiade/A03.bin
 account-g00gle-docsign-views.com
 account.microsoft.com.go.fivestarpf.com
 accounts.binanceuz.co/ru/login/password
+accounts.google.a.eeelivee.site
 accounts.google.com.search.er.in
 activatepasskey.com
 adeccohr-jobs.com
@@ -49,6 +50,7 @@ afsdsa.com
 ai.binance-web.com
 ai.stacklab.bid
 akc.binance-web.com
+allegro.kategoria-43556.cfd
 allegro.pl-6435523432.shop
 allegrolokalnie.adawd.top/oferta/Rtx-4070-ti-super-oc-Gigabyte-16gb/132507818
 allegrolokalnie.pl-oferta01967044.icu/oferta/motocykl-simson-s51/87496
@@ -100,7 +102,6 @@ bradescoprincipalinvestimentos.com
 bridgertonvalley.com
 browse-login.info
 buggergame.onl
-bugsolve.net
 bv.binance-web.com
 cache-provider.com
 canada.com-microsoft-onedrive.ca
@@ -138,10 +139,7 @@ ctl.it-bd.com
 culpablecommuting.info
 customernew.pivotino.com
 cyberleakgta6.net
-d19v1tntmz2i98.cloudfront.net
-d35htktbyt7nxc.cloudfront.net
 daili.n3ws.net
-dailychefrecipe.com
 de.binance-web.com
 deck-luck.com
 delivery-js-static.com
@@ -182,7 +180,6 @@ epicgenetics.com
 epicgtx.com
 esora.top
 eu-facebook.blogspot.com
-event-googlecloud.com
 f1r.binance-web.com
 f8.binance-web.com
 facebook--br.blogspot.com/?m=1
@@ -257,9 +254,9 @@ gerencia.bradesco-netempresa.digital
 github.com/Thaeudt-11/t/raw/main/udt.bat
 githublabs.com
 gl-inet.top:8899/api/v2/sync
-google-accountrecovery.bidimensionalstudios.com
 google-apk.com
 googleapps.lk
+googlecloudportal.com
 googleepkay.com
 googleeppay.com
 googleeptay.com
@@ -269,10 +266,6 @@ googlemeets.live
 googlerecovery.email
 googlesupportt.netlify.app
 googleyahooaol.com
-grillchefsecrets.com
-grillgastronomy.com
-grillmastersrecipes.com
-grillrecipespro.com
 grove-satin.com
 gskill.cfd
 hardener33.opik.net
@@ -285,7 +278,6 @@ hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
-homehearthcooks.com
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -369,15 +361,13 @@ lovelybake.googlecloudservices.com
 lubodomdlya.com
 lunnar.icu
 m--whatsapp.com
+m365.cloud.microsoft.go.fivestarpf.com/?trysignin=0
 mail-verify-center.com
 mail.epicgtx.com
 mail.outlookmails.de
 mailgoogle.app
 mainsearchtools.com
 manlivep.org
-mastergrillhub.com
-mastergrillrecipes.com
-mastermyrecipe.com
 mb-facebook.blogspot.com
 meet-googlee46347975696.pages.dev
 meet.atlanticcouncil.co
@@ -457,8 +447,6 @@ paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3fa
 paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com
 paypall.shop
 pcupdate.click
-perfectgrillguide.com
-perfectpitmaster.com
 pir.rapidphonebuyer.co.uk
 play-amazon.site
 plume-compass.com
@@ -466,23 +454,18 @@ politicsurvey.com
 portalpasskey.com
 pre.hifive.net.au
 privatel11ayer.com
-progrillguide.com
-protectedviewer.linkpc.net
 psy.flise-mesteren.dk
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 qjou7fghqi.trezorbackend.com
-quickkitchendishes.com
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
 r2.supbox.net
 randomrandomicanseeyou.com
 rarer.top
 ratedbronzecrafts.com
 rbxprime.vip
-recipebistro.com
 recover-paypal-p73809.com
 redjaxfire.com
-reoddium-thistle.pro
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
 roblox-log-inn.github.io/login
@@ -493,7 +476,6 @@ satdevinfo.org
 sbobet.uspsstampcollectors.com
 schubert-kamphausen.de/bankofamerica/?entity=28139406
 searchtag.top
-searedrecipes.com
 secure-paypal.netlify.app
 secureapi-connect.xyz
 securefileproof.date
@@ -505,7 +487,6 @@ signin.google-k12-alert.com
 signsafe.xyz
 silent-courier.ru
 silverbullet.icu
-simplegastronomy.com
 site.jiancai008.com
 smallyu.us.ci
 spellmarketplace.club
@@ -521,12 +502,12 @@ storageprofiler.com
 suarhprqy.com
 subwayman82.duckdns.org
 support-apple.help
-support-barclays-inc.info
 support-coinbase-help.vercel.app
 support-konto-netflix.com/antibot/captcha.php
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support-wallet-ledger-live-logincdn.vercel.app
 support.google.com.search.er.in
+support.microsoft.com.go.fivestarpf.com
 support.microsoftonline-sharepoint.online
 support.mobassistance.com
 support.trezorbackend.com
@@ -537,7 +518,6 @@ t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
 tefhvibe.com
-thegrillbible.com
 tlschssl22read.cc
 top.service-host.icu
 topadi.com
@@ -554,7 +534,6 @@ tthcsslread21.cc
 turfchokehold.info
 twitterkk.com
 ukrineis.great-site.net
-ultimategrillhub.com
 updpkg.net
 uq0ynn2nta.trezorbackend.com
 us-trezr-start.pages.dev/robots.txt/
@@ -588,6 +567,7 @@ wellsfargopayments.com
 whats-web-whatsapp.com
 whatsapp-dp-images.in
 whatsapp11-cnj.pages.dev
+whatsappai.co.il
 whatsappcampaign.online
 whatsappsd.com
 whatsappzen.com
@@ -605,25 +585,19 @@ wowowcow.dns.army/s
 wscg45tvro.trezorbackend.com
 wwodaghjhg.com
 www.100kinks.com
-www.chefstablehub.com
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
-www.grillchefsecrets.com
 www.help.trezorbackend.com
-www.kitchensecretbook.com
-www.mastergrillrecipes.com
-www.searedrecipes.com
 www.support.trezorbackend.com
-www.ultimategrillhub.com
 www.www.cr.trezorbackend.com
 www.www.support.trezorbackend.com
+wwwroblox.com.pl/users/1404470313/profile
 xt.trezorbackend.com
 xyzandthehomebois.com
 y6p9av9e29.trezorbackend.com
 yahoo888.xyz
 yfcnamcdu.com
+youtube-accounts.google.a.eeelivee.site
 ypnfeo.cc
-yummyhomebase.com
-yumrecipebox.com
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 zdazs.com
 zeta-facebook.blogspot.com

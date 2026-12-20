@@ -2,12 +2,14 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-20 18:38:01 UTC
-# Total: 2222 URLs
+# Última atualização: 2026-12-20 22:34:53 UTC
+# Total: 2190 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 0ps52ec8.onlinewebshop.net
+101player.com
+101reel.com
 13d.pw
 159qd.hkg.bcebos.com/zip.zip
 1688360.cc
@@ -153,12 +155,9 @@ aniv.dlnnbbz.cn/ap/signin
 aniv.dqtjvxa.cn/ap/signin
 anthropic-console.com
 antiaginbsgbank.com
-anythinggdm.com
 anz.mail-verify-center.com
 apapg.com
 apexrecoveryconsulting.com.glovonetwork.com
-apexrpzz.com/Tax_05_D35148110.zip
-apexrpzz.com/tax_05_d35148110.zip
 api-com.cfd
 api.aavcareer.ink
 api.destcry.lat
@@ -331,7 +330,6 @@ bridge-api-production-ykwzd2.laravel.cloud
 bridgertonvalley.com
 browse-login.info
 buggergame.onl
-bugsolve.net
 buhdoc.com
 bukalapak.mail-verify-center.com
 bullinsurancea.com/main.html
@@ -464,12 +462,10 @@ cyberleakgta6.net
 czcaaacca.ccwu.cc/dbe2baf2
 czccwj.com/event/bprws
 d.yuetu.xin
-d19v1tntmz2i98.cloudfront.net
 d2ce2gk9c44c73fcuo6g.onrender.com
-d35htktbyt7nxc.cloudfront.net
+dabpulse.com
 daili.n3ws.net
 daili.n3ws.net/api/ws/
-dailychefrecipe.com
 danske.mail-verify-center.com
 darkforums.ru
 darkforums.ru/Forum-Ransomware-as-a-service
@@ -490,6 +486,7 @@ defegggeg.com
 deliveroo.mail-verify-center.com
 delivery-js-static.com
 delta.mail-verify-center.com
+demizzy.com
 deploy-passkey.com
 deploy-passkey.icu
 derapryt.online
@@ -558,7 +555,6 @@ dpd-norvexa.com
 dpd-packages.club
 dpd-polnexa.com
 dr.binance-web.com
-dressesmania.com/Tax_05_D35148110.zip
 drive-google.org
 drive.google.com/file/d/invoice_202610.pdf
 drive.google.com/uc?export=download&id=1AtTd3y5K6ala-9Bw_N5TY0F8xM2aYqkT
@@ -573,6 +569,7 @@ dv188.services
 dwp.binance-web.com
 dxsw.cc
 dy.binance-web.com
+dynander.com
 eaeasarra.com
 easyjet.mail-verify-center.com
 easysend.co/d/50357
@@ -599,17 +596,14 @@ engagerockets.com/main.html
 ep4ynxjw6j.trezorbackend.com
 epicgenetics.com
 epicgtx.com
-eprime-clients-privileges.com/white.php
 erfgvse.eu.cc
 erotiksatv.eu.cc
 ertyhj.com/fukuoku
 esora.top
 estv.mail-verify-center.com
-etruscaia.it
 etsy.mail-verify-center.com
 etwjnkga.gamer.gd
 eu-facebook.blogspot.com
-event-googlecloud.com
 events.teams.microsoft.com/event/ae028d35-c08c-4982-b48d-5c0e64e67318@29d913d7-7224-4354-9878-4ba22fe76929
 everydayrewards.mail-verify-center.com
 evora.cx
@@ -619,7 +613,6 @@ exauxtv.eu.cc
 exchange-distrubution.danadexam.ir/32d5b4951938
 exodus.mail-verify-center.com
 exphoriajames.com:3333/3334
-exrmm.com
 extraneetloglnsys.com
 eyy2026.cn:8790/t/Bsoj5ANc
 ezvw4idjvv6yr3jyp6erripods5opasz6fsxzgxpg7kmmbzpvnpxhzqd.onion
@@ -1003,10 +996,6 @@ gp3qt-1dq-8.ertooo174-riseup-net-5-c00e-b0c6bca5.workers.dev
 gqxz42l5sfskbyvs3wag3hsqgu0gtwgt.lambda-url.ap-northeast-3.on.aws/denshishakensho
 green-hill-f815.litle1750.workers.dev
 green-hill-f815.rinacampbell96-sippotrans-com-5f1628e8.workers.dev
-grillchefsecrets.com
-grillgastronomy.com
-grillmastersrecipes.com
-grillrecipespro.com
 grove-satin.com
 gskill.cfd
 gthost.com
@@ -1022,6 +1011,8 @@ hawaiiprize.com/akpbel/
 hawkinsinc.microsoft-alerts.org
 hbxgqy.com/NfpAoPMxZi.company
 hclsdr.duckdns.org:8001
+hdplay247.com
+healthtechfestival.com
 help-team.zendesk.com/attachments/token/087aNIuvCcG7uvtXHiO3fbGFL/?name=CFD_261211_762.pdf.7z
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
@@ -1045,7 +1036,6 @@ hof0fa9i.onlinewebshop.net
 hogantyading.com
 hogantyading.com/sp/
 home-suite-trezor-io.pages.dev/robots.txt/
-homehearthcooks.com
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -1123,6 +1113,7 @@ ios-binance.cn
 iosusclient.icu
 iot.pansy.pw
 ipfly.supbox.xyz
+iplaybundle.com
 irctc.mail-verify-center.com
 irsus.mail-verify-center.com
 is.gd/0YuHWH
@@ -1257,7 +1248,6 @@ lnternacionalhome.online
 loanfairfield.com
 localauthoritymethod.com/wp-includes/ID3/mailboxmt/
 location.pansy.pw
-lockmsp.com
 loclah.duckdns.org
 lofy.cloud
 login-appleid.info
@@ -1304,6 +1294,7 @@ ma-amazon.com
 macquarie.mail-verify-center.com
 maddyseaproom.com
 magaluu.com/produto/micro-ondas-midea-20l-branco-mhp20b1/
+magnetdrive.com
 mail-fbr-gov-pk.surge.sh
 mail-verify-center.com
 mail.amazon-publishers.co
@@ -1327,9 +1318,6 @@ manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 manlivep.org
 map.hopkinstrusted-onedrive.com
 marksandspencer.mail-verify-center.com
-mastergrillhub.com
-mastergrillrecipes.com
-mastermyrecipe.com
 mathwallet.mail-verify-center.com
 matrixpathbase.com
 maximize-advertisers-lamp-along.trycloudflare.com
@@ -1394,7 +1382,6 @@ microsoftsafety.com
 microsoftsignin.azurewebsites.net
 mijn.overheid.berichtenbox.nl.bc1qqxg2n52zmawfxer0sqmlv5wfulcm08r5edqf4u.psrsteels.com/berichtenbox.html?ongel
 milawz.sfiegy.surf
-milecon.eu.pythonanywhere.com
 millennium.mail-verify-center.com
 mimagyarok.hu/swisspass-2026/
 mineiicancry10june2026w2limilims.blogspot.com
@@ -1500,6 +1487,7 @@ njfrnjnruf.top
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
 noinomad.hu/newssa/ScreenConnect.ClientSetup%20(8).msi
+nonestoptracks.com
 nonpay-helpr.gamer.gd
 noomihealthstore.com
 nordea.mail-verify-center.com
@@ -1569,8 +1557,6 @@ passkey-enroll.com
 passkeycare.com
 passkeyhelpdesk.com
 passkeyportal.com
-paste.c-net.org/LeatherBlending
-paste.c-net.org/PasadenaDeepest
 patialaviioffice365-secure.com
 patient-recipe-e9ce.wertooo174.workers.dev
 pattwhitney.com
@@ -1586,8 +1572,6 @@ paypall.shop
 pcupdate.click
 pdfscan-hub.icu/?v=557310&k=c8f8475c27c65f844d55ed9df7ce0e42&s=118.64&m=1
 pennmutual.secureappsettings.com
-perfectgrillguide.com
-perfectpitmaster.com
 performance.now
 phantom.mail-verify-center.com
 phemex.mail-verify-center.com
@@ -1627,10 +1611,8 @@ prims-facturations.com
 privatel11ayer.com
 procore.so
 programovanit.com/main.html
-progrillguide.com
 prostartfinancialconsulting.com
 protect47.org
-protectedviewer.linkpc.net
 protrack.neeco.com
 proxyadvenced.com
 psy.flise-mesteren.dk
@@ -1654,7 +1636,6 @@ qdyzkj.com/open.co.jp/eecrfl
 qjou7fghqi.trezorbackend.com
 qomirel.shop/ric/index.html
 quanbiwang.com/5oGgK00Ea3.expert
-quickkitchendishes.com
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
 qzmxui.com
 r-facebook.blogspot.com/?m=1
@@ -1675,7 +1656,6 @@ rcx38wltshq2gbdz.lofy.cloud
 rdth.mail-verify-center.com
 read-tax.top/index.php?tk=794d422d994ae132cfd15ff73ed6953c
 receitafederal.mail-verify-center.com
-recipebistro.com
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 red.iwfdtu.cn/NmSWcgGq/
@@ -1685,7 +1665,6 @@ regions.mail-verify-center.com
 registermypasskey.com
 rekgoias.freehosting.dev
 remboursement-confirmation-vinted.bolt.host
-reoddium-thistle.pro
 represent-prostores-walnut-still.trycloudflare.com
 requestfundwin.xyz
 reserveringenavonturenboerderij.nl
@@ -1693,7 +1672,6 @@ resourcer.club/DJMDesigns/
 revenueie.mail-verify-center.com
 rewardsrebtelpoint.com
 rewardsrebtelpoint.com/e5MzQ7XrLp2VsTkYhJ9B
-rfdty.j3.ink/TaxReturn.exe
 rheinmetall-automotive.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 rkbot.houtzkvaternik.workers.dev
 rkm-20260817-3684.zip
@@ -1762,9 +1740,10 @@ scaacsnet.com/RB/
 schubert-kamphausen.de/bankofamerica/?entity=28139406
 schwab.mail-verify-center.com
 scotiabank.mail-verify-center.com
+script-six-tawny.vercel.app/win
+script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 sdccomps.co.uk
 searchtag.top
-searedrecipes.com
 sears.mail-verify-center.com
 seb.mail-verify-center.com
 secure-paypal.netlify.app
@@ -1818,7 +1797,6 @@ signsafe.xyz
 sii.mail-verify-center.com
 silent-courier.ru
 silverbullet.icu
-simplegastronomy.com
 singin-gogin.duckdns.org/cswmgurw
 site.com-microsoftonline-ondrive.ca
 site.com-onedrive-folder.com
@@ -1880,10 +1858,10 @@ sukabasdumihonda.com
 summer.vpzfup.asia/NmSWcgGq/
 suncorp.mail-verify-center.com
 sunsdesk.com
+sunyreel.com
 superaredu.com
 support-apple.help
 support-appleld.info
-support-barclays-inc.info
 support-coinbase-help.vercel.app
 support-konto-netflix.com/antibot/captcha.php
 support-netflix-konto.com
@@ -1931,8 +1909,8 @@ testmacher.de
 tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion
 tg.deviceauthorize.com/267ba914ef0cbaf898054f097745b81e
 tgvcsw65243.eu.cc
-thegrillbible.com
 theholidaymarkets.com/sign/
+thrillerstream.com
 tinyurl.com/pdx68
 tinyurl.com/udm121026
 tlschssl22read.cc
@@ -1977,7 +1955,6 @@ ukrineis.great-site.net/uploads/Regarding_Ukraine_European_integration_intention
 ukropter-rebolatory-ua.site
 ulta.mail-verify-center.com
 ultimas-noticias.ambitionx.icu/forum/threads/t8bq0r5y/posts/p2wn7ef4/ATT222.pdf
-ultimategrillhub.com
 undoc.sbs
 unicredit.mail-verify-center.com
 uniqlo.mail-verify-center.com
@@ -2024,7 +2001,6 @@ verify.coinbase-invest.com
 verify.haodajinshu.com
 verify.szmagnate.com
 verify.windows-upgrade.app/api/v1/pods
-verify.yalesymposia.com
 vero.mail-verify-center.com
 version.ydns.eu
 versionupdate.site
@@ -2109,12 +2085,12 @@ wowowcow.dns.army/s
 ws.evora.lol
 wscg45tvro.trezorbackend.com
 wuvtl.com
+ww2.hallmanlindsay.com
 wwodaghjhg.com
 www.100kinks.com
 www.3z9oi6ksnc1uifi.icu
 www.aiprofitsystem.sbs
 www.brightandswift.com
-www.chefstablehub.com
 www.citifiedsports.com
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 www.driftcrowd.com/k30y
@@ -2126,13 +2102,10 @@ www.emailpaseoquilin.cl/aq/es/auth/cancel.php
 www.feylog.com/5dsb
 www.flowwpipe.com/d6bz
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
-www.grillchefsecrets.com
 www.help.trezorbackend.com
 www.idpassgoogle.com
 www.ihunong.com
-www.kitchensecretbook.com
 www.lu-userapi.live
-www.mastergrillrecipes.com
 www.meraksoul.com/docv/Adobe_Installer.html
 www.mortgageandcapitalfinance.com.au
 www.mpktyugka.it.com/download/bf9967a6f8
@@ -2142,11 +2115,9 @@ www.quvanel.sbs
 www.renditorwenki.net
 www.scaacsnet.com/RB/
 www.scaacsnet.com/RB/%E7%A8%8E%E5%8B%99%E7%95%B0%E5%B8%B8%E9%80%9A%E7%9F%A5%E6%9B%B81.zip
-www.searedrecipes.com
 www.smallyu.us.ci
 www.support.trezorbackend.com
 www.twomanracewear.com
-www.ultimategrillhub.com
 www.usnbweb.blue
 www.videosrentalevent.com:4722
 www.whydoesnteverybodyliketechno.com
@@ -2191,8 +2162,6 @@ yozlzngp2et4.lv117wvkvj8ix.workers.dev/9VSrOjfhuKyj90NeJjJXodYO
 ypnfeo.cc
 yqjwpsxgijy25jsg6h7trxuacm0pycwx.lambda-url.ap-northeast-1.on.aws/kenpo
 yuhbvfd.eu.cc
-yummyhomebase.com
-yumrecipebox.com
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 yvkmrdz.cfd/trade/
 yzgszx.com/?env=prod&ticket=tCZkhfiW
@@ -2203,7 +2172,6 @@ zara.mail-verify-center.com
 zbenot5ojhoeaktgcjxfdulvveukaxseban6tvk5v33pras6y6nnhlad.onion
 zdazs.com
 zephyraircon.com
-zequasa.kozow.com:4782
 zerion.mail-verify-center.com
 zeta-facebook.blogspot.com
 zf.trezorbackend.com
