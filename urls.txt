@@ -2,11 +2,10 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-20 22:34:53 UTC
-# Total: 834 URLs
+# Última atualização: 2026-12-21 02:22:28 UTC
+# Total: 803 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
-07srw0mwfm.trezorbackend.com
 13d.pw
 1688360.cc
 19349144-coinbase.com
@@ -14,24 +13,17 @@
 2x1.xyz
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3gi8r.sbs
-3t3n2qscv2.trezorbackend.com
 3z4.xyz
 45.156.87.102.sslip.io/s
 4ad.pw
-58w0vv12fp.trezorbackend.com
-5bt8dieq8c.trezorbackend.com
 6nc051221a.co
 6nc051221c.co
 6nc060821.co
 6nc110821hdb.co
 6nc220721.co
-7aujo55uvg.trezorbackend.com
 838328-coinbase.com
 888317.xyz
 8skw.com
-8zk31smwmh.trezorbackend.com
-9tnhubshie.trezorbackend.com
-a.trezorbackend.com
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
@@ -99,7 +91,6 @@ app-facebook.vercel.app
 app-whatsapp-hl.com
 app.googleoa.com
 app.probref.com
-app.trezorbackend.com
 app.wap-bianance.cn
 app81-facebook.blogspot.com
 appleid-icloudmac.com
@@ -113,7 +104,6 @@ ask.shurimaster.com
 at.binance-web.com
 att-mail-107819.weeblysite.com
 att-mail-108282.square.site
-australterrenos.cl
 authaccess-control.com
 auto.chatgptown.cn
 autoconfig.glovonetwork.com
@@ -188,7 +178,6 @@ copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a
 correosncr.cc
 cp.ketts.online
 cpanel.glovonetwork.com
-cr.trezorbackend.com
 cs18-ord.paypal-com-aspi-dll.us
 csis-scrs.ru
 csiscontact.ru
@@ -238,7 +227,6 @@ employeecapture.com
 emqx.supbox.net
 en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
 ene.binance-web.com
-ep4ynxjw6j.trezorbackend.com
 epicgenetics.com
 epicgtx.com
 esora.top
@@ -302,7 +290,6 @@ fatalpoint.didns.ru
 fcdnbovres.cc
 fedexairline.shop
 fedexsv.com
-fg8el2lr3d.trezorbackend.com
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/zzfqc1.msi
 flippingscriptelaine.xyz
@@ -319,7 +306,6 @@ fy.binance-web.com
 g5k.xyz
 gamsterb.ink
 gar.binance-web.com
-gb5uemmmjg.trezorbackend.com
 gemscocl.com
 gerencia.bradesco-netempresa.digital
 gestorweb.cl
@@ -362,7 +348,6 @@ hardener33.opik.net
 hawkinsinc.microsoft-alerts.org
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
-help.trezorbackend.com
 hesenexinvest.com
 hitchinson6.com
 hk-whatsapp-live.com
@@ -417,7 +402,6 @@ itau-cassino.com
 itau-snowy.vercel.app
 itau.granometrics.io
 itauuruguay.netlify.app
-j3n08irmd9.trezorbackend.com
 jiancai008.com
 jp.videoyyy.com
 js-static.world
@@ -584,11 +568,9 @@ nexttools2022.com
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
 noreply-icloud.app
-notexistswww.trezorbackend.com
 nsgggg.com
 nzsis.ru
 nzsiscontact.ru
-o7srw0mwfm.trezorbackend.com
 oauth-accounts-google.arbisoft.pk
 oddtoysstore.com
 office365.internal-alerts.com/i/d5b9af0d256f14c03ab8396a78d3687bf
@@ -601,14 +583,12 @@ ooe.myserver.com.bd
 openanthropic.com
 openseadeals.shop
 opoad.com
-oq3bsn3p59.trezorbackend.com
 orientethanol.com/htlm/linkedin.html
 outlook-notifications.com
 outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-ce86e8d0d81a
 outlookmails.de
 overlord.milky1337.ru
 ovh.chatgptuser.cloud
-owa.trezorbackend.com
 padmaelectricals.com
 page-instagram.vercel.app
 pagina-facebook.vercel.app
@@ -637,7 +617,6 @@ psy.flise-mesteren.dk
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
-qjou7fghqi.trezorbackend.com
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
 r-facebook.blogspot.com/?m=1
 r2.supbox.net
@@ -711,7 +690,6 @@ support.hopkintrusted-onedrive.com
 support.microsoft.com.go.fivestarpf.com
 support.microsoftonline-sharepoint.online
 support.mobassistance.com
-support.trezorbackend.com
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
@@ -745,13 +723,11 @@ twitterkk.com
 ukrineis.great-site.net
 update-your-paypal.com.gruposuplidores.com
 updpkg.net
-uq0ynn2nta.trezorbackend.com
 us-trezr-start.pages.dev/robots.txt/
 us35zoom.us
 usdt.hotmail666.com
 uspsstampcollectors.com
 uspstamps.top
-uswhjasri7.trezorbackend.com
 v0-rebrand-to-coinbase.vercel.app
 v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
@@ -801,17 +777,12 @@ woohals.com
 workstation0422.com
 wovplaying.help
 wowowcow.dns.army/s
-wscg45tvro.trezorbackend.com
 wwodaghjhg.com
 www.100kinks.com
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
-www.help.trezorbackend.com
 www.netflix-dashboard-login.03-022-22-000.cpanel.site
 www.netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site
-www.support.trezorbackend.com
-www.www.cr.trezorbackend.com
-www.www.support.trezorbackend.com
 www.www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 www.www.www.dwiylwkp.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpanel.site
@@ -820,9 +791,7 @@ www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 wwwroblox.com.pl/users/1404470313/profile
 xr-amazon.com
-xt.trezorbackend.com
 xyzandthehomebois.com
-y6p9av9e29.trezorbackend.com
 yahoo888.xyz
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art

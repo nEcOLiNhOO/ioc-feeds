@@ -2,17 +2,18 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-20 22:34:53 UTC
-# Total: 2190 URLs
+# Última atualização: 2026-12-21 02:22:28 UTC
+# Total: 2149 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
-07srw0mwfm.trezorbackend.com
 0ps52ec8.onlinewebshop.net
+0tx.bar
 101player.com
 101reel.com
 13d.pw
 159qd.hkg.bcebos.com/zip.zip
 1688360.cc
+18471-icloud.com
 19349144-coinbase.com
 1egrbt.com
 1f46k.sbs
@@ -25,13 +26,10 @@
 3dw.com.br/?gad_source=1&amp;gad_campaignid=24587882385&amp;gbraid=0AAAABFVgPPVdf7ElIJsZoBvDT7Nbu-tE3&amp;gclid=EAIaIQobChMInt_a3t_LmAMVdjIIBR3n2S5nEA
 3gi8r.sbs
 3l6udyjwn7oixuozl4j4m73r7dv4tnlonnwwwztnnfotzfpknyzbioqd.onion
-3t3n2qscv2.trezorbackend.com
 3z4.xyz
 45.156.87.102.sslip.io/s
 47compliance.org
 4ad.pw
-58w0vv12fp.trezorbackend.com
-5bt8dieq8c.trezorbackend.com
 677767736363webmaillsuppoooortcontrol7474747883823922.s3.eu-central-3.ionoscloud.com/index.html?data=aW9kQHBrb2JwLnBs
 6czlbd2jfiy6765fbnbnzuwuqocg57ebvp3tbm35kib425k4qnmiiiqd.onion
 6nc051221a.co
@@ -39,19 +37,14 @@
 6nc060821.co
 6nc110821hdb.co
 6nc220721.co
-7aujo55uvg.trezorbackend.com
 7sb5ygowkggxwi4foynm2jrn5u0ucdxu.lambda-url.ap-northeast-1.on.aws/MYNA
 7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion
 838328-coinbase.com
 888317.xyz
 8skw.com
 8x232fd.com
-8zk31smwmh.trezorbackend.com
-95110-kraken.com
-9tnhubshie.trezorbackend.com
 a-zpoliticsurvey.com/edr
 a-zpoliticsurvey.com/edr/pathG/
-a.trezorbackend.com
 a2.xlopz.cn
 a2d.pw
 a6c.binance-web.com
@@ -116,7 +109,6 @@ alibaba.mail-verify-center.com
 alibabamobaile.ir
 aliexpress.mail-verify-center.com
 allegro-lokalnie.267-65.top
-allegro-lokalnie.5447l.cc
 allegro.kategoria-43556.cfd
 allegro.kfkfkfk.sbs
 allegro.lunanews.xyz
@@ -184,7 +176,6 @@ app-facebook.vercel.app
 app-whatsapp-hl.com
 app.googleoa.com
 app.probref.com
-app.trezorbackend.com
 app.wap-bianance.cn
 app81-facebook.blogspot.com
 apple-account-check.com/app/As9qwqvKHH68eD9ngibLkb
@@ -226,7 +217,6 @@ att-mail-108282.square.site
 au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion
 aurelio-store.cfd
 auspost.mail-verify-center.com
-australterrenos.cl
 authaccess-control.com
 authmail8781.net
 auto.chatgptown.cn
@@ -326,7 +316,6 @@ bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 breached.st
 bricsstandarde.com
-bridge-api-production-ykwzd2.laravel.cloud
 bridgertonvalley.com
 browse-login.info
 buggergame.onl
@@ -343,7 +332,6 @@ c2.0tx.bar
 c2.rcx38wltshq2gbdz.lofy.cloud
 c2.resolvify.xyz
 cache-provider.com
-campaignbuildery.com/P1.html
 campaignbuildery.com/main.html
 camper.com
 canada.com-microsoft-onedrive.ca
@@ -442,7 +430,6 @@ coveragsywayo.com/main.html
 cp.ketts.online
 cpanel.camaradelassance.mg.gov.br:8443
 cpanel.glovonetwork.com
-cr.trezorbackend.com
 cravath.secureappsettings.com
 creditagricole.mail-verify-center.com
 creditsuisse.mail-verify-center.com
@@ -593,7 +580,6 @@ en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
 ene.binance-web.com
 engagerockets.com
 engagerockets.com/main.html
-ep4ynxjw6j.trezorbackend.com
 epicgenetics.com
 epicgtx.com
 erfgvse.eu.cc
@@ -680,12 +666,10 @@ fbr.mail-verify-center.com
 fbtgibbons.secureappsettings.com
 fcdnbovres.cc
 fedex-jp.com
-fedex-offer-sherbiny.pages.dev
 fedex.mail-verify-center.com
 fedexairline.shop
 fedexsv.com
 feilong365.com/AqE3N3gpuN.ad.jp
-fg8el2lr3d.trezorbackend.com
 fidelity.mail-verify-center.com
 fifththird.mail-verify-center.com
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
@@ -726,7 +710,6 @@ gamsterb.ink
 ganeny.site
 gar.binance-web.com
 gate.mail-verify-center.com
-gb5uemmmjg.trezorbackend.com
 gdnkdl.eu.cc/files/ahfayui.eu.cc.bin
 gdt.mail-verify-center.com
 gdtrvzk.cfd/trade/
@@ -1016,7 +999,6 @@ healthtechfestival.com
 help-team.zendesk.com/attachments/token/087aNIuvCcG7uvtXHiO3fbGFL/?name=CFD_261211_762.pdf.7z
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
-help.trezorbackend.com
 helpdesk-coinbase.com
 helpdesk-safepal.com
 helpdeskregisterkey.com
@@ -1031,7 +1013,6 @@ hk-whatsapp-now.com
 hk-whatsapp-talk.com
 hm.mail-verify-center.com
 hngl3vnwwudlyyvo46ixyjwqii0eyhla.lambda-url.ap-northeast-1.on.aws/Digital
-hnsdjt.com/topics/zpzv
 hof0fa9i.onlinewebshop.net
 hogantyading.com
 hogantyading.com/sp/
@@ -1058,7 +1039,6 @@ i.jiancai008.com
 i.jiancai008.com/sys/iis.exe
 i.vietnam852.com
 i.zhzy999.net/sys/iis.exe
-iapi.kraken-app.xyz
 ic1oud-id.click
 icbc.mail-verify-center.com
 icefozomd2irxtl7ozyycevs4ggvffxmyvecninrczdv3j2vpmx23tad.onion
@@ -1070,7 +1050,6 @@ icloud.ag
 icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
-idpassgoogle.com
 ig-gaming.mom
 igszb.icu
 ih3byxdnpxjarft.onlinewebshop.net
@@ -1122,7 +1101,6 @@ itau-snowy.vercel.app
 itau.granometrics.io
 itau.mail-verify-center.com
 itauuruguay.netlify.app
-j3n08irmd9.trezorbackend.com
 j7track.xyz
 japan-ja.gwingspassaic.com/landing_1.html
 japan.camwhoreslut.com/landing_2.html
@@ -1148,6 +1126,7 @@ jssdny.com/PyDLD9RA99.ws
 jszjissd.ph-whatsapp.com
 justeat.mail-verify-center.com
 juyuankj99.com/main.html
+kaipieiaolou.com
 kamalaskoup.org
 kb.mail-verify-center.com
 kbc.mail-verify-center.com
@@ -1240,7 +1219,6 @@ livemeet-pro.cfd
 lizzieluciana.com/yBQLhGe3gA.or.jp
 lloyds.mail-verify-center.com
 lloydsbank-passkeys.com
-lmitchseelllaw.com
 lmitchseelllaw.com/sp/
 lmomimro.barclaysea.com
 lnpoct.ba9kgc.icu/i/5gn1t/oferta/7360897148817664
@@ -1493,7 +1471,6 @@ noomihealthstore.com
 nordea.mail-verify-center.com
 nordstrom.mail-verify-center.com
 noreply-icloud.app
-notexistswww.trezorbackend.com
 novalinkra.xyz
 nsgggg.com
 nta.mail-verify-center.com
@@ -1504,7 +1481,6 @@ nwrz0h.onlinewebshop.net
 nxlydz.com/Buk55dFWJe.gunma.jp
 nzsis.ru
 nzsiscontact.ru
-o7srw0mwfm.trezorbackend.com
 oasis.621vow-kaiyun.cyou/xpvlbDwy/
 oauth-accounts-google.arbisoft.pk
 oblivane.com
@@ -1533,7 +1509,6 @@ opoad.com
 optonline49.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe
 optonline50.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi
 optus.mail-verify-center.com
-oq3bsn3p59.trezorbackend.com
 orientethanol.com/htlm/linkedin.html
 otto.mail-verify-center.com
 outlook-cloud-microsoft.sfo3.digitaloceanspaces.com
@@ -1543,7 +1518,6 @@ outlookmails.de
 overlord.gobusiness.sbs:5173
 overlord.milky1337.ru
 ovh.chatgptuser.cloud
-owa.trezorbackend.com
 padmaelectricals.com
 padmaelectricals.com/ftx
 page-instagram.vercel.app
@@ -1633,7 +1607,6 @@ qatar.mail-verify-center.com
 qaveldgainatm.biz
 qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html
 qdyzkj.com/open.co.jp/eecrfl
-qjou7fghqi.trezorbackend.com
 qomirel.shop/ric/index.html
 quanbiwang.com/5oGgK00Ea3.expert
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
@@ -1677,7 +1650,6 @@ rkbot.houtzkvaternik.workers.dev
 rkm-20260817-3684.zip
 rkm-20261202-5700.zip
 rkm-20261215-5700.zip
-rllvjtklmxq3asyukcdc6de7vm0cneaa.lambda-url.ap-northeast-1.on.aws/MHLW
 rmkindfsurance.com
 rnicrosoft--365.com
 rnicrosoftonline-auth.com
@@ -1774,6 +1746,7 @@ setrak.com.tr/secureadobe/acrobatupdate/telegram.php
 setrak.com.tr/zoom/
 setupsso.com
 seur-paquete.zapto.org
+seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
 sevupdates.info
 sfiegy.surf
@@ -1848,7 +1821,6 @@ store-eu-par-6.gofile.io/download/direct/2cb7922d-7fbb-4579-9080-3d5f9e9c89a4/ba
 store-eu-par-8.gofile.io/download/direct/7827331b-0ae1-4675-99a6-1b9a3abd7e15/PL10-12-2026INV.vbs
 stpataoliet.com/P1.html
 strineofpeacec.com/main.html
-stroke120.com/7yuoZHL9Rs.xhtml
 suarhprqy.com
 subwayman82.duckdns.org
 subwayman82.duckdns.org:8020
@@ -1873,7 +1845,6 @@ support.hopkintrusted-onedrive.com
 support.microsoft.com.go.fivestarpf.com
 support.microsoftonline-sharepoint.online
 support.mobassistance.com
-support.trezorbackend.com
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
@@ -1942,7 +1913,6 @@ tunishopia.tn
 turfchokehold.info
 turkish.mail-verify-center.com
 twitterkk.com
-ty14mp3c9f.trezorbackend.com
 tyhdfbvd.eu.cc
 uber.mail-verify-center.com
 ubereats.mail-verify-center.com
@@ -1970,7 +1940,6 @@ updpkg.net
 upensx.com
 upgettyto.info
 upgrade-passkey.com
-uq0ynn2nta.trezorbackend.com
 us-trezr-start.pages.dev/robots.txt/
 us35zoom.us
 usaa.mail-verify-center.com
@@ -1981,7 +1950,6 @@ userway-static.s3.amazonaws.com/widget.js
 usnbweb.blue
 uspsstampcollectors.com
 uspstamps.top
-uswhjasri7.trezorbackend.com
 v0-rebrand-to-coinbase.vercel.app
 v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
@@ -2022,7 +1990,6 @@ vpn.estore.ua/owa/auth/logon.aspx?url=https%3a%2f%2fvpn.estore.ua%2fowa%2f&reaso
 vsdhjjt.club
 vvapi.googlemapp.com
 vycatwuta.eu.cc/d/39414bad7e3b/
-w8xrpmn6teo4.s3.ap-northeast-1.amazonaws.com/MHLW.apk
 wahat-ipp.sa-onedrive.com
 waitrose.mail-verify-center.com
 walletconnect.cxkoda.xyz
@@ -2083,7 +2050,6 @@ workwithdymension.space
 wovplaying.help
 wowowcow.dns.army/s
 ws.evora.lol
-wscg45tvro.trezorbackend.com
 wuvtl.com
 ww2.hallmanlindsay.com
 wwodaghjhg.com
@@ -2102,8 +2068,6 @@ www.emailpaseoquilin.cl/aq/es/auth/cancel.php
 www.feylog.com/5dsb
 www.flowwpipe.com/d6bz
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
-www.help.trezorbackend.com
-www.idpassgoogle.com
 www.ihunong.com
 www.lu-userapi.live
 www.meraksoul.com/docv/Adobe_Installer.html
@@ -2116,13 +2080,10 @@ www.renditorwenki.net
 www.scaacsnet.com/RB/
 www.scaacsnet.com/RB/%E7%A8%8E%E5%8B%99%E7%95%B0%E5%B8%B8%E9%80%9A%E7%9F%A5%E6%9B%B81.zip
 www.smallyu.us.ci
-www.support.trezorbackend.com
 www.twomanracewear.com
 www.usnbweb.blue
 www.videosrentalevent.com:4722
 www.whydoesnteverybodyliketechno.com
-www.www.cr.trezorbackend.com
-www.www.support.trezorbackend.com
 www.www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 www.www.www.dwiylwkp.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpanel.site
@@ -2143,12 +2104,10 @@ xn--2hv4tb725chty8us.pdf.zip
 xn--bstchange-rus-pzb.net
 xn--megasoftcomputaci-wyb.shop/?gad_source=1&amp;gad_campaignid=24587968742&amp;gbraid=0AAAABFUWlC2zpBEbkfdhpoPl3pu6fXxA-&amp
 xr-amazon.com
-xt.trezorbackend.com
 xyj121.com/vC35EKxDZ2.jp
 xyzandthehomebois.com
 xz367243872487487438.gettinginto.work
 y2c3zz3k6pohcmjr24d54bovwm522gzzkqnlpc55ker2hrpaodoonfqd.onion
-y6p9av9e29.trezorbackend.com
 y91edu.com/main.html
 yahoo888.xyz
 ybm4gfeuzt3n5megdnqa3wcr5i0blkyz.lambda-url.ap-northeast-3.on.aws/kuronekoyamato
