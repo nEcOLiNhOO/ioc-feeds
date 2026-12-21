@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-21 02:22:28 UTC
-# Total: 570 URLs
+# Última atualização: 2026-12-21 09:16:49 UTC
+# Total: 550 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 13d.pw
@@ -24,7 +24,6 @@
 8skw.com
 a2.xlopz.cn
 a2d.pw
-a6c.binance-web.com
 aawwf.hkg.bcebos.com/shiade/A03.bin
 account-g00gle-docsign-views.com
 account.microsoft.com.go.fivestarpf.com
@@ -39,13 +38,10 @@ ador.n3ws.net
 adorefashionaccessories.com
 ads-edge.com
 afsdsa.com
-ai.binance-web.com
 ai.stacklab.bid
-akc.binance-web.com
 allegro.kategoria-43556.cfd
 allegro.pl-6435523432.shop
 allegrolokalnie.adawd.top/oferta/Rtx-4070-ti-super-oc-Gigabyte-16gb/132507818
-allegrolokalnie.pl-oferta01967044.icu/oferta/motocykl-simson-s51/87496
 amazon-game-online.life
 amazon-order-service.us
 amazon-promo.one
@@ -72,7 +68,6 @@ aqua04.tattoo
 asiscontact.ru
 asisgov.ru
 ask.shurimaster.com
-at.binance-web.com
 att-mail-108282.square.site
 authaccess-control.com
 autoconfig.glovonetwork.com
@@ -93,7 +88,6 @@ bradescoprincipalinvestimentos.com
 bridgertonvalley.com
 browse-login.info
 buggergame.onl
-bv.binance-web.com
 cache-provider.com
 canada.com-microsoft-onedrive.ca
 canadadaddadadadaa.github.io/https-drive.google.com-file-d-1GqM2d8Y9Z3xK4wR7vN6bH5jL0pQ8sU4t-view-usp-sharing-
@@ -102,7 +96,7 @@ capcha-cloudflash.com
 captcha.kraken-cc.com
 case-1346247-coinbase.com
 cbsnews.date
-cdm.binance-web.com
+cdn.coredelivr.com/smpackage.js
 chatgpt-breaf.com
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
@@ -130,7 +124,6 @@ culpablecommuting.info
 customernew.pivotino.com
 cyberleakgta6.net
 daili.n3ws.net
-de.binance-web.com
 deck-luck.com
 delivery-js-static.com
 developdatum.com
@@ -140,37 +133,28 @@ dhl-express-dev.firebaseapp.com
 dhl-paketstatus.de/e/09788242efe64dee
 dist-cdn.net
 dnow.top
-do4.binance-web.com
 doc.pdf-unico.lat/d/abpod6
 docs-ledgrr-eng.square.site
 dofpod.com
 domae-trs.club
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
-dpbhe6zypq.trezorbackend.com
 dpd-norvexa.com
 dpd-polnexa.com
-dr.binance-web.com
 drive-google.org
 drivewindows.com
 dtefbcee.buttonapebaby.com
 dude-understand-oem-its.trycloudflare.com
-dwp.binance-web.com
 dxsw.cc
-dy.binance-web.com
 ebay-seller-center-managedpayments.vercel.app
-ee.binance-web.com
 elloryai.com
 elwqelwqele.duckdns.org
 employeecapture.com
 emqx.supbox.net
 en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
-ene.binance-web.com
 epicgenetics.com
 epicgtx.com
 esora.top
 eu-facebook.blogspot.com
-f1r.binance-web.com
-f8.binance-web.com
 facebook--br.blogspot.com/?m=1
 facebook-5645464.blogspot.com/?m=1
 facebook-account-login-page.blogspot.com
@@ -227,15 +211,11 @@ files.catbox.moe/zzfqc1.msi
 flippingscriptelaine.xyz
 florabrocuisine.com
 freescanonline.com
-ft.binance-web.com
 ftp.jiancai008.com
 ftp.vietnam852.com
 fudcomcheck.art
-fw.binance-web.com
-fy.binance-web.com
 g5k.xyz
 gamsterb.ink
-gar.binance-web.com
 gemscocl.com
 gerencia.bradesco-netempresa.digital
 github.com/Thaeudt-11/t/raw/main/udt.bat
@@ -322,7 +302,6 @@ laswoo.com
 lat.sodstreams.com
 ld-me.cfd
 ld-me.sbs
-ledgerlivehelpdesk.com
 legal-amd.com
 legal-creditkarma.com
 legal-paychex.com
@@ -455,6 +434,8 @@ samplel-ks6yxvur5-instagramm.vercel.app
 satdevinfo.org
 sbobet.uspsstampcollectors.com
 schubert-kamphausen.de/bankofamerica/?entity=28139406
+script-six-tawny.vercel.app/win
+script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 searchtag.top
 secure-paypal.netlify.app
 secureapi-connect.xyz
@@ -571,6 +552,5 @@ ypnfeo.cc
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 zdazs.com
 zeta-facebook.blogspot.com
-zf.trezorbackend.com
 zgrongbo.com
 zsdrt67ki834567.mypressonline.com/setting.php
