@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-21 09:16:49 UTC
-# Total: 550 URLs
+# Última atualização: 2026-12-21 19:14:34 UTC
+# Total: 547 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 13d.pw
@@ -41,7 +41,6 @@ afsdsa.com
 ai.stacklab.bid
 allegro.kategoria-43556.cfd
 allegro.pl-6435523432.shop
-allegrolokalnie.adawd.top/oferta/Rtx-4070-ti-super-oc-Gigabyte-16gb/132507818
 amazon-game-online.life
 amazon-order-service.us
 amazon-promo.one
@@ -94,7 +93,6 @@ canadadaddadadadaa.github.io/https-drive.google.com-file-d-1GqM2d8Y9Z3xK4wR7vN6b
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 captcha.kraken-cc.com
-case-1346247-coinbase.com
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
 chatgpt-breaf.com
@@ -222,7 +220,6 @@ github.com/Thaeudt-11/t/raw/main/udt.bat
 githublabs.com
 gl-inet.top:8899/api/v2/sync
 google-apk.com
-googleapps.lk
 googlecloudportal.com
 googleepkay.com
 googleeppay.com
@@ -290,7 +287,6 @@ konfdsv.com
 kraken-cc.com
 kraken-v2tor.info
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
-kuc0inlgin2.gitbook.io
 kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io/us
 kucoinspro.com
@@ -309,6 +305,7 @@ legal-pepsico.com
 legal-twitch.tv
 leia-santander.vercel.app
 litlesun.com
+lmomimro.barclaysea.com
 location.pansy.pw
 login-appleid.info
 login-dev.instagram-services.com

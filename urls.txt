@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-21 09:16:49 UTC
-# Total: 784 URLs
+# Última atualização: 2026-12-21 19:14:34 UTC
+# Total: 782 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 13d.pw
@@ -61,7 +61,6 @@ allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.6710014.cc
-allegrolokalnie.adawd.top/oferta/Rtx-4070-ti-super-oc-Gigabyte-16gb/132507818
 allegrolokalnie.oreon.sbs
 amazon-game-online.life
 amazon-order-service.us
@@ -253,6 +252,7 @@ facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
 facebook.com.securedacess.group.zsoon.eu
 facebook1019key.blogspot.com/?m=1
+facebookaccount.net
 facebookaccountsmanager.blogspot.com/?m=1
 facebookctf.vercel.app
 facebookfakelogin.blogspot.com
@@ -393,7 +393,6 @@ kefu.n3ws.net
 key-release.sbs
 kidscollage128.live
 kiingxross.com
-klarna-suprt.zapto.org
 klenna.top
 knal2wa.com
 konfdsv.com
@@ -480,7 +479,6 @@ metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
 metamaskextensionnn.gitbook.io/us
 metamaskiologii.gitbook.io/us
-metamaskrlmxten.gitbook.io
 metamasksdiohrome.gitbook.io/es
 mfgcschedule.com
 mi-santander.com
