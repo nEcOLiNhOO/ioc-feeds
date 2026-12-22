@@ -2,10 +2,11 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-22 16:58:45 UTC
-# Total: 534 URLs
+# Última atualização: 2026-12-22 22:12:22 UTC
+# Total: 554 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
+0tx.bar
 13d.pw
 1688360.cc
 1f46k.sbs
@@ -91,6 +92,8 @@ canada.com-microsoft-onedrive.ca
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 captcha.kraken-cc.com
+carrieronboardpack.com
+cazar.cc
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
 chatgpt-breaf.com
@@ -123,6 +126,7 @@ cyberleakgta6.net
 daili.n3ws.net
 deck-luck.com
 delivery-js-static.com
+deutz-diagnose.de
 dfa.tg56789.com
 dhcp.pansy.pw
 dhl-express-dev.firebaseapp.com
@@ -176,7 +180,6 @@ facebook-official-page.blogspot.com/?m=1
 facebook-profile-login.blogspot.com
 facebook-rus.blogspot.com
 facebook-services-login.blogspot.com/?m=1
-facebook-seven-lovat.vercel.app
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
 facebook-theta.vercel.app
@@ -202,11 +205,15 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
+feedbuzzly.com
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
+files.catbox.moe/vtinsw.bin
 files.catbox.moe/zzfqc1.msi
 flippingscriptelaine.xyz
 florabrocuisine.com
 freescanonline.com
+fsbrf.org
+fsbrf.org/sal/
 ftp.jiancai008.com
 ftp.vietnam852.com
 fudcomcheck.art
@@ -252,7 +259,6 @@ icloud-a-in.com
 icloud.delacion.com
 ig-gaming.mom
 igszb.icu
-img-codes-cloude.info
 info-facebook.blogspot.com
 instagram-account-verify.vercel.app
 instagram-chi.vercel.app
@@ -272,6 +278,7 @@ jiancai008.com
 jp.videoyyy.com
 js-static.world
 js-staticdelivery.com
+justsendtext.xyz
 kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
 key-release.sbs
@@ -343,6 +350,7 @@ monjaro-amazon.com
 mooner.icu
 moonstream-instagram-com.vercel.app
 moooooooooooops.cv
+morkovka.cn
 msi.swadeshcomputer.com
 multimedia-penetration-gba-perry.trycloudflare.com/d/76029ad983ad/Install_Adobe_PDF_setup.msi
 multiroblox.cc
@@ -356,6 +364,7 @@ nailproxy.space
 name-chatgpt.com
 nbnb.fadada.me/load.exe
 nbox48.dothome.co.kr
+net.zongkun.cc
 netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dev.vercel.app/login?next=%2Fbrowse
@@ -369,6 +378,7 @@ netflixgpt-sigma.vercel.app
 netflixsupport.help
 netflixzap.com
 new-netflix-eight.vercel.app
+nfhz6f2pl1izzr6.icu
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
 nsgggg.com
@@ -392,6 +402,7 @@ paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3fa
 paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com
 paypall.shop
 pcupdate.click
+pdcore01.com
 pir.rapidphonebuyer.co.uk
 play-amazon.site
 plume-compass.com
@@ -417,6 +428,10 @@ reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
 romulti.app
 ruthaiv.com
+sa1atik.cn
+salat.cn
+salator.es
+salator.ru
 samplel-ks6yxvur5-instagramm.vercel.app
 satdevinfo.org
 sbobet.uspsstampcollectors.com
@@ -437,11 +452,11 @@ silent-courier.ru
 silverbullet.icu
 site.jiancai008.com
 smallyu.us.ci
+solidgatedomain.com
 spellmarketplace.club
 spotifycareerswebsite.com
 spotifypremium.sh
 spotifypremiummodapk.com.co
-src.img-codes-cloude.info
 start-faq-trezr.pages.dev/robots.txt
 static.docs-helper.top
 steamcommunity.ing
@@ -477,6 +492,7 @@ trezor-bridge--sso.pages.dev/appeals/submit-appeal-form/return
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com
+trustwallet.com-user.cc
 trx9527.eu.cc
 tthcsslread21.cc
 turfchokehold.info
@@ -506,6 +522,7 @@ wapstatic--whatsapp.com
 webmail.icloud-find.us
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
+websalat.top
 webshell.lol
 wellsfargopayments.com
 whats-web-whatsapp.com
@@ -516,8 +533,8 @@ whatsappcampaign.online
 whatsappsd.com
 whatsappzen.com
 whatsjsme.com
+whcltjkyl.com
 whoowc.com
-windows-ledger-live.typedream.app
 wise-transfer.com
 wo-dzwdozw.rest
 wocdj.com
@@ -525,6 +542,9 @@ wodcass.com
 woohals.com
 wovplaying.help
 wowowcow.dns.army/s
+wrat.in
+wruser.org
+wruser.org/sa1at/
 wwodaghjhg.com
 www.100kinks.com
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip

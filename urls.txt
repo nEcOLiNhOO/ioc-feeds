@@ -2,10 +2,11 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-22 16:58:45 UTC
-# Total: 759 URLs
+# Última atualização: 2026-12-22 22:12:22 UTC
+# Total: 779 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
+0tx.bar
 13d.pw
 1688360.cc
 19349144-coinbase.com
@@ -132,9 +133,11 @@ canada.com-microsoft-onedrive.ca
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 captcha.kraken-cc.com
+carrieronboardpack.com
 case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
+cazar.cc
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
 centre-google.com
@@ -178,6 +181,7 @@ daili.n3ws.net
 de-paypal-sec.com
 deck-luck.com
 delivery-js-static.com
+deutz-diagnose.de
 dfa.tg56789.com
 dhcp.pansy.pw
 dhl-express-dev.firebaseapp.com
@@ -238,7 +242,6 @@ facebook-photo5.blogspot.com/?m=1
 facebook-profile-login.blogspot.com
 facebook-rus.blogspot.com
 facebook-services-login.blogspot.com/?m=1
-facebook-seven-lovat.vercel.app
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
 facebook-theta.vercel.app
@@ -269,13 +272,17 @@ fatalpoint.didns.ru
 fcdnbovres.cc
 fedexairline.shop
 fedexsv.com
+feedbuzzly.com
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
+files.catbox.moe/vtinsw.bin
 files.catbox.moe/zzfqc1.msi
 flippingscriptelaine.xyz
 florabrocuisine.com
 fnamazon.com
 fotos-icloud.info
 freescanonline.com
+fsbrf.org
+fsbrf.org/sal/
 ftp.jiancai008.com
 ftp.vietnam852.com
 fudcomcheck.art
@@ -284,6 +291,7 @@ gamsterb.ink
 gemscocl.com
 gerencia.bradesco-netempresa.digital
 gestorweb.cl
+get.icloud.edu.kg
 ggzh-google.com.cn
 github.com/Thaeudt-11/t/raw/main/udt.bat
 githublabs.com
@@ -348,7 +356,6 @@ icloud.map-findmy-signin.live
 icloud.you
 ig-gaming.mom
 igszb.icu
-img-codes-cloude.info
 img.yahool.com.cn
 info-facebook.blogspot.com
 info.fifa-careerpath.com
@@ -378,6 +385,7 @@ jp.videoyyy.com
 js-static.world
 js-staticdelivery.com
 jszjissd.ph-whatsapp.com
+justsendtext.xyz
 kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
 key-release.sbs
@@ -482,6 +490,7 @@ monjaro-amazon.com
 mooner.icu
 moonstream-instagram-com.vercel.app
 moooooooooooops.cv
+morkovka.cn
 msi.swadeshcomputer.com
 mta-sts.google-alerter.com
 multimedia-penetration-gba-perry.trycloudflare.com/d/76029ad983ad/Install_Adobe_PDF_setup.msi
@@ -499,6 +508,7 @@ name-chatgpt.com
 nbnb.fadada.me/load.exe
 nbox48.dothome.co.kr
 neda-facebook.blogspot.com
+net.zongkun.cc
 netflix-app-u4o2.vercel.app
 netflix-catalogue.com
 netflix-clown-blush.vercel.app
@@ -519,6 +529,7 @@ netflixmedia.com
 netflixsupport.help
 netflixzap.com
 new-netflix-eight.vercel.app
+nfhz6f2pl1izzr6.icu
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
 noreply-icloud.app
@@ -557,6 +568,7 @@ paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3fa
 paypal.com.cgi-bin.cmd.login-submit.dispatch.5885d80a13c0db1f8e263663d3faee8db2b24fervtvtb45n7b84f.rodjagalli.com
 paypall.shop
 pcupdate.click
+pdcore01.com
 pir.rapidphonebuyer.co.uk
 platform-kraken.cc
 play-amazon.site
@@ -591,6 +603,10 @@ rkbot.houtzkvaternik.workers.dev
 roblox.com.sy/users/5307849914/profile
 romulti.app
 ruthaiv.com
+sa1atik.cn
+salat.cn
+salator.es
+salator.ru
 samplel-ks6yxvur5-instagramm.vercel.app
 saque-instagram.com
 satdevinfo.org
@@ -620,6 +636,7 @@ site.com-microsoftonline-ondrive.ca
 site.com-onedrive-folder.com
 site.jiancai008.com
 smallyu.us.ci
+solidgatedomain.com
 speakfun.openanthropic.com
 spellmarketplace.club
 spotify.162574-ledger.com
@@ -627,7 +644,6 @@ spotifycareerswebsite.com
 spotifypremium.sh
 spotifypremiummodapk.com.co
 spotifyzonepro-dl.fwh.is
-src.img-codes-cloude.info
 ss-web.whatsappapk.org
 start-faq-trezr.pages.dev/robots.txt
 static.docs-helper.top
@@ -674,6 +690,7 @@ trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com
+trustwallet.com-user.cc
 trx9527.eu.cc
 tthcsslread21.cc
 tunishopia.tn
@@ -705,13 +722,13 @@ wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
 wapstatic--whatsapp.com
-web-trezor-io-start-us.vercel.app
 web3.outlook1.cc
 web5.outlook1.cc
 webmail.icloud-find.us
 webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
+websalat.top
 webshell.lol
 wellsfargobanking.app
 wellsfargopayments.com
@@ -725,8 +742,8 @@ whatsappsd.com
 whatsappseprint.shop
 whatsappzen.com
 whatsjsme.com
+whcltjkyl.com
 whoowc.com
-windows-ledger-live.typedream.app
 wise-transfer.com
 wo-dzwdozw.rest
 wocdj.com
@@ -734,6 +751,9 @@ wodcass.com
 woohals.com
 wovplaying.help
 wowowcow.dns.army/s
+wrat.in
+wruser.org
+wruser.org/sa1at/
 wwodaghjhg.com
 www.100kinks.com
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
