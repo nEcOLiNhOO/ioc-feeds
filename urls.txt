@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-22 01:38:20 UTC
-# Total: 773 URLs
+# Última atualização: 2026-12-22 09:13:21 UTC
+# Total: 760 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 13d.pw
@@ -32,7 +32,6 @@ aawwf.hkg.bcebos.com/shiade/A03.bin
 abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html?hl=en/
 account-g00gle-docsign-views.com
 account-o365.office365.lab.cybersecure.vip
-account.microsoft.com.go.fivestarpf.com
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
@@ -73,7 +72,6 @@ amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f
 amazon.support24h.app
 americanexpresstransportation.com
 apapg.com
-apexrecoveryconsulting.com.glovonetwork.com
 api-com.cfd
 api.aavcareer.ink
 api.failproxy.space
@@ -86,7 +84,6 @@ app-facebook.vercel.app
 app-whatsapp-hl.com
 app.googleoa.com
 app.probref.com
-app.wap-bianance.cn
 app81-facebook.blogspot.com
 appleid-icloudmac.com
 appleinc-support.info
@@ -96,11 +93,10 @@ aramazon.yachts
 asiscontact.ru
 asisgov.ru
 ask.shurimaster.com
-att-mail-107819.weeblysite.com
 att-mail-108282.square.site
 authaccess-control.com
 auto.chatgptown.cn
-autoconfig.glovonetwork.com
+autoconfig.8331202-coinbase.com
 autoconfig.icloud-find.us
 avolut-google.sso-auth-login.net
 b.000445.com
@@ -115,7 +111,6 @@ bill-netflix-dashboard-account.03-022-22-000.cpanel.site
 binance-register.blogspot.com
 binance-trends.com
 binanceii.com
-binancezhongwenguanwangdd.org.cn/udjs.js
 blackon.rest
 bleakmidnight.com
 blog.ww6.icloudhelp.com
@@ -172,7 +167,6 @@ copilot.m365cloud-microsoft.com
 copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40
 correosncr.cc
 cp.ketts.online
-cpanel.glovonetwork.com
 cpanel.icloud-find.us
 cs18-ord.paypal-com-aspi-dll.us
 csis-scrs.ru
@@ -339,7 +333,6 @@ hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
 hsbc-sec.com
-hsbcnetlivechathelp.com
 hsbcukswift.net
 hunkoufer.com
 hunoenwf.com
@@ -377,7 +370,6 @@ instagramsupporte.vercel.app
 intesa365erix.net
 intesa365erixai.com
 io-trezostarts.pages.dev/robots.txt/
-ios-binance.cn
 iot.pansy.pw
 ipfly.supbox.xyz
 itau-cassino.com
@@ -434,8 +426,6 @@ login-facebookaccount.blogspot.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.icloudhelp.com
 login.m-microsoft.com
-login.microsoft.com.go.fivestarpf.com
-login.microsoftonline.com.go.fivestarpf.com
 logincdn.office365.lab.cybersecure.vip
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
@@ -448,8 +438,6 @@ lubodomdlya.com
 lunnar.icu
 m--whatsapp.com
 m-facebookk.com.vn
-m.ios-binance.cn
-m365.cloud.microsoft.go.fivestarpf.com/?trysignin=0
 ma-amazon.com
 mail-verify-center.com
 mail.amazon-publishers.co
@@ -661,7 +649,6 @@ support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support-wallet-ledger-live-logincdn.vercel.app
 support.google.com.search.er.in
 support.hopkintrusted-onedrive.com
-support.microsoft.com.go.fivestarpf.com
 support.microsoftonline-sharepoint.online
 support.mobassistance.com
 support.zoom.us.on1.d165.dpdns.org
@@ -722,7 +709,6 @@ web-ledger-live-desktop-cdn.typedream.app
 web-trezor-io-start-us.vercel.app
 web3.outlook1.cc
 web5.outlook1.cc
-webmail.glovonetwork.com
 webmail.icloud-find.us
 webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
@@ -775,5 +761,6 @@ zeta-facebook.blogspot.com
 zgrongbo.com
 zh-google-chrome.com
 zh.cnw-binance.com.cn
+zoom.us-us05web-id2721.workers.dev/x.msi
 zoorm-lives.info/zoom.us/
 zsdrt67ki834567.mypressonline.com/setting.php
