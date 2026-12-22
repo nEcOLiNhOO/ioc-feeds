@@ -2,13 +2,14 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-21 19:14:34 UTC
-# Total: 547 URLs
+# Última atualização: 2026-12-22 01:38:20 UTC
+# Total: 542 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 13d.pw
 1688360.cc
 1f46k.sbs
+1rpc.io/matic
 2x1.xyz
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3gi8r.sbs
@@ -28,7 +29,6 @@ aawwf.hkg.bcebos.com/shiade/A03.bin
 account-g00gle-docsign-views.com
 account.microsoft.com.go.fivestarpf.com
 accounts.binanceuz.co/ru/login/password
-accounts.google.a.eeelivee.site
 accounts.google.com.search.er.in
 activatepasskey.com
 adeccohr-jobs.com
@@ -36,7 +36,6 @@ admin.google-amazon-ultraman.cc
 admin.santandercitas.com
 ador.n3ws.net
 adorefashionaccessories.com
-ads-edge.com
 afsdsa.com
 ai.stacklab.bid
 allegro.kategoria-43556.cfd
@@ -74,6 +73,7 @@ b.000445.com
 basequill9.com
 berbagi-facebook.blogspot.com
 best-pc-softs.top
+blackon.rest
 bleakmidnight.com
 bloonspace.com
 bold-surf-424f.abdullahscofield34.workers.dev
@@ -87,7 +87,6 @@ bradescoprincipalinvestimentos.com
 bridgertonvalley.com
 browse-login.info
 buggergame.onl
-cache-provider.com
 canada.com-microsoft-onedrive.ca
 canadadaddadadadaa.github.io/https-drive.google.com-file-d-1GqM2d8Y9Z3xK4wR7vN6bH5jL0pQ8sU4t-view-usp-sharing-
 capcha-cloudflareflash.com
@@ -96,6 +95,7 @@ captcha.kraken-cc.com
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
 chatgpt-breaf.com
+chatgpt-gcp.com
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ciagovform.ru
@@ -114,6 +114,7 @@ copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a
 correosncr.cc
 cp.ketts.online
 cpanel.glovonetwork.com
+cpanel.icloud-find.us
 cs18-ord.paypal-com-aspi-dll.us
 csis-scrs.ru
 csiscontact.ru
@@ -124,7 +125,6 @@ cyberleakgta6.net
 daili.n3ws.net
 deck-luck.com
 delivery-js-static.com
-developdatum.com
 dfa.tg56789.com
 dhcp.pansy.pw
 dhl-express-dev.firebaseapp.com
@@ -219,6 +219,7 @@ gerencia.bradesco-netempresa.digital
 github.com/Thaeudt-11/t/raw/main/udt.bat
 githublabs.com
 gl-inet.top:8899/api/v2/sync
+google-accountrecovery.bidimensionalstudios.com
 google-apk.com
 googlecloudportal.com
 googleepkay.com
@@ -232,7 +233,6 @@ googlesupportt.netlify.app
 googleyahooaol.com
 grove-satin.com
 gskill.cfd
-hardener33.opik.net
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
 hesenexinvest.com
@@ -254,6 +254,7 @@ i.vietnam852.com
 icloud-a-in.com
 icloud.delacion.com
 ig-gaming.mom
+igszb.icu
 img-codes-cloude.info
 info-facebook.blogspot.com
 instagram-account-verify.vercel.app
@@ -327,7 +328,6 @@ mail-verify-center.com
 mail.epicgtx.com
 mail.outlookmails.de
 mailgoogle.app
-mainsearchtools.com
 manlivep.org
 mb-facebook.blogspot.com
 meet-googlee46347975696.pages.dev
@@ -339,10 +339,7 @@ metamaskemailverification.com
 metamasksdiohrome.gitbook.io/es
 mfgcschedule.com
 mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
-microsoft-cloudplatform.com
-microsoft-cloudresources.com
 microsoft-online.gr
-microsoft-vpshosting.com
 microsoft.updata.net.cn
 microsoftjk.eu.org
 microsoftonlinesecurity.com
@@ -380,7 +377,6 @@ netflixgpt-sigma.vercel.app
 netflixsupport.help
 netflixzap.com
 new-netflix-eight.vercel.app
-nexttools2022.com
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
 nsgggg.com
@@ -422,6 +418,7 @@ ratedbronzecrafts.com
 rbxprime.vip
 recover-paypal-p73809.com
 redjaxfire.com
+remoto.painelst.com
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
 roblox-log-inn.github.io/login
@@ -470,7 +467,6 @@ support.microsoftonline-sharepoint.online
 support.mobassistance.com
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
-swiftops7.com
 t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
@@ -514,6 +510,7 @@ wap--whatsapp.com
 wapstatic--whatsapp.com
 web-ledger-live-desktop-cdn.typedream.app
 webmail.glovonetwork.com
+webmail.icloud-find.us
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
 webshell.lol
@@ -534,7 +531,6 @@ wo-dzwdozw.rest
 wocdj.com
 wodcass.com
 woohals.com
-workstation0422.com
 wovplaying.help
 wowowcow.dns.army/s
 wwodaghjhg.com
@@ -544,7 +540,6 @@ wwwroblox.com.pl/users/1404470313/profile
 xyzandthehomebois.com
 yahoo888.xyz
 yfcnamcdu.com
-youtube-accounts.google.a.eeelivee.site
 ypnfeo.cc
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 zdazs.com

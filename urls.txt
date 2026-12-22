@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-21 19:14:34 UTC
-# Total: 782 URLs
+# Última atualização: 2026-12-22 01:38:20 UTC
+# Total: 773 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 13d.pw
@@ -11,6 +11,7 @@
 18471-icloud.com
 19349144-coinbase.com
 1f46k.sbs
+1rpc.io/matic
 2x1.xyz
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3gi8r.sbs
@@ -33,9 +34,9 @@ account-g00gle-docsign-views.com
 account-o365.office365.lab.cybersecure.vip
 account.microsoft.com.go.fivestarpf.com
 accounts.binanceuz.co/ru/login/password
-accounts.google.a.eeelivee.site
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
+accounts.google.lab.cybersecure.vip
 acct-goog1e.com
 activatepasskey.com
 add-tx2-kraken.com
@@ -47,12 +48,10 @@ adobegivesthanks.com
 adobeinthepalms.com
 ador.n3ws.net
 adorefashionaccessories.com
-ads-edge.com
 afkmacro.com
 afsdsa.com
 ai.stacklab.bid
 ai021.openanthropic.com
-akalabar.com.br/securedocs/open.adobe.html
 alibabamobaile.ir
 allegro-lokalnie.267-65.top
 allegro.kategoria-43556.cfd
@@ -102,6 +101,7 @@ att-mail-108282.square.site
 authaccess-control.com
 auto.chatgptown.cn
 autoconfig.glovonetwork.com
+autoconfig.icloud-find.us
 avolut-google.sso-auth-login.net
 b.000445.com
 bankofamericatreasury.info
@@ -116,6 +116,7 @@ binance-register.blogspot.com
 binance-trends.com
 binanceii.com
 binancezhongwenguanwangdd.org.cn/udjs.js
+blackon.rest
 bleakmidnight.com
 blog.ww6.icloudhelp.com
 bloonspace.com
@@ -132,7 +133,6 @@ bridgertonvalley.com
 browse-login.info
 buggergame.onl
 buscarmi-icloud.app
-cache-provider.com
 canada.com-microsoft-onedrive.ca
 canadadaddadadadaa.github.io/https-drive.google.com-file-d-1GqM2d8Y9Z3xK4wR7vN6bH5jL0pQ8sU4t-view-usp-sharing-
 capcha-cloudflareflash.com
@@ -145,6 +145,7 @@ cbsnews.date
 cdn.coredelivr.com/smpackage.js
 centre-google.com
 chatgpt-breaf.com
+chatgpt-gcp.com
 chatgpt-vwas-us.com
 chatgpt.secure-inbox.com
 chidianfan.si
@@ -172,6 +173,7 @@ copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a
 correosncr.cc
 cp.ketts.online
 cpanel.glovonetwork.com
+cpanel.icloud-find.us
 cs18-ord.paypal-com-aspi-dll.us
 csis-scrs.ru
 csiscontact.ru
@@ -183,7 +185,6 @@ daili.n3ws.net
 de-paypal-sec.com
 deck-luck.com
 delivery-js-static.com
-developdatum.com
 dfa.tg56789.com
 dhcp.pansy.pw
 dhl-express-dev.firebaseapp.com
@@ -325,7 +326,6 @@ googlesupportt.netlify.app
 googleyahooaol.com
 grove-satin.com
 gskill.cfd
-hardener33.opik.net
 hawkinsinc.microsoft-alerts.org
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
@@ -356,6 +356,7 @@ icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
 ig-gaming.mom
+igszb.icu
 img-codes-cloude.info
 img.yahool.com.cn
 info-facebook.blogspot.com
@@ -453,7 +454,6 @@ ma-amazon.com
 mail-verify-center.com
 mail.amazon-publishers.co
 mail.bankofamerica-tx.com
-mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
@@ -463,7 +463,6 @@ mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.outlookmails.de
 mail.swift-hsbc.com
 mailgoogle.app
-mainsearchtools.com
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 manlivep.org
 map.hopkinstrusted-onedrive.com
@@ -483,15 +482,8 @@ metamasksdiohrome.gitbook.io/es
 mfgcschedule.com
 mi-santander.com
 mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
-microsoft-cloudinfra.com
-microsoft-cloudplatform.com
-microsoft-cloudresources.com
-microsoft-computeservices.com
 microsoft-online.gr
 microsoft-telemetry.at
-microsoft-virtualcompute.com
-microsoft-virtualservers.com
-microsoft-vpshosting.com
 microsoft.updata.net.cn
 microsoft365businessbasic.com
 microsoft365updates.com
@@ -542,7 +534,6 @@ netflixmedia.com
 netflixsupport.help
 netflixzap.com
 new-netflix-eight.vercel.app
-nexttools2022.com
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
 noreply-icloud.app
@@ -573,6 +564,7 @@ pagina-facebook.vercel.app
 paimon.alldata.cc
 passkeyhelpdesk.com
 passkeyportal.com
+payment-verify-amazon.com
 paypal-security-center.com.christchapel.org.ng
 paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com
 paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu
@@ -606,12 +598,12 @@ recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 redjaxfire.com
 remboursement-confirmation-vinted.bolt.host
+remoto.painelst.com
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
 roblox-log-inn.github.io/login
 roblox.com.sy/users/5307849914/profile
 romulti.app
-russia-icloud.com
 ruthaiv.com
 samplel-ks6yxvur5-instagramm.vercel.app
 saque-instagram.com
@@ -625,6 +617,7 @@ secure-paypal.netlify.app
 secureapi-connect.xyz
 securedsupport-coinbase.com
 securefileproof.date
+security-google.my.id
 security.email-microsoft.com/diyc_smavt1av3ltaq
 server.chatgpt-breaf.com
 service-microsoft.info
@@ -676,7 +669,6 @@ support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
 supporte-icloud.com
 swatantradisha.com/xxx/xfinity/
-swiftops7.com
 t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
@@ -731,6 +723,7 @@ web-trezor-io-start-us.vercel.app
 web3.outlook1.cc
 web5.outlook1.cc
 webmail.glovonetwork.com
+webmail.icloud-find.us
 webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
@@ -754,7 +747,6 @@ wo-dzwdozw.rest
 wocdj.com
 wodcass.com
 woohals.com
-workstation0422.com
 wovplaying.help
 wowowcow.dns.army/s
 wwodaghjhg.com
@@ -775,7 +767,6 @@ xyzandthehomebois.com
 yahoo888.xyz
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
-youtube-accounts.google.a.eeelivee.site
 ypnfeo.cc
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 z-facebook.blogspot.com
