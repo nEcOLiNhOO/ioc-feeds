@@ -2,13 +2,12 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-22 09:13:21 UTC
-# Total: 760 URLs
+# Última atualização: 2026-12-22 16:58:45 UTC
+# Total: 759 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 13d.pw
 1688360.cc
-18471-icloud.com
 19349144-coinbase.com
 1f46k.sbs
 1rpc.io/matic
@@ -26,16 +25,21 @@
 838328-coinbase.com
 888317.xyz
 8skw.com
+a.52dsgame.xyz
 a2.xlopz.cn
 a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html?hl=en/
 account-g00gle-docsign-views.com
 account-o365.office365.lab.cybersecure.vip
+accounts-co-uk.openai.test198.icu
+accounts-com-ua.openai.test198.icu
+accounts-de.openai.test198.icu
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
 accounts.google.lab.cybersecure.vip
+accounts.google.openai.test198.icu
 acct-goog1e.com
 activatepasskey.com
 add-tx2-kraken.com
@@ -53,13 +57,10 @@ ai.stacklab.bid
 ai021.openanthropic.com
 alibabamobaile.ir
 allegro-lokalnie.267-65.top
-allegro.kategoria-43556.cfd
 allegro.pl-6435523432.shop
 allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
-allegrolokalnie.6710014.cc
-allegrolokalnie.oreon.sbs
 amazon-game-online.life
 amazon-order-service.us
 amazon-promo.one
@@ -119,7 +120,6 @@ bold-surf-424f.abdullahscofield34.workers.dev
 boost-coinbase-verify.web.app
 bradesco-conviteprincipal.com
 bradesco-principalconvite.world
-bradescochat.com
 bradescoconviteblackclub.world
 bradescodigital-american.express
 bradesconvitecenturion.com
@@ -129,7 +129,6 @@ browse-login.info
 buggergame.onl
 buscarmi-icloud.app
 canada.com-microsoft-onedrive.ca
-canadadaddadadadaa.github.io/https-drive.google.com-file-d-1GqM2d8Y9Z3xK4wR7vN6bH5jL0pQ8sU4t-view-usp-sharing-
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 captcha.kraken-cc.com
@@ -301,7 +300,6 @@ google28.m4ntapaset.ink
 google29.m4ntapaset.ink
 google32.m4ntapaset.ink
 googleapps.lk
-googlecloudportal.com
 googlecloudservices.com
 googlecontacts.email
 googleepkay.com
@@ -375,7 +373,6 @@ ipfly.supbox.xyz
 itau-cassino.com
 itau-snowy.vercel.app
 itau.granometrics.io
-itauuruguay.netlify.app
 jiancai008.com
 jp.videoyyy.com
 js-static.world
@@ -426,6 +423,7 @@ login-facebookaccount.blogspot.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.icloudhelp.com
 login.m-microsoft.com
+login.microsoft.flyingnepal.com
 logincdn.office365.lab.cybersecure.vip
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
@@ -441,7 +439,6 @@ m-facebookk.com.vn
 ma-amazon.com
 mail-verify-center.com
 mail.amazon-publishers.co
-mail.bankofamerica-tx.com
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
@@ -575,6 +572,7 @@ psy.flise-mesteren.dk
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
+qvzxen.com
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
 r-facebook.blogspot.com/?m=1
 r2.supbox.net
@@ -585,11 +583,11 @@ rbxprime.vip
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 redjaxfire.com
+regionpost.com
 remboursement-confirmation-vinted.bolt.host
 remoto.painelst.com
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
-roblox-log-inn.github.io/login
 roblox.com.sy/users/5307849914/profile
 romulti.app
 ruthaiv.com
@@ -601,16 +599,15 @@ schubert-kamphausen.de/bankofamerica/?entity=28139406
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 searchtag.top
-secure-paypal.netlify.app
 secureapi-connect.xyz
 securedsupport-coinbase.com
 securefileproof.date
 security-google.my.id
 security.email-microsoft.com/diyc_smavt1av3ltaq
+selusogrowh.com
 server.chatgpt-breaf.com
 service-microsoft.info
 setupsso.com
-seur-paquete.zapto.org
 seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
 sfiegy.surf
@@ -640,6 +637,7 @@ storageprofiler.com
 suarhprqy.com
 subwayman82.duckdns.org
 sue-wellsfargo.com
+sugage.com
 support-apple.help
 support-appleld.info
 support-coinbase-help.vercel.app
@@ -662,6 +660,7 @@ tara-facebook.blogspot.com/?m=1
 tb-facebook.blogspot.com
 teams-google.com
 tefhvibe.com
+test.lbcdelivery.com
 tlschssl22read.cc
 top.service-host.icu
 topadi.com
@@ -675,6 +674,7 @@ trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com
+trx9527.eu.cc
 tthcsslread21.cc
 tunishopia.tn
 turfchokehold.info
@@ -705,7 +705,6 @@ wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
 wapstatic--whatsapp.com
-web-ledger-live-desktop-cdn.typedream.app
 web-trezor-io-start-us.vercel.app
 web3.outlook1.cc
 web5.outlook1.cc

@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-22 09:13:21 UTC
-# Total: 533 URLs
+# Última atualização: 2026-12-22 16:58:45 UTC
+# Total: 534 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 13d.pw
@@ -23,12 +23,17 @@
 6nc220721.co
 888317.xyz
 8skw.com
+a.52dsgame.xyz
 a2.xlopz.cn
 a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 account-g00gle-docsign-views.com
+accounts-co-uk.openai.test198.icu
+accounts-com-ua.openai.test198.icu
+accounts-de.openai.test198.icu
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.search.er.in
+accounts.google.openai.test198.icu
 activatepasskey.com
 adeccohr-jobs.com
 admin.google-amazon-ultraman.cc
@@ -37,7 +42,6 @@ ador.n3ws.net
 adorefashionaccessories.com
 afsdsa.com
 ai.stacklab.bid
-allegro.kategoria-43556.cfd
 allegro.pl-6435523432.shop
 amazon-game-online.life
 amazon-order-service.us
@@ -69,7 +73,6 @@ att-mail-108282.square.site
 authaccess-control.com
 b.000445.com
 basequill9.com
-berbagi-facebook.blogspot.com
 best-pc-softs.top
 blackon.rest
 bleakmidnight.com
@@ -77,7 +80,6 @@ bloonspace.com
 bold-surf-424f.abdullahscofield34.workers.dev
 bradesco-conviteprincipal.com
 bradesco-principalconvite.world
-bradescochat.com
 bradescoconviteblackclub.world
 bradescodigital-american.express
 bradesconvitecenturion.com
@@ -86,7 +88,6 @@ bridgertonvalley.com
 browse-login.info
 buggergame.onl
 canada.com-microsoft-onedrive.ca
-canadadaddadadadaa.github.io/https-drive.google.com-file-d-1GqM2d8Y9Z3xK4wR7vN6bH5jL0pQ8sU4t-view-usp-sharing-
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 captcha.kraken-cc.com
@@ -218,7 +219,6 @@ githublabs.com
 gl-inet.top:8899/api/v2/sync
 google-accountrecovery.bidimensionalstudios.com
 google-apk.com
-googlecloudportal.com
 googleepkay.com
 googleeppay.com
 googleeptay.com
@@ -268,7 +268,6 @@ iot.pansy.pw
 ipfly.supbox.xyz
 itau-cassino.com
 itau-snowy.vercel.app
-itauuruguay.netlify.app
 jiancai008.com
 jp.videoyyy.com
 js-static.world
@@ -403,6 +402,7 @@ privatel11ayer.com
 psy.flise-mesteren.dk
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
+qvzxen.com
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
 r2.supbox.net
 randomrandomicanseeyou.com
@@ -411,10 +411,10 @@ ratedbronzecrafts.com
 rbxprime.vip
 recover-paypal-p73809.com
 redjaxfire.com
+regionpost.com
 remoto.painelst.com
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
-roblox-log-inn.github.io/login
 romulti.app
 ruthaiv.com
 samplel-ks6yxvur5-instagramm.vercel.app
@@ -424,9 +424,9 @@ schubert-kamphausen.de/bankofamerica/?entity=28139406
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 searchtag.top
-secure-paypal.netlify.app
 secureapi-connect.xyz
 securefileproof.date
+selusogrowh.com
 server.chatgpt-breaf.com
 setupsso.com
 sfiegy.surf
@@ -449,6 +449,7 @@ steuerquimica.cl
 storageprofiler.com
 suarhprqy.com
 subwayman82.duckdns.org
+sugage.com
 support-apple.help
 support-coinbase-help.vercel.app
 support-konto-netflix.com/antibot/captcha.php
@@ -463,6 +464,7 @@ t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
 tefhvibe.com
+test.lbcdelivery.com
 tlschssl22read.cc
 top.service-host.icu
 topadi.com
@@ -475,6 +477,7 @@ trezor-bridge--sso.pages.dev/appeals/submit-appeal-form/return
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com
+trx9527.eu.cc
 tthcsslread21.cc
 turfchokehold.info
 twitterkk.com
@@ -500,12 +503,10 @@ wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
 wapstatic--whatsapp.com
-web-ledger-live-desktop-cdn.typedream.app
 webmail.icloud-find.us
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
 webshell.lol
-wellsfargobanking.app
 wellsfargopayments.com
 whats-web-whatsapp.com
 whatsapp-dp-images.in
