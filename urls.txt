@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-23 10:29:01 UTC
-# Total: 780 URLs
+# Última atualização: 2026-12-23 17:58:46 UTC
+# Total: 774 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -69,6 +69,7 @@ amazon-slots.digital
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 americanexpresstransportation.com
+anthropic-ipo.live
 apapg.com
 api-com.cfd
 api.aavcareer.ink
@@ -138,7 +139,6 @@ cbsnews.date
 cdn.coredelivr.com/smpackage.js
 centre-google.com
 chatgpt-breaf.com
-chatgpt-gcp.com
 chatgpt-vwas-us.com
 chatgpt.secure-inbox.com
 chidianfan.si
@@ -259,7 +259,6 @@ facebooklogin99999.blogspot.com
 facebooklogincc.blogspot.com/?m=1
 facebookloginpage2025.blogspot.com
 facebookloginsignub.blogspot.com
-facebookpagemanagement.com
 facebookpageslinkk.blogspot.com
 facebookshops.best
 facebookwebsite9.blogspot.com/?m=1
@@ -298,7 +297,6 @@ gls-protect.pro
 google-accountrecovery.bidimensionalstudios.com
 google-advertising.co.za
 google-apk.com
-google-contacts.email
 google.drive03.com
 google1208.com
 google1308.com
@@ -307,7 +305,6 @@ google29.m4ntapaset.ink
 google32.m4ntapaset.ink
 googleapps.lk
 googlecloudservices.com
-googlecontacts.email
 googleepkay.com
 googleeppay.com
 googleeptay.com
@@ -319,7 +316,6 @@ googlemeets.live
 googleplaiby.com
 googleplaydown.com
 googleplsky.com
-googlerecovery.email
 googlesupportt.netlify.app
 googleyahooaol.com
 grove-satin.com
@@ -701,7 +697,6 @@ ukrineis.great-site.net
 update-your-paypal.com.gruposuplidores.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
-us35zoom.us
 usdt.hotmail666.com
 uspsstampcollectors.com
 uspstamps.top
@@ -782,5 +777,4 @@ zgrongbo.com
 zh-google-chrome.com
 zh.cnw-binance.com.cn
 zoom.us-us05web-id2721.workers.dev/x.msi
-zoorm-lives.info/zoom.us/
 zsdrt67ki834567.mypressonline.com/setting.php

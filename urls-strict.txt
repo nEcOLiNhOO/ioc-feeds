@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-23 10:29:01 UTC
-# Total: 560 URLs
+# Última atualização: 2026-12-23 17:58:46 UTC
+# Total: 558 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -97,7 +97,6 @@ cazar.cc
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
 chatgpt-breaf.com
-chatgpt-gcp.com
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ciagovform.ru
@@ -200,7 +199,6 @@ facebooklogin99999.blogspot.com
 facebooklogincc.blogspot.com/?m=1
 facebookloginpage2025.blogspot.com
 facebookloginsignub.blogspot.com
-facebookpagemanagement.com
 facebookpageslinkk.blogspot.com
 facebookwebsite9.blogspot.com/?m=1
 failproxy.space
@@ -235,7 +233,6 @@ googleeptay.com
 googleepway.com
 googlelikenadav.com
 googlemeets.live
-googlerecovery.email
 googlesupportt.netlify.app
 googleyahooaol.com
 grove-satin.com
@@ -292,6 +289,7 @@ knal2wa.com
 konfdsv.com
 kraken-cc.com
 kraken-v2tor.info
+kraken.plat-forme.com/api/auth/google/callback
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io/us
