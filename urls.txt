@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-23 17:58:46 UTC
-# Total: 774 URLs
+# Última atualização: 2026-12-23 23:16:06 UTC
+# Total: 812 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -14,6 +14,7 @@
 1rpc.io/matic
 2x1.xyz
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
+3dforce.aiv.com.tw
 3gi8r.sbs
 3z4.xyz
 45.156.87.102.sslip.io/s
@@ -23,8 +24,10 @@
 6nc060821.co
 6nc110821hdb.co
 6nc220721.co
+799g.net.br
 838328-coinbase.com
 888317.xyz
+8h7k482tcsooqc8o9hvoy2ye.icu
 8skw.com
 a.52dsgame.xyz
 a2.xlopz.cn
@@ -36,9 +39,13 @@ accounts-co-uk.openai.test198.icu
 accounts-com-ua.openai.test198.icu
 accounts-de.openai.test198.icu
 accounts.binanceuz.co/ru/login/password
+accounts.google.co.uk.openai.test198.icu
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
+accounts.google.com.ua.openai.test198.icu
+accounts.google.coretechstructure.com
 accounts.google.openai.test198.icu
+accounts.youtube.openai.test198.icu
 acct-goog1e.com
 activatepasskey.com
 add-tx2-kraken.com
@@ -53,6 +60,7 @@ afkmacro.com
 afsdsa.com
 ai.stacklab.bid
 ai021.openanthropic.com
+aiwuuw.com
 alibabamobaile.ir
 allegro-lokalnie.267-65.top
 allegro.pl-6435523432.shop
@@ -97,18 +105,20 @@ authaccess-control.com
 auto.chatgptown.cn
 autoconfig.8331202-coinbase.com
 autoconfig.icloud-find.us
+autoconfig.icloud-findmy.dev
 avolut-google.sso-auth-login.net
 b.000445.com
+b52vn.fun
 bankofamericatreasury.info
 basequill9.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
 best-pc-softs.top
+bigbullmarketing.com
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
 binance-register.blogspot.com
-binance-trends.com
 binanceii.com
 blackon.rest
 bleakmidnight.com
@@ -116,6 +126,7 @@ blog.ww6.icloudhelp.com
 bloonspace.com
 bold-surf-424f.abdullahscofield34.workers.dev
 boost-coinbase-verify.web.app
+botijaeventos.com.br
 bradesco-conviteprincipal.com
 bradesco-principalconvite.world
 bradescoconviteblackclub.world
@@ -166,12 +177,14 @@ copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a
 correosncr.cc
 cp.ketts.online
 cpanel.icloud-find.us
+cpanel.icloud-findmy.dev
 cs18-ord.paypal-com-aspi-dll.us
 csis-scrs.ru
 csiscontact.ru
 ctl.it-bd.com
 culpablecommuting.info
 customernew.pivotino.com
+customersupport-bankofamerica.com
 cyberleakgta6.net
 daili.n3ws.net
 de-paypal-sec.com
@@ -184,7 +197,6 @@ dhl-express-dev.firebaseapp.com
 dhl-paketstatus.de/e/09788242efe64dee
 dist-cdn.net
 dnow.top
-doc.pdf-unico.lat/d/abpod6
 docs-ledgrr-eng.square.site
 docusign.com.myfolder.secure-docusign.preview.smallflyingarts.net
 dofpod.com
@@ -223,7 +235,6 @@ facebook-community.blogspot.com
 facebook-eight-orcin.vercel.app
 facebook-eu.blogspot.com/?m=1
 facebook-fansdanssapage.blogspot.com/?m=1
-facebook-five-gamma.vercel.app
 facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
 facebook-in.blogspot.com
@@ -289,6 +300,7 @@ gemscocl.com
 gerencia.bradesco-netempresa.digital
 gestorweb.cl
 get.icloud.edu.kg
+gfojh7pxbv33e3egmjzq.info
 ggzh-google.com.cn
 github.com/Thaeudt-11/t/raw/main/udt.bat
 githublabs.com
@@ -324,6 +336,7 @@ hawkinsinc.microsoft-alerts.org
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
 hesenexinvest.com
+hgnklghtu.top
 hitchinson6.com
 hk-whatsapp-live.com
 hk-whatsapp-now.com
@@ -337,6 +350,7 @@ hsbcukswift.net
 hunkoufer.com
 hunoenwf.com
 hunslfa.com
+i.189190.cfd
 i.jiancai008.com
 i.vietnam852.com
 ic1oud-id.click
@@ -348,7 +362,9 @@ icloud.ag
 icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
+iescamp.com.br
 ig-gaming.mom
+igorrehbein.com.br
 igszb.icu
 images--google.com
 img.yahool.com.cn
@@ -358,6 +374,7 @@ instagram-account-verify.vercel.app
 instagram-chi.vercel.app
 instagram-frontpage.vercel.app
 instagram-login-account.vercel.app
+instagram-login-page-navy.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-security-alerts.com.celalnuriakgun.com
 instagram-services.com
@@ -370,11 +387,13 @@ instagramsupporte.vercel.app
 intesa365erix.net
 intesa365erixai.com
 io-trezostarts.pages.dev/robots.txt/
+ios.yunmeng999.store
 iot.pansy.pw
 ipfly.supbox.xyz
 itau-cassino.com
 itau-snowy.vercel.app
 itau.granometrics.io
+iwantesluts.win
 jiancai008.com
 jp.videoyyy.com
 js-static.world
@@ -386,13 +405,13 @@ kefu.n3ws.net
 key-release.sbs
 kidscollage128.live
 kiingxross.com
-klenna.top
 knal2wa.com
 konfdsv.com
 kraken--17att.net
 kraken-cc.com
 kraken-v2tor.info
 kraken.plat-forme.com/api/auth/google/callback
+ksaco.com.br
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kuc0inlgin2.gitbook.io
 kucoinapp.pages.dev/index.html/
@@ -416,8 +435,10 @@ legal-paychex.com
 legal-pepsico.com
 legal-twitch.tv
 leia-santander.vercel.app
+libgyjka.top
 link.m365cloud-microsoft.com
 litlesun.com
+liveghotbfg.top
 lmomimro.barclaysea.com
 location.pansy.pw
 login-appleid.info
@@ -433,6 +454,7 @@ longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com
 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
 loofns.com
 looks.openanthropic.com
+loucosporculturapop.com.br
 lovefive-facebook.blogspot.com/?m=1
 lovelybake.googlecloudservices.com
 lubodomdlya.com
@@ -494,6 +516,7 @@ multimedia-penetration-gba-perry.trycloudflare.com/d/76029ad983ad/Install_Adobe_
 multiroblox.cc
 multiroblox.cc/multiroblox.zip
 multiroblox.cc/runtime
+mundodafisica.com.br
 my-coinbase.vercel.app
 my-kraken.com
 mydhlapp.com
@@ -541,7 +564,6 @@ office365licensingsupport.com
 ojnfndv.com
 omnirbx.cc
 onedrive-microsoft.1lets3.com/?rid=SVSWeZn
-oob.jlns.site
 ooe.myserver.com.bd
 openanthropic.com
 openseadeals.shop
@@ -581,9 +603,16 @@ privatel11ayer.com
 psy.flise-mesteren.dk
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
+pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/ScreenConnect.ClientSetup.msi
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
+puhomu.com
+qi.jisuyun.ca
+qjvuxi.com
+qnvid.icu
+qvwkg.shop
 qvzxen.com
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
+qzmxui.com
 r-facebook.blogspot.com/?m=1
 r2.supbox.net
 randomrandomicanseeyou.com
@@ -601,6 +630,7 @@ rkbot.houtzkvaternik.workers.dev
 roblox.com.sy/users/5307849914/profile
 romulti.app
 ruthaiv.com
+s666dt.com
 sa1atik.cn
 salat.cn
 salator.es
@@ -616,6 +646,7 @@ searchtag.top
 secureapi-connect.xyz
 securedsupport-coinbase.com
 securefileproof.date
+securesoftkeys.com
 security-google.my.id
 security.email-microsoft.com/diyc_smavt1av3ltaq
 selusogrowh.com
@@ -635,12 +666,14 @@ site.com-onedrive-folder.com
 site.jiancai008.com
 smallyu.us.ci
 solidgatedomain.com
+solidity-foundry-kit.surge.sh/.well-known/skills/tailwind-migration-guide/skill.zip
 speakfun.openanthropic.com
 spellmarketplace.club
 spotifycareerswebsite.com
 spotifypremium.sh
 spotifypremiummodapk.com.co
 spotifyzonepro-dl.fwh.is
+sqhd1kytsqd32h735vu02.site
 ss-web.whatsappapk.org
 start-faq-trezr.pages.dev/robots.txt
 static.docs-helper.top
@@ -674,7 +707,6 @@ tb-facebook.blogspot.com
 teams-google.com
 tefhvibe.com
 test.lbcdelivery.com
-tlschssl22read.cc
 top.service-host.icu
 topadi.com
 travel-js-ns.beer
@@ -698,6 +730,7 @@ update-your-paypal.com.gruposuplidores.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 usdt.hotmail666.com
+userway-static.s3.amazonaws.com
 uspsstampcollectors.com
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
@@ -710,9 +743,11 @@ verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verify.coinbase-invest.com
 version.ydns.eu
+viccp.top
 videohostinginsort.net
 vietnam852.com
 vine-96.com
+vitalvitamins.com.br
 vvapi.googlemapp.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
@@ -720,7 +755,9 @@ wap--whatsapp.com
 wapstatic--whatsapp.com
 web3.outlook1.cc
 web5.outlook1.cc
+webconnectdigital.com.br
 webmail.icloud-find.us
+webmail.icloud-findmy.dev
 webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
@@ -751,7 +788,6 @@ wrat.in
 wruser.org
 wruser.org/sa1at/
 wwodaghjhg.com
-www.100kinks.com
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
 www.netflix-dashboard-login.03-022-22-000.cpanel.site
@@ -763,6 +799,8 @@ www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 wwwroblox.com.pl/users/1404470313/profile
+xfinitylog.mywire.org
+xifununozerarepine.online
 xr-amazon.com
 xyzandthehomebois.com
 yahoo888.xyz

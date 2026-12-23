@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-23 17:58:46 UTC
-# Total: 2340 URLs
+# Última atualização: 2026-12-23 23:16:06 UTC
+# Total: 2334 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0neclaw.com
@@ -22,7 +22,6 @@
 2026-12-22.zip
 2026.12.22.zip
 24357.6skw.com:24357
-2kky2l5dvu.onlinewebshop.net
 2msconsulting.com
 2x1.xyz
 3463.lol
@@ -95,7 +94,6 @@ activatepasskey.com
 actuarylife.com
 add-tx2-kraken.com
 adeccohr-jobs.com
-adfsgv.eu.cc
 adidas.mail-verify-center.com
 admin.ayxpg.com
 admin.ayxpg.com/rce_loader.js
@@ -103,6 +101,7 @@ admin.ayxpg.com:8443
 admin.baijia.party
 admin.google-amazon-ultraman.cc
 admin.santandercitas.com
+admin.secportal.cyou
 adobegivesthanks.com
 adobeinthepalms.com
 ador.n3ws.net
@@ -168,6 +167,7 @@ americanair.mail-verify-center.com
 americanexpresstransportation.com
 amex.mail-verify-center.com
 amhhubweta.com/zXYsb3ICTf.ascx
+ammitrdsqwbiql5ac2gcvgfrliwnt5tvdlorymzhiumdhspdlkm2bgyd.onion
 anakpan.tech
 analisisgov.com
 analsissecu.com
@@ -199,7 +199,6 @@ api.santeci.com
 api.telegram.org/bot8327441587:AAGNDatWW02vSSOIT0DF_x7uuypOHVkHOao/sendMessage
 api.telegram.org/bot8964982616:AAFdDNGsdH6-dD5t473iR21B5FkEotwH2Wo/sendMessage
 api.telegram.org/bot9017977822:AAFTBxTZSyjHRYoIpdYWk5ZD4HWIYOXHFE4/sendMessage
-api.telegram.org/bot9153299845:AAHjLWB_mZs2lOgIQq-LboSRenGRtqdXTY0/sendDocument
 api.zfighterhub.com
 apidatalive.com
 apollo.legal-setup.com
@@ -301,9 +300,7 @@ bikini-lee-adventure-bedroom.trycloudflare.com/api/stage.bin
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
-binance-medias.com
 binance-register.blogspot.com
-binance-trends.com
 binance.click
 binanceii.com
 binancezh.info
@@ -360,7 +357,6 @@ bradescodigital-american.express
 bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 breached.st
-bricsstandarde.com
 bridgertonvalley.com
 browse-login.info
 buggergame.onl
@@ -588,7 +584,6 @@ dnb.mail-verify-center.com
 dng.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe
 dnow.top
 dns.termius.net
-doc.pdf-unico.lat/d/abpod6
 docs-drive-share.cfd
 docs-drive-view.cfd
 docs-ledgrr-eng.square.site
@@ -650,6 +645,7 @@ emqx.supbox.net
 en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
 engagerockets.com
 engagerockets.com/main.html
+ensuvfcglbzdbrhzvzyj.supabase.co
 epicgenetics.com
 epicgtx.com
 erotiksatv.eu.cc
@@ -658,7 +654,6 @@ esora.top
 espacolivestetica.com.br
 estv.mail-verify-center.com
 etsy.mail-verify-center.com
-etwjnkga.gamer.gd
 eu-facebook.blogspot.com
 events.teams.microsoft.com/event/ae028d35-c08c-4982-b48d-5c0e64e67318@29d913d7-7224-4354-9878-4ba22fe76929
 everydayrewards.mail-verify-center.com
@@ -682,7 +677,6 @@ facebook-community.blogspot.com
 facebook-eight-orcin.vercel.app
 facebook-eu.blogspot.com/?m=1
 facebook-fansdanssapage.blogspot.com/?m=1
-facebook-five-gamma.vercel.app
 facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
 facebook-in.blogspot.com
@@ -779,6 +773,7 @@ fudcomcheck.art
 fugvksd.oss-cn-hongkong.aliyuncs.com/LocalOffice.zip
 funyme.com/prelanders/clickbox-gta
 fvbonk.buzz
+fwcms.mlvt.gov.kh/company/view/ministry/invoice?id=M7Vl4zbqgBreprOZqE
 g5k.xyz
 gambale.com.br
 gamefortresi.com
@@ -1081,6 +1076,7 @@ helpdesk-safepal.com
 helpdeskregisterkey.com
 helpdesksso.com
 helpdesksynckey.com
+helpdeskus01.com
 hermes.mail-verify-center.com
 hesenexinvest.com
 hgnklghtu.top
@@ -1092,7 +1088,6 @@ hk-whatsapp-talk.com
 hm.mail-verify-center.com
 hngl3vnwwudlyyvo46ixyjwqii0eyhla.lambda-url.ap-northeast-1.on.aws/Digital
 hnruosen.com/secure/access/rmkr
-hof0fa9i.onlinewebshop.net
 hogantyading.com
 hogantyading.com/sp/
 home-suite-trezor-io.pages.dev/robots.txt/
@@ -1135,7 +1130,6 @@ iescamp.com.br
 ig-gaming.mom
 igorrehbein.com.br
 igszb.icu
-ih3byxdnpxjarft.onlinewebshop.net
 ihealthnmnlink.com
 ihunong.com
 ihunong.com/ads.js
@@ -1218,6 +1212,7 @@ jszjissd.ph-whatsapp.com
 justeat.mail-verify-center.com
 justsendtext.xyz
 juyuankj99.com/main.html
+k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws/dai-ichi-life
 k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws/gift
 kaipieiaolou.com
 kamalaskoup.org
@@ -1231,14 +1226,12 @@ keissgroup.com/files?C=M;O=D
 keplr.mail-verify-center.com
 key-release.sbs
 keybank.mail-verify-center.com
-kf5wyd35.onlinewebshop.net
 kidscollage128.live
 kiingxross.com
 kilkiksdeda.com
 kit.zip
 kkyc-jp.co/FpttLZbB/PO-DE2622042342.js
 kland.75511.site
-klenna.top
 klm.mail-verify-center.com
 kls-beyond.com
 klub1.com
@@ -1250,7 +1243,6 @@ kodaimatsuda.com/cd/?attribution=email%7Ca36a787c-67ff-4a2d-b74e-286f609c3d9e&am
 kohls.mail-verify-center.com
 konfdsv.com
 korbit.mail-verify-center.com
-kp4q7-file-serve.s3.ap-southeast-1.amazonaws.com/17213(.)zip
 kqbxsapxab55zxvxg5rlsb463tiudfxion722xl2jd4sxgi5lbueplqd.onion
 kraken--17att.net
 kraken-cc.com
@@ -1327,7 +1319,6 @@ lnternacionalhome.online
 loanfairfield.com
 localauthoritymethod.com/wp-includes/ID3/mailboxmt/
 location.pansy.pw
-loclah.duckdns.org
 lofy.cloud
 login-appleid.info
 login-coinbase.net
@@ -1346,7 +1337,6 @@ longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-vi
 loofns.com
 looks.openanthropic.com
 loomvibez.com
-lorpet.gamer.gd
 los-upgrading-gilbert-lone.trycloudflare.com
 loucosporculturapop.com.br
 lovefive-facebook.blogspot.com/?m=1
@@ -1572,12 +1562,11 @@ nfhz6f2pl1izzr6.icu
 nhis.wuaze.com
 nike.mail-verify-center.com
 ninanesrandfar.com/main.html
-nishpay-help.freehosting.dev
+nm6wesaejdysih6oyr3qarle6wy36kcm4is6xnpvsfokrsh3qjvyloyd.onion
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
 noinomad.hu/newssa/ScreenConnect.ClientSetup%20(8).msi
 nonestoptracks.com
-nonpay-helpr.gamer.gd
 noomihealthstore.com
 nordea.mail-verify-center.com
 nordstrom.mail-verify-center.com
@@ -1612,7 +1601,6 @@ onceuponatime1381.com
 onedrive-microsoft.1lets3.com/?rid=SVSWeZn
 onlinehelpdeskanz.com
 onpwnepzp6klxlbywsmynyfxsbfnm4jfksrcztni4dbngkzbf2nb3mqd.onion
-oob.jlns.site
 ooe.myserver.com.bd
 openanthropic.com
 openseadeals.shop
@@ -1639,6 +1627,7 @@ paimon.alldata.cc
 pakmofa.com
 panel.diablo-net.top
 panel.diablonet.space
+panel.sourcekit.su
 paofu.one
 paradise-automobile.fr
 party.hk.com
@@ -1763,7 +1752,6 @@ regionpost.com
 regions.mail-verify-center.com
 regiontoday.com
 registermypasskey.com
-rekgoias.freehosting.dev
 remboursement-confirmation-vinted.bolt.host
 remoto.painelst.com
 represent-prostores-walnut-still.trycloudflare.com
@@ -1853,6 +1841,7 @@ searchtag.top
 sears.mail-verify-center.com
 seb.mail-verify-center.com
 sec.jmjc.com.au/login
+secportal.cyou
 secureapi-connect.xyz
 secureappsettings.com
 securedocumentaccess.sfo3.digitaloceanspaces.com
@@ -1915,10 +1904,12 @@ site.com-microsoftonline-ondrive.ca
 site.com-onedrive-folder.com
 site.freezee.site/login
 site.jiancai008.com
+sitesinisertanocakci.com.tr
 skat.mail-verify-center.com
 skatteetaten.mail-verify-center.com
 skatteverket.mail-verify-center.com
 skegeegurll.wixstudio.io/jrreuuiiuruiru
+skjgquhjla.cn
 skytiles.net
 slankom.com
 slexr8000034dl2.com:8009
@@ -1935,6 +1926,8 @@ societysbreakthrough.com
 sofi.mail-verify-center.com
 solidgatedomain.com
 solidity-foundry-kit.surge.sh/.well-known/skills/tailwind-migration-guide/skill.zip
+sourcekit.su
+sourcekit.systems
 southwest.mail-verify-center.com
 spaziotasso.com
 spdb.mail-verify-center.com
@@ -2035,7 +2028,6 @@ thrillerstream.com
 tikok.cfd
 tinyurl.com/pdx68
 tinyurl.com/udm121026
-tlschssl22read.cc
 tmob-delivery365.pages.dev
 tmob-delivery365.pages.dev/ac/rtr
 tokenpocket.mail-verify-center.com
@@ -2097,6 +2089,7 @@ upensx.com
 upgettyto.info
 upgrade-passkey.com
 us-trezr-start.pages.dev/robots.txt/
+us73zoom.us
 usaa.mail-verify-center.com
 usaidexposed.org
 usdt.hotmail666.com
@@ -2223,7 +2216,6 @@ ws.evora.lol
 wuvtl.com
 ww2.hallmanlindsay.com
 wwodaghjhg.com
-www.100kinks.com
 www.360gq.com
 www.3z9oi6ksnc1uifi.icu
 www.aeconom.com
@@ -2234,7 +2226,7 @@ www.citifiedsports.com
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 www.diaochaxxxx.top
 www.driftcrowd.com/k30y
-www.emailpaseoquilin.cl/aq/es/auth/cancel.php
+www.dropbox.com/scl/fi/hc9dy85xljopg5k0cqcjt/Thong-tin-sai-sot-ke-khai-thong-tin.iso?rlkey=6n8vlnmp2nxkgl0btvdlla9af&st=olohzjcf&dl=1
 www.feylog.com/5dsb
 www.flowwpipe.com/d6bz
 www.fuchou.app/v1/agent/
@@ -2258,6 +2250,7 @@ www.scaacsnet.com/RB/
 www.scaacsnet.com/RB/%E7%A8%8E%E5%8B%99%E7%95%B0%E5%B8%B8%E9%80%9A%E7%9F%A5%E6%9B%B81.zip
 www.scaqas.com/RB/
 www.scaqas.com/RB1/
+www.secportal.cyou
 www.sej.co.jp/cmp/
 www.sitioniemeyer.com.br
 www.smallyu.us.ci
@@ -2312,6 +2305,7 @@ yahoo888.xyz
 ybm4gfeuzt3n5megdnqa3wcr5i0blkyz.lambda-url.ap-northeast-3.on.aws/kuronekoyamato
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
+ynyihexinyong.com/qkjl/open.co.jp
 yonataxi.at/ftx
 yorkyokrk.sfo3.digitaloceanspaces.com
 ypnfeo.cc
