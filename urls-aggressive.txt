@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-22 22:12:22 UTC
-# Total: 2342 URLs
+# Última atualização: 2026-12-23 02:37:57 UTC
+# Total: 2340 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0neclaw.com
@@ -43,6 +43,9 @@
 677767736363webmaillsuppoooortcontrol7474747883823922.s3.eu-central-3.ionoscloud.com/index.html?data=aW9kQHBrb2JwLnBs
 69-165-75-105.sslip.io/login
 6czlbd2jfiy6765fbnbnzuwuqocg57ebvp3tbm35kib425k4qnmiiiqd.onion
+6j171.up73181.com/2/binderkernel781.aus
+6j171.up73181.com/2/feederkernel808.ddv
+6j213.up73181.com/2/82471.dat
 6nc051221a.co
 6nc051221c.co
 6nc060821.co
@@ -50,7 +53,6 @@
 6nc220721.co
 758347-coinbase.com
 799g.net.br
-7sb5ygowkggxwi4foynm2jrn5u0ucdxu.lambda-url.ap-northeast-1.on.aws/MYNA
 838328-coinbase.com
 888317.xyz
 89fj.com
@@ -158,7 +160,6 @@ amazon-section-opal.vercel.app
 amazon-slot.live
 amazon-slots.buzz
 amazon-slots.digital
-amazon.162574-ledger.com
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 ambcrypto.com
@@ -200,7 +201,6 @@ api.telegram.org/bot8964982616:AAFdDNGsdH6-dD5t473iR21B5FkEotwH2Wo/sendMessage
 api.telegram.org/bot9017977822:AAFTBxTZSyjHRYoIpdYWk5ZD4HWIYOXHFE4/sendMessage
 api.telegram.org/bot9153299845:AAHjLWB_mZs2lOgIQq-LboSRenGRtqdXTY0/sendDocument
 apidatalive.com
-apk-virtualt.com/a/
 apollo.legal-setup.com
 app-facebook.vercel.app
 app-whatsapp-hl.com
@@ -379,6 +379,7 @@ c2.0tx.bar
 c2.portelink.net
 c2.rcx38wltshq2gbdz.lofy.cloud
 c2.resolvify.xyz
+c21.xhwlkj.icu
 cabinet-comptable-egin.fr
 camas-logiciels.fr
 camas.fr
@@ -472,6 +473,7 @@ coinone.mail-verify-center.com
 coldtechaio.blob.core.windows.net/encryption-defenderupdate/DefenderUpdate.msi
 coles.mail-verify-center.com
 commbank.mail-verify-center.com
+confirm-icloud.com
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
 connecthelpdesksupport.com
@@ -504,7 +506,6 @@ csiscontact.ru
 ctl.it-bd.com
 culpablecommuting.info
 customernew.pivotino.com
-cxcatbox.com/pages/tqtg.html
 cyberleakgta6.net
 czcaaacca.ccwu.cc/dbe2baf2
 czccwj.com/event/bprws
@@ -649,7 +650,6 @@ engagerockets.com
 engagerockets.com/main.html
 epicgenetics.com
 epicgtx.com
-erfgvse.eu.cc
 erotiksatv.eu.cc
 ertyhj.com/fukuoku
 esora.top
@@ -780,6 +780,7 @@ funyme.com/prelanders/clickbox-gta
 fvbonk.buzz
 g5k.xyz
 gambale.com.br
+gamefortresi.com
 gamsterb.ink
 ganeny.site
 gartex.kavilxsec.online/login
@@ -1064,7 +1065,6 @@ gskill.cfd
 gthost.com
 guygufytjgyudtrd564646ghfdfrtsdr.cfolks.pl/wp-conte
 gxyrvmd.cfd/trade/
-gzhaitai.com/info/OevogNtYwW
 h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com/7NOW.apk
 haiyu2006.com
 hallo.jiaoyang677.sbs
@@ -1129,7 +1129,6 @@ icfande.com
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
-icloud-hook.accounts-recovery.workers.dev/coinbase/signin
 icloud-maps.ec-apple.com
 icloud.ag
 icloud.delacion.com
@@ -1143,6 +1142,7 @@ ih3byxdnpxjarft.onlinewebshop.net
 ihealthnmnlink.com
 ihunong.com
 ihunong.com/ads.js
+ik.imagekit.io/im04utkw7/IKEA_Server/amazon/Order_470216.zip?ik-attachment=true
 ikea.mail-verify-center.com
 illustror.ink/lognarub.it4f1e68e4e43c6b931-5614-4cd9-a682-dc4f1e43bd69ee4c6b931-5614-4cd9-a682-dc4f1e43bd694c6b931e4c6b93e431-5614-4cd9-a682e43-
 images--google.com
@@ -1257,6 +1257,7 @@ kraken--17att.net
 kraken-cc.com
 kraken-v2tor.info
 kraken.mail-verify-center.com
+kraken.plat-forme.com/api/auth/google/callback
 ksaco.com.br
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kuc0inlgin2.gitbook.io
@@ -1304,7 +1305,6 @@ lhvkp.com
 libertyshoppe.com
 libgyjka.top
 lichamhomnay.edu.vn
-lichun168.com/1M7C9IhpvL.gr.jp
 lifemerovia.com
 lifestylevaluepoint.info
 line-oa.duckdns.org/login
@@ -1321,7 +1321,6 @@ livemeet-pro.cfd
 lizzieluciana.com/yBQLhGe3gA.or.jp
 lloyds.mail-verify-center.com
 lloydsbank-passkeys.com
-lmitchseelllaw.com/sp/
 lmomimro.barclaysea.com
 lnpoct.ba9kgc.icu/i/5gn1t/oferta/7360897148817664
 lnternacionalhome.online
@@ -1947,7 +1946,6 @@ specializedbckt.tor1.cdn.digitaloceanspaces.com/3329159556/
 spectrum.bigbullmarketing.com
 spellmarketplace.club
 sportosurfy.info
-spotify.162574-ledger.com
 spotifycareerswebsite.com
 spotifypremium.sh
 spotifypremiummodapk.com.co
@@ -2080,7 +2078,6 @@ tyhdfbvd.eu.cc
 uber.mail-verify-center.com
 ubereats.mail-verify-center.com
 ubs.mail-verify-center.com
-udnanwr.eu.cc
 udupafoundation.com
 ujs.cx
 ukrineis.great-site.net
@@ -2121,7 +2118,6 @@ v3.p9a.xyz
 v5.p9a.xyz
 vamosplas.skin/?gad_source=1&amp;gad_campaignid=24621692083&amp;gbraid=0AAAABFYopPRFCspQhiicHSflt7VYWblhv&amp;gclid=EAIaIQobChM
 vanguard.mail-verify-center.com
-vdfxcgb.cfd/ntcCsAZx/
 velmontriq.net
 velorantis34.org
 velvetspire63112.vercel.app/anchorcalm817.msi
@@ -2130,7 +2126,6 @@ ver1fication1trustedwallet4.click/api/v1/fingerprint
 verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verify.coinbase-invest.com
-verify.haodajinshu.com
 verify.szmagnate.com
 verify.windows-upgrade.app/api/v1/pods
 vero.mail-verify-center.com
@@ -2162,6 +2157,7 @@ vycatwuta.eu.cc/d/39414bad7e3b/
 w809.com
 wahat-ipp.sa-onedrive.com
 waitrose.mail-verify-center.com
+walletalert.app
 walletconnect.cxkoda.xyz
 wallpapersengine.com
 walmartca.mail-verify-center.com
@@ -2303,6 +2299,7 @@ xn--bstchange-rus-pzb.net
 xn--grianasesoria-kkb.com
 xn--megasoftcomputaci-wyb.shop/?gad_source=1&amp;gad_campaignid=24587968742&amp;gbraid=0AAAABFUWlC2zpBEbkfdhpoPl3pu6fXxA-&amp
 xn--rovq1j9s5a.zip
+xncdvoghwing.mygamesonline.org
 xr-amazon.com
 xuantruonglogistics.vn
 xyj121.com/vC35EKxDZ2.jp
@@ -2310,6 +2307,7 @@ xyzandthehomebois.com
 xz367243872487487438.gettinginto.work
 xznxadieow.com
 y91edu.com/main.html
+yahoo-messenger-vn.pages.dev
 yahoo888.xyz
 ybm4gfeuzt3n5megdnqa3wcr5i0blkyz.lambda-url.ap-northeast-3.on.aws/kuronekoyamato
 yfcnamcdu.com

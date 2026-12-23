@@ -2,7 +2,7 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-22 22:12:22 UTC
+# Última atualização: 2026-12-23 02:37:57 UTC
 # Total: 779 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
@@ -69,7 +69,6 @@ amazon-section-opal.vercel.app
 amazon-slot.live
 amazon-slots.buzz
 amazon-slots.digital
-amazon.162574-ledger.com
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 americanexpresstransportation.com
@@ -356,6 +355,7 @@ icloud.map-findmy-signin.live
 icloud.you
 ig-gaming.mom
 igszb.icu
+images--google.com
 img.yahool.com.cn
 info-facebook.blogspot.com
 info.fifa-careerpath.com
@@ -460,6 +460,7 @@ manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 manlivep.org
 map.hopkinstrusted-onedrive.com
 mb-facebook.blogspot.com
+meet-google.xyz
 meet-googlee46347975696.pages.dev
 meet-googlee7823629056.pages.dev
 meet.atlanticcouncil.co
@@ -639,7 +640,6 @@ smallyu.us.ci
 solidgatedomain.com
 speakfun.openanthropic.com
 spellmarketplace.club
-spotify.162574-ledger.com
 spotifycareerswebsite.com
 spotifypremium.sh
 spotifypremiummodapk.com.co

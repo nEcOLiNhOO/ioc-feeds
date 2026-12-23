@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-22 22:12:22 UTC
-# Total: 554 URLs
+# Última atualização: 2026-12-23 02:37:57 UTC
+# Total: 556 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -110,6 +110,7 @@ coinbaseassets.com
 coinbasehelpmgmt.com
 coinbaseprotect.com
 coinbases-support.vercel.app
+confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
 coolcams.duckdns.org/s
 copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40
@@ -259,12 +260,12 @@ icloud-a-in.com
 icloud.delacion.com
 ig-gaming.mom
 igszb.icu
+images--google.com
 info-facebook.blogspot.com
 instagram-account-verify.vercel.app
 instagram-chi.vercel.app
 instagram-login-account.vercel.app
 instagram-login-pi-seven.vercel.app
-instagram-services.com
 instagram-seven-xi.vercel.app
 instagram-teal.vercel.app
 instagramfollowersfake.blogspot.com
@@ -329,6 +330,7 @@ mail.outlookmails.de
 mailgoogle.app
 manlivep.org
 mb-facebook.blogspot.com
+meet-google.xyz
 meet-googlee46347975696.pages.dev
 meet.atlanticcouncil.co
 mercadonagpt-pt.fyi
