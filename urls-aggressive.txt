@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-23 02:37:57 UTC
-# Total: 2340 URLs
+# Última atualização: 2026-12-23 10:29:01 UTC
+# Total: 2318 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0neclaw.com
@@ -11,7 +11,6 @@
 0tx.bar
 101player.com
 101reel.com
-12-21-dar777-1-facebook-t127.pages.dev
 13d.pw
 159qd.hkg.bcebos.com/zip.zip
 1688360.cc
@@ -51,7 +50,6 @@
 6nc060821.co
 6nc110821hdb.co
 6nc220721.co
-758347-coinbase.com
 799g.net.br
 838328-coinbase.com
 888317.xyz
@@ -78,14 +76,12 @@ accoun.gxqxjvi.cn/xse6o62tq1
 accoun.zifgnp.cn/1akiiinh0y
 accoun.zifgnp.cn/api/captcha/page?site_key=aeon&redirect=/1akiiinh0y
 account-g00gle-docsign-views.com
-account-o365.office365.lab.cybersecure.vip
 accounts-co-uk.openai.test198.icu
 accounts-com-ua.openai.test198.icu
 accounts-de.openai.test198.icu
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
-accounts.google.lab.cybersecure.vip
 accounts.google.openai.test198.icu
 accounts.usnbweb.blue
 acct-goog1e.com
@@ -101,10 +97,8 @@ admin.ayxpg.com
 admin.ayxpg.com/rce_loader.js
 admin.ayxpg.com:8443
 admin.baijia.party
-admin.google-amazon-tesla.com
 admin.google-amazon-ultraman.cc
 admin.santandercitas.com
-admins-booking.vercel.app
 adobegivesthanks.com
 adobeinthepalms.com
 ador.n3ws.net
@@ -175,6 +169,7 @@ analisisgov.com
 aniv.dlnnbbz.cn/ap/signin
 aniv.dqtjvxa.cn/ap/signin
 anthropic-console.com
+anthropic-ipo.live
 antiaginbsgbank.com
 anz.mail-verify-center.com
 apapg.com
@@ -200,6 +195,7 @@ api.telegram.org/bot8327441587:AAGNDatWW02vSSOIT0DF_x7uuypOHVkHOao/sendMessage
 api.telegram.org/bot8964982616:AAFdDNGsdH6-dD5t473iR21B5FkEotwH2Wo/sendMessage
 api.telegram.org/bot9017977822:AAFTBxTZSyjHRYoIpdYWk5ZD4HWIYOXHFE4/sendMessage
 api.telegram.org/bot9153299845:AAHjLWB_mZs2lOgIQq-LboSRenGRtqdXTY0/sendDocument
+api.zfighterhub.com
 apidatalive.com
 apollo.legal-setup.com
 app-facebook.vercel.app
@@ -215,9 +211,6 @@ apple.621uou-kaiyun.cyou/OQlZJoLK/
 appleid-icloudmac.com
 appleinc-support.info
 applewallet.ddnss.de
-appload19.tools
-appload19.tools/lid0ib66xb0a
-appload19.tools/m73h3wwjlbbw8p1
 apprefreq.com
 appweb-wetransfer-assurances.world
 aqexypartg4ce3t9.s3.ap-northeast-3.amazonaws.com/7NOW.apk
@@ -248,7 +241,6 @@ ask.shurimaster.com
 asos.mail-verify-center.com
 asrqd.com/fukuoku
 assetmaplewood.com
-assurance-career-coordinated-cohen.trycloudflare.com
 ato.mail-verify-center.com
 att-mail-108282.square.site
 au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion
@@ -397,6 +389,7 @@ capitalone.mail-verify-center.com
 captcha.kraken-cc.com
 card.zzshu.pro
 cardapioweb.com
+careernet.co.kr
 carltonfields.secureappsettings.com
 carrieronboardpack.com
 cart-registration-payment-1492725479.asarico21.com
@@ -525,7 +518,6 @@ darty.mail-verify-center.com
 dashboard.gsresponder.live
 datapointlane.site
 dav.shakras.org
-ddfkljuvnnoifrsdfhtiop.top
 ddjbbu.cc
 ddnchecf36.cc/cdn/sync/traffic?r=e726
 ddnchecf36.cc/hvnc/hex
@@ -668,7 +660,6 @@ exchange-distrubution.danadexam.ir/32d5b4951938
 exodus.mail-verify-center.com
 exphoriajames.com:3333/3334
 extraneetloglnsys.com
-ezvw4idjvv6yr3jyp6erripods5opasz6fsxzgxpg7kmmbzpvnpxhzqd.onion
 facebook--br.blogspot.com/?m=1
 facebook-2-0-dun.vercel.app
 facebook-5645464.blogspot.com/?m=1
@@ -732,7 +723,6 @@ fbtgibbons.secureappsettings.com
 fcdnbovres.cc
 fedex.mail-verify-center.com
 fedexairline.shop
-fedexgo.us
 fedexsv.com
 feedbuzzly.com
 feilong365.com/AqE3N3gpuN.ad.jp
@@ -1071,7 +1061,6 @@ hallo.jiaoyang677.sbs
 hana.mail-verify-center.com
 hawaiiprize.com/akpbel/
 hawkinsinc.microsoft-alerts.org
-hbxgqy.com/NfpAoPMxZi.company
 hclsdr.duckdns.org:8001
 hdplay247.com
 healthtechfestival.com
@@ -1102,7 +1091,6 @@ hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
 hornetax-go-kr.wuaze.com//xc885/xd569/xbd80/xb3d9/xc0b0/xc138
-hotdec26.blogspot.com
 hotels.mail-verify-center.com
 hounded.internet-money.xyz
 hsbc-sec.com
@@ -1170,6 +1158,7 @@ instagramaccount.info
 instagramfollowersfake.blogspot.com
 instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
+intentba.com
 intesa365erix.net
 intesa365erixai.com
 intesasanpaolo.mail-verify-center.com
@@ -1339,8 +1328,6 @@ login.m-microsoft.com
 login.microsoft.flyingnepal.com
 login.pec-aruba.icu/auth/
 login.pral-com-pk-483.workers.dev/api/login
-logincardshiipmoney.com
-logincdn.office365.lab.cybersecure.vip
 loginmicrosoft-nation.sfo3.digitaloceanspaces.com
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
@@ -1357,7 +1344,6 @@ lowes.mail-verify-center.com
 lrzbmsk.cfd/auth/
 ltikes-e.jnzxgg.com/login-e.php
 ltikes-e.jnzxgg.com/verify.php?next=%2Flogin-e.php
-luabakcuopnew2026.blogspot.com
 lubodomdlya.com
 lufthansa.mail-verify-center.com
 lunexx.live
@@ -1384,7 +1370,6 @@ mail.epicgtx.com
 mail.f2op1.dns.army
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.outlookmails.de
-mail.paypay-card.610gm-kaiyun.cyou/W5GO3p
 mail.paypay-card.610rp-kaiyun.cyou/W5GO3p
 mail.sabineriverbook.com
 mail.swift-hsbc.com
@@ -1462,7 +1447,6 @@ mijn.overheid.berichtenbox.nl.bc1qqxg2n52zmawfxer0sqmlv5wfulcm08r5edqf4u.psrstee
 milawz.sfiegy.surf
 millennium.mail-verify-center.com
 mimagyarok.hu/swisspass-2026/
-mineiicancry10june2026w2limilims.blogspot.com
 ministryofsound2026.digital/rra/v1/tunnel
 mirror-google.com
 mizuho.mail-verify-center.com
@@ -1648,7 +1632,6 @@ passkey-enroll.com
 passkeycare.com
 passkeyhelpdesk.com
 passkeyportal.com
-patialaviioffice365-secure.com
 patient-recipe-e9ce.wertooo174.workers.dev
 paulhastings.secureappsettings.com
 pay.hub.la/rf7auoQ3VdMcKMNSaGnx
@@ -1662,7 +1645,6 @@ paypal.mail-verify-center.com
 paypall.shop
 pcupdate.click
 pdcore01.com
-pdfscan-hub.icu/?v=557310&k=c8f8475c27c65f844d55ed9df7ce0e42&s=118.64&m=1
 peinturesprovencales.fr
 pennmutual.secureappsettings.com
 pentest.horusoc.com
@@ -1674,7 +1656,6 @@ php-intesasanpaolo-assistenza.wasmer.app
 pingspacespot.com
 pir.rapidphonebuyer.co.uk
 pisangagkawi.com
-pixeldrain.com/api/file/VvQQjnAr?download
 pkdpa5q6gqpzcy2rm7resfizci0wyqsl.lambda-url.ap-northeast-1.on.aws/Myna
 platform-kraken.cc
 play-amazon.site
@@ -1700,7 +1681,6 @@ pre.hifive.net.au
 premio-instagram.com
 premium-soldier-eur-paperback.trycloudflare.com
 preventivecompass.com
-prime-factu-11.com/blog/
 prime-facture-traitement.com/blog/
 prime-restitution.com/blog/
 prims-facturations.com
@@ -1794,10 +1774,8 @@ rosamujzs7nmgesuhdijcky3rksc5f7y5mlq6p7nv6cinse432vex3yd.onion
 royalmail.mail-verify-center.com
 rq2y6pilrjlid2w2udi46vqdiu0ppyhs.lambda-url.ap-northeast-1.on.aws/kenpo
 rqhheoe2iw5ppth3vjuk2glrdq0gptys.lambda-url.ap-northeast-3.on.aws/7NOW
-rustadmin.czh-productions.site
 ruthaiv.com
 ryanair.mail-verify-center.com
-ryfotukhjiohfhgkfg.xyz/xise.bin
 s3.sa-east-1.amazonaws.com/taalijlesfukah.co/
 s3.us-east-1.amazonaws.com/quietbase.westspring.canyon/
 s666dt.com
@@ -1974,7 +1952,6 @@ stpataoliet.com/P1.html
 strineofpeacec.com/main.html
 suarhprqy.com
 subwayman82.duckdns.org
-subwayman82.duckdns.org:8020
 subwayman82.duckdns.org:8030
 sue-wellsfargo.com
 sugage.com
@@ -2163,6 +2140,7 @@ wallpapersengine.com
 walmartca.mail-verify-center.com
 wap--whatsapp.com
 wapstatic--whatsapp.com
+water26.sportsontheweb.net
 wblezhi.com
 weaveportlabs.com
 web3.outlook1.cc
@@ -2261,6 +2239,7 @@ www.scaacsnet.com/RB/
 www.scaacsnet.com/RB/%E7%A8%8E%E5%8B%99%E7%95%B0%E5%B8%B8%E9%80%9A%E7%9F%A5%E6%9B%B81.zip
 www.scaqas.com/RB/
 www.scaqas.com/RB1/
+www.sej.co.jp/cmp/
 www.sitioniemeyer.com.br
 www.smallyu.us.ci
 www.t52j093vfcgq3gi4fgi1iu.site
@@ -2282,7 +2261,6 @@ www.xiaodongwuleyuan.xyz
 www.xycmd.com
 www.ydsysm.com
 wwwroblox.com.pl/users/1404470313/profile
-wxapi.czh-productions.site
 x.trustx.cc/iispost.php
 x.trustx.cc/sys/iis.exe
 xasmhg.com

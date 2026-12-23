@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-23 02:37:57 UTC
-# Total: 556 URLs
+# Última atualização: 2026-12-23 10:29:01 UTC
+# Total: 560 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -210,9 +210,11 @@ feedbuzzly.com
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/vtinsw.bin
 files.catbox.moe/zzfqc1.msi
+fl4vour.onl
 flippingscriptelaine.xyz
 florabrocuisine.com
 freescanonline.com
+fruit9.wiki
 fsbrf.org
 fsbrf.org/sal/
 ftp.jiancai008.com
@@ -324,6 +326,7 @@ lovelybake.googlecloudservices.com
 lubodomdlya.com
 lunnar.icu
 m--whatsapp.com
+m1xed.onl
 mail-verify-center.com
 mail.epicgtx.com
 mail.outlookmails.de
@@ -367,6 +370,7 @@ name-chatgpt.com
 nbnb.fadada.me/load.exe
 nbox48.dothome.co.kr
 net.zongkun.cc
+net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm
 netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dev.vercel.app/login?next=%2Fbrowse

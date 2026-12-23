@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-23 02:37:57 UTC
-# Total: 779 URLs
+# Última atualização: 2026-12-23 10:29:01 UTC
+# Total: 780 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -32,20 +32,17 @@ a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html?hl=en/
 account-g00gle-docsign-views.com
-account-o365.office365.lab.cybersecure.vip
 accounts-co-uk.openai.test198.icu
 accounts-com-ua.openai.test198.icu
 accounts-de.openai.test198.icu
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
-accounts.google.lab.cybersecure.vip
 accounts.google.openai.test198.icu
 acct-goog1e.com
 activatepasskey.com
 add-tx2-kraken.com
 adeccohr-jobs.com
-admin.google-amazon-tesla.com
 admin.google-amazon-ultraman.cc
 admin.santandercitas.com
 adobegivesthanks.com
@@ -275,11 +272,13 @@ feedbuzzly.com
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/vtinsw.bin
 files.catbox.moe/zzfqc1.msi
+fl4vour.onl
 flippingscriptelaine.xyz
 florabrocuisine.com
 fnamazon.com
 fotos-icloud.info
 freescanonline.com
+fruit9.wiki
 fsbrf.org
 fsbrf.org/sal/
 ftp.jiancai008.com
@@ -397,6 +396,7 @@ konfdsv.com
 kraken--17att.net
 kraken-cc.com
 kraken-v2tor.info
+kraken.plat-forme.com/api/auth/google/callback
 ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kuc0inlgin2.gitbook.io
 kucoinapp.pages.dev/index.html/
@@ -432,7 +432,6 @@ login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&f
 login.icloudhelp.com
 login.m-microsoft.com
 login.microsoft.flyingnepal.com
-logincdn.office365.lab.cybersecure.vip
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
@@ -444,6 +443,7 @@ lubodomdlya.com
 lunnar.icu
 m--whatsapp.com
 m-facebookk.com.vn
+m1xed.onl
 ma-amazon.com
 mail-verify-center.com
 mail.amazon-publishers.co
@@ -510,6 +510,7 @@ nbnb.fadada.me/load.exe
 nbox48.dothome.co.kr
 neda-facebook.blogspot.com
 net.zongkun.cc
+net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm
 netflix-app-u4o2.vercel.app
 netflix-catalogue.com
 netflix-clown-blush.vercel.app
