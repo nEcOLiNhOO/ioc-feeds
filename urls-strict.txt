@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-23 23:16:06 UTC
-# Total: 595 URLs
+# Última atualização: 2026-12-24 03:30:51 UTC
+# Total: 590 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -32,14 +32,10 @@ a2.xlopz.cn
 a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 account-g00gle-docsign-views.com
-accounts-co-uk.openai.test198.icu
-accounts-com-ua.openai.test198.icu
-accounts-de.openai.test198.icu
 accounts.binanceuz.co/ru/login/password
 accounts.google.co.uk.openai.test198.icu
 accounts.google.com.search.er.in
 accounts.google.com.ua.openai.test198.icu
-accounts.google.openai.test198.icu
 accounts.youtube.openai.test198.icu
 activatepasskey.com
 adeccohr-jobs.com
@@ -308,7 +304,6 @@ kraken-cc.com
 kraken-v2tor.info
 kraken.plat-forme.com/api/auth/google/callback
 ksaco.com.br
-ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io/us
 kucoinspro.com
@@ -553,6 +548,7 @@ videohostinginsort.net
 vietnam852.com
 vine-96.com
 vitalvitamins.com.br
+vonuti.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
@@ -587,7 +583,6 @@ wruser.org
 wruser.org/sa1at/
 wwodaghjhg.com
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
-wwwroblox.com.pl/users/1404470313/profile
 xfinitylog.mywire.org
 xifununozerarepine.online
 xyzandthehomebois.com

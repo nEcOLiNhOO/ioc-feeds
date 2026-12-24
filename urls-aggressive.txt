@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-23 23:16:06 UTC
-# Total: 2334 URLs
+# Última atualização: 2026-12-24 03:30:51 UTC
+# Total: 2328 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0neclaw.com
@@ -18,6 +18,7 @@
 1egrbt.com
 1f46k.sbs
 1rpc.io/matic
+1wmdkd.life/uk/?gaid=&bnm_cid=dcl2f0r7mlec73dupra0&afp1=dcl2f0r7mlec73dupra0&skak=01a29caa-5e83-7af4-8d7a-600231d4edea&sub_id_10=01
 2026-12-20.zip
 2026-12-22.zip
 2026.12.22.zip
@@ -75,16 +76,12 @@ accoun.gxqxjvi.cn/xse6o62tq1
 accoun.zifgnp.cn/1akiiinh0y
 accoun.zifgnp.cn/api/captcha/page?site_key=aeon&redirect=/1akiiinh0y
 account-g00gle-docsign-views.com
-accounts-co-uk.openai.test198.icu
-accounts-com-ua.openai.test198.icu
-accounts-de.openai.test198.icu
 accounts.binanceuz.co/ru/login/password
 accounts.google.co.uk.openai.test198.icu
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
 accounts.google.com.ua.openai.test198.icu
 accounts.google.coretechstructure.com
-accounts.google.openai.test198.icu
 accounts.usnbweb.blue
 accounts.youtube.openai.test198.icu
 acct-goog1e.com
@@ -397,6 +394,9 @@ careers-surveillance-jacob-grown.trycloudflare.com
 carltonfields.secureappsettings.com
 carrieronboardpack.com
 cart-registration-payment-1492725479.asarico21.com
+cart-registration-payment-4466147350.asarico21.com
+cart-registration-payment-5016648403.asarico21.com
+cart-registration-payment-6002414878.asarico21.com
 cart-registration-payment-6267786202.asarico21.com
 cart-registration-payment-6793916890.asarico21.com
 casdqadca.ccwu.cc/1566df6c
@@ -469,7 +469,6 @@ coinone.mail-verify-center.com
 coldtechaio.blob.core.windows.net/encryption-defenderupdate/DefenderUpdate.msi
 coles.mail-verify-center.com
 commbank.mail-verify-center.com
-confirm-icloud.com
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
 connecthelpdesksupport.com
@@ -516,7 +515,6 @@ daili.n3ws.net
 daili.n3ws.net/api/ws/
 damcilarmobilya.com
 danske.mail-verify-center.com
-darkforums.ru
 darkforums.ru/Forum-Ransomware-as-a-service
 darkforums.ru/Thread-New-Section-%E2%80%94-Ransomware-as-a-service
 darty.mail-verify-center.com
@@ -556,6 +554,9 @@ deutz-diagnose.de/zz9911b/c.php
 deutz-diagnose.de/zz9911b/g.php
 deutz-diagnose.de/zz9911b/p.ps1
 dfa.tg56789.com
+dfdhas3dasg.eu.cc
+dfdhas3dasg3.eu.cc
+dfghfdagghtgna.eu.cc
 dgfip.mail-verify-center.com
 dgjunlin.com/hmkpo/verify
 dhcp.pansy.pw
@@ -577,8 +578,6 @@ discover.mail-verify-center.com
 dist-cdn.net
 distribuidoramarket.com.br
 djp.mail-verify-center.com
-dl.deployreport.io
-dl.deployreport.io:8897
 dl.pdnx.fr
 dnb.mail-verify-center.com
 dng.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe
@@ -728,7 +727,6 @@ fedex.mail-verify-center.com
 fedexairline.shop
 fedexsv.com
 feedbuzzly.com
-feilong365.com/AqE3N3gpuN.ad.jp
 feiralargodaordem.com.br
 fentanylfacta.com
 ferrofazestruturas.com.br/wp-content/esign/esign/secureshare.html
@@ -1116,7 +1114,6 @@ i.vietnam852.com
 i.zhzy999.net/sys/iis.exe
 ic1oud-id.click
 icbc.mail-verify-center.com
-icefozomd2irxtl7ozyycevs4ggvffxmyvecninrczdv3j2vpmx23tad.onion
 icfande.com
 icloud-a-in.com
 icloud-finm.com
@@ -1135,7 +1132,6 @@ ihunong.com
 ihunong.com/ads.js
 ik.imagekit.io/im04utkw7/IKEA_Server/amazon/Order_470216.zip?ik-attachment=true
 ikea.mail-verify-center.com
-illustror.ink/lognarub.it4f1e68e4e43c6b931-5614-4cd9-a682-dc4f1e43bd69ee4c6b931-5614-4cd9-a682-dc4f1e43bd694c6b931e4c6b93e431-5614-4cd9-a682e43-
 images--google.com
 images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=600&auto=format&fit=crop
 img.yahool.com.cn
@@ -1215,6 +1211,7 @@ juyuankj99.com/main.html
 k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws/dai-ichi-life
 k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws/gift
 kaipieiaolou.com
+kaldagan.ph
 kamalaskoup.org
 kb.mail-verify-center.com
 kbc.mail-verify-center.com
@@ -1250,7 +1247,6 @@ kraken-v2tor.info
 kraken.mail-verify-center.com
 kraken.plat-forme.com/api/auth/google/callback
 ksaco.com.br
-ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743.html?hl=en/
 kuc0inlgin2.gitbook.io
 kucoin.mail-verify-center.com
 kucoinapp.pages.dev/index.html/
@@ -1371,7 +1367,6 @@ mail.epicgtx.com
 mail.f2op1.dns.army
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.outlookmails.de
-mail.paypay-card.610rp-kaiyun.cyou/W5GO3p
 mail.sabineriverbook.com
 mail.swift-hsbc.com
 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
@@ -1445,7 +1440,6 @@ microsoftonlne.com
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
 midwesttacticale.com
-mijn.overheid.berichtenbox.nl.bc1qqxg2n52zmawfxer0sqmlv5wfulcm08r5edqf4u.psrsteels.com/berichtenbox.html?ongel
 milawz.sfiegy.surf
 millennium.mail-verify-center.com
 mimagyarok.hu/swisspass-2026/
@@ -1538,9 +1532,13 @@ netflix6.com
 netflixa.shop
 netflixbymanoj.vercel.app
 netflixfeitoaqui.com.br
+netflixgcnaifeigon.pages.dev
+netflixgcpinpaisho.pages.dev
+netflixgcyonghuzhi.pages.dev
 netflixgpt-sigma.vercel.app
 netflixmedia.com
 netflixsupport.help
+netflixyuanchuangn.pages.dev
 netflixzap.com
 nevzerbaked.com
 new-netflix-eight.vercel.app
@@ -1776,7 +1774,6 @@ romulti.app
 roots.mail-verify-center.com
 rosamujzs7nmgesuhdijcky3rksc5f7y5mlq6p7nv6cinse432vex3yd.onion
 royalmail.mail-verify-center.com
-rq2y6pilrjlid2w2udi46vqdiu0ppyhs.lambda-url.ap-northeast-1.on.aws/kenpo
 rqhheoe2iw5ppth3vjuk2glrdq0gptys.lambda-url.ap-northeast-3.on.aws/7NOW
 ruthaiv.com
 ryanair.mail-verify-center.com
@@ -1837,6 +1834,7 @@ scotiabank.mail-verify-center.com
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 sdccomps.co.uk
+sdvvfcda3234.eu.cc
 searchtag.top
 sears.mail-verify-center.com
 seb.mail-verify-center.com
@@ -2253,7 +2251,6 @@ www.scaqas.com/RB1/
 www.secportal.cyou
 www.sej.co.jp/cmp/
 www.sitioniemeyer.com.br
-www.smallyu.us.ci
 www.t52j093vfcgq3gi4fgi1iu.site
 www.termius.net
 www.termius.net/api/macstep
@@ -2272,7 +2269,6 @@ www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.xiaodongwuleyuan.xyz
 www.xycmd.com
 www.ydsysm.com
-wwwroblox.com.pl/users/1404470313/profile
 wy.rxs8.cn
 x.trustx.cc/iispost.php
 x.trustx.cc/sys/iis.exe
@@ -2300,7 +2296,6 @@ xyzandthehomebois.com
 xz367243872487487438.gettinginto.work
 xznxadieow.com
 y91edu.com/main.html
-yahoo-messenger-vn.pages.dev
 yahoo888.xyz
 ybm4gfeuzt3n5megdnqa3wcr5i0blkyz.lambda-url.ap-northeast-3.on.aws/kuronekoyamato
 yfcnamcdu.com
@@ -2326,7 +2321,6 @@ zgrongbo.com
 zh-google-chrome.com
 zh.cnw-binance.com.cn
 zinsmehrmorketse.net
-ziticawamego.fun/uvyutomw
 zoom.us-us05web-id2721.workers.dev/x.msi
 zoomcalls.live
 zoorm-lives.info/zoom.us/
