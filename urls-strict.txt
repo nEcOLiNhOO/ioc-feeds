@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-24 03:30:51 UTC
-# Total: 590 URLs
+# Última atualização: 2026-12-24 11:43:23 UTC
+# Total: 588 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -67,7 +67,6 @@ app.googleoa.com
 app.probref.com
 app81-facebook.blogspot.com
 appleid-icloudmac.com
-appleinc-support.info
 appweb-wetransfer-assurances.world
 aqua04.tattoo
 asiscontact.ru
@@ -76,6 +75,7 @@ ask.shurimaster.com
 att-mail-108282.square.site
 authaccess-control.com
 autoconfig.icloud-findmy.dev
+ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo
 b.000445.com
 b52vn.fun
 basequill9.com
@@ -326,7 +326,6 @@ litlesun.com
 liveghotbfg.top
 lmomimro.barclaysea.com
 location.pansy.pw
-login-appleid.info
 login-dev.instagram-services.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.m-microsoft.com
@@ -496,7 +495,6 @@ storageprofiler.com
 suarhprqy.com
 subwayman82.duckdns.org
 sugage.com
-support-apple.help
 support-coinbase-help.vercel.app
 support-konto-netflix.com/antibot/captcha.php
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
