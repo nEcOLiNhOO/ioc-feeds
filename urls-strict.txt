@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-24 11:43:23 UTC
-# Total: 588 URLs
+# Última atualização: 2026-12-24 18:58:52 UTC
+# Total: 590 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -63,7 +63,6 @@ api.nvalt-manager.com
 api.rorun.org/v1/session
 app-facebook.vercel.app
 app-whatsapp-hl.com
-app.googleoa.com
 app.probref.com
 app81-facebook.blogspot.com
 appleid-icloudmac.com
@@ -110,11 +109,14 @@ ciagovform.ru
 cloaderx.sytes.net
 cloflare-codes.beer
 cloudvault-app.com/api/upload
+cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-help.onrender.com
 coinbaseassets.com
+coinbaseguard.com
 coinbasehelpmgmt.com
 coinbaseprotect.com
+coinbaserescue.com
 coinbases-support.vercel.app
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
@@ -217,6 +219,7 @@ files.catbox.moe/zzfqc1.msi
 fl4vour.onl
 flippingscriptelaine.xyz
 florabrocuisine.com
+fort-google.live
 freescanonline.com
 fruit9.wiki
 fsbrf.org
@@ -240,7 +243,6 @@ googleeptay.com
 googleepway.com
 googlelikenadav.com
 googlemeets.live
-googlesupportt.netlify.app
 googleyahooaol.com
 grove-satin.com
 gskill.cfd
@@ -341,6 +343,7 @@ lunnar.icu
 m--whatsapp.com
 m1xed.onl
 mail-verify-center.com
+mail.coinbaseguard.com
 mail.epicgtx.com
 mail.outlookmails.de
 mailgoogle.app
@@ -537,7 +540,6 @@ v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
 v3.p9a.xyz
 v5.p9a.xyz
 velmontriq.net
-verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verify.coinbase-invest.com
 version.ydns.eu

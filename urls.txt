@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-24 11:43:23 UTC
-# Total: 799 URLs
+# Última atualização: 2026-12-24 18:58:52 UTC
+# Total: 801 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -83,7 +83,6 @@ api.nvalt-manager.com
 api.rorun.org/v1/session
 app-facebook.vercel.app
 app-whatsapp-hl.com
-app.googleoa.com
 app.probref.com
 app81-facebook.blogspot.com
 appleid-icloudmac.com
@@ -159,8 +158,10 @@ coinbase-vault.onrender.com/register.html
 coinbase.am.in
 coinbase.securelinkvault.com
 coinbaseassets.com
+coinbaseguard.com
 coinbasehelpmgmt.com
 coinbaseprotect.com
+coinbaserescue.com
 coinbases-support.vercel.app
 coinbasevault.onrender.com/register.html
 confluence.coinbaseweb3wallet.com
@@ -280,6 +281,7 @@ fl4vour.onl
 flippingscriptelaine.xyz
 florabrocuisine.com
 fnamazon.com
+fort-google.live
 freescanonline.com
 fruit9.wiki
 fsbrf.org
@@ -299,6 +301,7 @@ github.com/Thaeudt-11/t/raw/main/udt.bat
 githublabs.com
 gl-inet.top:8899/api/v2/sync
 gls-protect.pro
+goaexplocation.com
 google-accountrecovery.bidimensionalstudios.com
 google-advertising.co.za
 google-apk.com
@@ -321,7 +324,6 @@ googlemeets.live
 googleplaiby.com
 googleplaydown.com
 googleplsky.com
-googlesupportt.netlify.app
 googleyahooaol.com
 grove-satin.com
 gskill.cfd
@@ -457,6 +459,7 @@ mail.amazon-publishers.co
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
+mail.coinbaseguard.com
 mail.com-onedrive-folder.com
 mail.epicgtx.com
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
@@ -629,6 +632,7 @@ saque-instagram.com
 satdevinfo.org
 sbobet.uspsstampcollectors.com
 schubert-kamphausen.de/bankofamerica/?entity=28139406
+scotiaonline-preventfraud-scotiabank.com
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 searchtag.top
@@ -685,7 +689,6 @@ support.mobassistance.com
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
-swatantradisha.com/xxx/xfinity/
 t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
@@ -726,7 +729,6 @@ v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
 v3.p9a.xyz
 v5.p9a.xyz
 velmontriq.net
-verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verify.coinbase-invest.com
 version.ydns.eu
