@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-24 18:58:52 UTC
-# Total: 590 URLs
+# Última atualização: 2026-12-24 23:37:26 UTC
+# Total: 591 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -12,6 +12,7 @@
 1f46k.sbs
 1rpc.io/matic
 2x1.xyz
+32.microsofth.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3dforce.aiv.com.tw
 3gi8r.sbs
@@ -25,6 +26,7 @@
 6nc220721.co
 799g.net.br
 888317.xyz
+89fj.com
 8h7k482tcsooqc8o9hvoy2ye.icu
 8skw.com
 a.52dsgame.xyz
@@ -39,7 +41,6 @@ accounts.google.com.ua.openai.test198.icu
 accounts.youtube.openai.test198.icu
 activatepasskey.com
 adeccohr-jobs.com
-admin.google-amazon-ultraman.cc
 admin.santandercitas.com
 ador.n3ws.net
 adorefashionaccessories.com
@@ -53,7 +54,6 @@ amazon-promo.one
 amazon-section-opal.vercel.app
 amazon-slots.digital
 americanexpresstransportation.com
-apapg.com
 api-com.cfd
 api.aavcareer.ink
 api.failproxy.space
@@ -145,7 +145,6 @@ dist-cdn.net
 dnow.top
 docs-ledgrr-eng.square.site
 dofpod.com
-domae-trs.club
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
 dpd-norvexa.com
 dpd-polnexa.com
@@ -229,12 +228,10 @@ ftp.vietnam852.com
 fudcomcheck.art
 g5k.xyz
 gamsterb.ink
-gemscocl.com
 gerencia.bradesco-netempresa.digital
 gfojh7pxbv33e3egmjzq.info
 github.com/Thaeudt-11/t/raw/main/udt.bat
 githublabs.com
-gl-inet.top:8899/api/v2/sync
 google-accountrecovery.bidimensionalstudios.com
 google-apk.com
 googleepkay.com
@@ -275,7 +272,6 @@ igszb.icu
 images--google.com
 info-facebook.blogspot.com
 instagram-account-verify.vercel.app
-instagram-chi.vercel.app
 instagram-login-account.vercel.app
 instagram-login-page-navy.vercel.app
 instagram-login-pi-seven.vercel.app
@@ -306,11 +302,13 @@ kraken-cc.com
 kraken-v2tor.info
 kraken.plat-forme.com/api/auth/google/callback
 ksaco.com.br
+kuc0inlgin2.gitbook.io
 kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io/us
 kucoinspro.com
 l9t.xyz
 lalaks.com
+land.k8n8.shop
 larasel5.com
 larases.com
 laswoo.com
@@ -330,6 +328,7 @@ lmomimro.barclaysea.com
 location.pansy.pw
 login-dev.instagram-services.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
+login.authorised-support.com/microsoft365/mfa/Ug8jcEOiaPr-fo9Rg_6l0RjLQo4YGn6c4VUE=3Ag==/phVeTb2DFiGmmIal1ukel8-4m4nhyDe0/
 login.m-microsoft.com
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
@@ -341,6 +340,7 @@ lovelybake.googlecloudservices.com
 lubodomdlya.com
 lunnar.icu
 m--whatsapp.com
+m.js-binance.cn
 m1xed.onl
 mail-verify-center.com
 mail.coinbaseguard.com
@@ -366,6 +366,7 @@ microsoftonlinesecurity.com
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
 mirror-google.com
+mmdsgn.com
 moggydaytrainer.com
 monjaro-amazon.com
 mooner.icu
@@ -374,6 +375,7 @@ moooooooooooops.cv
 morkovka.cn
 msi.swadeshcomputer.com
 multimedia-penetration-gba-perry.trycloudflare.com/d/76029ad983ad/Install_Adobe_PDF_setup.msi
+multirbx.at
 multiroblox.cc
 multiroblox.cc/multiroblox.zip
 multiroblox.cc/runtime
@@ -404,7 +406,6 @@ new-netflix-eight.vercel.app
 nfhz6f2pl1izzr6.icu
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
-nsgggg.com
 nzsis.ru
 nzsiscontact.ru
 oddtoysstore.com
@@ -450,13 +451,11 @@ rarer.top
 ratedbronzecrafts.com
 rbxprime.vip
 recover-paypal-p73809.com
-redjaxfire.com
 regionpost.com
 remoto.painelst.com
 reserveringenavonturenboerderij.nl
 rkbot.houtzkvaternik.workers.dev
 romulti.app
-ruthaiv.com
 s666dt.com
 sa1atik.cn
 salat.cn
@@ -464,11 +463,11 @@ salator.es
 salator.ru
 samplel-ks6yxvur5-instagramm.vercel.app
 satdevinfo.org
-sbobet.uspsstampcollectors.com
 schubert-kamphausen.de/bankofamerica/?entity=28139406
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 searchtag.top
+secure-bot.club
 secureapi-connect.xyz
 securefileproof.date
 securesoftkeys.com
@@ -510,6 +509,8 @@ support.zoom.us.vless.d165.dpdns.org
 t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
+teams.microsofth.com
+technet.microsofth.com
 tefhvibe.com
 test.lbcdelivery.com
 top.service-host.icu
@@ -529,10 +530,10 @@ tthcsslread21.cc
 turfchokehold.info
 twitterkk.com
 ukrineis.great-site.net
+update.microsofth.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 userway-static.s3.amazonaws.com
-uspsstampcollectors.com
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
 v2.p9a.xyz
@@ -540,18 +541,18 @@ v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
 v3.p9a.xyz
 v5.p9a.xyz
 velmontriq.net
-verify-instagram-account.vercel.app
 verify.coinbase-invest.com
 version.ydns.eu
 viccp.top
-videohostinginsort.net
 vietnam852.com
 vine-96.com
 vitalvitamins.com.br
 vonuti.com
+w809.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
+wap.js-binance.cn
 wapstatic--whatsapp.com
 webconnectdigital.com.br
 webmail.icloud-find.us
@@ -560,6 +561,7 @@ webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
 websalat.top
 webshell.lol
+wellsfargo-finance.com
 wellsfargopayments.com
 whats-web-whatsapp.com
 whatsapp-dp-images.in
@@ -571,19 +573,19 @@ whatsappzen.com
 whatsjsme.com
 whcltjkyl.com
 whoowc.com
+winget.microsofth.com
 wise-transfer.com
 wo-dzwdozw.rest
 wocdj.com
 wodcass.com
 woohals.com
-wovplaying.help
 wowowcow.dns.army/s
 wrat.in
 wruser.org
 wruser.org/sa1at/
+wvd.microsofth.com
 wwodaghjhg.com
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
-xfinitylog.mywire.org
 xifununozerarepine.online
 xyzandthehomebois.com
 yahoo888.xyz
@@ -592,5 +594,4 @@ ypnfeo.cc
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 zdazs.com
 zeta-facebook.blogspot.com
-zgrongbo.com
 zsdrt67ki834567.mypressonline.com/setting.php
