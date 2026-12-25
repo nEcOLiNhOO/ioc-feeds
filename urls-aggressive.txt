@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-25 14:54:39 UTC
-# Total: 2268 URLs
+# Última atualização: 2026-12-25 20:40:23 UTC
+# Total: 2258 URLs
 02-facebook-login-page.vercel.app
 0602131.mactv10.xyz
 0691323-coinbase.com
@@ -100,13 +100,20 @@ abod.freeboxos.fr
 accoun.zifgnp.cn/1akiiinh0y
 accoun.zifgnp.cn/api/captcha/page?site_key=aeon&redirect=/1akiiinh0y
 account-g00gle-docsign-views.com
+accounts-co-uk.openai.supertest.icu
+accounts-com-ua.openai.supertest.icu
+accounts-de.openai.supertest.icu
 accounts.binanceuz.co/ru/login/password
+accounts.google.co.uk.openai.supertest.icu
 accounts.google.co.uk.openai.test198.icu
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
+accounts.google.com.ua.openai.supertest.icu
 accounts.google.com.ua.openai.test198.icu
 accounts.google.coretechstructure.com
+accounts.google.openai.supertest.icu
 accounts.usnbweb.blue
+accounts.youtube.openai.supertest.icu
 accounts.youtube.openai.test198.icu
 acct-goog1e.com
 accucratetruck.com
@@ -127,7 +134,6 @@ admin.secportal.cyou
 adobegivesthanks.com
 adobeinthepalms.com
 ador.n3ws.net
-ador.n3ws.net/api/ws/
 adorefashionaccessories.com
 aeat.mail-verify-center.com
 aesc.org
@@ -276,6 +282,7 @@ ask.shurimaster.com
 asos.mail-verify-center.com
 asrqd.com/fukuoku
 assetmaplewood.com
+assets.8331202-coinbase.com
 ato.mail-verify-center.com
 att-mail-108282.square.site
 attainhealtha.com
@@ -286,9 +293,6 @@ authaccess-control.com
 authmail8781.net
 auto.c3pool.org
 auto.chatgptown.cn
-autoc.net/captcha.php
-autoc.net/captcha.php?verify=1
-autoc.net/index.php
 autoconfig.8331202-coinbase.com
 autoconfig.icloud-find.us
 autoconfig.icloud-findmy.dev
@@ -339,7 +343,6 @@ bingx.mail-verify-center.com
 birchhillsresort.com
 bit2me.mail-verify-center.com
 bitacoradealquimia.com
-bitcoinmagazinepolicy.com
 bitfinex.mail-verify-center.com
 bitfliyer.digital/app/
 bitflyer.mail-verify-center.com
@@ -365,7 +368,6 @@ blog.ww6.icloudhelp.com
 bloomingdales.mail-verify-center.com
 bloonspace.com
 bluewallet.mail-verify-center.com
-bmafhahl.eu.cc/files/ahfayui.eu.cc.bin
 bmo.mail-verify-center.com
 bnbcpa.com
 bncs.co.mz/Adobe_R.html
@@ -467,12 +469,10 @@ cimb.mail-verify-center.com
 citizens.mail-verify-center.com
 citrusfor.icu/neodumpster/opd.html
 clarityws.org
-claudehr.anthropic-hub.com
 client.gob.rest
 client.gob.rest/file/WinDirSvc.exe
 cloaderx.sytes.net
 cloflare-codes.beer
-cloudappsauthcloudstorage-c25eab-5c88ac.b-cdn.net/File/index.html
 cloudconnect.ink
 cloudstile.to
 cloudtahoe.cloud/pool.html
@@ -549,7 +549,6 @@ d2ce2gk9c44c73fcuo6g.onrender.com
 dabpulse.com
 dafavin.com
 daili.n3ws.net
-daili.n3ws.net/api/ws/
 damcilarmobilya.com
 danske.mail-verify-center.com
 darkforums.ru/Forum-Ransomware-as-a-service
@@ -686,6 +685,7 @@ elloryai.com
 elwqelwqele.duckdns.org
 emirates.mail-verify-center.com
 employeecapture.com
+empresariialklarmx.com
 empresasbifpe.sbs
 emqx.supbox.net
 en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
@@ -832,7 +832,6 @@ ganeny.site
 gartex.kavilxsec.online/login
 gate.mail-verify-center.com
 gateway.m2003.xyz
-gdnkdl.eu.cc/files/ahfayui.eu.cc.bin
 gdt.mail-verify-center.com
 gdtrvzk.cfd/trade/
 gearstechlow.blob.core.windows.net/authentication-defenderupdate/DefenderUpdate.msi
@@ -852,18 +851,10 @@ ggzh-google.com.cn
 gigarush.com/ftx
 github.com/Phantom-C2
 github.com/Thaeudt-11/t/raw/main/udt.bat
-github.com/appInstallercloud/docusigninstaller/releases/download/v9.0.6/Docusign.bat
-github.com/appcloudinstaller/Docusign/releases/download/v4.9.0/Docusign.bat
-github.com/dadrefugee-droid/docusign/releases/download/v3.9.9/Docusign.bat
-github.com/dadrefugee-droid/docusign/releases/download/v5.5.5/Docusign.bat
-github.com/datastorecloud/ellipal_clarity/releases/download/v2.2.2/Ellipal_transcript-Docusign.bat
 github.com/dotnet-runtime-libs/vcredist-packages/releases
 github.com/enidbetsy200058-hash/hyper/releases/download/v1.0.0/HYPERSBI2.exe
-github.com/kaskitdriod/Btcmag/releases/download/1.1/BitcoinMagazinePolicyBrief-Docusign.bat
-github.com/kaskitdriod/CS/releases/download/1.1/CoinSpot_TaxFile-Docusign.bat
 github.com/m1-ud1210/1/raw/main/udm.bat
 github.com/pd26-hub/dm/raw/main/PD.zip
-github.com/seanp5307-code/ned/releases/download/v1.0.0/Swanbitcoin_Compliance-Docusign.bat
 githublabs.com
 githubsecure.com
 gls-protect.pro
@@ -910,6 +901,7 @@ green-hill-f815.rinacampbell96-sippotrans-com-5f1628e8.workers.dev
 greyfeatherfarm.com
 grove-satin.com
 gskill.cfd
+gufitu.com
 guygufytjgyudtrd564646ghfdfrtsdr.cfolks.pl/wp-conte
 gxyrvmd.cfd/trade/
 h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com/7NOW.apk
@@ -1033,7 +1025,6 @@ ipfly.supbox.xyz
 iplaybundle.com
 irctc.mail-verify-center.com
 irsus.mail-verify-center.com
-is.gd/0YuHWH
 isg-hope.fr
 itau-cassino.com
 itau-snowy.vercel.app
@@ -1041,6 +1032,7 @@ itau.granometrics.io
 itau.mail-verify-center.com
 iwantesluts.win
 j7track.xyz
+jakeve.com
 japan-ja.gwingspassaic.com/landing_1.html
 japan.camwhoreslut.com/landing_2.html
 japan.gwingspassaic.com/landing_1.html
@@ -1063,6 +1055,7 @@ jp.videoyyy.com
 jpgviewsgst.com/login
 jpjp.gwingspassaic.com/landing_1.html
 jqchinatea.com
+jqzwex.com
 js-binance.cn
 js-static.world
 js-staticdelivery.com
@@ -1084,7 +1077,6 @@ kbc.mail-verify-center.com
 kcfntc.com
 kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
-kefu.n3ws.net/api/ws/
 keissgroup.com/files?C=M;O=D
 keplr.mail-verify-center.com
 key-release.sbs
@@ -1382,7 +1374,6 @@ myntra.mail-verify-center.com
 mypasskeyenroll.com
 n3b1a769bec.ygw6.cn
 n3ws.net
-n3ws.net/api/ws/
 n3ws.net/coretax/
 nab.mail-verify-center.com
 nailproxy.space
@@ -1421,6 +1412,7 @@ netflixfeitoaqui.com.br
 netflixgpt-sigma.vercel.app
 netflixmedia.com
 netflixsupport.help
+netflixvpn.asia
 netflixzap.com
 nevzerbaked.com
 new-netflix-eight.vercel.app
@@ -1586,7 +1578,6 @@ proxyadvenced.com
 psy.flise-mesteren.dk
 pt-relay.himatinoorcikiw.workers.dev
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
-pub-0f00789f1c724b34be97398aa1db8e64.r2.dev/ScreenConnect.ClientSetup.msi
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-4b98e0053fc04072acd20c5dacb111ad.r2.dev/Acrobat_installer.vbs
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/ScreenConnect.ClientSetup.msi
@@ -1658,6 +1649,7 @@ rnicrosoftonline-auth.com
 robbyxs.duckdns.org/login
 roblox.com.sy/users/5307849914/profile
 rodcdavis.com
+rojuso.com
 romulti.app
 roots.mail-verify-center.com
 rosamujzs7nmgesuhdijcky3rksc5f7y5mlq6p7nv6cinse432vex3yd.onion
@@ -1744,7 +1736,6 @@ seed1.xyzandthehomebois.com:7777
 seed2.xyzandthehomebois.com:7777
 seed3.xyzandthehomebois.com:7777
 selusogrowh.com
-semetioseptiembre202220222022.duckdns.org:3009
 seputaewisata.com
 server.chatgpt-breaf.com
 service-microsoft.info
@@ -1809,7 +1800,6 @@ slexr8000034dl3200.com
 smallboothnb.hpowdercoating.com
 smallyu.us.ci
 smbc-com-jp.ccwu.cc
-smbc-nuizq.ccwu.cc/b8c2dc5c/
 smbc-nuizq.ccwu.cc/notice
 smrj.mail-verify-center.com
 snake.hkg.bcebos.com/a3.bin
@@ -1833,6 +1823,7 @@ spotifycareerswebsite.com
 spotifypremium.sh
 spotifyzonepro-dl.fwh.is
 sqhd1kytsqd32h735vu02.site
+sqwas.shapelie.com
 ss-web.whatsappapk.org
 sso.ytcs076.cc
 sss.didinew6.com/api/vm-hit
@@ -1886,7 +1877,6 @@ syncm.eu.cc/Microsoft-account-locked-ja.html
 sys1.deb8.smoki.mk/login
 syzymt.com
 szd-psi.vercel.app/iMIS_Mobile_Verification_Approval_Issues_Details(.)iso
-t.me/Office_Log365_Bot
 t.yookme.cc
 t4-kraken.com
 taiyan8866jituan.com
@@ -1948,6 +1938,7 @@ truegamefishing.com
 truist.mail-verify-center.com
 trustwallet.com-user.cc
 trustwallet.mail-verify-center.com
+trx1.lol
 trx9527.eu.cc
 tspjt.com
 tthcsslread21.cc
@@ -1964,7 +1955,6 @@ ubs.mail-verify-center.com
 udupafoundation.com
 ujs.cx
 ukrineis.great-site.net
-ukrineis.great-site.net/uploads/Regarding_Ukraine_European_integration_intentions.zip
 ukropter-rebolatory-ua.site
 ulta.mail-verify-center.com
 ultimas-noticias.ambitionx.icu/forum/threads/t8bq0r5y/posts/p2wn7ef4/ATT222.pdf
@@ -2003,7 +1993,6 @@ vamosplas.skin/?gad_source=1&amp;gad_campaignid=24621692083&amp;gbraid=0AAAABFYo
 vanguard-lite-cdn.vg-a121530d.workers.dev
 vanguard.mail-verify-center.com
 velmontriq.net
-velorantis34.org
 velvetspire63112.vercel.app/anchorcalm817.msi
 verify.coinbase-invest.com
 verify.szmagnate.com
@@ -2133,6 +2122,7 @@ www.bj20.cn
 www.brightandswift.com
 www.cdn-gitserver.cc
 www.cdn-giuwin.net
+www.cdnjsver.com
 www.cdnjsver.com/dist/decoy-entry.html
 www.cdnjsver.com/dist/frame.html
 www.chbto.shhmdt.com
@@ -2218,7 +2208,6 @@ xauditor.tower369.com
 xcorp6y4jbk7jc6gfsczja7m5zts6p5or65davaiqq2rctmxdolzvhqd.onion
 xfofzq.url89.com
 xiaosanhao.eu.cc
-xiaxiazai.hkg.bcebos.com/kekehua/27.124.41.111.bin
 xifununozerarepine.online
 xituyou.com/shop/nafn
 xkpqr.net/notify/view/iseubo
@@ -2262,6 +2251,7 @@ zeta-facebook.blogspot.com
 zh-google-chrome.com
 zh.cnw-binance.com.cn
 zinsmehrmorketse.net
+zjxqav.com
 zoom.us-us05web-id2721.workers.dev/x.msi
 zoomcalls.live
 zoorm-lives.info/zoom.us/

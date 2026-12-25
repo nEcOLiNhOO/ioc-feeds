@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-25 14:54:39 UTC
-# Total: 809 URLs
+# Última atualização: 2026-12-25 20:40:23 UTC
+# Total: 821 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -84,9 +84,11 @@ api.rorun.org/v1/session
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app.probref.com
+app.qoamxa.cam
 app81-facebook.blogspot.com
 appleid-icloudmac.com
 appleid.icloudhelp.com
+applewallet.ddnss.de
 appweb-wetransfer-assurances.world
 aqua04.tattoo
 aramazon.yachts
@@ -103,6 +105,7 @@ avolut-google.sso-auth-login.net
 ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo
 b.000445.com
 b52vn.fun
+b5ido-8qg3j96fsd1.lol
 bankofamericatreasury.info
 basequill9.com
 bbvalues.uk
@@ -214,6 +217,7 @@ elwqelwqele.duckdns.org
 employeecapture.com
 emqx.supbox.net
 en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
+eng-starts-trezor-io.pages.dev/robots.txt/
 epicgenetics.com
 epicgtx.com
 esora.top
@@ -270,6 +274,7 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
+fedex.jobaid.shop/query
 fedexairline.shop
 fedexsv.com
 feedbuzzly.com
@@ -288,6 +293,7 @@ fsbrf.org/sal/
 ftp.jiancai008.com
 ftp.vietnam852.com
 fudcomcheck.art
+fvbonk.buzz
 g5k.xyz
 gamsterb.ink
 gerencia.bradesco-netempresa.digital
@@ -347,7 +353,9 @@ hunoenwf.com
 hunslfa.com
 i.189190.cfd
 i.jiancai008.com
+i.jiancai008.com/sys/iis.exe
 i.vietnam852.com
+i.zhzy999.net/sys/iis.exe
 ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
@@ -550,6 +558,7 @@ netflixsupport.help
 netflixzap.com
 new-netflix-eight.vercel.app
 nfhz6f2pl1izzr6.icu
+nhis.wuaze.com
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
 noreply-icloud.app
@@ -571,6 +580,7 @@ outlook-0ffice365.com
 outlook-notifications.com
 outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-ce86e8d0d81a
 outlookmails.de
+overlord.gobusiness.sbs
 overlord.milky1337.ru
 ovh.chatgptuser.cloud
 padmaelectricals.com
@@ -783,6 +793,7 @@ wocdj.com
 wodcass.com
 woohals.com
 wowowcow.dns.army/s
+wpsw666a.com
 wrat.in
 wruser.org
 wruser.org/sa1at/
@@ -798,6 +809,7 @@ www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
+x.trustx.cc/sys/iis.exe
 xifununozerarepine.online
 xr-amazon.com
 xyzandthehomebois.com
