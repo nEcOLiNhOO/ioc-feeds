@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-25 06:30:37 UTC
-# Total: 590 URLs
+# Última atualização: 2026-12-25 14:54:39 UTC
+# Total: 593 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -89,7 +89,6 @@ bradesco-conviteprincipal.com
 bradesco-principalconvite.world
 bradescoconviteblackclub.world
 bradescodigital-american.express
-bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 bridgertonvalley.com
 browse-login.info
@@ -112,6 +111,7 @@ cloudvault-app.com/api/upload
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-help.onrender.com
+coinbase-wallet-login.org
 coinbaseassets.com
 coinbaseguard.com
 coinbasehelpmgmt.com
@@ -242,6 +242,7 @@ googlemeets.live
 googleyahooaol.com
 grove-satin.com
 gskill.cfd
+help-ledger-live-login-wallet-suppo-two.vercel.app/ledger%20form/verify.html
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
 hesenexinvest.com
@@ -251,6 +252,7 @@ hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
+home.homezh-binance.com.cn
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -287,6 +289,7 @@ itau-snowy.vercel.app
 iwantesluts.win
 jiancai008.com
 jp.videoyyy.com
+js-binance.cn
 js-static.world
 js-staticdelivery.com
 justsendtext.xyz
@@ -359,6 +362,7 @@ metamasksdiohrome.gitbook.io/es
 mfgcschedule.com
 mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
 microsoft-online.gr
+microsoft.outlook-0ffice365.com
 microsoft.updata.net.cn
 microsoftjk.eu.org
 microsoftonlinesecurity.com
@@ -427,6 +431,7 @@ pcupdate.click
 pdcore01.com
 pir.rapidphonebuyer.co.uk
 play-amazon.site
+play-google.sk
 plume-compass.com
 politicsurvey.com
 portalpasskey.com
@@ -486,7 +491,6 @@ solidity-foundry-kit.surge.sh/.well-known/skills/tailwind-migration-guide/skill.
 spellmarketplace.club
 spotifycareerswebsite.com
 spotifypremium.sh
-spotifypremiummodapk.com.co
 sqhd1kytsqd32h735vu02.site
 start-faq-trezr.pages.dev/robots.txt
 static.docs-helper.top
@@ -562,7 +566,6 @@ websalat.top
 webshell.lol
 wellsfargo-finance.com
 wellsfargopayments.com
-whats-web-whatsapp.com
 whatsapp-dp-images.in
 whatsapp11-cnj.pages.dev
 whatsappai.co.il

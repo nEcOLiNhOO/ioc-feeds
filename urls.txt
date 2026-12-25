@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-25 06:30:37 UTC
-# Total: 808 URLs
+# Última atualização: 2026-12-25 14:54:39 UTC
+# Total: 809 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -86,6 +86,7 @@ app-whatsapp-hl.com
 app.probref.com
 app81-facebook.blogspot.com
 appleid-icloudmac.com
+appleid.icloudhelp.com
 appweb-wetransfer-assurances.world
 aqua04.tattoo
 aramazon.yachts
@@ -124,7 +125,6 @@ bradesco-conviteprincipal.com
 bradesco-principalconvite.world
 bradescoconviteblackclub.world
 bradescodigital-american.express
-bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 bridgertonvalley.com
 browse-login.info
@@ -141,7 +141,6 @@ cashapp-account-security-check.165-154-255-254.cpanel.site
 cazar.cc
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
-centre-google.com
 chatgpt-breaf.com
 chatgpt-vwas-us.com
 chatgpt.secure-inbox.com
@@ -155,6 +154,7 @@ cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-help.onrender.com
 coinbase-vault.onrender.com/register.html
+coinbase-wallet-login.org
 coinbase.am.in
 coinbase.securelinkvault.com
 coinbaseassets.com
@@ -251,7 +251,6 @@ facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
 facebook.com.securedacess.group.zsoon.eu
 facebook1019key.blogspot.com/?m=1
-facebookaccount.net
 facebookaccountsmanager.blogspot.com/?m=1
 facebookctf.vercel.app
 facebookfakelogin.blogspot.com
@@ -326,6 +325,7 @@ googleyahooaol.com
 grove-satin.com
 gskill.cfd
 hawkinsinc.microsoft-alerts.org
+help-ledger-live-login-wallet-suppo-two.vercel.app/ledger%20form/verify.html
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
 hesenexinvest.com
@@ -335,6 +335,8 @@ hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
+home.homezh-binance.com.cn
+homezh-binance.com.cn
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -589,6 +591,7 @@ pdcore01.com
 pir.rapidphonebuyer.co.uk
 platform-kraken.cc
 play-amazon.site
+play-google.sk
 playstore-google.click
 playstore-google.info
 plume-compass.com
@@ -669,7 +672,6 @@ speakfun.openanthropic.com
 spellmarketplace.club
 spotifycareerswebsite.com
 spotifypremium.sh
-spotifypremiummodapk.com.co
 spotifyzonepro-dl.fwh.is
 sqhd1kytsqd32h735vu02.site
 ss-web.whatsappapk.org
@@ -727,7 +729,6 @@ update-your-paypal.com.gruposuplidores.com
 update.microsofth.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
-us73zoom.us
 usdt.hotmail666.com
 userway-static.s3.amazonaws.com
 uspstamps.top
