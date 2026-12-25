@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-24 23:37:26 UTC
-# Total: 2299 URLs
+# Última atualização: 2026-12-25 06:30:37 UTC
+# Total: 2282 URLs
 02-facebook-login-page.vercel.app
 0602131.mactv10.xyz
 0691323-coinbase.com
@@ -37,6 +37,7 @@
 322n.cc
 3463.lol
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
+394394-coinbase.com
 3dforce.aiv.com.tw
 3dw.com.br/?gad_source=1&amp;gad_campaignid=24587882385&amp;gbraid=0AAAABFVgPPVdf7ElIJsZoBvDT7Nbu-tE3&amp;gclid=EAIaIQobChMInt_a3t_LmAMVdjIIBR3n2S5nEA
 3gi8r.sbs
@@ -96,7 +97,6 @@ abehraznia.com
 abloadies.com
 abloadies.com/n
 abod.freeboxos.fr
-accoun.gxqxjvi.cn/xse6o62tq1
 accoun.zifgnp.cn/1akiiinh0y
 accoun.zifgnp.cn/api/captcha/page?site_key=aeon&redirect=/1akiiinh0y
 account-g00gle-docsign-views.com
@@ -115,6 +115,8 @@ activatepasskey.com
 actuarylife.com
 add-tx2-kraken.com
 adeccohr-jobs.com
+adfgfad432.eu.cc
+adfgfad432z.eu.cc
 adidas.mail-verify-center.com
 admin.ayxpg.com
 admin.ayxpg.com/rce_loader.js
@@ -196,7 +198,6 @@ anguard.driveprotect.online
 anguard.driveprotect.online/updates/VanguardClient.jar
 aniv.dlnnbbz.cn/ap/signin
 aniv.dqtjvxa.cn/ap/signin
-anthropic-ipo.live
 antiaginbsgbank.com
 anz.mail-verify-center.com
 api-com.cfd
@@ -230,9 +231,9 @@ app.qoamxa.cam
 app.wap-bianance.cn
 app81-facebook.blogspot.com
 appave.co/login
-apple-account-check.com/app/As9qwqvKHH68eD9ngibLkb
 apple.621uou-kaiyun.cyou/OQlZJoLK/
 appleid-icloudmac.com
+appleid.icloudhelp.com
 applewallet.ddnss.de
 apprefreq.com
 appweb-wetransfer-assurances.world
@@ -338,7 +339,6 @@ binanceii.com
 binancezh.info
 bingx.mail-verify-center.com
 birchhillsresort.com
-biryanispeciald.com/main.html
 bit2me.mail-verify-center.com
 bitacoradealquimia.com
 bitcoinmagazinepolicy.com
@@ -396,7 +396,6 @@ bteyvwhukqa.a.pinggy.link/msi
 buggergame.onl
 buhdoc.com
 bukalapak.mail-verify-center.com
-bullinsurancea.com/main.html
 burntout.top/login
 buscarmi-icloud.app
 buywineonlinecanada.ca
@@ -412,7 +411,6 @@ c21.xhwlkj.icu
 cabinet-comptable-egin.fr
 camas-logiciels.fr
 camas.fr
-campaignbuildery.com/main.html
 camper.com
 campingenfrance.fr
 canada.com-microsoft-onedrive.ca
@@ -460,7 +458,6 @@ chidianfan.si
 chiefdemolition.com
 chinatax.mail-verify-center.com
 chk5549-20261214-11530.zip
-christmas-gift-card-6683c0.netlify.app
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ciagovform.ru
 ciarlty.com
@@ -472,6 +469,7 @@ cik08-cos.7moor-fs2.com/im/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/87e3218134713485
 cimb.mail-verify-center.com
 citizens.mail-verify-center.com
 citrusfor.icu/neodumpster/opd.html
+clarityws.org
 claudehr.anthropic-globals.com
 claudehr.anthropic-hub.com
 client.gob.rest
@@ -495,6 +493,7 @@ cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-help.onrender.com
 coinbase-vault.onrender.com/register.html
+coinbase-wallet-login.org
 coinbase.am.in
 coinbase.securelinkvault.com
 coinbaseassets.com
@@ -562,7 +561,6 @@ darkforums.ru/Forum-Ransomware-as-a-service
 darkforums.ru/Thread-New-Section-%E2%80%94-Ransomware-as-a-service
 darty.mail-verify-center.com
 dashboard.gsresponder.live
-datapointlane.site
 dav.shakras.org
 ddjbbu.cc
 ddnchecf36.cc/cdn/sync/traffic?r=e726
@@ -616,6 +614,7 @@ diablonet.sbs
 diablonet.space
 diablonet.xyz
 dico-tech.com
+digitaldegreu.com
 dineroalinstante.solicitarcreditoperu.sbs/web-credito/beneficio/
 dir-001-2.tail8621ed.ts.net
 discord.com/api/webhooks/1577497283006570606/6-F5SYVYp4KyWRy2rxbTKfZWmwj4xZdeb4b9hFFtK0B_XUGRuVySxladcd1gh5-1DJWE
@@ -664,7 +663,6 @@ dropboxpdf.com/Paspoort_M_Weijzig_uittreksel_handelsregister_08129259_8-10-2025_
 ds.qavrix.vip
 dtefbcee.buttonapebaby.com
 dtek.info
-dtvpp42hfuyb2.cloudfront.net
 dude-understand-oem-its.trycloudflare.com
 dv188.services
 dxsw.cc
@@ -697,7 +695,6 @@ employeecapture.com
 empresasbifpe.sbs
 emqx.supbox.net
 en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
-engagerockets.com/main.html
 engines.tools
 ensuvfcglbzdbrhzvzyj.supabase.co
 epicgenetics.com
@@ -752,6 +749,7 @@ facebook-six-delta.vercel.app
 facebook-theta.vercel.app
 facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
+facebook-work.pages.dev
 facebook.com.securedacess.group.zsoon.eu
 facebook1019key.blogspot.com/?m=1
 facebookaccount.net
@@ -809,6 +807,7 @@ flybuys.mail-verify-center.com
 fnamazon.com
 foley.secureappsettings.com
 footlocker.mail-verify-center.com
+for.get-main.link
 fort-google.live
 france-registre.com
 freeapzpshacks.com
@@ -819,14 +818,12 @@ frty.diablonet.sbs
 frty.diablonet.space
 frty2re7.diablo-net.top
 fruit9.wiki
-frulwqg.cfd/trade/
 fsbrf.org
 fsbrf.org/sal/
 ftp.jiancai008.com
 ftp.vietnam852.com
 fudcomcheck.art
 fugvksd.oss-cn-hongkong.aliyuncs.com/LocalOffice.zip
-funyme.com/prelanders/clickbox-gta
 fvbonk.buzz
 fwcms.mlvt.gov.kh/company/view/ministry/invoice?id=M7Vl4zbqgBreprOZqE
 g281.cc
@@ -865,7 +862,6 @@ github.com/dadrefugee-droid/docusign/releases/download/v5.5.5/Docusign.bat
 github.com/datastorecloud/ellipal_clarity/releases/download/v2.2.2/Ellipal_transcript-Docusign.bat
 github.com/dotnet-runtime-libs/vcredist-packages/releases
 github.com/enidbetsy200058-hash/hyper/releases/download/v1.0.0/HYPERSBI2.exe
-github.com/ihateapples/ariel-stealer
 github.com/kaskitdriod/Btcmag/releases/download/1.1/BitcoinMagazinePolicyBrief-Docusign.bat
 github.com/kaskitdriod/CS/releases/download/1.1/CoinSpot_TaxFile-Docusign.bat
 github.com/m1-ud1210/1/raw/main/udm.bat
@@ -917,7 +913,6 @@ green-hill-f815.rinacampbell96-sippotrans-com-5f1628e8.workers.dev
 greyfeatherfarm.com
 grove-satin.com
 gskill.cfd
-gthost.com
 guygufytjgyudtrd564646ghfdfrtsdr.cfolks.pl/wp-conte
 gxyrvmd.cfd/trade/
 h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com/7NOW.apk
@@ -931,6 +926,7 @@ hdfilm.wiki
 hdplay247.com
 healthtechfestival.com
 hello-skids.swdm.my.id
+help-ledger-live-login-wallet-suppo-two.vercel.app/ledger%20form/verify.html
 help-team.zendesk.com/attachments/token/087aNIuvCcG7uvtXHiO3fbGFL/?name=CFD_261211_762.pdf.7z
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
@@ -954,7 +950,9 @@ hm.mail-verify-center.com
 hnkjduy.zuomoing.com
 hnruosen.com/secure/access/rmkr
 home-suite-trezor-io.pages.dev/robots.txt/
+home.homezh-binance.com.cn
 home.syyxin.eu.org
+homezh-binance.com.cn
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -965,9 +963,7 @@ hsbc-sec.com
 hsbc.mail-verify-center.com
 hsbcukswift.net
 hsbcus.mail-verify-center.com
-hss-scripts.com
 htx.mail-verify-center.com
-human-checker.com
 hunkoufer.com
 hunoenwf.com
 hunslfa.com
@@ -1078,7 +1074,6 @@ jsyqjj.cc
 jszjissd.ph-whatsapp.com
 justeat.mail-verify-center.com
 justsendtext.xyz
-juyuankj99.com/main.html
 k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws/dai-ichi-life
 k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws/gift
 kagu.czss.com
@@ -1152,7 +1147,6 @@ lazarusc.cn
 lbank.mail-verify-center.com
 ld-me.cfd
 ld-me.sbs
-lead.sparrowwingmobi.com
 leadgg.com
 ledger.mail-verify-center.com
 ledgerlivehelpdesk.com
@@ -1170,12 +1164,12 @@ libgyjka.top
 lichamhomnay.edu.vn
 lifemerovia.com
 lifestylevaluepoint.info
+lin.europe.9.a.pinggy.click
 line-oa.duckdns.org/login
 link.m365cloud-microsoft.com
 linkedin-verificatio-oknf.bolt.host
 links.githubsecure.com
 linkt.mail-verify-center.com
-linuxpenguinst.com/main.html
 liquityv2.app
 listen-adware-dive-shipping.trycloudflare.com/login
 lite-relay.polished-lab.workers.dev
@@ -1322,6 +1316,7 @@ microsoft-virtualservers.com
 microsoft-vn.com
 microsoft-vpshosting.com
 microsoft-webteams.com
+microsoft.a.pinggy.link
 microsoft.enterprisesupportcenter.com/?k=pQTn2VZ
 microsoft.outlook-0ffice365.com
 microsoft.updata.net.cn
@@ -1405,9 +1400,6 @@ nbox48.dothome.co.kr
 ndqyglzx.b2b.trueland.net
 nec-reforms-cottage-norman.trycloudflare.com
 neda-facebook.blogspot.com
-nemesis-relay.coral-86-2.workers.dev/exfil
-nemesis-relay.infraestrutura-dab.workers.dev/nc.ps1
-neo.hoprly.com
 neodumpsters.sfo3.digitaloceanspaces.com/ScreenConnect.ClientSetup.msi
 net.zongkun.cc
 net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm
@@ -1427,13 +1419,9 @@ netflix6.com
 netflixa.shop
 netflixbymanoj.vercel.app
 netflixfeitoaqui.com.br
-netflixgcnaifeigon.pages.dev
-netflixgcpinpaisho.pages.dev
-netflixgcyonghuzhi.pages.dev
 netflixgpt-sigma.vercel.app
 netflixmedia.com
 netflixsupport.help
-netflixyuanchuangn.pages.dev
 netflixzap.com
 nevzerbaked.com
 new-netflix-eight.vercel.app
@@ -1446,6 +1434,7 @@ nexs.my/api/bridge/push
 nexs.my/api/client/
 nexs.my/api/client/cupdate
 nexs.my/p/6339afc8af3a15a7e12f315b8c8dcad6.bin
+nexs.my/p/e17c5dba47692cf07f1dc8649365f0be.bin
 nexs.my/p/ec15755ba29d2276bea041b695ecdf9f.bin
 nexs.my/p/ef8470ab068a4fc9aca1f67b968df965.bin
 nexs.my/p/fda29c2d0d9e988aeae5dc888df4909f.bin
@@ -1465,14 +1454,12 @@ noomihealthstore.com
 nordea.mail-verify-center.com
 nordstrom.mail-verify-center.com
 noreply-icloud.app
-novalinkra.xyz
 nt171.js333.me
 nta.mail-verify-center.com
 nts.mail-verify-center.com
 nubank.mail-verify-center.com
 numiszmaticom.com/P1.html
 nwrz0h.onlinewebshop.net
-nxlydz.com/Buk55dFWJe.gunma.jp
 nzsis.ru
 nzsiscontact.ru
 oasis.621vow-kaiyun.cyou/xpvlbDwy/
@@ -1567,6 +1554,7 @@ pisangagkawi.com
 pkdpa5q6gqpzcy2rm7resfizci0wyqsl.lambda-url.ap-northeast-1.on.aws/Myna
 platform-kraken.cc
 play-amazon.site
+play-google.sk
 playstore-google.click
 playstore-google.info
 plume-compass.com
@@ -1592,9 +1580,9 @@ premium-soldier-eur-paperback.trycloudflare.com
 preventivecompass.com
 prime-restitution.com/blog/
 prims-facturations.com
+private.api-connect.workers.dev
 privatel11ayer.com
 procore.so
-programovanit.com/main.html
 prostartfinancialconsulting.com
 protect47.org
 protrack.neeco.com
@@ -1633,7 +1621,6 @@ r2.supbox.net
 rabobank.mail-verify-center.com
 racetopprint.com
 raiffeisen.mail-verify-center.com
-rainbowlodges.com/main.html
 randomrandomicanseeyou.com
 rapiditltd.com/rd22m/gvbty.html
 rarer.top
@@ -1649,7 +1636,6 @@ receitafederal.mail-verify-center.com
 recover-paypal-p73809.com
 recovery.md
 recreate-instagrampage.vercel.app
-red.iwfdtu.cn/NmSWcgGq/
 redhouzsespace.com
 redirect-ee-com.ccwu.cc
 regionpost.com
@@ -1793,11 +1779,15 @@ shandongdongzhi.com
 shankerinternational.in/cgsi/index.html
 shares.prunepayment.com/doc/doc
 shein.mail-verify-center.com
-sherryprosser.com
 shidobaby.com
 shinhan.mail-verify-center.com
 shinko-print-th.co
 shoeshowmega.bigbullmarketing.com
+shop.aegaustralia.com.au
+shop.beefeaterbbq.com.au
+shop.electrolux.com.au
+shop.uniluxaccessories.com.au
+shop.westinghouse.com.au
 shop.ww6.icloudhelp.com
 shopee.mail-verify-center.com
 shopify.mail-verify-center.com
@@ -1874,14 +1864,12 @@ storageprofiler.com
 store-eu-par-6.gofile.io/download/direct/2cb7922d-7fbb-4579-9080-3d5f9e9c89a4/bazingaX.zip
 store-eu-par-8.gofile.io/download/direct/7827331b-0ae1-4675-99a6-1b9a3abd7e15/PL10-12-2026INV.vbs
 stpataoliet.com/P1.html
-strineofpeacec.com/main.html
 strunges.biz
 suarhprqy.com
 subwayman82.duckdns.org
 subwayman82.duckdns.org:8030
 sue-wellsfargo.com
 sugage.com
-sukabasdumihonda.com
 sumkbags.com
 summer.vpzfup.asia/NmSWcgGq/
 suncorp.mail-verify-center.com
@@ -1982,7 +1970,6 @@ tunishopia.tn
 turfchokehold.info
 turkish.mail-verify-center.com
 twitterkk.com
-tyhdfbvd.eu.cc
 u1kcb.0658.top
 uber.mail-verify-center.com
 ubereats.mail-verify-center.com
@@ -2090,7 +2077,6 @@ wecail.com/download/taxaudit-2026-12-17-13f55987-fec
 wecail.com/download/taxaudit-2026-12-17-c5d6476f-260
 wecail.com/download/taxledger-2026-12-17-7f4d1bd9-3f3
 wecail.com/download/taxreceipt-2026-12-17-52dd2aa2-385
-weiyongguang.com/special/RlxSAG
 wellsfargo-finance.com
 wellsfargobanking.app
 wellsfargopayments.com
@@ -2190,7 +2176,6 @@ www.longlake.com.au
 www.lu-userapi.live
 www.lzfzzs.com
 www.meiye168.com
-www.meraksoul.com/docv/Adobe_Installer.html
 www.milystatue.com
 www.ml680.com
 www.mobilecare.me
@@ -2264,10 +2249,8 @@ xyj121.com/vC35EKxDZ2.jp
 xyzandthehomebois.com
 xz367243872487487438.gettinginto.work
 xznxadieow.com
-y91edu.com/main.html
 yahoo888.xyz
 yamada.51aaa.net/login
-ybm4gfeuzt3n5megdnqa3wcr5i0blkyz.lambda-url.ap-northeast-3.on.aws/kuronekoyamato
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
 ynyihexinyong.com/qkjl/open.co.jp
