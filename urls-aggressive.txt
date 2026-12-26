@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-26 07:30:22 UTC
-# Total: 1931 URLs
+# Última atualização: 2026-12-26 14:59:35 UTC
+# Total: 1905 URLs
 02-facebook-login-page.vercel.app
 0602131.mactv10.xyz
 0691323-coinbase.com
@@ -19,7 +19,6 @@
 12-25.zip
 136imail.com
 13d.pw
-19349144-coinbase.com
 1egrbt.com
 1f46k.sbs
 1rpc.io/matic
@@ -34,7 +33,6 @@
 2x1.xyz
 32.microsofth.com
 322n.cc
-3463.lol
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3dforce.aiv.com.tw
 3dw.com.br/?gad_source=1&amp;gad_campaignid=24587882385&amp;gbraid=0AAAABFVgPPVdf7ElIJsZoBvDT7Nbu-tE3&amp;gclid=EAIaIQobChMInt_a3t_LmAMVdjIIBR3n2S5nEA
@@ -198,8 +196,6 @@ api.destcry.lat/api/client-json
 api.destcry.lat/xc
 api.destcry.lat/xz
 api.e-tax-nta-go.live
-api.evora.cx
-api.evora.lol
 api.failproxy.space
 api.globalgamingplatform.com
 api.hotmail666.com
@@ -208,7 +204,6 @@ api.malinoisec.com
 api.nailproxy.space
 api.nvalt-manager.com
 api.rorun.org/v1/session
-api.santeci.com
 api.telegram.org/bot8964982616:AAFdDNGsdH6-dD5t473iR21B5FkEotwH2Wo/sendMessage
 api.telegram.org/bot9017977822:AAFTBxTZSyjHRYoIpdYWk5ZD4HWIYOXHFE4/sendMessage
 api.zfighterhub.com
@@ -254,7 +249,9 @@ artex.rob3rto.duckdns.org/login
 artex.secure.baseella.com/login
 artex.us.cc/login
 artex.zollo.net
+artexchecker.asia
 artexchecker.asia/login
+artexko.com
 artexko.com/login
 asajg.com/gateway/vVGRyw
 aschei-international-th.co
@@ -267,7 +264,6 @@ assets.8331202-coinbase.com
 att-mail-108282.square.site
 attainhealtha.com
 au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion
-aurelio-store.cfd
 authaccess-control.com
 authmail8781.net
 auto.c3pool.org
@@ -473,13 +469,11 @@ ddnchecf36.cc/p?t=290e7fc5f05b917019b1aad54aea7641_32d01d29cfc2ac207c29027d2f798
 ddnchecf36.cc/p?t=45960e41a21e6b260d51250284d053b9_2b5e325b17761c759e1865c2405b62aaa02c59dc
 ddnchecf36.cc/p?t=83da129a854b27a3ddabc519146e8563_8ad21f3812319d061c7d926c8a13b58ac2443b54
 de-paypal-sec.com
-de.vpn-magren.digital
 dearskyyler.com/%E8%AB%8B%E6%B1%82%E6%9B%B8%E7%A2%BA%E8%AA%8D.zip
 debt-concern.com
 deck-luck.com
 deep-seek-welcome.kozow.com
 deep-seek-welcome.kozow.com:8001/login
-defegggeg.com
 defenderupdatefixer.org
 defenderupdatefixer.org/c2
 delivery-js-static.com
@@ -522,8 +516,6 @@ dl.pdnx.fr
 dng.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe
 dnow.top
 dns.termius.net
-docs-drive-share.cfd
-docs-drive-view.cfd
 docs-ledgrr-eng.square.site
 docs.chenghuan.com
 docsignsportal-viewer.com
@@ -592,8 +584,6 @@ espacolivestetica.com.br
 estudioballester.com
 eu-facebook.blogspot.com
 events.teams.microsoft.com/event/ae028d35-c08c-4982-b48d-5c0e64e67318@29d913d7-7224-4354-9878-4ba22fe76929
-evora.cx
-evora.lol
 ex0tqccmfg2qwv8.icu
 exauxtv.eu.cc
 exphoriajames.com:3333/3334
@@ -833,6 +823,7 @@ hunkoufer.com
 hunoenwf.com
 hunslfa.com
 hx.winkbos.top/hx
+hzzdqc.com
 i.189190.cfd
 i.jiancai008.com
 i.jiancai008.com/sys/iis.exe
@@ -903,7 +894,6 @@ japangov.japanese.biz.id/landing.html
 japiradop.ink
 jardinmarket.fr
 javediqbal788.nayatel.net
-jersyasonji.com
 jfrszvm.cfd/auth/
 jiancai008.com
 jinankaitai.com
@@ -938,8 +928,6 @@ keissgroup.com/files?C=M;O=D
 key-release.sbs
 kidscollage128.live
 kiingxross.com
-kilkiksdeda.com
-kit.zip
 kjnhhh.fthbkj.cn
 kkjhdasld.com/download/srgjtfhyrjp
 kkyc-jp.co/FpttLZbB/PO-DE2622042342.js
@@ -994,7 +982,6 @@ lifestylevaluepoint.info
 lin.europe.9.a.pinggy.click
 line-oa.duckdns.org/login
 link.m365cloud-microsoft.com
-linkedin-verificatio-oknf.bolt.host
 links.githubsecure.com
 liquityv2.app
 lite-relay.polished-lab.workers.dev
@@ -1002,13 +989,11 @@ lite.driveprotect.online
 lite.driveprotect.online/updates
 litlesun.com
 liveghotbfg.top
-livemeet-pro.cfd
 lizzieluciana.com/yBQLhGe3gA.or.jp
 lk7fq.dzjiuxu.com
 lloydsbank-passkeys.com
 lmomimro.barclaysea.com
 lnpoct.ba9kgc.icu/i/5gn1t/oferta/7360897148817664
-lnternacionalhome.online
 loanfairfield.com
 localauthoritymethod.com/wp-includes/ID3/mailboxmt/
 location.pansy.pw
@@ -1038,7 +1023,6 @@ lrzbmsk.cfd/auth/
 ltikes-e.jnzxgg.com/login-e.php
 ltikes-e.jnzxgg.com/verify.php?next=%2Flogin-e.php
 lubodomdlya.com
-lunexx.live
 lunnar.icu
 luxurygoodweb.com
 lvdgksb.cfd/auth/
@@ -1083,7 +1067,6 @@ matrixpathbase.com
 maximize-advertisers-lamp-along.trycloudflare.com
 mb-facebook.blogspot.com
 mdd9.cc
-me.evora.cx
 medvyplaty.com
 meet-google.xyz
 meet-googlee46347975696.pages.dev
@@ -1331,7 +1314,6 @@ playstore-google.info
 pncpinaclehelpdesk.com
 pointreader-pdf.online
 politicsurvey.com
-portaal-stpmex.icu/speii/login/
 portal-apps1.mywire.org
 portal-apps1.mywire.org//1.exe
 portal-apps1.mywire.org/1.exe
@@ -1455,7 +1437,6 @@ salat.cn
 salator.es
 salator.ru
 samplel-ks6yxvur5-instagramm.vercel.app
-santeci.com
 saque-instagram.com
 satdevinfo.org
 sberbank.wtf/login
@@ -1537,8 +1518,6 @@ skegeegurll.wixstudio.io/jrreuuiiuruiru
 skjgquhjla.cn
 skytiles.net
 slankom.com
-slexr8000034dl2.com:8009
-slexr8000034dl3200.com
 smallboothnb.hpowdercoating.com
 smallyu.us.ci
 smbc-com-jp.ccwu.cc
@@ -1695,7 +1674,6 @@ vamosplas.skin/?gad_source=1&amp;gad_campaignid=24621692083&amp;gbraid=0AAAABFYo
 vanguard-lite-cdn.vg-a121530d.workers.dev
 velmontriq.net
 verify.coinbase-invest.com
-verify.windows-upgrade.app/api/v1/pods
 version.ydns.eu
 versionupdate.site
 viasmonline.com
@@ -1712,7 +1690,6 @@ vkywndhumm.al0yoga.com
 vma75-ckyvdz1.rotexweer-riseup-net-5-ffe3-eb2923.workers.dev
 vnwcou4.top
 vonuti.com
-vpn-magren.digital
 vpn.estore.ua/owa/auth/logon.aspx?url=https%3a%2f%2fvpn.estore.ua%2fowa%2f&reason=0
 vsdhjjt.club
 vstecsai.com.my
@@ -1768,7 +1745,6 @@ wirasec.devopsec.online
 wise-transfer.com
 withpasskey.com
 wkxppshj-qx.global.ssl.fastly.net
-wnnnsaadevopdds.com
 wo-dzwdozw.rest
 wocdj.com
 wodcass.com
@@ -1778,7 +1754,6 @@ wpsw666a.com
 wrat.in
 wruser.org
 wruser.org/sa1at/
-ws.evora.lol
 wuvtl.com
 wvd.microsofth.com
 ww.4551495684540239975514956845402399.djdhd.cn
@@ -1892,7 +1867,6 @@ xmxdh.com
 xn--2hv4tb725chty8us.pdf.zip
 xn--2hv5t20kmpurrp.pdf.zip
 xn--grianasesoria-kkb.com
-xn--megasoftcomputaci-wyb.shop/?gad_source=1&amp;gad_campaignid=24587968742&amp;gbraid=0AAAABFUWlC2zpBEbkfdhpoPl3pu6fXxA-&amp
 xn--rovq1j9s5a.zip
 xncdvoghwing.mygamesonline.org
 xr-amazon.com

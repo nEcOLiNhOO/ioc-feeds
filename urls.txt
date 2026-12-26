@@ -2,13 +2,12 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-26 07:30:22 UTC
-# Total: 797 URLs
+# Última atualização: 2026-12-26 14:59:35 UTC
+# Total: 800 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
 13d.pw
-19349144-coinbase.com
 1f46k.sbs
 1rpc.io/matic
 2x1.xyz
@@ -37,6 +36,7 @@ account-g00gle-docsign-views.com
 accounts-co-uk.openai.supertest.icu
 accounts-com-ua.openai.supertest.icu
 accounts-de.openai.supertest.icu
+accounts-google.site
 accounts.binanceuz.co/ru/login/password
 accounts.google.co.uk.openai.supertest.icu
 accounts.google.co.uk.openai.test198.icu
@@ -217,6 +217,7 @@ eng-starts-trezor-io.pages.dev/robots.txt/
 epicgenetics.com
 epicgtx.com
 esora.top
+estudioballester.com
 eu-facebook.blogspot.com
 facebook--br.blogspot.com/?m=1
 facebook-2-0-dun.vercel.app
@@ -549,6 +550,7 @@ node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a5
 noreply-icloud.app
 nzsis.ru
 nzsiscontact.ru
+o.outlook-0ffice365.com
 oauth-accounts-google.arbisoft.pk
 oddtoysstore.com
 office365.internal-alerts.com/i/d5b9af0d256f14c03ab8396a78d3687bf
@@ -667,6 +669,7 @@ spotifycareerswebsite.com
 spotifypremium.sh
 spotifyzonepro-dl.fwh.is
 sqhd1kytsqd32h735vu02.site
+sqwas.shapelie.com
 ss-web.whatsappapk.org
 start-faq-trezr.pages.dev/robots.txt
 static.docs-helper.top

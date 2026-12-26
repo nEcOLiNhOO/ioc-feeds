@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-26 07:30:22 UTC
-# Total: 589 URLs
+# Última atualização: 2026-12-26 14:59:35 UTC
+# Total: 594 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -35,6 +35,7 @@ account-g00gle-docsign-views.com
 accounts-co-uk.openai.supertest.icu
 accounts-com-ua.openai.supertest.icu
 accounts-de.openai.supertest.icu
+accounts-google.site
 accounts.binanceuz.co/ru/login/password
 accounts.google.co.uk.openai.supertest.icu
 accounts.google.co.uk.openai.test198.icu
@@ -164,6 +165,7 @@ eng-starts-trezor-io.pages.dev/robots.txt/
 epicgenetics.com
 epicgtx.com
 esora.top
+estudioballester.com
 eu-facebook.blogspot.com
 facebook--br.blogspot.com/?m=1
 facebook-5645464.blogspot.com/?m=1
@@ -376,6 +378,7 @@ mooner.icu
 moonstream-instagram-com.vercel.app
 morkovka.cn
 msi.swadeshcomputer.com
+mta-sts.google-alerter.com
 multirbx.at
 multiroblox.cc
 multiroblox.cc/multiroblox.zip
@@ -418,6 +421,7 @@ onedrive-microsoft.1lets3.com/?rid=SVSWeZn
 ooe.myserver.com.bd
 openseadeals.shop
 opoad.com
+outlook-0ffice365.com
 outlookmails.de
 overlord.gobusiness.sbs
 overlord.milky1337.ru
@@ -491,6 +495,7 @@ spellmarketplace.club
 spotifycareerswebsite.com
 spotifypremium.sh
 sqhd1kytsqd32h735vu02.site
+sqwas.shapelie.com
 start-faq-trezr.pages.dev/robots.txt
 static.docs-helper.top
 steamcommunity.ing
