@@ -1,17 +1,17 @@
 {
-  "gerado_em": "2026-12-26 01:22:02 UTC",
+  "gerado_em": "2026-12-26 07:28:25 UTC",
   "nivel_por_omissao": "balanced",
-  "total": 4512,
+  "total": 4530,
   "sources_ok": 6,
   "sources_total": 7,
   "required_failed": [],
   "funil": {
-    "ipsum_ips_publicos": 149931,
-    "trusted": 294,
-    "evidencia_total_uniao_dos_niveis": 14168,
-    "removidos_por_exclusao": 5686,
-    "removidos_por_ptr": 15,
-    "apos_exclusao": 8467
+    "ipsum_ips_publicos": 152564,
+    "trusted": 296,
+    "evidencia_total_uniao_dos_niveis": 15038,
+    "removidos_por_exclusao": 5773,
+    "removidos_por_ptr": 12,
+    "apos_exclusao": 9253
   },
   "niveis": {
     "strict": {
@@ -21,51 +21,51 @@
         {
           "ipsum_min": 6,
           "fresh_min": 0,
-          "ips": 1421
+          "ips": 1335
         },
         {
           "ipsum_min": 5,
           "fresh_min": 1,
-          "ips": 2470
+          "ips": 2265
         },
         {
           "ipsum_min": 3,
           "fresh_min": 2,
-          "ips": 1537
+          "ips": 1618
         }
       ],
       "persistencia": {
         "modo": "ativa-full",
         "execucoes_minimas": 3,
         "tolerancia_horas": 6.0,
-        "retidos_1a_vez": 70
+        "retidos_1a_vez": 500
       },
-      "qualificados": 3990,
-      "benignos_antes_da_exclusao": 1517,
-      "taxa_benignos_pre_exclusao_pct": 38.0,
+      "qualificados": 3834,
+      "benignos_antes_da_exclusao": 1504,
+      "taxa_benignos_pre_exclusao_pct": 39.2,
       "removidos_por_ptr": 4,
-      "apos_exclusao": 2469,
-      "elegiveis": 2437,
-      "em_tolerancia": 38,
-      "em_cooldown": 441,
-      "evidencia_anterior": 2466,
+      "apos_exclusao": 2326,
+      "elegiveis": 2313,
+      "em_tolerancia": 0,
+      "em_cooldown": 715,
+      "evidencia_anterior": 2469,
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
-      "total": 2405,
-      "confirmados": 1524,
-      "confirmados_pct": 63.4,
+      "total": 1813,
+      "confirmados": 1486,
+      "confirmados_pct": 82.0,
       "rotacao": {
-        "adicionados": 225,
-        "removidos": 30
+        "adicionados": 34,
+        "removidos": 626
       },
       "remocoes_por_motivo": {
-        "expirou": 30
+        "expirou": 626
       },
       "tempo_de_vida_h": {
-        "media_atuais": 191.7,
-        "media_removidos": 64.3,
-        "removidos_total": 8416
+        "media_atuais": 246.8,
+        "media_removidos": 63.0,
+        "removidos_total": 9042
       }
     },
     "balanced": {
@@ -75,51 +75,53 @@
         {
           "ipsum_min": 6,
           "fresh_min": 0,
-          "ips": 1421
+          "ips": 1335
         },
         {
           "ipsum_min": 4,
           "fresh_min": 1,
-          "ips": 6197
+          "ips": 6458
         },
         {
           "ipsum_min": 3,
           "fresh_min": 2,
-          "ips": 1537
+          "ips": 1618
         }
       ],
       "persistencia": {
         "modo": "ativa-lite",
         "execucoes_minimas": 2,
         "tolerancia_horas": 12.0,
-        "retidos_1a_vez": 22
+        "retidos_1a_vez": 839
       },
-      "qualificados": 7122,
-      "benignos_antes_da_exclusao": 2713,
-      "taxa_benignos_pre_exclusao_pct": 38.1,
+      "qualificados": 7340,
+      "benignos_antes_da_exclusao": 2839,
+      "taxa_benignos_pre_exclusao_pct": 38.7,
       "removidos_por_ptr": 8,
-      "apos_exclusao": 4401,
-      "elegiveis": 4356,
-      "em_tolerancia": 174,
-      "em_cooldown": 1934,
-      "evidencia_anterior": 4380,
+      "apos_exclusao": 4493,
+      "elegiveis": 4080,
+      "em_tolerancia": 1287,
+      "em_cooldown": 1618,
+      "evidencia_anterior": 4401,
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
-      "total": 4512,
-      "confirmados": 1573,
-      "confirmados_pct": 34.9,
+      "total": 4530,
+      "confirmados": 1635,
+      "confirmados_pct": 36.1,
       "rotacao": {
-        "adicionados": 70,
-        "removidos": 0
+        "adicionados": 100,
+        "removidos": 82
       },
-      "remocoes_por_motivo": {},
+      "remocoes_por_motivo": {
+        "expirou": 82
+      },
       "tempo_de_vida_h": {
-        "media_atuais": 172.5,
+        "media_atuais": 176.7,
         "media_removidos": 63.4,
-        "removidos_total": 22889
+        "removidos_total": 22971
       },
-      "herdados_de_nivel_mais_estrito": 4
+      "herdados_de_nivel_mais_estrito": 2
     },
     "aggressive": {
       "ficheiro": "ips-aggressive.txt",
@@ -128,17 +130,17 @@
         {
           "ipsum_min": 5,
           "fresh_min": 0,
-          "ips": 3906
+          "ips": 3649
         },
         {
           "ipsum_min": 3,
           "fresh_min": 1,
-          "ips": 12488
+          "ips": 13452
         },
         {
           "ipsum_min": 2,
           "fresh_min": 2,
-          "ips": 1732
+          "ips": 1764
         }
       ],
       "persistencia": {
@@ -147,39 +149,41 @@
         "tolerancia_horas": 12.0,
         "retidos_1a_vez": 0
       },
-      "qualificados": 14168,
-      "benignos_antes_da_exclusao": 5686,
-      "taxa_benignos_pre_exclusao_pct": 40.1,
-      "removidos_por_ptr": 15,
-      "apos_exclusao": 8467,
-      "elegiveis": 8256,
-      "em_tolerancia": 616,
-      "em_cooldown": 2794,
-      "evidencia_anterior": 8521,
+      "qualificados": 15038,
+      "benignos_antes_da_exclusao": 5773,
+      "taxa_benignos_pre_exclusao_pct": 38.4,
+      "removidos_por_ptr": 12,
+      "apos_exclusao": 9253,
+      "elegiveis": 8842,
+      "em_tolerancia": 1241,
+      "em_cooldown": 2284,
+      "evidencia_anterior": 8467,
       "manual": 0,
       "removidos_por_allowlist": 0,
       "removidos_por_falso_positivo": 0,
-      "total": 8880,
-      "confirmados": 1750,
-      "confirmados_pct": 19.7,
+      "total": 10087,
+      "confirmados": 1780,
+      "confirmados_pct": 17.7,
       "rotacao": {
-        "adicionados": 50,
-        "removidos": 0
+        "adicionados": 1492,
+        "removidos": 285
       },
-      "remocoes_por_motivo": {},
+      "remocoes_por_motivo": {
+        "expirou": 285
+      },
       "tempo_de_vida_h": {
-        "media_atuais": 190.4,
+        "media_atuais": 170.9,
         "media_removidos": 78.4,
-        "removidos_total": 38576
+        "removidos_total": 38861
       },
-      "herdados_de_nivel_mais_estrito": 8
+      "herdados_de_nivel_mais_estrito": 4
     }
   },
   "falsos_positivos": {
     "entradas_no_ficheiro": 0,
     "remocoes_por_motivo": {
       "24h": {
-        "expirou": 5000
+        "expirou": 4629
       },
       "7d": {
         "expirou": 5000
@@ -189,233 +193,1253 @@
   "remocoes_desta_execucao": [
     {
       "nivel": "strict",
-      "ip": "4.221.162.168",
+      "ip": "35.210.152.233",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 406.6
+      "horas_listado": 520.3
     },
     {
       "nivel": "strict",
-      "ip": "2.57.122.190",
+      "ip": "35.210.244.26",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 329.1
+      "horas_listado": 520.3
     },
     {
       "nivel": "strict",
-      "ip": "77.239.124.32",
+      "ip": "80.94.92.142",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 313.1
+      "horas_listado": 520.3
     },
     {
       "nivel": "strict",
-      "ip": "77.239.124.224",
+      "ip": "35.210.139.247",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 266.4
+      "horas_listado": 489.1
     },
     {
       "nivel": "strict",
-      "ip": "103.243.25.44",
+      "ip": "165.154.147.69",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 202.2
+      "horas_listado": 489.1
     },
     {
       "nivel": "strict",
-      "ip": "179.176.210.17",
+      "ip": "77.239.124.77",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 201.4
+      "horas_listado": 465.5
     },
     {
       "nivel": "strict",
-      "ip": "202.46.28.140",
+      "ip": "202.145.0.61",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 201.4
+      "horas_listado": 465.5
     },
     {
       "nivel": "strict",
-      "ip": "77.239.124.209",
+      "ip": "50.6.204.157",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 197.6
+      "horas_listado": 434.3
     },
     {
       "nivel": "strict",
-      "ip": "104.234.112.250",
+      "ip": "87.106.87.87",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 155.0
+      "horas_listado": 434.3
     },
     {
       "nivel": "strict",
-      "ip": "202.46.28.142",
+      "ip": "115.178.75.242",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 95.7
+      "horas_listado": 434.3
     },
     {
       "nivel": "strict",
-      "ip": "51.161.148.163",
+      "ip": "119.156.28.157",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 75.2
+      "horas_listado": 434.3
     },
     {
       "nivel": "strict",
-      "ip": "77.239.124.36",
+      "ip": "124.155.125.131",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 55.4
+      "horas_listado": 434.3
     },
     {
       "nivel": "strict",
-      "ip": "139.185.55.154",
+      "ip": "125.138.175.113",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 55.4
+      "horas_listado": 434.3
     },
     {
       "nivel": "strict",
-      "ip": "45.175.67.2",
+      "ip": "154.83.196.237",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 50.1
+      "horas_listado": 434.3
     },
     {
       "nivel": "strict",
-      "ip": "39.171.252.186",
+      "ip": "50.6.207.146",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 45.9
+      "horas_listado": 412.7
     },
     {
       "nivel": "strict",
-      "ip": "43.130.234.201",
+      "ip": "83.168.110.192",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 45.9
+      "horas_listado": 412.7
     },
     {
       "nivel": "strict",
-      "ip": "112.28.234.158",
+      "ip": "110.166.67.189",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 45.9
+      "horas_listado": 412.7
     },
     {
       "nivel": "strict",
-      "ip": "175.45.204.121",
+      "ip": "181.10.138.162",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 37.7
+      "horas_listado": 412.7
     },
     {
       "nivel": "strict",
-      "ip": "218.201.12.226",
+      "ip": "182.156.1.170",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 37.7
+      "horas_listado": 412.7
     },
     {
       "nivel": "strict",
-      "ip": "2.57.122.184",
+      "ip": "202.1.27.61",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 30.4
+      "horas_listado": 412.7
     },
     {
       "nivel": "strict",
-      "ip": "43.153.144.107",
+      "ip": "185.194.205.32",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 30.4
+      "horas_listado": 405.2
     },
     {
       "nivel": "strict",
-      "ip": "58.20.201.4",
+      "ip": "77.239.124.130",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 30.4
+      "horas_listado": 400.6
     },
     {
       "nivel": "strict",
-      "ip": "101.36.118.148",
+      "ip": "77.239.124.68",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 30.4
+      "horas_listado": 335.2
     },
     {
       "nivel": "strict",
-      "ip": "116.110.144.34",
+      "ip": "77.239.124.39",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 30.4
+      "horas_listado": 319.2
     },
     {
       "nivel": "strict",
-      "ip": "167.172.174.213",
+      "ip": "77.239.124.40",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 30.4
+      "horas_listado": 319.2
     },
     {
       "nivel": "strict",
-      "ip": "192.155.80.148",
+      "ip": "35.210.99.13",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 30.4
+      "horas_listado": 228.5
     },
     {
       "nivel": "strict",
-      "ip": "200.96.115.70",
+      "ip": "94.254.25.158",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 30.4
+      "horas_listado": 222.5
     },
     {
       "nivel": "strict",
-      "ip": "35.206.150.182",
+      "ip": "37.221.92.63",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 25.7
+      "horas_listado": 216.1
     },
     {
       "nivel": "strict",
-      "ip": "35.210.33.61",
+      "ip": "2.58.56.199",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 18.9
+      "horas_listado": 207.5
     },
     {
       "nivel": "strict",
-      "ip": "165.227.204.236",
+      "ip": "45.148.10.80",
       "motivo": "expirou:sem-evidencia-6h",
-      "horas_listado": 18.9
+      "horas_listado": 207.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "103.170.215.118",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 207.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "93.123.109.101",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 177.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "118.27.17.76",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 177.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "190.202.89.69",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 162.8
+    },
+    {
+      "nivel": "strict",
+      "ip": "124.43.4.17",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 153.1
+    },
+    {
+      "nivel": "strict",
+      "ip": "128.1.32.150",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 153.1
+    },
+    {
+      "nivel": "strict",
+      "ip": "193.47.62.32",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 132.8
+    },
+    {
+      "nivel": "strict",
+      "ip": "85.93.45.33",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 128.9
+    },
+    {
+      "nivel": "strict",
+      "ip": "203.55.131.4",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 128.9
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.237.238",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 108.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "45.194.92.23",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 108.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "64.226.82.112",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 108.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "64.226.120.54",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 108.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "121.131.220.169",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 108.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "134.209.235.243",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 108.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "161.35.207.200",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 108.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "165.22.80.35",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 108.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "165.22.94.198",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 108.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "165.227.173.100",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 108.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "122.170.99.195",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 94.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "172.200.195.165",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 94.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "179.83.134.101",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 94.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "201.86.42.211",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 94.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "43.161.196.76",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 86.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "85.155.15.202",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 86.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "27.0.135.6",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 81.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.98.27",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 81.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "91.92.40.74",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 81.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "113.31.115.157",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 81.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "178.49.109.109",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 81.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "203.192.247.84",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 81.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "211.247.127.250",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 81.3
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.172.21",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 76.9
+    },
+    {
+      "nivel": "strict",
+      "ip": "118.196.68.35",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 76.9
+    },
+    {
+      "nivel": "strict",
+      "ip": "200.149.51.6",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 76.9
+    },
+    {
+      "nivel": "strict",
+      "ip": "205.185.126.219",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 76.9
+    },
+    {
+      "nivel": "strict",
+      "ip": "43.133.94.34",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 69.0
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.18.237",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.216.137",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "36.255.97.220",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "45.191.4.252",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "46.101.126.107",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "50.121.186.125",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "60.32.185.106",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "62.60.130.57",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "62.183.82.70",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "66.42.233.26",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "80.68.91.94",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "80.87.134.99",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "83.233.255.240",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "84.209.92.99",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "89.27.164.183",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "91.185.75.244",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "94.26.106.240",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "95.155.226.6",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "98.26.13.10",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "103.68.52.210",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "103.200.36.12",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "120.29.140.140",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "120.238.175.245",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "141.98.9.115",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "150.109.82.243",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "157.66.49.124",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "164.92.255.178",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "165.245.187.166",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "167.99.147.11",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "170.106.107.171",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "177.95.0.8",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "178.178.222.47",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "181.52.113.102",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "185.181.254.190",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "186.238.210.226",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "186.239.41.102",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "191.210.73.33",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "195.24.215.70",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "196.189.124.229",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "200.159.0.218",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "200.165.70.141",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "201.28.234.10",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "201.28.237.90",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "201.86.46.145",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "206.81.26.231",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "218.15.224.102",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "222.84.242.164",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 61.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "14.118.169.129",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "32.200.96.24",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.206.146.145",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.33.79",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.54.75",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.65.179",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.87.26",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.156.191",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.200.154",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "52.207.254.80",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "59.5.166.198",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "71.6.134.231",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "122.170.97.94",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "122.170.100.253",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "175.192.78.45",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "177.159.150.111",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "186.17.145.124",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "209.38.246.217",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "221.160.168.89",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 56.2
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.108.150",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 52.0
+    },
+    {
+      "nivel": "strict",
+      "ip": "85.155.15.191",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 52.0
+    },
+    {
+      "nivel": "strict",
+      "ip": "129.121.141.205",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 52.0
+    },
+    {
+      "nivel": "strict",
+      "ip": "149.245.193.231",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 52.0
+    },
+    {
+      "nivel": "strict",
+      "ip": "170.64.134.120",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 52.0
+    },
+    {
+      "nivel": "strict",
+      "ip": "184.72.69.204",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 52.0
+    },
+    {
+      "nivel": "strict",
+      "ip": "20.51.233.64",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 43.8
+    },
+    {
+      "nivel": "strict",
+      "ip": "89.39.66.236",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 43.8
+    },
+    {
+      "nivel": "strict",
+      "ip": "91.236.116.50",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 43.8
+    },
+    {
+      "nivel": "strict",
+      "ip": "114.80.110.123",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 43.8
+    },
+    {
+      "nivel": "strict",
+      "ip": "160.250.114.31",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 43.8
+    },
+    {
+      "nivel": "strict",
+      "ip": "1.235.192.131",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "20.102.86.1",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "24.164.32.22",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "27.32.110.54",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.206.183.112",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.206.191.67",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "35.210.225.233",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "36.34.5.4",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "37.53.125.93",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "41.173.219.45",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "43.166.242.149",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "45.138.12.15",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "46.73.171.202",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "51.136.116.29",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "58.242.64.246",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "61.141.69.10",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "62.48.210.30",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "64.89.163.218",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "70.89.116.5",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "71.56.166.113",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "71.204.14.84",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "80.87.206.87",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "83.209.249.190",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "83.209.250.100",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "101.13.2.176",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "101.13.4.119",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "103.44.14.22",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "103.109.13.50",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "103.176.160.146",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "108.188.115.55",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "111.35.36.48",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "111.70.3.106",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "111.70.29.151",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "112.26.30.212",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "114.104.153.51",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "116.88.50.194",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "116.141.36.241",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "118.113.164.137",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "119.56.251.123",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "120.234.232.184",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "124.156.119.92",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "149.245.193.49",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "152.32.234.184",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "159.89.42.28",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "165.245.214.194",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "169.211.232.182",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "175.100.107.238",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "175.198.18.3",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "177.61.187.106",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "177.67.100.154",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "178.178.194.151",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "179.194.186.131",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "182.95.102.190",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "182.139.39.150",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "183.6.93.187",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
+    },
+    {
+      "nivel": "strict",
+      "ip": "186.201.240.42",
+      "motivo": "expirou:sem-evidencia-6h",
+      "horas_listado": 36.5
     }
   ],
   "exclusao_por_lista": {
-    "palo-alto-networks-cortex-xpanse": 1090,
-    "infrawatch-scanning": 932,
-    "stretchoid-scanning": 895,
-    "censys-scanning": 512,
+    "palo-alto-networks-cortex-xpanse": 977,
+    "infrawatch-scanning": 911,
+    "stretchoid-scanning": 873,
+    "censys-scanning": 524,
     "hunter-scanning": 438,
-    "onyphe-scanner": 319,
-    "stretchoid-nt-scanning": 304,
-    "onyphe-nt-scanning": 279,
-    "bitsight-scanning": 269,
-    "internet-census-nt-scanning": 227,
-    "shadowserver": 181,
-    "binaryedge-scanning": 170,
-    "alphastrike-scanning": 150,
-    "modat-scanner": 127,
-    "quake-scanning": 119,
+    "onyphe-scanner": 425,
+    "onyphe-nt-scanning": 369,
+    "shadowserver": 344,
+    "stretchoid-nt-scanning": 301,
+    "bitsight-scanning": 253,
+    "internet-census-nt-scanning": 218,
+    "alphastrike-scanning": 161,
+    "quake-scanning": 127,
+    "modat-scanner": 122,
     "internettl-scanning": 114,
-    "modat-nt-scanning": 112,
-    "driftnet": 70,
+    "modat-nt-scanning": 110,
+    "binaryedge-scanning": 86,
+    "driftnet": 83,
     "deepfield-scanning": 69,
-    "alphastrike-research-nt-scanning": 49,
-    "shodan-scanning": 46,
-    "akamai": 31,
-    "fofa-scanning": 24,
-    "shodan-nt-scanning": 22,
+    "alphastrike-research-nt-scanning": 54,
+    "shodan-scanning": 47,
+    "fofa-scanning": 42,
+    "akamai": 34,
+    "shodan-nt-scanning": 23,
     "criminalip-scanning": 18,
-    "bufferoverrun-scanning": 15,
-    "cyberresilience-scanning": 15,
-    "netlas-scanning": 14,
+    "bufferoverrun-scanning": 16,
+    "crowdstrikefalconsurface-scanning": 16,
+    "netlas-scanning": 16,
+    "cyberresilience-scanning": 14,
     "zoomeye-scanning": 11,
     "shadowserver-nt-scanning": 10,
     "groupib-scanning": 8,
-    "academyforinternetresearch-scanning": 7,
+    "netscout-scanning": 7,
     "university-scanning": 7,
-    "netscout-scanning": 6,
-    "mandiantasm-scanning": 5,
+    "ipip-scanning": 6,
+    "leakix-scanning": 5,
     "visionheight-scanning": 5,
-    "crowdstrikefalconsurface-scanning": 4,
-    "ipip-scanning": 4,
-    "leakix-scanning": 4,
-    "onlyscans-scanning": 3,
+    "academyforinternetresearch-scanning": 4,
+    "coalition-signals-intelligence-nt-scanning": 4,
+    "onlyscans-scanning": 4,
     "public-dns-v4": 3,
-    "coalition-signals-intelligence-nt-scanning": 2,
     "odin-scanning": 2,
+    "a10networks-scanning": 1,
     "bufferover-nt-scanning": 1,
-    "cybcube-scanning": 1,
     "cybergreen-nt-scanning": 1,
-    "cybergreen-scanning": 1
+    "cybergreen-scanning": 1,
+    "ipip-nt-scanning": 1
   },
   "exemplos_removidos": [
     {
@@ -439,7 +1463,7 @@
       "reason": "infrawatch-scanning"
     },
     {
-      "ip": "2.57.17.42",
+      "ip": "2.57.17.66",
       "reason": "infrawatch-scanning"
     },
     {
@@ -479,28 +1503,16 @@
       "reason": "hunter-scanning"
     },
     {
-      "ip": "91.196.152.35",
-      "reason": "onyphe-scanner"
-    },
-    {
       "ip": "91.196.152.37",
       "reason": "onyphe-scanner"
     },
     {
-      "ip": "91.196.152.38",
+      "ip": "91.196.152.125",
       "reason": "onyphe-scanner"
     },
     {
-      "ip": "4.148.9.37",
-      "reason": "stretchoid-nt-scanning"
-    },
-    {
-      "ip": "4.148.9.82",
-      "reason": "stretchoid-nt-scanning"
-    },
-    {
-      "ip": "4.148.9.106",
-      "reason": "stretchoid-nt-scanning"
+      "ip": "91.196.152.127",
+      "reason": "onyphe-scanner"
     },
     {
       "ip": "91.196.152.0",
@@ -515,6 +1527,30 @@
       "reason": "onyphe-nt-scanning"
     },
     {
+      "ip": "64.62.197.2",
+      "reason": "shadowserver"
+    },
+    {
+      "ip": "64.62.197.4",
+      "reason": "shadowserver"
+    },
+    {
+      "ip": "64.62.197.5",
+      "reason": "shadowserver"
+    },
+    {
+      "ip": "4.148.9.37",
+      "reason": "stretchoid-nt-scanning"
+    },
+    {
+      "ip": "4.148.9.82",
+      "reason": "stretchoid-nt-scanning"
+    },
+    {
+      "ip": "4.148.9.106",
+      "reason": "stretchoid-nt-scanning"
+    },
+    {
       "ip": "45.156.128.41",
       "reason": "bitsight-scanning"
     },
@@ -527,52 +1563,16 @@
       "reason": "bitsight-scanning"
     },
     {
-      "ip": "64.62.197.2",
-      "reason": "shadowserver"
-    },
-    {
-      "ip": "64.62.197.8",
-      "reason": "shadowserver"
-    },
-    {
-      "ip": "64.62.197.11",
-      "reason": "shadowserver"
-    },
-    {
-      "ip": "45.33.2.90",
-      "reason": "binaryedge-scanning"
-    },
-    {
-      "ip": "45.33.20.23",
-      "reason": "binaryedge-scanning"
-    },
-    {
-      "ip": "45.33.33.122",
-      "reason": "binaryedge-scanning"
-    },
-    {
       "ip": "194.187.179.1",
+      "reason": "alphastrike-scanning"
+    },
+    {
+      "ip": "194.187.179.6",
       "reason": "alphastrike-scanning"
     },
     {
       "ip": "194.187.179.7",
       "reason": "alphastrike-scanning"
-    },
-    {
-      "ip": "194.187.179.10",
-      "reason": "alphastrike-scanning"
-    },
-    {
-      "ip": "85.217.140.0",
-      "reason": "modat-scanner"
-    },
-    {
-      "ip": "85.217.149.0",
-      "reason": "modat-scanner"
-    },
-    {
-      "ip": "85.217.149.2",
-      "reason": "modat-scanner"
     },
     {
       "ip": "45.43.62.77",
@@ -585,6 +1585,18 @@
     {
       "ip": "101.36.97.80",
       "reason": "quake-scanning"
+    },
+    {
+      "ip": "85.217.140.0",
+      "reason": "modat-scanner"
+    },
+    {
+      "ip": "85.217.149.0",
+      "reason": "modat-scanner"
+    },
+    {
+      "ip": "85.217.149.2",
+      "reason": "modat-scanner"
     },
     {
       "ip": "104.152.52.55",
@@ -611,6 +1623,18 @@
       "reason": "modat-nt-scanning"
     },
     {
+      "ip": "45.33.20.23",
+      "reason": "binaryedge-scanning"
+    },
+    {
+      "ip": "45.33.33.122",
+      "reason": "binaryedge-scanning"
+    },
+    {
+      "ip": "45.33.62.19",
+      "reason": "binaryedge-scanning"
+    },
+    {
       "ip": "45.55.151.3",
       "reason": "driftnet"
     },
@@ -623,15 +1647,15 @@
       "reason": "driftnet"
     },
     {
-      "ip": "51.159.125.199",
-      "reason": "deepfield-scanning"
-    },
-    {
       "ip": "51.159.125.200",
       "reason": "deepfield-scanning"
     },
     {
       "ip": "51.159.125.208",
+      "reason": "deepfield-scanning"
+    },
+    {
+      "ip": "62.210.142.21",
       "reason": "deepfield-scanning"
     },
     {
@@ -661,22 +1685,14 @@
   ],
   "ptr": {
     "ativo": true,
-    "consultas": 15,
-    "falhadas": 66,
+    "consultas": 753,
+    "falhadas": 398,
     "adiadas_por_limite": 0,
-    "em_espera_apos_falha": 450,
-    "em_cache": 8274,
-    "sem_resolucao": 516,
-    "detetados": 15,
+    "em_espera_apos_falha": 208,
+    "em_cache": 9137,
+    "sem_resolucao": 606,
+    "detetados": 12,
     "exemplos": [
-      {
-        "ip": "51.68.111.214",
-        "ptr": "crawl-hrjasz.mj12bot.com"
-      },
-      {
-        "ip": "51.68.236.92",
-        "ptr": "crawl-qa99al.mj12bot.com"
-      },
       {
         "ip": "62.210.142.64",
         "ptr": "monet-32.crawler.deepfield.net"
@@ -690,12 +1706,8 @@
         "ptr": "mechanicus.census.shodan.io"
       },
       {
-        "ip": "113.24.225.144",
-        "ptr": "baiduspider-113-24-225-144.crawl.baidu.com"
-      },
-      {
-        "ip": "113.24.225.236",
-        "ptr": "baiduspider-113-24-225-236.crawl.baidu.com"
+        "ip": "113.24.225.164",
+        "ptr": "baiduspider-113-24-225-164.crawl.baidu.com"
       },
       {
         "ip": "143.198.150.150",
@@ -732,18 +1744,18 @@
     ]
   },
   "sobreposicao_informativa_nivel_por_omissao": {
-    "datacenter-ipv4": 1715,
-    "google-gcp": 308,
-    "amazon-aws": 180,
-    "microsoft-azure": 174,
-    "digitalocean": 150,
+    "datacenter-ipv4": 1757,
+    "google-gcp": 314,
+    "amazon-aws": 182,
+    "microsoft-azure": 173,
+    "digitalocean": 152,
     "github": 143,
-    "tencent-cloud": 140,
+    "tencent-cloud": 139,
     "alibaba-cloud": 52,
     "oracle-oci": 26,
     "godaddy": 15,
-    "linode": 13,
-    "tor-exit-nodes": 9,
+    "linode": 12,
+    "tor-exit-nodes": 8,
     "hetzner": 6,
     "scaleway": 4,
     "vpn-ipv4": 3,
@@ -758,24 +1770,24 @@
     "blocklist-de-strongips": {
       "role": "trusted",
       "status": "ok",
-      "raw": 294,
-      "valid": 294,
+      "raw": 296,
+      "valid": 296,
       "dropped_non_public": 0,
       "skipped_cidr": 0
     },
     "ipsum": {
       "role": "scored",
       "status": "ok",
-      "raw": 149931,
-      "valid": 149931,
+      "raw": 152564,
+      "valid": 152564,
       "dropped_non_public": 0,
-      "age_hours": 23.4
+      "age_hours": 5.5
     },
     "blocklist-de-all": {
       "role": "fresh",
       "status": "ok",
-      "raw": 26712,
-      "valid": 26710,
+      "raw": 26222,
+      "valid": 26220,
       "dropped_non_public": 2,
       "skipped_cidr": 0
     },
@@ -801,7 +1813,7 @@
       "raw": 1769,
       "valid": 1769,
       "dropped_non_public": 0,
-      "age_hours": 82.2
+      "age_hours": 88.3
     },
     "feodo-tracker": {
       "role": "trusted",
@@ -812,21 +1824,21 @@
     }
   },
   "http_cache": {
-    "rede": 3,
-    "cache": 158,
-    "nao_modificado": 3,
+    "rede": 5,
+    "cache": 0,
+    "nao_modificado": 159,
     "obsoleta": 0
   },
   "urls": {
     "estado": "ok",
     "motivo": null,
-    "gerado_em": "2026-12-26T01:22:26Z",
-    "ultima_tentativa": "2026-12-26T01:22:26Z",
+    "gerado_em": "2026-12-26T07:30:22Z",
+    "ultima_tentativa": "2026-12-26T07:30:22Z",
     "nivel_por_omissao": "urls.txt",
     "total": {
-      "strict": 592,
-      "balanced": 802,
-      "aggressive": 1966
+      "strict": 589,
+      "balanced": 797,
+      "aggressive": 1931
     },
     "salvaguardas": {
       "min_total": {
@@ -840,35 +1852,35 @@
     "fontes": {
       "phishunt": {
         "estado": "ok",
-        "brutos": 757,
+        "brutos": 756,
         "invalidos": 1,
         "host_ip": 0,
-        "so_openphish": 278,
+        "so_openphish": 277,
         "noise": 9
       },
       "tweetfeed": {
         "estado": "ok",
-        "brutos": 4181,
+        "brutos": 4182,
         "invalidos": 2,
         "host_ip": 461,
-        "antigos": 2362,
-        "aceites": 1247
+        "antigos": 2385,
+        "aceites": 1232
       },
       "tweetfeed-corroborated": {
         "estado": "ok",
-        "brutos": 607,
+        "brutos": 609,
         "invalidos": 0,
-        "host_ip": 289
+        "host_ip": 290
       }
     },
     "required_failed": [],
     "funil": {
       "phishunt_aceites": 469,
-      "tweetfeed_recentes": 1247,
-      "tweetfeed_corroborados": 316,
-      "candidatos": 1891,
-      "em_host_popular_url_exato": 40,
-      "removidos_raiz_host_popular": 17,
+      "tweetfeed_recentes": 1232,
+      "tweetfeed_corroborados": 317,
+      "candidatos": 1876,
+      "em_host_popular_url_exato": 39,
+      "removidos_raiz_host_popular": 16,
       "removidos_raiz_encurtador": 0,
       "removidos_prefixo_host_popular": 1,
       "removidos_host_de_referencia": 0,
@@ -878,59 +1890,59 @@
     "niveis": {
       "strict": {
         "ficheiro": "urls-strict.txt",
-        "total": 592,
-        "elegiveis": 576,
-        "apos_seguranca": 571,
-        "evidencia_anterior": 587,
+        "total": 589,
+        "elegiveis": 577,
+        "apos_seguranca": 572,
+        "evidencia_anterior": 571,
         "evidencia_anterior_host_ip": 0,
         "persistencia": "2 execucoes",
-        "retidos_1a_vez": 2,
-        "em_tolerancia": 23,
+        "retidos_1a_vez": 5,
+        "em_tolerancia": 22,
         "em_cooldown": 0,
         "remocoes_por_motivo": {
-          "expirou": 27
+          "expirou": 5
         },
         "rotacao": {
-          "adicionados": 16,
-          "removidos": 27
+          "adicionados": 2,
+          "removidos": 5
         }
       },
       "balanced": {
         "ficheiro": "urls.txt",
-        "total": 802,
-        "elegiveis": 784,
-        "apos_seguranca": 778,
-        "evidencia_anterior": 793,
+        "total": 797,
+        "elegiveis": 785,
+        "apos_seguranca": 779,
+        "evidencia_anterior": 778,
         "evidencia_anterior_host_ip": 0,
         "persistencia": "2 execucoes",
-        "retidos_1a_vez": 3,
-        "em_tolerancia": 27,
+        "retidos_1a_vez": 4,
+        "em_tolerancia": 22,
         "em_cooldown": 0,
         "remocoes_por_motivo": {
-          "expirou": 33
+          "expirou": 8
         },
         "rotacao": {
-          "adicionados": 14,
-          "removidos": 33
+          "adicionados": 3,
+          "removidos": 8
         }
       },
       "aggressive": {
         "ficheiro": "urls-aggressive.txt",
-        "total": 1966,
-        "elegiveis": 1891,
-        "apos_seguranca": 1873,
-        "evidencia_anterior": 1879,
+        "total": 1931,
+        "elegiveis": 1876,
+        "apos_seguranca": 1859,
+        "evidencia_anterior": 1873,
         "evidencia_anterior_host_ip": 0,
         "persistencia": "desativada",
         "retidos_1a_vez": 0,
-        "em_tolerancia": 93,
+        "em_tolerancia": 72,
         "em_cooldown": 0,
         "remocoes_por_motivo": {
-          "expirou": 311
+          "expirou": 39
         },
         "rotacao": {
-          "adicionados": 19,
-          "removidos": 311
+          "adicionados": 4,
+          "removidos": 39
         }
       }
     }

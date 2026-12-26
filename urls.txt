@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-26 01:22:26 UTC
-# Total: 802 URLs
+# Última atualização: 2026-12-26 07:30:22 UTC
+# Total: 797 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -134,18 +134,16 @@ bridgertonvalley.com
 browse-login.info
 buggergame.onl
 buscarmi-icloud.app
+by-binance.cn
 canada.com-microsoft-onedrive.ca
 capcha-cloudflareflash.com
 capcha-cloudflash.com
-captcha.kraken-cc.com
 carrieronboardpack.com
-case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cazar.cc
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
-chatgpt-breaf.com
 chatgpt-vwas-us.com
 chatgpt.secure-inbox.com
 chidianfan.si
@@ -409,9 +407,6 @@ kidscollage128.live
 kiingxross.com
 knal2wa.com
 konfdsv.com
-kraken--17att.net
-kraken-cc.com
-kraken-v2tor.info
 kraken.plat-forme.com/api/auth/google/callback
 ksaco.com.br
 kuc0inlgin2.gitbook.io
@@ -455,6 +450,7 @@ lubodomdlya.com
 lunnar.icu
 m--whatsapp.com
 m-facebookk.com.vn
+m.by-binance.cn
 m.js-binance.cn
 m1xed.onl
 ma-amazon.com
@@ -648,7 +644,6 @@ securesoftkeys.com
 security-google.my.id
 security.email-microsoft.com/diyc_smavt1av3ltaq
 selusogrowh.com
-server.chatgpt-breaf.com
 service-microsoft.info
 setupsso.com
 seurespana2.wpenginepowered.com
@@ -712,7 +707,6 @@ trezor---hardwar-wallet.pages.dev/favicon.ico/
 trezor-bridge--sso.pages.dev/appeals/submit-appeal-form/return
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev/robots.txt/
-trezor-support.dynv6.net
 tronecan.io
 truegamefishing.com
 trx9527.eu.cc
@@ -745,6 +739,7 @@ w809.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
+wap.by-binance.cn
 wap.js-binance.cn
 wapstatic--whatsapp.com
 web3.outlook1.cc

@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-26 01:22:26 UTC
-# Total: 592 URLs
+# Última atualização: 2026-12-26 07:30:22 UTC
+# Total: 589 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -103,12 +103,10 @@ buggergame.onl
 canada.com-microsoft-onedrive.ca
 capcha-cloudflareflash.com
 capcha-cloudflash.com
-captcha.kraken-cc.com
 carrieronboardpack.com
 cazar.cc
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
-chatgpt-breaf.com
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ciagovform.ru
@@ -310,8 +308,6 @@ kidscollage128.live
 kiingxross.com
 knal2wa.com
 konfdsv.com
-kraken-cc.com
-kraken-v2tor.info
 kraken.plat-forme.com/api/auth/google/callback
 ksaco.com.br
 kuc0inlgin2.gitbook.io
@@ -346,6 +342,7 @@ lovelybake.googlecloudservices.com
 lubodomdlya.com
 lunnar.icu
 m--whatsapp.com
+m.by-binance.cn
 m.js-binance.cn
 m1xed.onl
 mail-verify-center.com
@@ -479,7 +476,6 @@ secureapi-connect.xyz
 securefileproof.date
 securesoftkeys.com
 selusogrowh.com
-server.chatgpt-breaf.com
 setupsso.com
 sfiegy.surf
 shaftgaft.click
@@ -555,6 +551,7 @@ w809.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
 wap--whatsapp.com
+wap.by-binance.cn
 wap.js-binance.cn
 wapstatic--whatsapp.com
 webconnectdigital.com.br
