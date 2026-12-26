@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-26 19:29:19 UTC
-# Total: 804 URLs
+# Última atualização: 2026-12-26 23:47:35 UTC
+# Total: 793 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -17,11 +17,6 @@
 3gi8r.sbs
 3z4.xyz
 4ad.pw
-6nc051221a.co
-6nc051221c.co
-6nc060821.co
-6nc110821hdb.co
-6nc220721.co
 799g.net.br
 838328-coinbase.com
 888317.xyz
@@ -77,7 +72,6 @@ amazon-slots.digital
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 americanexpresstransportation.com
-api-com.cfd
 api.aavcareer.ink
 api.failproxy.space
 api.globalgamingplatform.com
@@ -132,9 +126,7 @@ bradesco-conviteprincipal.com
 bradesco-principalconvite.world
 bradescoconviteblackclub.world
 bradescodigital-american.express
-bradescoprincipalinvestimentos.com
 bridgertonvalley.com
-browse-login.info
 buggergame.onl
 buscarmi-icloud.app
 by-binance.cn
@@ -152,7 +144,6 @@ chatgpt.secure-inbox.com
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ciagovform.ru
-cloaderx.sytes.net
 cloflare-codes.beer
 cloudvault-app.com/api/upload
 cnw-binance.com.cn
@@ -169,6 +160,7 @@ coinbaseprotect.com
 coinbaserescue.com
 coinbases-support.vercel.app
 coinbasevault.onrender.com/register.html
+comcastflbulkmarketing.com
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
 copilot.m365cloud-microsoft.com
@@ -292,7 +284,6 @@ fsbrf.org
 fsbrf.org/sal/
 ftp.jiancai008.com
 ftp.vietnam852.com
-fudcomcheck.art
 fvbonk.buzz
 g5k.xyz
 gamsterb.ink
@@ -400,7 +391,6 @@ jiancai008.com
 jp.videoyyy.com
 jqzwex.com
 js-binance.cn
-js-static.world
 js-staticdelivery.com
 jszjissd.ph-whatsapp.com
 justsendtext.xyz
@@ -451,7 +441,6 @@ loucosporculturapop.com.br
 lovefive-facebook.blogspot.com/?m=1
 lovelybake.googlecloudservices.com
 lubodomdlya.com
-lunnar.icu
 m--whatsapp.com
 m-facebookk.com.vn
 m.by-binance.cn
@@ -502,7 +491,6 @@ microsoftsignin.azurewebsites.net
 mmdsgn.com
 moggydaytrainer.com
 monjaro-amazon.com
-mooner.icu
 moonstream-instagram-com.vercel.app
 morkovka.cn
 msi.swadeshcomputer.com
@@ -512,6 +500,7 @@ multiroblox.cc
 multiroblox.cc/multiroblox.zip
 multiroblox.cc/runtime
 mundodafisica.com.br
+mx.google.xn--80ao21a
 my-coinbase.vercel.app
 my-kraken.com
 mydhlapp.com
@@ -585,6 +574,7 @@ paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3fa
 paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu
 paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com
 paypal.com.cgi-bin.cmd.login-submit.dispatch.5885d80a13c0db1f8e263663d3faee8db2b24fervtvtb45n7b84f.rodjagalli.com
+paypalbusterguanwangrukou.com.cn
 paypall.shop
 pcupdate.click
 pdcore01.com
@@ -635,14 +625,12 @@ salator.es
 salator.ru
 samplel-ks6yxvur5-instagramm.vercel.app
 saque-instagram.com
-satdevinfo.org
 schubert-kamphausen.de/bankofamerica/?entity=28139406
 scotiaonline-preventfraud-scotiabank.com
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 searchtag.top
 secure-bot.club
-secureapi-connect.xyz
 securedsupport-coinbase.com
 securefileproof.date
 securesoftkeys.com
@@ -669,6 +657,7 @@ solidgatedomain.com
 solidity-foundry-kit.surge.sh/.well-known/skills/tailwind-migration-guide/skill.zip
 speakfun.openanthropic.com
 spellmarketplace.club
+spotify.open-login.io
 spotifycareerswebsite.com
 spotifypremium.sh
 spotifyzonepro-dl.fwh.is
@@ -679,12 +668,12 @@ start-faq-trezr.pages.dev/robots.txt
 static.docs-helper.top
 steamcommunity.ing
 steuerquimica.cl
+strong-whatsapp.hk.cn
 suarhprqy.com
 subwayman82.duckdns.org
 sue-wellsfargo.com
 sugage.com
 support-coinbase-help.vercel.app
-support-konto-netflix.com/antibot/captcha.php
 support-netflix-konto.com
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support-wallet-ledger-live-logincdn.vercel.app
@@ -717,7 +706,6 @@ trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com
 trx9527.eu.cc
-tthcsslread21.cc
 tunishopia.tn
 turfchokehold.info
 twitterkk.com
@@ -726,6 +714,7 @@ update-your-paypal.com.gruposuplidores.com
 update.microsofth.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
+us82zoom.us
 usdt.hotmail666.com
 userway-static.s3.amazonaws.com
 uspstamps.top
@@ -754,7 +743,6 @@ web5.outlook1.cc
 webconnectdigital.com.br
 webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
-webrobt.org
 websalat.top
 wellsfargo-finance.com
 wellsfargobanking.app
@@ -793,6 +781,7 @@ www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 x.trustx.cc/sys/iis.exe
+xfinity-internetdeals.com
 xifununozerarepine.online
 xr-amazon.com
 xyzandthehomebois.com
