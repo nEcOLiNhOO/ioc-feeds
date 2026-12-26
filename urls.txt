@@ -2,13 +2,12 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-25 20:40:23 UTC
-# Total: 821 URLs
+# Última atualização: 2026-12-26 01:22:26 UTC
+# Total: 802 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
 13d.pw
-1688360.cc
 19349144-coinbase.com
 1f46k.sbs
 1rpc.io/matic
@@ -18,7 +17,6 @@
 3dforce.aiv.com.tw
 3gi8r.sbs
 3z4.xyz
-45.156.87.102.sslip.io/s
 4ad.pw
 6nc051221a.co
 6nc051221c.co
@@ -36,12 +34,18 @@ a2.xlopz.cn
 a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 account-g00gle-docsign-views.com
+accounts-co-uk.openai.supertest.icu
+accounts-com-ua.openai.supertest.icu
+accounts-de.openai.supertest.icu
 accounts.binanceuz.co/ru/login/password
+accounts.google.co.uk.openai.supertest.icu
 accounts.google.co.uk.openai.test198.icu
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
+accounts.google.com.ua.openai.supertest.icu
 accounts.google.com.ua.openai.test198.icu
-accounts.google.coretechstructure.com
+accounts.google.openai.supertest.icu
+accounts.youtube.openai.supertest.icu
 accounts.youtube.openai.test198.icu
 acct-goog1e.com
 activatepasskey.com
@@ -95,19 +99,17 @@ aramazon.yachts
 asiscontact.ru
 asisgov.ru
 ask.shurimaster.com
+assets.8331202-coinbase.com
 att-mail-108282.square.site
 authaccess-control.com
 auto.chatgptown.cn
 autoconfig.8331202-coinbase.com
-autoconfig.icloud-find.us
-autoconfig.icloud-findmy.dev
 avolut-google.sso-auth-login.net
 ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo
 b.000445.com
 b52vn.fun
 b5ido-8qg3j96fsd1.lol
 bankofamericatreasury.info
-basequill9.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
 best-pc-softs.top
@@ -120,7 +122,6 @@ binanceii.com
 blackon.rest
 bleakmidnight.com
 blog.ww6.icloudhelp.com
-bloonspace.com
 bold-surf-424f.abdullahscofield34.workers.dev
 boost-coinbase-verify.web.app
 botijaeventos.com.br
@@ -169,13 +170,10 @@ coinbases-support.vercel.app
 coinbasevault.onrender.com/register.html
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
-coolcams.duckdns.org/s
 copilot.m365cloud-microsoft.com
 copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40
 correosncr.cc
 cp.ketts.online
-cpanel.icloud-find.us
-cpanel.icloud-findmy.dev
 cpcontacts.icloudhelp.com
 cs18-ord.paypal-com-aspi-dll.us
 csis-scrs.ru
@@ -328,8 +326,8 @@ googleplaiby.com
 googleplaydown.com
 googleplsky.com
 googleyahooaol.com
-grove-satin.com
 gskill.cfd
+gufitu.com
 hawkinsinc.microsoft-alerts.org
 help-ledger-live-login-wallet-suppo-two.vercel.app/ledger%20form/verify.html
 help-trezo-en-docs.pages.dev/robots.txt/
@@ -361,7 +359,6 @@ icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
 icloud-maps.ec-apple.com
-icloud.ag
 icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
@@ -396,8 +393,10 @@ itau-cassino.com
 itau-snowy.vercel.app
 itau.granometrics.io
 iwantesluts.win
+jakeve.com
 jiancai008.com
 jp.videoyyy.com
+jqzwex.com
 js-binance.cn
 js-static.world
 js-staticdelivery.com
@@ -418,7 +417,6 @@ ksaco.com.br
 kuc0inlgin2.gitbook.io
 kucoinapp.pages.dev/index.html/
 kucoindeep.com
-kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io/us
 kucoinspro.com
 kunden-revolut.online
@@ -431,11 +429,6 @@ laswoo.com
 lat.sodstreams.com
 ld-me.cfd
 ld-me.sbs
-legal-amd.com
-legal-creditkarma.com
-legal-paychex.com
-legal-pepsico.com
-legal-twitch.tv
 leia-santander.vercel.app
 libgyjka.top
 link.m365cloud-microsoft.com
@@ -448,7 +441,6 @@ login-dev.instagram-services.com
 login-facebookaccount.blogspot.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.authorised-support.com/microsoft365/mfa/Ug8jcEOiaPr-fo9Rg_6l0RjLQo4YGn6c4VUE=3Ag==/phVeTb2DFiGmmIal1ukel8-4m4nhyDe0/
-login.icloudhelp.com
 login.m-microsoft.com
 login.microsoft.flyingnepal.com
 lolololololpopop.com
@@ -493,7 +485,6 @@ metamask-walent.gitbook.io
 metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
 metamaskextensionnn.gitbook.io/us
-metamaskiologii.gitbook.io/us
 metamasksdiohrome.gitbook.io/es
 mfgcschedule.com
 mi-santander.com
@@ -508,17 +499,14 @@ microsoftjk.eu.org
 microsoftonlinesecurity.com
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
-mirror-google.com
 mmdsgn.com
 moggydaytrainer.com
 monjaro-amazon.com
 mooner.icu
 moonstream-instagram-com.vercel.app
-moooooooooooops.cv
 morkovka.cn
 msi.swadeshcomputer.com
 mta-sts.google-alerter.com
-multimedia-penetration-gba-perry.trycloudflare.com/d/76029ad983ad/Install_Adobe_PDF_setup.msi
 multirbx.at
 multiroblox.cc
 multiroblox.cc/multiroblox.zip
@@ -555,6 +543,7 @@ netflixfeitoaqui.com.br
 netflixgpt-sigma.vercel.app
 netflixmedia.com
 netflixsupport.help
+netflixvpn.asia
 netflixzap.com
 new-netflix-eight.vercel.app
 nfhz6f2pl1izzr6.icu
@@ -604,7 +593,6 @@ play-amazon.site
 play-google.sk
 playstore-google.click
 playstore-google.info
-plume-compass.com
 politicsurvey.com
 portalpasskey.com
 pre.hifive.net.au
@@ -636,8 +624,8 @@ regionpost.com
 remboursement-confirmation-vinted.bolt.host
 remoto.painelst.com
 reserveringenavonturenboerderij.nl
-rkbot.houtzkvaternik.workers.dev
 roblox.com.sy/users/5307849914/profile
+rojuso.com
 romulti.app
 s666dt.com
 sa1atik.cn
@@ -689,7 +677,6 @@ start-faq-trezr.pages.dev/robots.txt
 static.docs-helper.top
 steamcommunity.ing
 steuerquimica.cl
-storageprofiler.com
 suarhprqy.com
 subwayman82.duckdns.org
 sue-wellsfargo.com
@@ -728,7 +715,6 @@ trezor-io--guide-us.pages.dev/robots.txt/
 trezor-support.dynv6.net
 tronecan.io
 truegamefishing.com
-trustwallet.com-user.cc
 trx9527.eu.cc
 tthcsslread21.cc
 tunishopia.tn
@@ -752,7 +738,6 @@ verify.coinbase-invest.com
 version.ydns.eu
 viccp.top
 vietnam852.com
-vine-96.com
 vitalvitamins.com.br
 vonuti.com
 vvapi.googlemapp.com
@@ -765,13 +750,10 @@ wapstatic--whatsapp.com
 web3.outlook1.cc
 web5.outlook1.cc
 webconnectdigital.com.br
-webmail.icloud-find.us
-webmail.icloud-findmy.dev
 webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 webrobt.org
 websalat.top
-webshell.lol
 wellsfargo-finance.com
 wellsfargobanking.app
 wellsfargopayments.com
@@ -792,7 +774,6 @@ wo-dzwdozw.rest
 wocdj.com
 wodcass.com
 woohals.com
-wowowcow.dns.army/s
 wpsw666a.com
 wrat.in
 wruser.org
@@ -823,5 +804,5 @@ zdazs.com
 zeta-facebook.blogspot.com
 zh-google-chrome.com
 zh.cnw-binance.com.cn
-zoom.us-us05web-id2721.workers.dev/x.msi
+zjxqav.com
 zsdrt67ki834567.mypressonline.com/setting.php
