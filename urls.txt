@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-26 14:59:35 UTC
-# Total: 800 URLs
+# Última atualização: 2026-12-26 19:29:19 UTC
+# Total: 804 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -58,6 +58,7 @@ ador.n3ws.net
 adorefashionaccessories.com
 afkmacro.com
 afsdsa.com
+agent.q1q1.cn
 ai.stacklab.bid
 ai021.openanthropic.com
 aiwuuw.com
@@ -96,6 +97,8 @@ applewallet.ddnss.de
 appweb-wetransfer-assurances.world
 aqua04.tattoo
 aramazon.yachts
+artexchecker.asia
+artexko.com
 asiscontact.ru
 asisgov.ru
 ask.shurimaster.com
@@ -645,6 +648,7 @@ securefileproof.date
 securesoftkeys.com
 security-google.my.id
 security.email-microsoft.com/diyc_smavt1av3ltaq
+security.internal.pallakatechno.co.id
 selusogrowh.com
 service-microsoft.info
 setupsso.com

@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-26 14:59:35 UTC
-# Total: 1905 URLs
+# Última atualização: 2026-12-26 19:29:19 UTC
+# Total: 1914 URLs
 02-facebook-login-page.vercel.app
 0602131.mactv10.xyz
 0691323-coinbase.com
@@ -420,6 +420,7 @@ coinbaserescue.com
 coinbases-support.vercel.app
 coinbasevault.onrender.com/register.html
 coldtechaio.blob.core.windows.net/encryption-defenderupdate/DefenderUpdate.msi
+comcastflbulkmarketing.com
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
 connecthelpdesksupport.com
@@ -1146,6 +1147,7 @@ multiroblox.cc/multiroblox.zip
 multiroblox.cc/runtime
 mundodafisica.com.br
 musordrop.bar
+mx.google.xn--80ao21a
 my-coinbase.vercel.app
 my-kraken.com
 my-uz-soliq.com
@@ -1292,6 +1294,7 @@ paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3fa
 paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu
 paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com
 paypal.com.cgi-bin.cmd.login-submit.dispatch.5885d80a13c0db1f8e263663d3faee8db2b24fervtvtb45n7b84f.rodjagalli.com
+paypalbusterguanwangrukou.com.cn
 paypall.shop
 pc.66111w5.com
 pcupdate.click
@@ -1340,6 +1343,7 @@ proxyadvenced.com
 psy.flise-mesteren.dk
 pt-relay.himatinoorcikiw.workers.dev
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
+pub-38c23020e9a6408d9621b63410ce4736.r2.dev/vjyZgKdZaaxsMQY.pdf
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-4b98e0053fc04072acd20c5dacb111ad.r2.dev/Acrobat_installer.vbs
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/ScreenConnect.ClientSetup.msi
@@ -1530,6 +1534,7 @@ speakfun.openanthropic.com
 spectrum.bigbullmarketing.com
 spellmarketplace.club
 sportosurfy.info
+spotify.open-login.io
 spotifycareerswebsite.com
 spotifypremium.sh
 spotifyzonepro-dl.fwh.is
@@ -1551,6 +1556,7 @@ sterlingarchitecturegroup.cc/files/Newfile.iso
 steuerquimica.cl
 stickforgeconnect1245.site:8080
 stpataoliet.com/P1.html
+strong-whatsapp.hk.cn
 strunges.biz
 suarhprqy.com
 subwayman82.duckdns.org
@@ -1657,6 +1663,7 @@ upensx.com
 upgettyto.info
 upgrade-passkey.com
 us-trezr-start.pages.dev/robots.txt/
+us82zoom.us
 usaidexposed.org
 usdt.hotmail666.com
 userway-static.s3.amazonaws.com
@@ -1756,6 +1763,7 @@ wruser.org
 wruser.org/sa1at/
 wuvtl.com
 wvd.microsofth.com
+wvvw-cliente.asesoriaenlinea-web.click/informe/web-credito/beneficio/
 ww.4551495684540239975514956845402399.djdhd.cn
 ww2.hallmanlindsay.com
 wwodaghjhg.com
@@ -1859,6 +1867,7 @@ x.trustx.cc/sys/iis.exe
 xasmhg.com
 xauditor.tower369.com
 xcorp6y4jbk7jc6gfsczja7m5zts6p5or65davaiqq2rctmxdolzvhqd.onion
+xfinity-internetdeals.com
 xfofzq.url89.com
 xiaosanhao.eu.cc
 xifununozerarepine.online
