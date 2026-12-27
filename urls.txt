@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-26 23:47:35 UTC
-# Total: 793 URLs
+# Última atualização: 2026-12-27 06:02:45 UTC
+# Total: 799 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 0tx.bar
@@ -85,6 +85,7 @@ app-whatsapp-hl.com
 app.probref.com
 app.qoamxa.cam
 app81-facebook.blogspot.com
+apple-mac-support-repairs-upgrades-service.gr
 appleid-icloudmac.com
 appleid.icloudhelp.com
 applewallet.ddnss.de
@@ -184,6 +185,7 @@ deutz-diagnose.de
 dfa.tg56789.com
 dhcp.pansy.pw
 dhl-express-dev.firebaseapp.com
+dhl-express-france.com
 dhl-paketstatus.de/e/09788242efe64dee
 dist-cdn.net
 dnow.top
@@ -231,7 +233,6 @@ facebook-groups-new.blogspot.com
 facebook-in.blogspot.com
 facebook-login-be.blogspot.com
 facebook-login-center.vercel.app
-facebook-login-page-kappa.vercel.app
 facebook-login-pages.blogspot.com
 facebook-logo.blogspot.com/?m=1
 facebook-ng.blogspot.com
@@ -268,6 +269,7 @@ fatalpoint.didns.ru
 fcdnbovres.cc
 fedex.jobaid.shop/query
 fedexairline.shop
+fedexlabelcheck.site
 fedexsv.com
 feedbuzzly.com
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
@@ -338,7 +340,6 @@ hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
 hsbc-sec.com
-hsbcukswift.net
 hunkoufer.com
 hunoenwf.com
 hunslfa.com
@@ -350,11 +351,12 @@ i.zhzy999.net/sys/iis.exe
 ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
-icloud-fotos.app
+icloud-imaps.center
 icloud-maps.ec-apple.com
 icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
+idfind-icloud.com
 iescamp.com.br
 ig-gaming.mom
 igorrehbein.com.br
@@ -522,6 +524,7 @@ netflix-dev.vercel.app/login?next=%2Fbrowse
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-updateinfo.com
 netflix-updatepayment.com
+netflix-verification.online
 netflix-web-site-three.vercel.app
 netflix.surf
 netflix.vpnuse.eu.org
@@ -557,6 +560,7 @@ opoad.com
 orientethanol.com/htlm/linkedin.html
 outlook-0ffice365.com
 outlook-notifications.com
+outlook.dhl-express-france.com
 outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-ce86e8d0d81a
 outlookmails.de
 overlord.gobusiness.sbs
@@ -663,6 +667,7 @@ spotifypremium.sh
 spotifyzonepro-dl.fwh.is
 sqhd1kytsqd32h735vu02.site
 sqwas.shapelie.com
+srv7-coinbase.com
 ss-web.whatsappapk.org
 start-faq-trezr.pages.dev/robots.txt
 static.docs-helper.top
@@ -677,6 +682,7 @@ support-coinbase-help.vercel.app
 support-netflix-konto.com
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support-wallet-ledger-live-logincdn.vercel.app
+support.folder-onedrive-live.com
 support.google.com.search.er.in
 support.hopkintrusted-onedrive.com
 support.microsoftonline-sharepoint.online

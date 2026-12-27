@@ -2,7 +2,7 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-26 23:47:35 UTC
+# Última atualização: 2026-12-27 06:02:45 UTC
 # Total: 585 URLs
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
@@ -177,7 +177,6 @@ facebook-groups-new.blogspot.com
 facebook-in.blogspot.com
 facebook-login-be.blogspot.com
 facebook-login-center.vercel.app
-facebook-login-page-kappa.vercel.app
 facebook-login-pages.blogspot.com
 facebook-logo.blogspot.com/?m=1
 facebook-ng.blogspot.com
@@ -209,6 +208,7 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
+fedexlabelcheck.site
 feedbuzzly.com
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/vtinsw.bin
@@ -256,7 +256,6 @@ hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
 hsbc-sec.com
-hsbcukswift.net
 hunkoufer.com
 hunoenwf.com
 hunslfa.com
@@ -355,7 +354,6 @@ metamaskemailverification.com
 metamasksdiohrome.gitbook.io/es
 mfgcschedule.com
 mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
-microsoft-online.gr
 microsoft.outlook-0ffice365.com
 microsoft.updata.net.cn
 microsoftjk.eu.org
@@ -389,6 +387,7 @@ netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dev.vercel.app/login?next=%2Fbrowse
 netflix-updatepayment.com
+netflix-verification.online
 netflix-web-site-three.vercel.app
 netflix.surf
 netflix.vpnuse.eu.org
@@ -413,6 +412,7 @@ ooe.myserver.com.bd
 openseadeals.shop
 opoad.com
 outlook-0ffice365.com
+outlook.dhl-express-france.com
 outlookmails.de
 overlord.gobusiness.sbs
 overlord.milky1337.ru

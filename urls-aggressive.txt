@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-26 23:47:35 UTC
-# Total: 1940 URLs
+# Última atualização: 2026-12-27 06:02:45 UTC
+# Total: 1932 URLs
 02-facebook-login-page.vercel.app
 0602131.mactv10.xyz
 0691323-coinbase.com
@@ -75,6 +75,7 @@
 8x232fd.com
 9.69bm.top/login
 94.fnylw.com
+95921-kraken.com
 98828.co
 995657.cc
 a-zpoliticsurvey.com/edr
@@ -99,6 +100,7 @@ accounts-com-ua.openai.supertest.icu
 accounts-de.openai.supertest.icu
 accounts-google.site
 accounts.binanceuz.co/ru/login/password
+accounts.google.aerotechnologies.site
 accounts.google.co.uk.openai.supertest.icu
 accounts.google.co.uk.openai.test198.icu
 accounts.google.com.asso-entrautres.fr
@@ -176,6 +178,7 @@ amazon-slots.digital
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 ambcrypto.com
+ambiancerealtu.com
 amepiequipamentos.com.br/ftx
 america2iceland.com
 americanexpresstransportation.com
@@ -360,11 +363,14 @@ careers-surveillance-jacob-grown.trycloudflare.com
 carltonfields.secureappsettings.com
 carrieronboardpack.com
 cart-registration-payment-1492725479.asarico21.com
+cart-registration-payment-1645396614.asarico21.com
 cart-registration-payment-4466147350.asarico21.com
 cart-registration-payment-5016648403.asarico21.com
 cart-registration-payment-6002414878.asarico21.com
 cart-registration-payment-6267786202.asarico21.com
 cart-registration-payment-6793916890.asarico21.com
+cart-registration-payment-7123009692.asarico21.com
+cart-registration-payment-7324872436.asarico21.com
 casdqadca.ccwu.cc/1566df6c
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
@@ -408,6 +414,7 @@ cnhrhh.com
 cnpj-sistema-sim.mywire.org
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
+coinbase-beryl.vercel.app
 coinbase-help.onrender.com
 coinbase-vault.onrender.com/register.html
 coinbase-wallet-login.org
@@ -614,7 +621,6 @@ facebook-groups-new.blogspot.com
 facebook-in.blogspot.com
 facebook-login-be.blogspot.com
 facebook-login-center.vercel.app
-facebook-login-page-kappa.vercel.app
 facebook-login-pages.blogspot.com
 facebook-logo.blogspot.com/?m=1
 facebook-ng.blogspot.com
@@ -758,6 +764,7 @@ google-accountrecovery.bidimensionalstudios.com
 google-accounts-support.com
 google-advertising.co.za
 google-apk.com
+google-host-server.com
 google-passkeycare.com
 google.drive03.com
 google1208.com
@@ -833,7 +840,6 @@ horizonlauncher.net/install.ps1
 hornetax-go-kr.wuaze.com//xc885/xd569/xbd80/xb3d9/xc0b0/xc138
 hounded.internet-money.xyz
 hsbc-sec.com
-hsbcukswift.net
 hunkoufer.com
 hunoenwf.com
 hunslfa.com
@@ -848,7 +854,6 @@ ic1oud-id.click
 icfande.com
 icloud-a-in.com
 icloud-finm.com
-icloud-fotos.app
 icloud-imaps.center
 icloud-maps.ec-apple.com
 icloud.delacion.com
@@ -1038,8 +1043,6 @@ loucosporculturapop.com.br
 lovefive-facebook.blogspot.com/?m=1
 lovelybake.googlecloudservices.com
 lrzbmsk.cfd/auth/
-ltikes-e.jnzxgg.com/login-e.php
-ltikes-e.jnzxgg.com/verify.php?next=%2Flogin-e.php
 lubodomdlya.com
 luxurygoodweb.com
 lvdgksb.cfd/auth/
@@ -1374,6 +1377,7 @@ public.bscdnweb.com
 puhomu.com
 python.zip
 pznhwdk.cfd/comportal/
+qaisvo8ob606ai.microsoft-storeupdater.com
 qconcursos.com
 qczpay.com
 qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html
@@ -1417,7 +1421,6 @@ rest.caihongwai.com
 rewardsrebtelpoint.com
 rewardsrebtelpoint.com/e5MzQ7XrLp2VsTkYhJ9B
 rewkzc.com/login
-rheinmetall-automotive.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 rhp.wmcrhk.asia
 ripe-finals-elliott-quantum.trycloudflare.com
 rkm-20261215-5700.zip
@@ -1497,17 +1500,6 @@ selusogrowh.com
 seputaewisata.com
 service-microsoft.info
 setativve.com
-setrak.com.tr
-setrak.com.tr/adobe.zip
-setrak.com.tr/adobe/
-setrak.com.tr/adobe/store.html
-setrak.com.tr/secure/
-setrak.com.tr/secure1/
-setrak.com.tr/secureadobe/
-setrak.com.tr/secureadobe/acrobatupdate/
-setrak.com.tr/secureadobe/acrobatupdate/?dl=1
-setrak.com.tr/secureadobe/acrobatupdate/telegram.php
-setrak.com.tr/zoom/
 setupsso.com
 seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
@@ -1905,7 +1897,6 @@ xn--rovq1j9s5a.zip
 xncdvoghwing.mygamesonline.org
 xr-amazon.com
 xuantruonglogistics.vn
-xyj121.com/vC35EKxDZ2.jp
 xyzandthehomebois.com
 xz367243872487487438.gettinginto.work
 xznxadieow.com
@@ -1914,6 +1905,7 @@ yamada.51aaa.net/login
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
 ynyihexinyong.com/qkjl/open.co.jp
+yoicinema.shop
 yonataxi.at/ftx
 yongde.zhchz.com
 yorkyokrk.sfo3.digitaloceanspaces.com
