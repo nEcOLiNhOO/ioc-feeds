@@ -2,14 +2,15 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-27 18:57:44 UTC
-# Total: 794 URLs
+# Última atualização: 2026-12-27 22:58:43 UTC
+# Total: 802 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
 1f46k.sbs
 1rpc.io/matic
 2x1.xyz
+32173-coinbase.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3dforce.aiv.com.tw
 3gi8r.sbs
@@ -61,6 +62,7 @@ allegro.pl-6435523432.shop
 allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
+amazon-a.com
 amazon-game-online.life
 amazon-order-service.us
 amazon-promo.one
@@ -140,6 +142,7 @@ cashapp-account-security-check.165-154-255-254.cpanel.site
 cazar.cc
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
+chat-whatsappgruppe.pages.dev
 chatgpt-vwas-us.com
 chatgpt.secure-inbox.com
 chidianfan.si
@@ -325,6 +328,7 @@ googleplsky.com
 googleyahooaol.com
 gskill.cfd
 gufitu.com
+h5.oa-binance.cn
 hawkinsinc.microsoft-alerts.org
 help-ledger-live-login-wallet-suppo-two.vercel.app/ledger%20form/verify.html
 help-trezo-en-docs.pages.dev/robots.txt/
@@ -356,6 +360,7 @@ icloud-imaps.center
 icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
+icloudfindmy.click
 idfind-icloud.com
 iescamp.com.br
 ig-gaming.mom
@@ -447,6 +452,7 @@ m--whatsapp.com
 m-facebookk.com.vn
 m.by-binance.cn
 m.js-binance.cn
+m.oa-binance.cn
 m1xed.onl
 ma-amazon.com
 mail-verify-center.com
@@ -544,6 +550,7 @@ node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a5
 noreply-icloud.app
 nzsis.ru
 nzsiscontact.ru
+oa-binance.cn
 oauth-accounts-google.arbisoft.pk
 oddtoysstore.com
 office365.internal-alerts.com/i/d5b9af0d256f14c03ab8396a78d3687bf
@@ -784,6 +791,7 @@ x.trustx.cc/sys/iis.exe
 xauditor.tower369.com
 xfinity-internetdeals.com
 xifununozerarepine.online
+xp-amazon.com
 xr-amazon.com
 xyzandthehomebois.com
 yahoo888.xyz

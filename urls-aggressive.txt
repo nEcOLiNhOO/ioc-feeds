@@ -2,15 +2,17 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-27 18:57:44 UTC
-# Total: 1937 URLs
+# Última atualização: 2026-12-27 22:58:43 UTC
+# Total: 1973 URLs
 02-facebook-login-page.vercel.app
 0602131.mactv10.xyz
 08227786.kitamuravalves.com
 09203976.4438x13.com
+0bppplzk12k0ahbjx3zh.store
 0neclaw.com
 0ps52ec8.onlinewebshop.net
 0tx.bar
+0yoeaay8rb-vcgq3xz1.info
 101player.com
 101reel.com
 102015.37appdh.de
@@ -38,6 +40,7 @@
 3dw.com.br/?gad_source=1&amp;gad_campaignid=24587882385&amp;gbraid=0AAAABFVgPPVdf7ElIJsZoBvDT7Nbu-tE3&amp;gclid=EAIaIQobChMInt_a3t_LmAMVdjIIBR3n2S5nEA
 3gi8r.sbs
 3l6udyjwn7oixuozl4j4m73r7dv4tnlonnwwwztnnfotzfpknyzbioqd.onion
+3us1oxqexdc1fh9p41lxp.app
 3z4.xyz
 43.163.92.32.sslip.io/login
 47compliance.org
@@ -55,7 +58,6 @@
 643.cc
 677767736363webmaillsuppoooortcontrol7474747883823922.s3.eu-central-3.ionoscloud.com/index.html?data=aW9kQHBrb2JwLnBs
 69-165-75-105.sslip.io/login
-6czlbd2jfiy6765fbnbnzuwuqocg57ebvp3tbm35kib425k4qnmiiiqd.onion
 6j171.up73181.com/2/binderkernel781.aus
 6j171.up73181.com/2/feederkernel808.ddv
 6j213.up73181.com/2/82471.dat
@@ -64,10 +66,13 @@
 799fly.com/login
 799g.net.br
 7g72lf7d.xingkkk16.sbs
+7ooba79p3e5hoe33-4lb.app
 838328-coinbase.com
 888317.xyz
+899sx3c8tf7n3y9obv72rcn.live
 89fj.com
 89lj.tzszr.cn
+8ex2l6o1ikgwx2u1fj2dzi8.cfd
 8h7k482tcsooqc8o9hvoy2ye.icu
 8mq7nedrtbkpwv227n.laowangaichidafeiyunishuozenmban.sbs/login
 8skw.com
@@ -77,6 +82,7 @@
 95921-kraken.com
 98828.co
 995657.cc
+9hnf-auhe6up6gzj5-fnli3.net
 a-zpoliticsurvey.com/edr
 a-zpoliticsurvey.com/edr/pathG/
 a.52dsgame.xyz
@@ -123,6 +129,8 @@ admin.ayxpg.com
 admin.ayxpg.com/rce_loader.js
 admin.ayxpg.com:8443
 admin.baijia.party
+admin.dragoonxx.top
+admin.dragoonxx.top/static/js/index-DB9LhgQL.js
 admin.santandercitas.com
 admin.secportal.cyou
 adobegivesthanks.com
@@ -160,7 +168,6 @@ allegro.pl-6435523432.shop
 allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
-allegrolokalne.nebulaoffers.sbs
 allegrolokalnie.allegro-lokalni3843734831.sbs
 allegrolokalnie.o903221.sbs
 allegrolokalnie.o98041.sbs
@@ -319,6 +326,7 @@ blog.ww6.icloudhelp.com
 bluebeam.us.com
 bnbcpa.com
 bncs.co.mz/Adobe_R.html
+boklcwfoafl456qqe.cfd
 bold-surf-424f.abdullahscofield34.workers.dev
 book-box2026.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 boost-coinbase-verify.web.app
@@ -337,6 +345,7 @@ buscarmi-icloud.app
 buywineonlinecanada.ca
 bx.legal-setup.com
 by-binance.cn
+by7rsqdmnuerzvf6uqi.cfd
 c.0tx.bar
 c.0tx.bar/coruna/launch.html?c=AG00042
 c2.0tx.bar
@@ -379,6 +388,7 @@ cbumshop.com
 ccbjodhpur.bank.in
 cdn-gmail.com
 cdn.adtargett.com
+cdn.bootcss.com
 cdn.coredelivr.com/smpackage.js
 cdn.data-2935.com/app.vue.js
 cdn.luuserjup.live
@@ -398,7 +408,6 @@ chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ciagovform.ru
 cifrcore.com/open.co.jp/kKFgcRsfBRmDZ
 cik08-cos.7moor-fs2.com/im/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/611fdf998de03060/141416.txt
-cik08-cos.7moor-fs2.com/im/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/87e3218134713485/4421.txt
 citrusfor.icu/neodumpster/opd.html
 clarityws.org
 client.gob.rest
@@ -464,6 +473,7 @@ czccwj.com/event/bprws
 czyhmn.com
 d0wnloadpdf.lat/files
 d2ce2gk9c44c73fcuo6g.onrender.com
+d9o4hx5jfb5leynsqt63g.cfd
 dabpulse.com
 dafavin.com
 daili.n3ws.net
@@ -545,6 +555,7 @@ dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
 dpd-polnexa.com
+dragoonxx.top
 drive-google.org
 drivewindows.com
 dropbox.com/scl/fi/8a58a58n1ngqmw39ais26/PDF_Account_Statement_-PC_Version-A-2-0-26-3175-8472-1213.zip
@@ -657,6 +668,8 @@ faktura.pl
 fallgamsterb.ink
 fatalpoint.didns.ru
 fbtgibbons.secureappsettings.com
+fc65.top
+fc85.top
 fcdnbovres.cc
 fdctiokogroup.click
 fdctiokogroup.help
@@ -709,6 +722,7 @@ frty.diablonet.sbs
 frty.diablonet.space
 frty2re7.diablo-net.top
 fruit9.wiki
+fs2f0xkure8jpux-zu-1g8v.store
 fsbrf.org
 fsbrf.org/sal/
 ftp.jiancai008.com
@@ -843,6 +857,7 @@ hsbc-sec.com
 hunkoufer.com
 hunoenwf.com
 hunslfa.com
+hvw15ato.icu
 hx.winkbos.top/hx
 hzzdqc.com
 i.189190.cfd
@@ -850,6 +865,8 @@ i.jiancai008.com
 i.jiancai008.com/sys/iis.exe
 i.vietnam852.com
 i.zhzy999.net/sys/iis.exe
+i0stou308oj8uzph9zc4ob4.lol
+i9999.top
 ianttlselcteeo.com
 icfande.com
 icloud-a-in.com
@@ -874,7 +891,6 @@ indexanetwork.com.br
 indianplayzone.com
 inference.cyberdefforge.com/login
 info-facebook.blogspot.com
-info.cuentafacturas.com
 info.fifa-careerpath.com
 ingresaloya2003.freepage.cc
 insidebidensbasement.org
@@ -953,6 +969,7 @@ keissgroup.com/files?C=M;O=D
 key-release.sbs
 kidscollage128.live
 kiingxross.com
+kill.jdshopvs.vip
 kjnhhh.fthbkj.cn
 kkjhdasld.com/download/srgjtfhyrjp
 kkyc-jp.co/FpttLZbB/PO-DE2622042342.js
@@ -974,12 +991,14 @@ kucoinprologin.gitbook.io/us
 kucoinspro.com
 kuhl.bigbullmarketing.com
 kunden-revolut.online
+l2gqvzowsmqrs9oq.online
 l9t.xyz
 lacasarossa.net:8041
 lafermedesbaleines.fr
 lalaks.com
 land.k8n8.shop
 land.k8n8.shop/js/lp-router2.js
+land2.shortsvip.com/v3/rce_loader.js
 lankfordfendler.com
 lanrentool.com
 larasel5.com
@@ -1401,6 +1420,7 @@ rapsodia.com.ar
 rarer.top
 rart.fr
 ratedbronzecrafts.com
+rauv9hrokxzhjo-ve6.live
 raw.githubusercontent.com/mrxps4/scen/main/WorkspaceClientSetup.msi
 rbxprime.vip
 rcarqdecor.com.br
@@ -1420,7 +1440,6 @@ requestfundwin.xyz
 reserveringenavonturenboerderij.nl
 resourcer.club/DJMDesigns/
 rest.caihongwai.com
-rewardsrebtelpoint.com
 rewardsrebtelpoint.com/e5MzQ7XrLp2VsTkYhJ9B
 rewkzc.com/login
 rhp.wmcrhk.asia
@@ -1437,6 +1456,7 @@ romulti.app
 rosamujzs7nmgesuhdijcky3rksc5f7y5mlq6p7nv6cinse432vex3yd.onion
 rqhheoe2iw5ppth3vjuk2glrdq0gptys.lambda-url.ap-northeast-3.on.aws/7NOW
 rt-english.com
+rxj5war7k8-viv80a.live
 s3.sa-east-1.amazonaws.com/taalijlesfukah.co/
 s3.us-east-1.amazonaws.com/quietbase.westspring.canyon/
 s666dt.com
@@ -1604,6 +1624,7 @@ support.zoom.us.vless.d165.dpdns.org
 surveillance-online.com
 suvcceepdffiles.cfd
 swatantradisha.com/xxx/xfinity/
+sye4l43kbe8oj5xf.store
 sync.windowupdatersync.org
 syncjob4080.com
 syncm.eu.cc/Microsoft-account-locked-ja.html
@@ -1645,6 +1666,7 @@ thrillerstream.com
 tikok.cfd
 tinyurl.com/pdx68
 tinyurl.com/udm121026
+tnx8qf57o1ktr3wnocku.online
 tongrenfan.com
 top.service-host.icu
 topadi.com
@@ -1671,6 +1693,8 @@ tunishopia.tn
 turfchokehold.info
 twitterkk.com
 u1kcb.0658.top
+ua0tdif1fn2ye1obqg0.info
+udelrexz-pvwbmfpynb.cfd
 udupafoundation.com
 ujs.cx
 ukrineis.great-site.net
@@ -1712,7 +1736,6 @@ vidzzzsbmg.starplayland.com
 vietnam852.com
 vijaysales.com
 virtualfasditagent.com/main.html
-visualcreates3.s3.us-east-1.amazonaws.com
 visualcreates3.s3.us-east-1.amazonaws.com/NovaEngine.exe
 vitalvitamins.com.br
 viverpddf.cfd
@@ -1745,7 +1768,6 @@ webconnectdigital.com.br
 webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 websalat.top
-website.laraservicestt.com/shop
 webupdate6281.net
 wecail.com/download/taxaudit-2026-12-17-13f55987-fec
 wecail.com/download/taxaudit-2026-12-17-c5d6476f-260
@@ -1783,6 +1805,7 @@ wpsw666a.com
 wrat.in
 wruser.org
 wruser.org/sa1at/
+wstgfbzz.com
 wuvtl.com
 wvvw-cliente.asesoriaenlinea-web.click/informe/web-credito/beneficio/
 ww.4551495684540239975514956845402399.djdhd.cn
@@ -1815,9 +1838,12 @@ www.cdnjsver.com/dist/decoy-entry.html
 www.cdnjsver.com/dist/frame.html
 www.chbto.shhmdt.com
 www.citifiedsports.com
+www.d9o4hx5jfb5leynsqt63g.cfd
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 www.diaochaxxxx.top
 www.donau.my
+www.dragoonxx.top
+www.dragoonxx.top//v3/rce_loader.js
 www.dropbox.com/scl/fi/hc9dy85xljopg5k0cqcjt/Thong-tin-sai-sot-ke-khai-thong-tin.iso?rlkey=6n8vlnmp2nxkgl0btvdlla9af&st=olohzjcf&dl=1
 www.dytp.com
 www.edgecdnstatic.com/start-view.html
@@ -1830,6 +1856,7 @@ www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
 www.gjgj520.xyz
 www.gotenpublishing.com
 www.gxsygz.cn
+www.gyrezzst0qi9g8luucywv4q.cc
 www.hanakk.co.kr
 www.hostidc.cloud
 www.ihunong.com
@@ -1847,6 +1874,7 @@ www.netflix-dashboard-login.03-022-22-000.cpanel.site
 www.netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site
 www.nikkelauncher.com
 www.pg914.cc
+www.pis5aulpj32krazbqikbby.cc
 www.pp98.cc
 www.rared.cn
 www.renditorwenki.net
@@ -1864,8 +1892,12 @@ www.termius.net
 www.termius.net/api/macstep
 www.termius.net/td/bn.log.enc
 www.tkuk.unveilingfashion.com
+www.tnx8qf57o1ktr3wnocku.online
 www.tuticketmundo.com
+www.tvk4aujur8pdxbfpei.lol
 www.twomanracewear.com
+www.ua0tdif1fn2ye1obqg0.info
+www.udelrexz-pvwbmfpynb.cfd
 www.usnbweb.blue
 www.v342.cc
 www.vca.gov.cn.hnzsbdf.com
@@ -1886,6 +1918,7 @@ www.youyacao.cn
 wy.rxs8.cn
 x.trustx.cc/iispost.php
 x.trustx.cc/sys/iis.exe
+x1emfaoqjzfcyyu8mhg3ln5.site
 xasmhg.com
 xauditor.tower369.com
 xcorp6y4jbk7jc6gfsczja7m5zts6p5or65davaiqq2rctmxdolzvhqd.onion
@@ -1906,8 +1939,10 @@ xuantruonglogistics.vn
 xyzandthehomebois.com
 xz367243872487487438.gettinginto.work
 xznxadieow.com
+y1eimmmhi20j2lksq9cjj9.live
 yahoo888.xyz
 yamada.51aaa.net/login
+ybssha2bsu5xbiizu2j1pz6.live
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
 ynyihexinyong.com/qkjl/open.co.jp
@@ -1931,6 +1966,7 @@ zh-google-chrome.com
 zh.cnw-binance.com.cn
 zinsmehrmorketse.net
 zjxqav.com
+zk2rhwtyjrpkhwur65q0.info
 zoom.us-us05web-id2721.workers.dev/x.msi
 zoomcalls.live
 zoorm-lives.info/zoom.us/
