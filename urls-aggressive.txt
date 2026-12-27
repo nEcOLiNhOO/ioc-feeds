@@ -2,11 +2,10 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-27 06:02:45 UTC
-# Total: 1932 URLs
+# Última atualização: 2026-12-27 13:40:44 UTC
+# Total: 1941 URLs
 02-facebook-login-page.vercel.app
 0602131.mactv10.xyz
-0691323-coinbase.com
 08227786.kitamuravalves.com
 09203976.4438x13.com
 0neclaw.com
@@ -289,6 +288,7 @@ backup.hamon-security.nl
 baincapital.legal-setup.com
 bankofamericatreasury.info
 barclayshelpdeskchat.com
+battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
 bbvalues.uk
 bcznp.com/fukuoku
 berbagi-facebook.blogspot.com
@@ -319,15 +319,16 @@ bleakmidnight.com/handle/exe
 bllunstore.shop/fd19d4258c570975f0f336c9
 blndl4kr.wuaixkw2.sbs
 blog.ww6.icloudhelp.com
+bluebeam.us.com
 bnbcpa.com
 bncs.co.mz/Adobe_R.html
 bold-surf-424f.abdullahscofield34.workers.dev
 book-box2026.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 boost-coinbase-verify.web.app
 botijaeventos.com.br
+bounce-zem.centrallms.com
 bradesco-conviteprincipal.com
 bradesco-principalconvite.world
-bradescoconviteblackclub.world
 bradescodigital-american.express
 braine.live
 bridgertonvalley.com
@@ -385,6 +386,7 @@ cdn.data-2935.com/app.vue.js
 cdn.luuserjup.live
 cdnbox7258.com
 cedarbrook.space
+centrallms.com
 cfghvbjknmk.com
 chalengercable.com/XO7A8J
 chatgpt-vwas-us.com
@@ -461,7 +463,6 @@ cyberleakgta6.net
 czcaaacca.ccwu.cc/dbe2baf2
 czccwj.com/event/bprws
 czyhmn.com
-d.yuetu.xin
 d0wnloadpdf.lat/files
 d2ce2gk9c44c73fcuo6g.onrender.com
 dabpulse.com
@@ -562,7 +563,6 @@ dz-hengda.com/pzscRgdr/?ts=1797854064&sig=80c0b16bc7106b547d3943857707f6aa08919d
 e937038e-796d-4949-9093-4bff9e4264ac.apbszxdkpum76ac.1886cc.com
 e937038e-796d-4949-9093-4bff9e4264ac.log.63568-495.top
 eaeasarra.com
-easysend.co/d/50357
 ebay-seller-center-managedpayments.vercel.app
 ebayoverseaonline.shop
 ec7cba50c9e877.app.lhr.life
@@ -671,7 +671,7 @@ fdxtkonline.autos
 fdxtkonline.hair
 fdxtkonline.icu
 fdxtkonline.top
-fedex.jobaid.shop/query
+fedex-consignment.onrender.com
 fedexairline.shop
 fedexlabelcheck.site
 fedexsv.com
@@ -714,6 +714,7 @@ fsbrf.org
 fsbrf.org/sal/
 ftp.jiancai008.com
 ftp.vietnam852.com
+fucccckkkthisshitisagain.com
 fugvksd.oss-cn-hongkong.aliyuncs.com/LocalOffice.zip
 fvbonk.buzz
 fwcms.mlvt.gov.kh/company/view/ministry/invoice?id=M7Vl4zbqgBreprOZqE
@@ -850,12 +851,12 @@ i.jiancai008.com
 i.jiancai008.com/sys/iis.exe
 i.vietnam852.com
 i.zhzy999.net/sys/iis.exe
+ianttlselcteeo.com
 ic1oud-id.click
 icfande.com
 icloud-a-in.com
 icloud-finm.com
 icloud-imaps.center
-icloud-maps.ec-apple.com
 icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
@@ -922,6 +923,7 @@ jiancai008.com
 jihiha.com
 jinankaitai.com
 jkom.jushihui.net
+jmtarrio.com.br
 jp.mocwyl.com/landing_4.html
 jp.ntago-jp.cyou/landing_5.html
 jp.videoyyy.com
@@ -1000,7 +1002,6 @@ lhvkp.com
 libertyshoppe.com
 libgyjka.top
 lichamhomnay.edu.vn
-lifemerovia.com
 lifestylevaluepoint.info
 lin.europe.9.a.pinggy.click
 line-oa.duckdns.org/login
@@ -1018,7 +1019,6 @@ lloydsbank-passkeys.com
 lmomimro.barclaysea.com
 lnpoct.ba9kgc.icu/i/5gn1t/oferta/7360897148817664
 loanfairfield.com
-localauthoritymethod.com/wp-includes/ID3/mailboxmt/
 location.pansy.pw
 lofy.cloud
 log.zzfxzjx.com
@@ -1427,6 +1427,7 @@ rkm-20261215-5700.zip
 rnicrosoft--365.com
 rnicrosoftonline-auth.com
 robbyxs.duckdns.org/login
+roblox.com.gr/users/784201140219/profile
 roblox.com.sy/users/5307849914/profile
 rodcdavis.com
 rojuso.com
@@ -1478,6 +1479,7 @@ scotiaonline-preventfraud-scotiabank.com
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 sdccomps.co.uk
+sdfbgfdsiuyter6345.eu.cc
 sdk.51.la/js-sdk-pro.min.js
 sdvvfcda3234.eu.cc
 searchtag.top
@@ -1497,6 +1499,7 @@ seed1.xyzandthehomebois.com:7777
 seed2.xyzandthehomebois.com:7777
 seed3.xyzandthehomebois.com:7777
 selusogrowh.com
+sender6-26.zohomail360.com
 seputaewisata.com
 service-microsoft.info
 setativve.com
@@ -1505,11 +1508,11 @@ seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
 sevupdates.info
 sfiegy.surf
+sfo3.digitaloceanspaces.com/ma5315/fz5315
 sfunawngswtg.com
 shaftgaft.click
 shandongdongzhi.com
 shankerinternational.in/cgsi/index.html
-shidobaby.com
 shinko-print-th.co
 shoeshowmega.bigbullmarketing.com
 shop.aegaustralia.com.au
@@ -1631,6 +1634,13 @@ testmacher.de
 tg.deviceauthorize.com/267ba914ef0cbaf898054f097745b81e
 tgtool.vip
 tgvcsw65243.eu.cc
+tharakawomen.org
+tharakawomen.org/app/auth
+tharakawomen.org/app/auth/address.php
+tharakawomen.org/app/auth/card.php
+tharakawomen.org/app/auth/post.php
+tharakawomen.org/app/auth/wait.php
+tharakawomen.org/app/panel/api.php
 theholidaymarkets.com/sign/
 thrillerstream.com
 tikok.cfd
@@ -1911,7 +1921,6 @@ yongde.zhchz.com
 yorkyokrk.sfo3.digitaloceanspaces.com
 ypnfeo.cc
 yqjwpsxgijy25jsg6h7trxuacm0pycwx.lambda-url.ap-northeast-1.on.aws/kenpo
-yuhbvfd.eu.cc
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 yvkmrdz.cfd/trade/
 ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion

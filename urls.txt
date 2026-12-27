@@ -2,10 +2,9 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-27 06:02:45 UTC
-# Total: 799 URLs
+# Última atualização: 2026-12-27 13:40:44 UTC
+# Total: 803 URLs
 02-facebook-login-page.vercel.app
-0691323-coinbase.com
 0tx.bar
 13d.pw
 1f46k.sbs
@@ -23,6 +22,7 @@
 89fj.com
 8h7k482tcsooqc8o9hvoy2ye.icu
 8skw.com
+95921-kraken.com
 a.52dsgame.xyz
 a2.xlopz.cn
 a2d.pw
@@ -72,6 +72,7 @@ amazon-slots.digital
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 americanexpresstransportation.com
+anakpan.tech
 api.aavcareer.ink
 api.failproxy.space
 api.globalgamingplatform.com
@@ -92,6 +93,7 @@ applewallet.ddnss.de
 appweb-wetransfer-assurances.world
 aqua04.tattoo
 aramazon.yachts
+artex.baldrailers.com
 artexchecker.asia
 artexko.com
 asiscontact.ru
@@ -107,6 +109,7 @@ ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo
 b.000445.com
 b52vn.fun
 b5ido-8qg3j96fsd1.lol
+backup.hamon-security.nl
 bankofamericatreasury.info
 bbvalues.uk
 berbagi-facebook.blogspot.com
@@ -125,7 +128,6 @@ boost-coinbase-verify.web.app
 botijaeventos.com.br
 bradesco-conviteprincipal.com
 bradesco-principalconvite.world
-bradescoconviteblackclub.world
 bradescodigital-american.express
 bridgertonvalley.com
 buggergame.onl
@@ -149,6 +151,7 @@ cloflare-codes.beer
 cloudvault-app.com/api/upload
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
+coinbase-beryl.vercel.app
 coinbase-help.onrender.com
 coinbase-vault.onrender.com/register.html
 coinbase-wallet-login.org
@@ -267,7 +270,6 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
-fedex.jobaid.shop/query
 fedexairline.shop
 fedexlabelcheck.site
 fedexsv.com
@@ -301,6 +303,7 @@ goaexplocation.com
 google-accountrecovery.bidimensionalstudios.com
 google-advertising.co.za
 google-apk.com
+google-host-server.com
 google.drive03.com
 google1208.com
 google1308.com
@@ -352,7 +355,6 @@ ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
 icloud-imaps.center
-icloud-maps.ec-apple.com
 icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
@@ -600,6 +602,7 @@ pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/ScreenConnect.ClientSetup.msi
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 puhomu.com
+qaisvo8ob606ai.microsoft-storeupdater.com
 qi.jisuyun.ca
 qjvuxi.com
 qnvid.icu
@@ -787,6 +790,7 @@ www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 x.trustx.cc/sys/iis.exe
+xauditor.tower369.com
 xfinity-internetdeals.com
 xifununozerarepine.online
 xr-amazon.com

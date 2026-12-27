@@ -2,10 +2,9 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-27 06:02:45 UTC
-# Total: 585 URLs
+# Última atualização: 2026-12-27 13:40:44 UTC
+# Total: 590 URLs
 02-facebook-login-page.vercel.app
-0691323-coinbase.com
 0tx.bar
 13d.pw
 1f46k.sbs
@@ -56,6 +55,7 @@ amazon-promo.one
 amazon-section-opal.vercel.app
 amazon-slots.digital
 americanexpresstransportation.com
+anakpan.tech
 api.aavcareer.ink
 api.failproxy.space
 api.globalgamingplatform.com
@@ -67,10 +67,12 @@ app-whatsapp-hl.com
 app.probref.com
 app.qoamxa.cam
 app81-facebook.blogspot.com
+apple-mac-support-repairs-upgrades-service.gr
 appleid-icloudmac.com
 applewallet.ddnss.de
 appweb-wetransfer-assurances.world
 aqua04.tattoo
+artex.baldrailers.com
 artexchecker.asia
 artexko.com
 asiscontact.ru
@@ -84,6 +86,7 @@ ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo
 b.000445.com
 b52vn.fun
 b5ido-8qg3j96fsd1.lol
+backup.hamon-security.nl
 best-pc-softs.top
 bigbullmarketing.com
 blackon.rest
@@ -92,7 +95,6 @@ bold-surf-424f.abdullahscofield34.workers.dev
 botijaeventos.com.br
 bradesco-conviteprincipal.com
 bradesco-principalconvite.world
-bradescoconviteblackclub.world
 bradescodigital-american.express
 bridgertonvalley.com
 buggergame.onl
@@ -110,6 +112,7 @@ cloflare-codes.beer
 cloudvault-app.com/api/upload
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
+coinbase-beryl.vercel.app
 coinbase-help.onrender.com
 coinbase-wallet-login.org
 coinbaseassets.com
@@ -136,6 +139,7 @@ deutz-diagnose.de
 dfa.tg56789.com
 dhcp.pansy.pw
 dhl-express-dev.firebaseapp.com
+dhl-express-france.com
 dhl-paketstatus.de/e/09788242efe64dee
 dist-cdn.net
 dnow.top
@@ -276,6 +280,7 @@ instagram-account-verify.vercel.app
 instagram-login-account.vercel.app
 instagram-login-page-navy.vercel.app
 instagram-login-pi-seven.vercel.app
+instagram-services.com
 instagram-seven-xi.vercel.app
 instagram-teal.vercel.app
 instagramfollowersfake.blogspot.com
@@ -545,7 +550,6 @@ vonuti.com
 w809.com
 wahat-ipp.sa-onedrive.com
 wallpapersengine.com
-wap--whatsapp.com
 wap.by-binance.cn
 wap.js-binance.cn
 wapstatic--whatsapp.com
@@ -578,6 +582,7 @@ wvd.microsofth.com
 wwodaghjhg.com
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
 x.trustx.cc/sys/iis.exe
+xauditor.tower369.com
 xfinity-internetdeals.com
 xifununozerarepine.online
 xyzandthehomebois.com
