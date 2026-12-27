@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-27 13:40:44 UTC
-# Total: 1941 URLs
+# Última atualização: 2026-12-27 18:57:44 UTC
+# Total: 1937 URLs
 02-facebook-login-page.vercel.app
 0602131.mactv10.xyz
 08227786.kitamuravalves.com
@@ -30,7 +30,7 @@
 2msconsulting.com
 2nl1r7duy9oe3a6.icu/login
 2x1.xyz
-32.microsofth.com
+32173-coinbase.com
 322n.cc
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3amqcwxzy6sys42zh6n6wd2f6mhczphztifv5w6bmbvmpkjm3xv5ccad.onion
@@ -167,6 +167,7 @@ allegrolokalnie.o98041.sbs
 alukit.fr
 amazingtravel.com.my
 amazon-6aa.pages.dev
+amazon-a.com
 amazon-game-online.life
 amazon-order-service.us
 amazon-promo.one
@@ -263,15 +264,12 @@ asisgov.ru
 ask.shurimaster.com
 asrqd.com/fukuoku
 assetmaplewood.com
-assets.8331202-coinbase.com
 att-mail-108282.square.site
 attainhealtha.com
-au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion
 authaccess-control.com
 authmail8781.net
 auto.c3pool.org
 auto.chatgptown.cn
-autoconfig.8331202-coinbase.com
 autodiscover.dilex.be/owa/auth/logon.aspx?url=https%3a%2f%2fautodiscover.dilex.be%2fowa%2f&reason=0
 autodiscover.lexocloud.ch/owa/auth/logon.aspx?url=https%3a%2f%2fautodiscover.lexocloud.ch%2fowa%2f&reason=0
 av18o.top
@@ -279,7 +277,6 @@ avciemlak.net/dhl/login.htm
 avolut-google.sso-auth-login.net
 axinn.secureappsettings.com
 ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo
-azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion
 b.000445.com
 b.cmnm.cc
 b52vn.fun
@@ -381,6 +378,7 @@ cbsnews.date
 cbumshop.com
 ccbjodhpur.bank.in
 cdn-gmail.com
+cdn.adtargett.com
 cdn.coredelivr.com/smpackage.js
 cdn.data-2935.com/app.vue.js
 cdn.luuserjup.live
@@ -389,6 +387,7 @@ cedarbrook.space
 centrallms.com
 cfghvbjknmk.com
 chalengercable.com/XO7A8J
+chat-whatsappgruppe.pages.dev
 chatgpt-vwas-us.com
 chatgpt.secure-inbox.com
 chefnicolasserra.fr
@@ -763,7 +762,6 @@ gooddaybelt.com/EwIStAekef.name.jp
 google-account-alerts.com
 google-accountrecovery.bidimensionalstudios.com
 google-accounts-support.com
-google-advertising.co.za
 google-apk.com
 google-host-server.com
 google-passkeycare.com
@@ -799,6 +797,7 @@ gufitu.com
 guygufytjgyudtrd564646ghfdfrtsdr.cfolks.pl/wp-conte
 gxyrvmd.cfd/trade/
 h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com/7NOW.apk
+h5.oa-binance.cn
 haiyu2006.com
 hallo.jiaoyang677.sbs
 hans-beaver-bars-mariah.trycloudflare.com
@@ -852,7 +851,6 @@ i.jiancai008.com/sys/iis.exe
 i.vietnam852.com
 i.zhzy999.net/sys/iis.exe
 ianttlselcteeo.com
-ic1oud-id.click
 icfande.com
 icloud-a-in.com
 icloud-finm.com
@@ -860,6 +858,7 @@ icloud-imaps.center
 icloud.delacion.com
 icloud.map-findmy-signin.live
 icloud.you
+icloudfindmy.click
 idfind-icloud.com
 iescamp.com.br
 ig-gaming.mom
@@ -892,6 +891,7 @@ instagramaccount.info
 instagramfollowersfake.blogspot.com
 instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
+instant-metrics-787x.tech6156.workers.dev
 intentba.com
 intesa365erix.net
 intesa365erixai.com
@@ -1054,6 +1054,7 @@ m.ccmpay.com
 m.ios-binance.cn
 m.js-binance.cn
 m.jsyaolan.com
+m.oa-binance.cn
 m.tbzftw.com
 m.zgzjhgkz.com
 m1xed.onl
@@ -1126,7 +1127,6 @@ microsoft-vpshosting.com
 microsoft-webteams.com
 microsoft.a.pinggy.link
 microsoft.enterprisesupportcenter.com/?k=pQTn2VZ
-microsoft.outlook-0ffice365.com
 microsoft.updata.net.cn
 microsoft365businessbasic.com
 microsoft365updates.com
@@ -1193,6 +1193,7 @@ necessarily-starts-descending-black.trycloudflare.com
 neda-facebook.blogspot.com
 needle.483rm5yr.cyou/zpcFfKue/
 neodumpsters.sfo3.digitaloceanspaces.com/ScreenConnect.ClientSetup.msi
+nespresso.com/br/pt
 net.zongkun.cc
 net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm
 netflix-app-u4o2.vercel.app
@@ -1249,7 +1250,7 @@ numiszmaticom.com/P1.html
 nwrz0h.onlinewebshop.net
 nzsis.ru
 nzsiscontact.ru
-o.outlook-0ffice365.com
+oa-binance.cn
 oasis.621vow-kaiyun.cyou/xpvlbDwy/
 oauth-accounts-google.arbisoft.pk
 oddtoysstore.com
@@ -1269,7 +1270,6 @@ onboardingpasskeys.com
 onceuponatime1381.com
 onedrive-microsoft.1lets3.com/?rid=SVSWeZn
 onlinehelpdeskanz.com
-onpwnepzp6klxlbywsmynyfxsbfnm4jfksrcztni4dbngkzbf2nb3mqd.onion
 ooe.myserver.com.bd
 openanthropic.com
 openseadeals.shop
@@ -1279,7 +1279,6 @@ optonline50.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi
 orientethanol.com/htlm/linkedin.html
 origin.108038.cc
 osmalldocu.top
-outlook-0ffice365.com
 outlook-cloud-microsoft.sfo3.digitaloceanspaces.com
 outlook-notifications.com
 outlook.dhl-express-france.com
@@ -1349,7 +1348,6 @@ portalbillingonline.com
 portalpasskey.com
 poslaivtw.com
 poslaiytw.com
-potvrdenie-emailu.click/uzivatel
 pradazone-us.northcentralus.cloudapp.azure.com/files/prdFO25k
 pre.hifive.net.au
 premio-instagram.com
@@ -1394,6 +1392,10 @@ r-facebook.blogspot.com/?m=1
 r2.supbox.net
 racetopprint.com
 randomrandomicanseeyou.com
+ransom-db.com
+ransomfeed.it
+ransomlook.io
+ransomware.live
 rapiditltd.com/rd22m/gvbty.html
 rapsodia.com.ar
 rarer.top
@@ -1456,8 +1458,6 @@ sagawa-expex780.club
 sagawa-expf2far.club
 sagawa-expf2uo5.club
 sagawa-expg6b.club
-sagawa-expiin.club
-sagawa-expntc.club
 sagawa-expom4z5.club
 sagawa-expqnf.club
 sagawa-expxgh.club
@@ -1486,6 +1486,7 @@ searchtag.top
 sec.jmjc.com.au/login
 secportal.cyou
 secure-bot.club
+secure.afilio.com.br/mastertag.php
 secureappsettings.com
 securedocumentaccess.sfo3.digitaloceanspaces.com
 securedsupport-coinbase.com
@@ -1619,9 +1620,7 @@ tb-facebook.blogspot.com
 tdssecure.beer/my
 tdssecure.beer/std
 teams-google.com
-teams.microsofth.com
 tec75.fr
-technet.microsofth.com
 technos.com.br
 tefhvibe.com
 teines.info
@@ -1675,12 +1674,10 @@ u1kcb.0658.top
 udupafoundation.com
 ujs.cx
 ukrineis.great-site.net
-ukropter-rebolatory-ua.site
 ultimas-noticias.ambitionx.icu/forum/threads/t8bq0r5y/posts/p2wn7ef4/ATT222.pdf
 undauntedscholars.com
 update-your-paypal.com.gruposuplidores.com
 update.cavaservice.net/update/check?v=WtpK4HVyioQym94u34dLwA&r=SAMO
-update.microsofth.com
 updatemy-subscription.com/captcha
 updateversion.online
 updateversion.site
@@ -1771,7 +1768,6 @@ whisperingjessie.com/ftx
 wholesomedirect.com
 whoowc.com
 wiki.awscloud.vip
-winget.microsofth.com
 winoo.lol
 winterproof.center
 wirasec.devopsec.online
@@ -1788,7 +1784,6 @@ wrat.in
 wruser.org
 wruser.org/sa1at/
 wuvtl.com
-wvd.microsofth.com
 wvvw-cliente.asesoriaenlinea-web.click/informe/web-credito/beneficio/
 ww.4551495684540239975514956845402399.djdhd.cn
 ww2.hallmanlindsay.com
@@ -1905,6 +1900,7 @@ xn--2hv5t20kmpurrp.pdf.zip
 xn--grianasesoria-kkb.com
 xn--rovq1j9s5a.zip
 xncdvoghwing.mygamesonline.org
+xp-amazon.com
 xr-amazon.com
 xuantruonglogistics.vn
 xyzandthehomebois.com

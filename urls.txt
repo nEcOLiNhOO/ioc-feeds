@@ -2,15 +2,14 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-27 13:40:44 UTC
-# Total: 803 URLs
+# Última atualização: 2026-12-27 18:57:44 UTC
+# Total: 794 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
 1f46k.sbs
 1rpc.io/matic
 2x1.xyz
-32.microsofth.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3dforce.aiv.com.tw
 3gi8r.sbs
@@ -99,11 +98,9 @@ artexko.com
 asiscontact.ru
 asisgov.ru
 ask.shurimaster.com
-assets.8331202-coinbase.com
 att-mail-108282.square.site
 authaccess-control.com
 auto.chatgptown.cn
-autoconfig.8331202-coinbase.com
 avolut-google.sso-auth-login.net
 ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo
 b.000445.com
@@ -111,6 +108,7 @@ b52vn.fun
 b5ido-8qg3j96fsd1.lol
 backup.hamon-security.nl
 bankofamericatreasury.info
+battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
 bbvalues.uk
 berbagi-facebook.blogspot.com
 best-pc-softs.top
@@ -270,6 +268,7 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
+fedex-consignment.onrender.com
 fedexairline.shop
 fedexlabelcheck.site
 fedexsv.com
@@ -281,6 +280,7 @@ fl4vour.onl
 flippingscriptelaine.xyz
 florabrocuisine.com
 fnamazon.com
+for.get-main.link
 fort-google.live
 freescanonline.com
 fruit9.wiki
@@ -301,7 +301,6 @@ githublabs.com
 gls-protect.pro
 goaexplocation.com
 google-accountrecovery.bidimensionalstudios.com
-google-advertising.co.za
 google-apk.com
 google-host-server.com
 google.drive03.com
@@ -351,7 +350,6 @@ i.jiancai008.com
 i.jiancai008.com/sys/iis.exe
 i.vietnam852.com
 i.zhzy999.net/sys/iis.exe
-ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
 icloud-imaps.center
@@ -484,7 +482,6 @@ mi-santander.com
 mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
 microsoft-online.gr
 microsoft-telemetry.at
-microsoft.outlook-0ffice365.com
 microsoft.updata.net.cn
 microsoft365businessbasic.com
 microsoft365updates.com
@@ -547,7 +544,6 @@ node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a5
 noreply-icloud.app
 nzsis.ru
 nzsiscontact.ru
-o.outlook-0ffice365.com
 oauth-accounts-google.arbisoft.pk
 oddtoysstore.com
 office365.internal-alerts.com/i/d5b9af0d256f14c03ab8396a78d3687bf
@@ -560,7 +556,6 @@ openanthropic.com
 openseadeals.shop
 opoad.com
 orientethanol.com/htlm/linkedin.html
-outlook-0ffice365.com
 outlook-notifications.com
 outlook.dhl-express-france.com
 outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-ce86e8d0d81a
@@ -622,6 +617,7 @@ regionpost.com
 remboursement-confirmation-vinted.bolt.host
 remoto.painelst.com
 reserveringenavonturenboerderij.nl
+roblox.com.gr/users/784201140219/profile
 roblox.com.sy/users/5307849914/profile
 rojuso.com
 romulti.app
@@ -698,8 +694,6 @@ taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
 tb-facebook.blogspot.com
 teams-google.com
-teams.microsofth.com
-technet.microsofth.com
 tefhvibe.com
 test.lbcdelivery.com
 top.service-host.icu
@@ -720,7 +714,6 @@ turfchokehold.info
 twitterkk.com
 ukrineis.great-site.net
 update-your-paypal.com.gruposuplidores.com
-update.microsofth.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 us82zoom.us
@@ -767,7 +760,6 @@ whatsappzen.com
 whatsjsme.com
 whcltjkyl.com
 whoowc.com
-winget.microsofth.com
 wise-transfer.com
 wo-dzwdozw.rest
 wocdj.com
@@ -777,7 +769,6 @@ wpsw666a.com
 wrat.in
 wruser.org
 wruser.org/sa1at/
-wvd.microsofth.com
 wwodaghjhg.com
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip

@@ -2,15 +2,14 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-27 13:40:44 UTC
-# Total: 590 URLs
+# Última atualização: 2026-12-27 18:57:44 UTC
+# Total: 583 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
 1f46k.sbs
 1rpc.io/matic
 2x1.xyz
-32.microsofth.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3dforce.aiv.com.tw
 3gi8r.sbs
@@ -78,15 +77,14 @@ artexko.com
 asiscontact.ru
 asisgov.ru
 ask.shurimaster.com
-assets.8331202-coinbase.com
 att-mail-108282.square.site
 authaccess-control.com
-autoconfig.8331202-coinbase.com
 ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo
 b.000445.com
 b52vn.fun
 b5ido-8qg3j96fsd1.lol
 backup.hamon-security.nl
+battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
 best-pc-softs.top
 bigbullmarketing.com
 blackon.rest
@@ -212,6 +210,7 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
+fedex-consignment.onrender.com
 fedexlabelcheck.site
 feedbuzzly.com
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
@@ -220,6 +219,7 @@ files.catbox.moe/zzfqc1.msi
 fl4vour.onl
 flippingscriptelaine.xyz
 florabrocuisine.com
+for.get-main.link
 fort-google.live
 freescanonline.com
 fruit9.wiki
@@ -359,7 +359,6 @@ metamaskemailverification.com
 metamasksdiohrome.gitbook.io/es
 mfgcschedule.com
 mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
-microsoft.outlook-0ffice365.com
 microsoft.updata.net.cn
 microsoftjk.eu.org
 microsoftonlinesecurity.com
@@ -416,7 +415,6 @@ onedrive-microsoft.1lets3.com/?rid=SVSWeZn
 ooe.myserver.com.bd
 openseadeals.shop
 opoad.com
-outlook-0ffice365.com
 outlook.dhl-express-france.com
 outlookmails.de
 overlord.gobusiness.sbs
@@ -511,8 +509,6 @@ support.zoom.us.vless.d165.dpdns.org
 t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
-teams.microsofth.com
-technet.microsofth.com
 tefhvibe.com
 test.lbcdelivery.com
 top.service-host.icu
@@ -530,7 +526,6 @@ trx9527.eu.cc
 turfchokehold.info
 twitterkk.com
 ukrineis.great-site.net
-update.microsofth.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 userway-static.s3.amazonaws.com
@@ -568,7 +563,6 @@ whatsappzen.com
 whatsjsme.com
 whcltjkyl.com
 whoowc.com
-winget.microsofth.com
 wise-transfer.com
 wo-dzwdozw.rest
 wocdj.com
@@ -578,7 +572,6 @@ wpsw666a.com
 wrat.in
 wruser.org
 wruser.org/sa1at/
-wvd.microsofth.com
 wwodaghjhg.com
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
 x.trustx.cc/sys/iis.exe
