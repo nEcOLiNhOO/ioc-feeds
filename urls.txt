@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-27 22:58:43 UTC
-# Total: 802 URLs
+# Última atualização: 2026-12-28 02:57:29 UTC
+# Total: 778 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
@@ -28,19 +28,12 @@ a2.xlopz.cn
 a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 account-g00gle-docsign-views.com
-accounts-co-uk.openai.supertest.icu
-accounts-com-ua.openai.supertest.icu
-accounts-de.openai.supertest.icu
 accounts-google.site
 accounts.binanceuz.co/ru/login/password
-accounts.google.co.uk.openai.supertest.icu
 accounts.google.co.uk.openai.test198.icu
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
-accounts.google.com.ua.openai.supertest.icu
 accounts.google.com.ua.openai.test198.icu
-accounts.google.openai.supertest.icu
-accounts.youtube.openai.supertest.icu
 accounts.youtube.openai.test198.icu
 acct-goog1e.com
 activatepasskey.com
@@ -54,7 +47,6 @@ adorefashionaccessories.com
 afkmacro.com
 afsdsa.com
 agent.q1q1.cn
-ai.stacklab.bid
 ai021.openanthropic.com
 aiwuuw.com
 alibabamobaile.ir
@@ -113,7 +105,6 @@ bankofamericatreasury.info
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
 bbvalues.uk
 berbagi-facebook.blogspot.com
-best-pc-softs.top
 bigbullmarketing.com
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
@@ -169,7 +160,6 @@ comcastflbulkmarketing.com
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
 copilot.m365cloud-microsoft.com
-copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40
 correosncr.cc
 cp.ketts.online
 cpcontacts.icloudhelp.com
@@ -192,7 +182,6 @@ dhl-express-dev.firebaseapp.com
 dhl-express-france.com
 dhl-paketstatus.de/e/09788242efe64dee
 dist-cdn.net
-dnow.top
 docs-ledgrr-eng.square.site
 docusign.com.myfolder.secure-docusign.preview.smallflyingarts.net
 dofpod.com
@@ -217,7 +206,6 @@ en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
 eng-starts-trezor-io.pages.dev/robots.txt/
 epicgenetics.com
 epicgtx.com
-esora.top
 estudioballester.com
 eu-facebook.blogspot.com
 facebook--br.blogspot.com/?m=1
@@ -340,7 +328,6 @@ hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
-home.homezh-binance.com.cn
 homezh-binance.com.cn
 hor.kaitorinihon.jp
 horizonlauncher.net
@@ -397,7 +384,6 @@ jakeve.com
 jiancai008.com
 jp.videoyyy.com
 jqzwex.com
-js-binance.cn
 js-staticdelivery.com
 jszjissd.ph-whatsapp.com
 justsendtext.xyz
@@ -451,7 +437,6 @@ lubodomdlya.com
 m--whatsapp.com
 m-facebookk.com.vn
 m.by-binance.cn
-m.js-binance.cn
 m.oa-binance.cn
 m1xed.onl
 ma-amazon.com
@@ -477,7 +462,6 @@ meet-googlee7823629056.pages.dev
 meet.atlanticcouncil.co
 meraksoul.com/docv/Adobe_Installer.html
 mercadonagpt-pt.fyi
-merio.top
 metamask-walent.gitbook.io
 metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
@@ -517,12 +501,10 @@ nab.mail-verify-center.com
 nailproxy.space
 name-chatgpt.com
 nbnb.fadada.me/load.exe
-nbox48.dothome.co.kr
 neda-facebook.blogspot.com
 net.zongkun.cc
 net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm
 netflix-app-u4o2.vercel.app
-netflix-catalogue.com
 netflix-clown-blush.vercel.app
 netflix-dashboard-login.8-219-97-148.cpanel.site
 netflix-dev.vercel.app/login?next=%2Fbrowse
@@ -614,8 +596,6 @@ qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
 qzmxui.com
 r-facebook.blogspot.com/?m=1
 r2.supbox.net
-randomrandomicanseeyou.com
-rarer.top
 ratedbronzecrafts.com
 rbxprime.vip
 recover-paypal-p73809.com
@@ -676,7 +656,6 @@ sqwas.shapelie.com
 srv7-coinbase.com
 ss-web.whatsappapk.org
 start-faq-trezr.pages.dev/robots.txt
-static.docs-helper.top
 steamcommunity.ing
 steuerquimica.cl
 strong-whatsapp.hk.cn
@@ -742,10 +721,8 @@ vonuti.com
 vvapi.googlemapp.com
 w809.com
 wahat-ipp.sa-onedrive.com
-wallpapersengine.com
 wap--whatsapp.com
 wap.by-binance.cn
-wap.js-binance.cn
 wapstatic--whatsapp.com
 web3.outlook1.cc
 web5.outlook1.cc
@@ -805,4 +782,3 @@ zeta-facebook.blogspot.com
 zh-google-chrome.com
 zh.cnw-binance.com.cn
 zjxqav.com
-zsdrt67ki834567.mypressonline.com/setting.php

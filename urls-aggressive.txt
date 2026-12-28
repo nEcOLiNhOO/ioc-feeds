@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-27 22:58:43 UTC
-# Total: 1973 URLs
+# Última atualização: 2026-12-28 02:57:29 UTC
+# Total: 1971 URLs
 02-facebook-login-page.vercel.app
 0602131.mactv10.xyz
 08227786.kitamuravalves.com
@@ -100,24 +100,16 @@ abod.freeboxos.fr
 accoun.zifgnp.cn/1akiiinh0y
 accoun.zifgnp.cn/api/captcha/page?site_key=aeon&redirect=/1akiiinh0y
 account-g00gle-docsign-views.com
-accounts-co-uk.openai.supertest.icu
-accounts-com-ua.openai.supertest.icu
-accounts-de.openai.supertest.icu
 accounts-google.site
 accounts.binanceuz.co/ru/login/password
 accounts.google.aerotechnologies.site
-accounts.google.co.uk.openai.supertest.icu
 accounts.google.co.uk.openai.test198.icu
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
-accounts.google.com.ua.openai.supertest.icu
 accounts.google.com.ua.openai.test198.icu
-accounts.google.openai.supertest.icu
 accounts.usnbweb.blue
-accounts.youtube.openai.supertest.icu
 accounts.youtube.openai.test198.icu
 acct-goog1e.com
-accucratetruck.com
 accucratetruck.com/sp/
 activatepasskey.com
 actuarylife.com
@@ -150,7 +142,6 @@ ai-girlfriends.lat
 ai-girlfriends.sbs
 ai.cypherx.cn/login
 ai.lofy.cloud
-ai.stacklab.bid
 ai021.openanthropic.com
 ai2.0neclaw.com
 airc.cn
@@ -161,6 +152,7 @@ akalabar.com.br/securedocs/open.adobe.html
 akingump.secureappsettings.com
 alchemysounds.com/%E8%AB%8B%E6%B1%82%E6%9B%B8.zip
 alibabamobaile.ir
+allegro-lokalnie.97749.cc
 allegro.kfkfkfk.sbs
 allegro.lunanews.xyz
 allegro.ofert89423.sbs
@@ -169,6 +161,7 @@ allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
 allegrolokalnie.allegro-lokalni3843734831.sbs
+allegrolokalnie.aukcja-71457432.cfd/oferta/2012r-sam-przyczepa-pod-koparke/83576
 allegrolokalnie.o903221.sbs
 allegrolokalnie.o98041.sbs
 alukit.fr
@@ -223,8 +216,6 @@ app.qoamxa.cam
 app.wap-bianance.cn
 app81-facebook.blogspot.com
 appave.co/login
-apple-account-check.top
-apple-account-verify.top
 apple-mac-support-repairs-upgrades-service.gr
 apple.621uou-kaiyun.cyou/OQlZJoLK/
 appleid-icloudmac.com
@@ -297,7 +288,6 @@ bbvalues.uk
 bcznp.com/fukuoku
 berbagi-facebook.blogspot.com
 bernamu.my
-best-pc-softs.top
 bestnyzonsites.com/P1.html
 bf.st
 bigbullmarketing.com
@@ -446,7 +436,6 @@ console.suisei.de/login
 controlarmas.mil.co
 cooledit.mywebcommunity.org
 copilot.m365cloud-microsoft.com
-copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40
 correosncr.cc
 coruna.fuqianpay.top
 coveragemywayo.com/main.html
@@ -537,7 +526,6 @@ dist-cdn.net
 distribuidoramarket.com.br
 dl.pdnx.fr
 dng.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe
-dnow.top
 dns.termius.net
 docs-ledgrr-eng.square.site
 docs.chenghuan.com
@@ -570,6 +558,7 @@ dv188.services
 dxsw.cc
 dynander.com
 dz-hengda.com/pzscRgdr/?ts=1797854064&sig=80c0b16bc7106b547d3943857707f6aa08919d7d831ee569c1782cfd2ec8003b
+e7-ledger-livelogin-battery-support.vercel.app/ledger%20form/
 e937038e-796d-4949-9093-4bff9e4264ac.apbszxdkpum76ac.1886cc.com
 e937038e-796d-4949-9093-4bff9e4264ac.log.63568-495.top
 eaeasarra.com
@@ -604,7 +593,6 @@ erasieh.live
 erotiksatv.eu.cc
 ertyhj.com/fukuoku
 es.mornlaser.com
-esora.top
 espacolivestetica.com.br
 estudioballester.com
 eu-facebook.blogspot.com
@@ -671,11 +659,29 @@ fbtgibbons.secureappsettings.com
 fc65.top
 fc85.top
 fcdnbovres.cc
+fcleysnqza.autos
+fcleysnqza.click
+fcleysnqza.hair
+fcleysnqza.help
+fcleysnqza.sbs
+fcleysnqza.top
+fcleysnqza.wiki
+fdctik.autos
+fdctik.click
+fdctik.hair
+fdctik.help
+fdctik.sbs
+fdctik.top
 fdctiokogroup.click
 fdctiokogroup.help
 fdctiokogroup.wiki
 fdctiokoonline.click
 fdctiokoonline.sbs
+fdctsoka.autos
+fdctsoka.click
+fdctsoka.hair
+fdctsoka.help
+fdctsoka.top
 fdxtkgroup.hair
 fdxtkgroup.sbs
 fdxtkgroup.top
@@ -845,7 +851,6 @@ hk.demo-staging.leansitekit.com/login
 hnkjduy.zuomoing.com
 hnruosen.com/secure/access/rmkr
 home-suite-trezor-io.pages.dev/robots.txt/
-home.homezh-binance.com.cn
 home.syyxin.eu.org
 homezh-binance.com.cn
 hor.kaitorinihon.jp
@@ -947,7 +952,6 @@ jpgviewsgst.com/login
 jpjp.gwingspassaic.com/landing_1.html
 jqchinatea.com
 jqzwex.com
-js-binance.cn
 js-staticdelivery.com
 js.apiforxwork.com
 jssdny.com/PyDLD9RA99.ws
@@ -1071,7 +1075,6 @@ m-facebookk.com.vn
 m.by-binance.cn
 m.ccmpay.com
 m.ios-binance.cn
-m.js-binance.cn
 m.jsyaolan.com
 m.oa-binance.cn
 m.tbzftw.com
@@ -1114,7 +1117,6 @@ meet.atlanticcouncil.co
 meraksoul.com/docv/Adobe_Installer.html
 mercadonagpt-pt.fyi
 mercadopago.ccldeleted.com/web/
-merio.top
 metamask-walent.gitbook.io
 metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
@@ -1205,7 +1207,6 @@ name-chatgpt.com
 nanoribar.ink
 nbnb.fadada.me/load.exe
 nbnb.fadada.me:49178
-nbox48.dothome.co.kr
 ndqyglzx.b2b.trueland.net
 nec-reforms-cottage-norman.trycloudflare.com
 necessarily-starts-descending-black.trycloudflare.com
@@ -1216,7 +1217,6 @@ nespresso.com/br/pt
 net.zongkun.cc
 net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm
 netflix-app-u4o2.vercel.app
-netflix-catalogue.com
 netflix-clown-blush.vercel.app
 netflix-dashboard-login.8-219-97-148.cpanel.site
 netflix-dev.vercel.app/login?next=%2Fbrowse
@@ -1357,6 +1357,7 @@ playstore-google.click
 playstore-google.info
 pncpinaclehelpdesk.com
 pointreader-pdf.online
+polabghyu56.shop
 politicsurvey.com
 pontodaporcelana.com.br
 portal-apps1.mywire.org
@@ -1410,14 +1411,12 @@ qzmxui.com
 r-facebook.blogspot.com/?m=1
 r2.supbox.net
 racetopprint.com
-randomrandomicanseeyou.com
 ransom-db.com
 ransomfeed.it
 ransomlook.io
 ransomware.live
 rapiditltd.com/rd22m/gvbty.html
 rapsodia.com.ar
-rarer.top
 rart.fr
 ratedbronzecrafts.com
 rauv9hrokxzhjo-ve6.live
@@ -1490,6 +1489,7 @@ salator.ru
 samplel-ks6yxvur5-instagramm.vercel.app
 samuraifvfvuxuch5ps2kdt3symnqjcqx5fylux5halwzpnel5in4fyd.onion
 saque-instagram.com
+satanderconsumers.ca
 sberbank.wtf/login
 scaacsnet.com/RB/
 scaqas.com/RB1/
@@ -1588,7 +1588,6 @@ starbucksfans.lol
 starfishtech.social
 start-faq-trezr.pages.dev/robots.txt
 static.bscdnweb.com
-static.docs-helper.top
 stealer.xyz
 steamcommunity.ing
 sterlingarchitecturegroup.cc/files/Newfile.iso
@@ -1608,6 +1607,7 @@ sunkes.info
 sunnyinspaco.com
 sunyreel.com
 superaredu.com
+support-apple.xyz
 support-coinbase-help.vercel.app
 support-konto-netflix.com/antibot/captcha.php
 support-netflix-konto.com
@@ -1753,10 +1753,8 @@ w809.com
 wahat-ipp.sa-onedrive.com
 walletalert.app
 walletconnect.cxkoda.xyz
-wallpapersengine.com
 wap--whatsapp.com
 wap.by-binance.cn
-wap.js-binance.cn
 wapstatic--whatsapp.com
 water26.sportsontheweb.net
 wblezhi.com
@@ -1935,6 +1933,7 @@ xn--rovq1j9s5a.zip
 xncdvoghwing.mygamesonline.org
 xp-amazon.com
 xr-amazon.com
+xsvnslravs.com
 xuantruonglogistics.vn
 xyzandthehomebois.com
 xz367243872487487438.gettinginto.work
@@ -1971,7 +1970,6 @@ zoom.us-us05web-id2721.workers.dev/x.msi
 zoomcalls.live
 zoorm-lives.info/zoom.us/
 zsder56y0okdv98.atwebpages.com/setting.php?aaaaaa=DESKTOP-ET51AJO&bbbbbb=Bruno&cccccc=alpha
-zsdrt67ki834567.mypressonline.com/setting.php
 zsjr1022.com
 zsvvverty.site:4782
 zsvvverty.store

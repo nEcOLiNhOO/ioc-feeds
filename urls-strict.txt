@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-27 22:58:43 UTC
-# Total: 590 URLs
+# Última atualização: 2026-12-28 02:57:29 UTC
+# Total: 567 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
@@ -25,18 +25,11 @@ a2.xlopz.cn
 a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 account-g00gle-docsign-views.com
-accounts-co-uk.openai.supertest.icu
-accounts-com-ua.openai.supertest.icu
-accounts-de.openai.supertest.icu
 accounts-google.site
 accounts.binanceuz.co/ru/login/password
-accounts.google.co.uk.openai.supertest.icu
 accounts.google.co.uk.openai.test198.icu
 accounts.google.com.search.er.in
-accounts.google.com.ua.openai.supertest.icu
 accounts.google.com.ua.openai.test198.icu
-accounts.google.openai.supertest.icu
-accounts.youtube.openai.supertest.icu
 accounts.youtube.openai.test198.icu
 activatepasskey.com
 adeccohr-jobs.com
@@ -45,7 +38,6 @@ ador.n3ws.net
 adorefashionaccessories.com
 afsdsa.com
 agent.q1q1.cn
-ai.stacklab.bid
 aiwuuw.com
 allegro.pl-6435523432.shop
 amazon-a.com
@@ -86,7 +78,6 @@ b52vn.fun
 b5ido-8qg3j96fsd1.lol
 backup.hamon-security.nl
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
-best-pc-softs.top
 bigbullmarketing.com
 blackon.rest
 bleakmidnight.com
@@ -123,7 +114,6 @@ coinbaseprotect.com
 coinbaserescue.com
 coinbases-support.vercel.app
 connect-trezorr-io-start-us.pages.dev/robots.txt/
-copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40
 correosncr.cc
 cp.ketts.online
 cs18-ord.paypal-com-aspi-dll.us
@@ -143,7 +133,6 @@ dhl-express-dev.firebaseapp.com
 dhl-express-france.com
 dhl-paketstatus.de/e/09788242efe64dee
 dist-cdn.net
-dnow.top
 docs-ledgrr-eng.square.site
 dofpod.com
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
@@ -163,7 +152,6 @@ en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
 eng-starts-trezor-io.pages.dev/robots.txt/
 epicgenetics.com
 epicgtx.com
-esora.top
 estudioballester.com
 eu-facebook.blogspot.com
 facebook--br.blogspot.com/?m=1
@@ -259,7 +247,6 @@ hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
-home.homezh-binance.com.cn
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -300,7 +287,6 @@ jakeve.com
 jiancai008.com
 jp.videoyyy.com
 jqzwex.com
-js-binance.cn
 js-staticdelivery.com
 justsendtext.xyz
 kcucoin-login.gitbook.io/kucoin
@@ -344,7 +330,6 @@ lovelybake.googlecloudservices.com
 lubodomdlya.com
 m--whatsapp.com
 m.by-binance.cn
-m.js-binance.cn
 m.oa-binance.cn
 m1xed.onl
 mail-verify-center.com
@@ -358,7 +343,6 @@ meet-google.xyz
 meet-googlee46347975696.pages.dev
 meet.atlanticcouncil.co
 mercadonagpt-pt.fyi
-merio.top
 metamask-walent.gitbook.io
 metamaskemailverification.com
 metamasksdiohrome.gitbook.io/es
@@ -389,7 +373,6 @@ nab.mail-verify-center.com
 nailproxy.space
 name-chatgpt.com
 nbnb.fadada.me/load.exe
-nbox48.dothome.co.kr
 net.zongkun.cc
 net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm
 netflix-app-u4o2.vercel.app
@@ -455,8 +438,6 @@ qvzxen.com
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
 qzmxui.com
 r2.supbox.net
-randomrandomicanseeyou.com
-rarer.top
 ratedbronzecrafts.com
 rbxprime.vip
 recover-paypal-p73809.com
@@ -498,7 +479,6 @@ spotifypremium.sh
 sqhd1kytsqd32h735vu02.site
 sqwas.shapelie.com
 start-faq-trezr.pages.dev/robots.txt
-static.docs-helper.top
 steamcommunity.ing
 steuerquimica.cl
 suarhprqy.com
@@ -550,10 +530,8 @@ vitalvitamins.com.br
 vonuti.com
 w809.com
 wahat-ipp.sa-onedrive.com
-wallpapersengine.com
 wap--whatsapp.com
 wap.by-binance.cn
-wap.js-binance.cn
 wapstatic--whatsapp.com
 webconnectdigital.com.br
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
@@ -593,4 +571,3 @@ yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 zdazs.com
 zeta-facebook.blogspot.com
 zjxqav.com
-zsdrt67ki834567.mypressonline.com/setting.php
