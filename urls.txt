@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-28 11:55:46 UTC
-# Total: 779 URLs
+# Última atualização: 2026-12-28 22:44:52 UTC
+# Total: 790 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
@@ -49,7 +49,10 @@ agent.q1q1.cn
 ai021.openanthropic.com
 aiwuuw.com
 alibabamobaile.ir
+allegro.525613.click
+allegro.mathtype.top
 allegro.pl-6435523432.shop
+allegro.qgisai.cn
 allegro.support24h.app
 allegro.works
 allegrolokalne.1056804.com
@@ -152,6 +155,7 @@ coinbase.securelinkvault.com
 coinbaseassets.com
 coinbaseguard.com
 coinbasehelpmgmt.com
+coinbaseow.xyz
 coinbaseprotect.com
 coinbaserescue.com
 coinbases-support.vercel.app
@@ -293,7 +297,7 @@ gls-protect.pro
 goaexplocation.com
 google-accountrecovery.bidimensionalstudios.com
 google-apk.com
-google-host-server.com
+google-notifications.org
 google.drive03.com
 google1208.com
 google1308.com
@@ -316,6 +320,7 @@ googleplsky.com
 googleyahooaol.com
 gskill.cfd
 gufitu.com
+h5.io-binance.cn
 h5.oa-binance.cn
 hawkinsinc.microsoft-alerts.org
 help-ledger-live-login-wallet-suppo-two.vercel.app/ledger%20form/verify.html
@@ -371,6 +376,7 @@ instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
 intesa365erix.net
 intesa365erixai.com
+io-binance.cn
 io-trezostarts.pages.dev/robots.txt/
 ios.yunmeng999.store
 iot.pansy.pw
@@ -436,6 +442,7 @@ lubodomdlya.com
 m--whatsapp.com
 m-facebookk.com.vn
 m.by-binance.cn
+m.io-binance.cn
 m.oa-binance.cn
 m1xed.onl
 ma-amazon.com
@@ -576,6 +583,7 @@ playstore-google.info
 polabghyu56.shop
 politicsurvey.com
 portalpasskey.com
+powerful-whatsapp.hk.cn
 pre.hifive.net.au
 premio-instagram.com
 privatel11ayer.com
@@ -586,7 +594,6 @@ pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/ScreenConnect.ClientSetup.msi
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 puhomu.com
-qaisvo8ob606ai.microsoft-storeupdater.com
 qi.jisuyun.ca
 qjvuxi.com
 qnvid.icu
@@ -686,6 +693,7 @@ tefhvibe.com
 test.lbcdelivery.com
 top.service-host.icu
 topadi.com
+tpb-google.pages.dev
 travel-js-ns.beer
 trdenizmobilekayit.vercel.app
 trezo.shop
@@ -728,6 +736,7 @@ wapstatic--whatsapp.com
 web3.outlook1.cc
 web5.outlook1.cc
 webconnectdigital.com.br
+webmail.usps-delivery-service.duckdns.org
 webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 websalat.top
@@ -771,8 +780,10 @@ xfinity-internetdeals.com
 xifununozerarepine.online
 xp-amazon.com
 xr-amazon.com
+xxcnb009.alibabacn.cn
 xyzandthehomebois.com
 yahoo888.xyz
+yandex.pay.www.youla.paypal-caseid89.paypalmoneyfree.com
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
 ypnfeo.cc
