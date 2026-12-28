@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-28 02:57:29 UTC
-# Total: 567 URLs
+# Última atualização: 2026-12-28 11:55:46 UTC
+# Total: 570 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
@@ -25,7 +25,6 @@ a2.xlopz.cn
 a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 account-g00gle-docsign-views.com
-accounts-google.site
 accounts.binanceuz.co/ru/login/password
 accounts.google.co.uk.openai.test198.icu
 accounts.google.com.search.er.in
@@ -143,6 +142,7 @@ drivewindows.com
 dtefbcee.buttonapebaby.com
 dude-understand-oem-its.trycloudflare.com
 dxsw.cc
+e7-ledger-livelogin-battery-support.vercel.app/ledger%20form/
 ebay-seller-center-managedpayments.vercel.app
 elloryai.com
 elwqelwqele.duckdns.org
@@ -421,6 +421,7 @@ pdcore01.com
 pir.rapidphonebuyer.co.uk
 play-amazon.site
 play-google.sk
+polabghyu56.shop
 politicsurvey.com
 portalpasskey.com
 pre.hifive.net.au
@@ -452,6 +453,7 @@ salat.cn
 salator.es
 salator.ru
 samplel-ks6yxvur5-instagramm.vercel.app
+satanderconsumers.ca
 schubert-kamphausen.de/bankofamerica/?entity=28139406
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
@@ -484,6 +486,7 @@ steuerquimica.cl
 suarhprqy.com
 subwayman82.duckdns.org
 sugage.com
+support-apple.xyz
 support-coinbase-help.vercel.app
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support-wallet-ledger-live-logincdn.vercel.app
