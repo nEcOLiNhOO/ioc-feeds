@@ -2,14 +2,15 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-29 04:44:41 UTC
-# Total: 582 URLs
+# Última atualização: 2026-12-29 13:44:04 UTC
+# Total: 595 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
 1f46k.sbs
 1rpc.io/matic
 2x1.xyz
+316713-kraken.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3dforce.aiv.com.tw
 3gi8r.sbs
@@ -26,10 +27,7 @@ a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 account-g00gle-docsign-views.com
 accounts.binanceuz.co/ru/login/password
-accounts.google.co.uk.openai.test198.icu
 accounts.google.com.search.er.in
-accounts.google.com.ua.openai.test198.icu
-accounts.youtube.openai.test198.icu
 activatepasskey.com
 adeccohr-jobs.com
 admin.santandercitas.com
@@ -39,6 +37,7 @@ afsdsa.com
 agent.q1q1.cn
 aiwuuw.com
 allegro.mathtype.top
+allegro.order38131.shop
 allegro.pl-6435523432.shop
 allegro.potrdilo-o-placilu-narocila-order3456.shop
 allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
@@ -79,10 +78,14 @@ b.000445.com
 b52vn.fun
 b5ido-8qg3j96fsd1.lol
 backup.hamon-security.nl
+battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/
+battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
 bigbullmarketing.com
+bl4ckyhills.com
 blackon.rest
 bleakmidnight.com
+blocksoffs.org
 bold-surf-424f.abdullahscofield34.workers.dev
 botijaeventos.com.br
 bradesco-conviteprincipal.com
@@ -129,10 +132,10 @@ daili.n3ws.net
 deck-luck.com
 delivery-js-static.com
 deutz-diagnose.de
+devpse.wiki
 dfa.tg56789.com
 dhcp.pansy.pw
 dhl-express-dev.firebaseapp.com
-dhl-express-france.com
 dhl-paketstatus.de/e/09788242efe64dee
 dist-cdn.net
 docs-ledgrr-eng.square.site
@@ -205,7 +208,9 @@ failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
 fedexlabelcheck.site
+fedextrackinc.vercel.app
 feedbuzzly.com
+fforket.shop
 fightwa.biz
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/vtinsw.bin
@@ -231,6 +236,7 @@ githublabs.com
 google-accountrecovery.bidimensionalstudios.com
 google-apk.com
 google-notifications.org
+google.am/share.google?q=aEJ6POE5LSpALGTwC
 googleepkay.com
 googleeppay.com
 googleeptay.com
@@ -242,6 +248,7 @@ gskill.cfd
 gufitu.com
 h5.io-binance.cn
 h5.oa-binance.cn
+heaucts.click
 help-ledger-live-login-wallet-suppo-two.vercel.app/ledger%20form/verify.html
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
@@ -321,6 +328,7 @@ libgyjka.top
 licrafta.com
 litlesun.com
 liveghotbfg.top
+lloomify.com
 lmomimro.barclaysea.com
 location.pansy.pw
 login-dev.instagram-services.com
@@ -346,6 +354,7 @@ mail.epicgtx.com
 mail.outlookmails.de
 mailgoogle.app
 manlivep.org
+marinadev168.duckdns.org
 mb-facebook.blogspot.com
 meet-google.vip
 meet-google.xyz
@@ -412,7 +421,6 @@ onedrive-microsoft.1lets3.com/?rid=SVSWeZn
 ooe.myserver.com.bd
 openseadeals.shop
 opoad.com
-outlook.dhl-express-france.com
 outlookmails.de
 overlord.gobusiness.sbs
 overlord.milky1337.ru
@@ -521,6 +529,7 @@ trezor-bridge--sso.pages.dev/appeals/submit-appeal-form/return
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com
+trustwallet.com-security.vip
 trx9527.eu.cc
 turfchokehold.info
 twitterkk.com
@@ -534,12 +543,15 @@ v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
 v3.p9a.xyz
 v5.p9a.xyz
+var1ky.onl
 velmontriq.net
+ventuxe.biz
 verify.coinbase-invest.com
 version.ydns.eu
 viccp.top
 vietnam852.com
 vitalvitamins.com.br
+voltolse.com
 vonuti.com
 w809.com
 wahat-ipp.sa-onedrive.com
@@ -579,6 +591,7 @@ xifununozerarepine.online
 xyzandthehomebois.com
 yahoo888.xyz
 yandex.pay.www.youla.paypal-caseid89.paypalmoneyfree.com
+yandex.pochtabank.www.sbermarket.www.sbermarket.ozon.paypal-caseid89.paypalmoneyfree.com
 yandex.www.sbermegamarket.www.yandex.www.youla.paypal-caseid89.paypalmoneyfree.com
 yfcnamcdu.com
 ypnfeo.cc

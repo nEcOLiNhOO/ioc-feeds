@@ -2,14 +2,15 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-29 04:44:41 UTC
-# Total: 818 URLs
+# Última atualização: 2026-12-29 13:44:04 UTC
+# Total: 831 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
 1f46k.sbs
 1rpc.io/matic
 2x1.xyz
+316713-kraken.com
 32173-coinbase.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3dforce.aiv.com.tw
@@ -29,11 +30,8 @@ a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 account-g00gle-docsign-views.com
 accounts.binanceuz.co/ru/login/password
-accounts.google.co.uk.openai.test198.icu
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
-accounts.google.com.ua.openai.test198.icu
-accounts.youtube.openai.test198.icu
 acct-goog1e.com
 activatepasskey.com
 add-tx2-kraken.com
@@ -50,6 +48,7 @@ agent.q1q1.cn
 ai021.openanthropic.com
 aiwuuw.com
 alibabamobaile.ir
+allegro-lokalnie.5946282.xyz
 allegro-lokalnie.e8054a405f430c1555cde7650923c00c.xyz
 allegro-lokalnie.f467fd6147dae91ca3e438c1286556a0.xyz
 allegro.525613.click
@@ -70,7 +69,6 @@ allegrolokalne.1056804.com
 allegrolokalne.f467fd6147dae91ca3e438c1286556a0.xyz
 allegrolokalne.order38131.shop
 allegrolokalne.potrdilo-o-placilu-narocila-order3456.shop
-allegrolokalnie.aukcja-71457432.cfd/oferta/2012r-sam-przyczepa-pod-koparke/83576
 allegrolokalnie.e8054a405f430c1555cde7650923c00c.xyz
 allegrolokalnie.f467fd6147dae91ca3e438c1286556a0.xyz
 allegrolokalnie.kup271.click
@@ -126,6 +124,8 @@ b52vn.fun
 b5ido-8qg3j96fsd1.lol
 backup.hamon-security.nl
 bankofamericatreasury.info
+battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/
+battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
 bbvalues.uk
 berbagi-facebook.blogspot.com
@@ -135,8 +135,10 @@ bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
 binance-register.blogspot.com
 binanceii.com
+bl4ckyhills.com
 blackon.rest
 bleakmidnight.com
+blocksoffs.org
 blog.ww6.icloudhelp.com
 bold-surf-424f.abdullahscofield34.workers.dev
 boost-coinbase-verify.web.app
@@ -201,10 +203,10 @@ de-paypal-sec.com
 deck-luck.com
 delivery-js-static.com
 deutz-diagnose.de
+devpse.wiki
 dfa.tg56789.com
 dhcp.pansy.pw
 dhl-express-dev.firebaseapp.com
-dhl-express-france.com
 dhl-paketstatus.de/e/09788242efe64dee
 dist-cdn.net
 docs-ledgrr-eng.square.site
@@ -287,7 +289,9 @@ fatalpoint.didns.ru
 fcdnbovres.cc
 fedexairline.shop
 fedexlabelcheck.site
+fedextrackinc.vercel.app
 feedbuzzly.com
+fforket.shop
 fightwa.biz
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/vtinsw.bin
@@ -319,6 +323,7 @@ goaexplocation.com
 google-accountrecovery.bidimensionalstudios.com
 google-apk.com
 google-notifications.org
+google.am/share.google?q=aEJ6POE5LSpALGTwC
 google.drive03.com
 google1208.com
 google1308.com
@@ -344,6 +349,7 @@ gufitu.com
 h5.io-binance.cn
 h5.oa-binance.cn
 hawkinsinc.microsoft-alerts.org
+heaucts.click
 help-ledger-live-login-wallet-suppo-two.vercel.app/ledger%20form/verify.html
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
@@ -441,6 +447,7 @@ licrafta.com
 link.m365cloud-microsoft.com
 litlesun.com
 liveghotbfg.top
+lloomify.com
 lmomimro.barclaysea.com
 location.pansy.pw
 login-dev.instagram-services.com
@@ -481,6 +488,7 @@ mailgoogle.app
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 manlivep.org
 map.hopkinstrusted-onedrive.com
+marinadev168.duckdns.org
 mb-facebook.blogspot.com
 meet-google.vip
 meet-google.xyz
@@ -573,7 +581,6 @@ openseadeals.shop
 opoad.com
 orientethanol.com/htlm/linkedin.html
 outlook-notifications.com
-outlook.dhl-express-france.com
 outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-ce86e8d0d81a
 outlookmails.de
 overlord.gobusiness.sbs
@@ -726,6 +733,8 @@ trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com
+trustwallet.com-acc.cc
+trustwallet.com-security.vip
 trx9527.eu.cc
 tunishopia.tn
 turfchokehold.info
@@ -745,7 +754,9 @@ v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
 v3.p9a.xyz
 v5.p9a.xyz
+var1ky.onl
 velmontriq.net
+ventuxe.biz
 verify.coinbase-invest.com
 version.ydns.eu
 viccp.top
@@ -754,6 +765,7 @@ view-google.com
 vinted.kup271.click/jura-e8-ekspres-do-kawy-jak-nowy/bityil9u3ies
 vinted.oferta09232.click
 vitalvitamins.com.br
+voltolse.com
 vonuti.com
 vvapi.googlemapp.com
 w809.com
@@ -811,6 +823,7 @@ xxcnb009.alibabacn.cn
 xyzandthehomebois.com
 yahoo888.xyz
 yandex.pay.www.youla.paypal-caseid89.paypalmoneyfree.com
+yandex.pochtabank.www.sbermarket.www.sbermarket.ozon.paypal-caseid89.paypalmoneyfree.com
 yandex.www.sbermegamarket.www.yandex.www.youla.paypal-caseid89.paypalmoneyfree.com
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
