@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-29 13:44:04 UTC
-# Total: 595 URLs
+# Última atualização: 2026-12-29 21:21:41 UTC
+# Total: 602 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
@@ -65,7 +65,9 @@ appleid-icloudmac.com
 applewallet.ddnss.de
 appweb-wetransfer-assurances.world
 aqua04.tattoo
+artex.anj.ccwu.cc
 artex.baldrailers.com
+artex.yuy.us.ci
 artexchecker.asia
 artexko.com
 asiscontact.ru
@@ -118,6 +120,7 @@ coinbaseow.xyz
 coinbaseprotect.com
 coinbaserescue.com
 coinbases-support.vercel.app
+confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
 correosncr.cc
 cp.ketts.online
@@ -131,6 +134,8 @@ cyberleakgta6.net
 daili.n3ws.net
 deck-luck.com
 delivery-js-static.com
+demo.opengist.io/cloudflare/v2/raw/HEAD/install.ps1
+demo.opengist.io/onepiece/v7/raw/HEAD/install.ps1
 deutz-diagnose.de
 devpse.wiki
 dfa.tg56789.com
@@ -480,6 +485,7 @@ securefileproof.date
 securesoftkeys.com
 security.internal.pallakatechno.co.id
 selusogrowh.com
+setativve.com
 setupsso.com
 sfiegy.surf
 shaftgaft.click
@@ -529,6 +535,7 @@ trezor-bridge--sso.pages.dev/appeals/submit-appeal-form/return
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com
+trustwallet.com-acc.cc
 trustwallet.com-security.vip
 trx9527.eu.cc
 turfchokehold.info

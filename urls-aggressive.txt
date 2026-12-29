@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-29 13:44:04 UTC
-# Total: 2261 URLs
+# Última atualização: 2026-12-29 21:21:41 UTC
+# Total: 2308 URLs
 02-facebook-login-page.vercel.app
 0602131.mactv10.xyz
 08227786.kitamuravalves.com
@@ -55,6 +55,7 @@
 54165.360p3.cn
 543221-kraken.com
 5748077163.shenma.my
+578w5.com
 5aijn2ej4g67rhb3kiu6m5iiihmyqhq3b6s72q6or6fiunul2c3oyvad.onion
 60.identitygym.com.au/login
 62522.3553sf.com
@@ -98,6 +99,7 @@ a.peptalkapp.com
 a2.xlopz.cn
 a2d.pw
 a33.zaqxsw.online
+aa.3mt0a.com
 aac1.hao25-39313.sbs/login
 aakss.org.uk
 aawwf.hkg.bcebos.com/shiade/A03.bin
@@ -127,9 +129,11 @@ admin.ayxpg.com:8443
 admin.baijia.party
 admin.dragoonxx.top
 admin.dragoonxx.top/static/js/index-DB9LhgQL.js
+admin.mcbo.live
 admin.santandercitas.com
 admin.secportal.cyou
 adobe-exfndolrfplilqrrgojnxurf.pages.dev
+adobefileshare.cc.cd
 adobegivesthanks.com
 adobeinthepalms.com
 ador.n3ws.net
@@ -167,6 +171,7 @@ allegro-lokalnie.f467fd6147dae91ca3e438c1286556a0.xyz
 allegro-lokalnie.f492b3607ab6314f11cf982dc60019d0.xyz
 allegro-lokalnie.order38131.shop
 allegro.1168906824ff96a05e4650fdaf659124.xyz
+allegro.2919200f93f.casa
 allegro.525613.click
 allegro.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz
 allegro.9a678cbb6baddc8bb2f4276210096237.xyz
@@ -182,6 +187,7 @@ allegro.oferta09232.click
 allegro.oferta83921.click
 allegro.order38131.shop
 allegro.pl-6435523432.shop
+allegro.pl-offerta-72082-80280-80281-13312.sbs
 allegro.pl-offerta-83083-80389-90223.sbs
 allegro.potrdilo-o-placilu-narocila-order3456.shop
 allegro.qgisai.cn
@@ -219,6 +225,8 @@ allegrolokalnie.oferta09232.click
 allegrolokalnie.oferta83921.click
 allegrolokalnie.order38131.shop
 allegrolokalnie.pi-ogloszenie92452.top/oferta/telefon-iphone-17-pro-max-srebrny-tvp8xbbpjq4upltk35ba3noxrs3efax4ybc5eoy07t3mpuzhe1zwe578zhjuinnf-9w7-7nx
+allegrolokalnie.pl-koszyk7213.icu
+allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
 allegrolokalnie.pl-offerta-83083-80389-90223.sbs
 allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
 allegrolokalnie.zimowe-5232801-2026.sbs
@@ -386,7 +394,9 @@ barclayshelpdeskchat.com
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
+bbva-online.com
 bbvalues.uk
+belle-3n9.pages.dev
 berbagi-facebook.blogspot.com
 bernamu.my
 bestnyzonsites.com/P1.html
@@ -456,8 +466,12 @@ c2.0tx.bar
 c2.portelink.net
 c2.rcx38wltshq2gbdz.lofy.cloud
 c21.xhwlkj.icu
+c2c.mcbo.live
 cabinet-comptable-egin.fr
 cache.nikkelauncher.com
+cafevulcan.icu
+cafevulcan.icu/InteractiveInstall
+cafevulcan.icu/license/
 camas-logiciels.fr
 camas.fr
 camper.com
@@ -501,6 +515,7 @@ cemp-international.it
 centrallms.com
 ceshiadmin.dogb.shop
 cfghvbjknmk.com
+cfucking.lol
 cgpnocome6afiz7a47mj3zc32t4i4th6lhwqai5iikz52bbftupdryyd.onion
 chalengercable.com/XO7A8J
 chalx.live
@@ -558,6 +573,7 @@ connecthelpdesksupport.com
 connectionbg.to
 connectw.com.au/Adobe/MyChart/
 console.suisei.de/login
+contholink.web.app
 controlarmas.mil.co
 copilot.m365cloud-microsoft.com
 correosncr.cc
@@ -626,6 +642,7 @@ dentalcremer.com.br
 dentalspeed.com
 deploy-passkey.com
 deploy-passkey.icu
+destarterwebsim.com/Torvex/Torvex.zip
 destcry.lat
 deutz-diagnose.de
 deutz-diagnose.de/Update-Server/Deutz/scripts/GetContentListWildcard.php
@@ -908,9 +925,11 @@ gigarush.com/ftx
 github.com/Addmminnn/New/releases/download/v2.0.0/ScreenConnect.ClientSetup.msi
 github.com/Phantom-C2
 github.com/Thaeudt-11/t/raw/main/udt.bat
+github.com/armasterscorp/window/releases/download/V.01/BluetraitAgent4665.msi
 github.com/enidbetsy200058-hash/hyper/releases/download/v1.0.0/HYPERSBI2.exe
 github.com/m1-ud1210/1/raw/main/udm.bat
 github.com/pd26-hub/dm/raw/main/PD.zip
+github.com/search?q=%22Open+PowerShell+%28Win%2BX%22+%22paste+this%22&type=issues
 githublabs.com
 githubsecure.com
 gls-protect.pro
@@ -1126,6 +1145,7 @@ isg-hope.fr
 itau-cassino.com
 itau-snowy.vercel.app
 itau.granometrics.io
+itauuy.vercel.app
 itliuyun.com
 iwantesluts.win
 j7track.xyz
@@ -1144,6 +1164,7 @@ jihiha.com
 jinankaitai.com
 jkom.jushihui.net
 jmtarrio.com.br
+jobson-whatsapp.com
 jp.mocwyl.com/landing_4.html
 jp.ntago-jp.cyou/landing_5.html
 jp.videoyyy.com
@@ -1178,6 +1199,8 @@ kiingxross.com
 kill.jdshopvs.vip
 kjnhhh.fthbkj.cn
 kkjhdasld.com/download/srgjtfhyrjp
+kkk.kj0011.cc/qita.zip
+kkk.kj5599.com:8383
 kkyc-jp.co/FpttLZbB/PO-DE2622042342.js
 kls-beyond.com
 klub1.com
@@ -1427,6 +1450,7 @@ nec-reforms-cottage-norman.trycloudflare.com
 necessarily-starts-descending-black.trycloudflare.com
 neda-facebook.blogspot.com
 needle.483rm5yr.cyou/zpcFfKue/
+nenadic.net/secure.wm-no.glb.mail/comcast.net
 neodumpsters.sfo3.digitaloceanspaces.com/ScreenConnect.ClientSetup.msi
 nespresso.com/br/pt
 net.zongkun.cc
@@ -1538,6 +1562,8 @@ overlord.gobusiness.sbs:5173
 overlord.milky1337.ru
 ovh.chatgptuser.cloud
 p.facebookes.com/login
+package.system-update.org
+package.system-update.org/ekgcb65u/app.appinstaller
 pacloudc.cfd/review/1tXaFLZl
 padmaelectricals.com
 padmaelectricals.com/ftx
@@ -1575,12 +1601,14 @@ peinturesprovencales.fr
 pennmutual.secureappsettings.com
 pentest.abdulmanap.my.id
 pentest.horusoc.com
+perfetto.dev
 performance.now
 performancemaleaustralia.com/OYkOXPAv/
 philetodeco.fr
 php-intesasanpaolo-assistenza.wasmer.app
 pir.rapidphonebuyer.co.uk
 pisangagkawi.com
+pixeldrain.com/api/file/bAcGK9bY?download
 platform-kraken.cc
 play-amazon.site
 play-google.sk
@@ -1628,6 +1656,8 @@ pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 public.bscdnweb.com
 puerto-rico-post-usps.site
 puhomu.com
+pyn.cnbmhousing.com
+pyn.zs-catch.com
 pznhwdk.cfd/comportal/
 qconcursos.com
 qczpay.com
@@ -1680,6 +1710,7 @@ regiontoday.com
 registermypasskey.com
 relay-main-r2611-d61e.suichao.workers.dev
 relay.malaria.wtf
+relay.payby.top:8041
 remboursement-confirmation-vinted.bolt.host
 remoto.painelst.com
 requestfundwin.xyz
@@ -1743,6 +1774,7 @@ schubert-kamphausen.de/bankofamerica/?entity=28139406
 scopeweaver.34.62.150.159.sslip.io/login
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
+scudoappwebas.com
 sdccomps.co.uk
 sdfbgfdsiuyter6345.eu.cc
 sdk.51.la/js-sdk-pro.min.js
@@ -1769,17 +1801,24 @@ seizesie.com
 selusogrowh.com
 sender6-26.zohomail360.com
 seputaewisata.com
+sertanocakci.com.tr
 service-microsoft.info
 setativve.com
 setupsso.com
 seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
+seurivxl.com
+seurivxl.vip
 sevupdates.info
 sfiegy.surf
 sfo3.digitaloceanspaces.com/ma5315/fz5315
 sfunawngswtg.com
 shaftgaft.click
 shandongdongzhi.com
+shareddocs405.pages.dev
+shareddocs409.pages.dev
+shareddocs445.pages.dev
+shareddocs487.pages.dev
 shengjianapk.pics
 shinko-print-th.co
 shoeshowmega.bigbullmarketing.com
@@ -2011,6 +2050,7 @@ vijaysales.com
 vinted.kup271.click/jura-e8-ekspres-do-kawy-jak-nowy/bityil9u3ies
 vinted.oferta09232.click
 vinted.oferta83921.click
+vinted.pl-offerta-72082-80280-80281-13312.sbs
 vinted.pl-offerta-83083-80389-90223.sbs
 vitalvitamins.com.br
 viverpddf.cfd
@@ -2111,6 +2151,7 @@ www.aeconom.com
 www.aiwuuw.com
 www.am168.224498.xyz
 www.americanvans.com.br
+www.amezcare.top
 www.bestronggong.com
 www.bijingzhilu.com
 www.bj20.cn
@@ -2122,6 +2163,7 @@ www.cdnjsver.com/dist/decoy-entry.html
 www.cdnjsver.com/dist/frame.html
 www.chbto.shhmdt.com
 www.citifiedsports.com
+www.crypcare.top
 www.d9o4hx5jfb5leynsqt63g.cfd
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 www.diaochaxxxx.top
@@ -2136,6 +2178,7 @@ www.freebiebingo.com
 www.fuchou.app/v1/agent/
 www.fuchou.app/v1/gateway/
 www.g643.cc
+www.geekcare.top
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
 www.gjgj520.xyz
 www.gotenpublishing.com
@@ -2149,14 +2192,17 @@ www.ivd3xb.com
 www.line-oa.duckdns.org/login
 www.longlake.com.au
 www.lzfzzs.com
+www.mafee.top
 www.meiye168.com
 www.milystatue.com
 www.ml680.com
 www.mobilecare.me
 www.mortgageandcapitalfinance.com.au
+www.mscare.top
 www.netflix-dashboard-login.03-022-22-000.cpanel.site
 www.netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site
 www.nikkelauncher.com
+www.nortcare.top
 www.pg914.cc
 www.pis5aulpj32krazbqikbby.cc
 www.pp98.cc
@@ -2240,6 +2286,7 @@ yonataxi.at/ftx
 yongde.zhchz.com
 yorkyokrk.sfo3.digitaloceanspaces.com
 ypnfeo.cc
+ytopenai.eu.org
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 yvkmrdz.cfd/trade/
 ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion
