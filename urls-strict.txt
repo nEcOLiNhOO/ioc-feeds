@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-28 22:44:52 UTC
-# Total: 579 URLs
+# Última atualização: 2026-12-29 04:44:41 UTC
+# Total: 582 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
@@ -40,6 +40,8 @@ agent.q1q1.cn
 aiwuuw.com
 allegro.mathtype.top
 allegro.pl-6435523432.shop
+allegro.potrdilo-o-placilu-narocila-order3456.shop
+allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
 amazon-a.com
 amazon-game-online.life
 amazon-order-service.us
@@ -96,7 +98,7 @@ carrieronboardpack.com
 cazar.cc
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
-chat-whatsappgruppe.pages.dev
+chalx.live
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ciagovform.ru
@@ -106,7 +108,6 @@ cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-beryl.vercel.app
 coinbase-help.onrender.com
-coinbase-wallet-login.org
 coinbaseassets.com
 coinbaseguard.com
 coinbasehelpmgmt.com
@@ -203,9 +204,9 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
-fedex-consignment.onrender.com
 fedexlabelcheck.site
 feedbuzzly.com
+fightwa.biz
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/vtinsw.bin
 files.catbox.moe/zzfqc1.msi
@@ -264,7 +265,6 @@ i.jiancai008.com/sys/iis.exe
 i.vietnam852.com
 i.zhzy999.net/sys/iis.exe
 icloud-a-in.com
-icloud.delacion.com
 iescamp.com.br
 ig-gaming.mom
 igorrehbein.com.br
@@ -291,6 +291,7 @@ iwantesluts.win
 jakeve.com
 jiancai008.com
 jp.videoyyy.com
+jpgviewsgst.com/login
 jqzwex.com
 js-staticdelivery.com
 justsendtext.xyz
@@ -317,6 +318,7 @@ ld-me.cfd
 ld-me.sbs
 leia-santander.vercel.app
 libgyjka.top
+licrafta.com
 litlesun.com
 liveghotbfg.top
 lmomimro.barclaysea.com
@@ -345,6 +347,7 @@ mail.outlookmails.de
 mailgoogle.app
 manlivep.org
 mb-facebook.blogspot.com
+meet-google.vip
 meet-google.xyz
 meet-googlee46347975696.pages.dev
 meet.atlanticcouncil.co
@@ -377,7 +380,6 @@ n3ws.net
 n3ws.net/coretax/
 nab.mail-verify-center.com
 nailproxy.space
-name-chatgpt.com
 nbnb.fadada.me/load.exe
 net.zongkun.cc
 net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm
@@ -440,6 +442,7 @@ puhomu.com
 qi.jisuyun.ca
 qjvuxi.com
 qnvid.icu
+qqqtan.com
 qvwkg.shop
 qvzxen.com
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
@@ -572,11 +575,11 @@ wwodaghjhg.com
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
 x.trustx.cc/sys/iis.exe
 xauditor.tower369.com
-xfinity-internetdeals.com
 xifununozerarepine.online
 xyzandthehomebois.com
 yahoo888.xyz
 yandex.pay.www.youla.paypal-caseid89.paypalmoneyfree.com
+yandex.www.sbermegamarket.www.yandex.www.youla.paypal-caseid89.paypalmoneyfree.com
 yfcnamcdu.com
 ypnfeo.cc
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk

@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-28 22:44:52 UTC
-# Total: 790 URLs
+# Última atualização: 2026-12-29 04:44:41 UTC
+# Total: 818 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
@@ -38,6 +38,7 @@ acct-goog1e.com
 activatepasskey.com
 add-tx2-kraken.com
 adeccohr-jobs.com
+adm.meet-google.vip
 admin.santandercitas.com
 adobegivesthanks.com
 adobeinthepalms.com
@@ -49,14 +50,34 @@ agent.q1q1.cn
 ai021.openanthropic.com
 aiwuuw.com
 alibabamobaile.ir
+allegro-lokalnie.e8054a405f430c1555cde7650923c00c.xyz
+allegro-lokalnie.f467fd6147dae91ca3e438c1286556a0.xyz
 allegro.525613.click
+allegro.f467fd6147dae91ca3e438c1286556a0.xyz
+allegro.kup271.click
 allegro.mathtype.top
+allegro.oferta09232.click
+allegro.order38131.shop
 allegro.pl-6435523432.shop
+allegro.potrdilo-o-placilu-narocila-order3456.shop
 allegro.qgisai.cn
 allegro.support24h.app
 allegro.works
+allegrolokainie.e8054a405f430c1555cde7650923c00c.xyz
+allegrolokainie.f467fd6147dae91ca3e438c1286556a0.xyz
+allegrolokainie.order38131.shop
 allegrolokalne.1056804.com
+allegrolokalne.f467fd6147dae91ca3e438c1286556a0.xyz
+allegrolokalne.order38131.shop
+allegrolokalne.potrdilo-o-placilu-narocila-order3456.shop
 allegrolokalnie.aukcja-71457432.cfd/oferta/2012r-sam-przyczepa-pod-koparke/83576
+allegrolokalnie.e8054a405f430c1555cde7650923c00c.xyz
+allegrolokalnie.f467fd6147dae91ca3e438c1286556a0.xyz
+allegrolokalnie.kup271.click
+allegrolokalnie.oferta09232.click
+allegrolokalnie.order38131.shop
+allegrolokalnie.pi-ogloszenie92452.top/oferta/telefon-iphone-17-pro-max-srebrny-tvp8xbbpjq4upltk35ba3noxrs3efax4ybc5eoy07t3mpuzhe1zwe578zhjuinnf-9w7-7nx
+allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
 amazon-a.com
 amazon-game-online.life
 amazon-order-service.us
@@ -136,7 +157,7 @@ cashapp-account-security-check.165-154-255-254.cpanel.site
 cazar.cc
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
-chat-whatsappgruppe.pages.dev
+chalx.live
 chatgpt-vwas-us.com
 chatgpt.secure-inbox.com
 chidianfan.si
@@ -149,7 +170,6 @@ coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-beryl.vercel.app
 coinbase-help.onrender.com
 coinbase-vault.onrender.com/register.html
-coinbase-wallet-login.org
 coinbase.am.in
 coinbase.securelinkvault.com
 coinbaseassets.com
@@ -163,6 +183,7 @@ coinbasevault.onrender.com/register.html
 comcastflbulkmarketing.com
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
+connectw.com.au/Adobe/MyChart/
 copilot.m365cloud-microsoft.com
 correosncr.cc
 cp.ketts.online
@@ -264,10 +285,10 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fatalpoint.didns.ru
 fcdnbovres.cc
-fedex-consignment.onrender.com
 fedexairline.shop
 fedexlabelcheck.site
 feedbuzzly.com
+fightwa.biz
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/vtinsw.bin
 files.catbox.moe/zzfqc1.msi
@@ -348,9 +369,7 @@ i.zhzy999.net/sys/iis.exe
 icloud-a-in.com
 icloud-finm.com
 icloud-imaps.center
-icloud.delacion.com
 icloud.map-findmy-signin.live
-icloud.you
 icloudfindmy.click
 idfind-icloud.com
 iescamp.com.br
@@ -366,7 +385,6 @@ instagram-frontpage.vercel.app
 instagram-login-account.vercel.app
 instagram-login-page-navy.vercel.app
 instagram-login-pi-seven.vercel.app
-instagram-security-alerts.com.celalnuriakgun.com
 instagram-services.com
 instagram-seven-xi.vercel.app
 instagram-teal.vercel.app
@@ -388,6 +406,7 @@ iwantesluts.win
 jakeve.com
 jiancai008.com
 jp.videoyyy.com
+jpgviewsgst.com/login
 jqzwex.com
 js-staticdelivery.com
 jszjissd.ph-whatsapp.com
@@ -418,18 +437,19 @@ ld-me.cfd
 ld-me.sbs
 leia-santander.vercel.app
 libgyjka.top
+licrafta.com
 link.m365cloud-microsoft.com
 litlesun.com
 liveghotbfg.top
 lmomimro.barclaysea.com
 location.pansy.pw
-login-coinbase.net
 login-dev.instagram-services.com
 login-facebookaccount.blogspot.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.authorised-support.com/microsoft365/mfa/Ug8jcEOiaPr-fo9Rg_6l0RjLQo4YGn6c4VUE=3Ag==/phVeTb2DFiGmmIal1ukel8-4m4nhyDe0/
 login.m-microsoft.com
 login.microsoft.flyingnepal.com
+login.microsoftonline.com.tlmco.org
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
@@ -462,10 +482,12 @@ manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 manlivep.org
 map.hopkinstrusted-onedrive.com
 mb-facebook.blogspot.com
+meet-google.vip
 meet-google.xyz
 meet-googlee46347975696.pages.dev
 meet-googlee7823629056.pages.dev
 meet.atlanticcouncil.co
+meet.googlereuniao.com.br
 meraksoul.com/docv/Adobe_Installer.html
 mercadonagpt-pt.fyi
 metamask-walent.gitbook.io
@@ -505,7 +527,6 @@ n3ws.net
 n3ws.net/coretax/
 nab.mail-verify-center.com
 nailproxy.space
-name-chatgpt.com
 nbnb.fadada.me/load.exe
 neda-facebook.blogspot.com
 net.zongkun.cc
@@ -593,10 +614,12 @@ pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/ScreenConnect.ClientSetup.msi
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
+puerto-rico-post-usps.site
 puhomu.com
 qi.jisuyun.ca
 qjvuxi.com
 qnvid.icu
+qqqtan.com
 qvwkg.shop
 qvzxen.com
 qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
@@ -611,7 +634,7 @@ regionpost.com
 remboursement-confirmation-vinted.bolt.host
 remoto.painelst.com
 reserveringenavonturenboerderij.nl
-roblox.com.gr/users/784201140219/profile
+roblox.com.gr/users/120177796806/profile
 roblox.com.sy/users/5307849914/profile
 rojuso.com
 romulti.app
@@ -624,7 +647,6 @@ samplel-ks6yxvur5-instagramm.vercel.app
 saque-instagram.com
 satanderconsumers.ca
 schubert-kamphausen.de/bankofamerica/?entity=28139406
-scotiaonline-preventfraud-scotiabank.com
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 searchtag.top
@@ -712,6 +734,9 @@ ukrineis.great-site.net
 update-your-paypal.com.gruposuplidores.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
+us86zoom.us
+us88zoom.us
+us90zoom.us
 usdt.hotmail666.com
 userway-static.s3.amazonaws.com
 uspstamps.top
@@ -725,6 +750,9 @@ verify.coinbase-invest.com
 version.ydns.eu
 viccp.top
 vietnam852.com
+view-google.com
+vinted.kup271.click/jura-e8-ekspres-do-kawy-jak-nowy/bityil9u3ies
+vinted.oferta09232.click
 vitalvitamins.com.br
 vonuti.com
 vvapi.googlemapp.com
@@ -776,7 +804,6 @@ www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 x.trustx.cc/sys/iis.exe
 xauditor.tower369.com
-xfinity-internetdeals.com
 xifununozerarepine.online
 xp-amazon.com
 xr-amazon.com
@@ -784,6 +811,7 @@ xxcnb009.alibabacn.cn
 xyzandthehomebois.com
 yahoo888.xyz
 yandex.pay.www.youla.paypal-caseid89.paypalmoneyfree.com
+yandex.www.sbermegamarket.www.yandex.www.youla.paypal-caseid89.paypalmoneyfree.com
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
 ypnfeo.cc
