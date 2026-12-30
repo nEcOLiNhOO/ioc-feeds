@@ -2,13 +2,11 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-30 09:36:00 UTC
-# Total: 604 URLs
-02-facebook-login-page.vercel.app
+# Última atualização: 2026-12-30 17:48:17 UTC
+# Total: 595 URLs
 0tx.bar
 13d.pw
 1f46k.sbs
-1rpc.io/matic
 2x1.xyz
 316713-kraken.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
@@ -25,12 +23,12 @@ a.52dsgame.xyz
 a2.xlopz.cn
 a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
-account-g00gle-docsign-views.com
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.search.er.in
 activatepasskey.com
 adeccohr-jobs.com
 admin.santandercitas.com
+adminapi.kucoinu.com
 ador.n3ws.net
 adorefashionaccessories.com
 afsdsa.com
@@ -61,7 +59,6 @@ app-whatsapp-hl.com
 app.probref.com
 app.qoamxa.cam
 app81-facebook.blogspot.com
-apple-mac-support-repairs-upgrades-service.gr
 appleid-icloudmac.com
 applewallet.ddnss.de
 aqua04.tattoo
@@ -126,7 +123,6 @@ confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
 correosncr.cc
 cp.ketts.online
-cs18-ord.paypal-com-aspi-dll.us
 csis-scrs.ru
 csiscontact.ru
 ctl.it-bd.com
@@ -225,7 +221,6 @@ fl4vour.onl
 flippingscriptelaine.xyz
 florabrocuisine.com
 for.get-main.link
-fort-google.live
 freescanonline.com
 fruit9.wiki
 fsbrf.org
@@ -241,7 +236,6 @@ github.com/Thaeudt-11/t/raw/main/udt.bat
 githublabs.com
 google-accountrecovery.bidimensionalstudios.com
 google-apk.com
-google-notifications.org
 google.am/share.google?q=aEJ6POE5LSpALGTwC
 googleapps.lk
 googleepkay.com
@@ -287,7 +281,6 @@ images--google.com
 info-facebook.blogspot.com
 instagram-account-verify.vercel.app
 instagram-login-account.vercel.app
-instagram-login-page-navy.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
 instagram-seven-xi.vercel.app
@@ -339,7 +332,6 @@ lmomimro.barclaysea.com
 location.pansy.pw
 login-dev.instagram-services.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
-login.authorised-support.com/microsoft365/mfa/Ug8jcEOiaPr-fo9Rg_6l0RjLQo4YGn6c4VUE=3Ag==/phVeTb2DFiGmmIal1ukel8-4m4nhyDe0/
 login.m-microsoft.com
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
@@ -429,7 +421,6 @@ opoad.com
 outlookmails.de
 overlord.gobusiness.sbs
 overlord.milky1337.ru
-pagina-facebook.vercel.app
 paimon.alldata.cc
 passkeyhelpdesk.com
 passkeyportal.com
@@ -493,7 +484,6 @@ seurivxl.com
 seurivxl.vip
 sfiegy.surf
 shaftgaft.click
-signin.google-k12-alert.com
 signsafe.xyz
 silent-courier.ru
 silverbullet.icu
@@ -538,6 +528,8 @@ tronecan.io
 truegamefishing.com
 trustwallet.com-acc.cc
 trustwallet.com-security.vip
+trustwallet.com-token.cc
+trustwallet.com-web3.cc
 trx9527.eu.cc
 turfchokehold.info
 twitterkk.com
@@ -576,7 +568,6 @@ wellsfargopayments.com
 whats-web-whatsapp.com
 whatsapp-dp-images.in
 whatsapp11-cnj.pages.dev
-whatsappai.co.il
 whatsappcampaign.online
 whatsappsd.com
 whatsappzen.com

@@ -2,13 +2,11 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-30 09:36:00 UTC
-# Total: 818 URLs
-02-facebook-login-page.vercel.app
+# Última atualização: 2026-12-30 17:48:17 UTC
+# Total: 795 URLs
 0tx.bar
 13d.pw
 1f46k.sbs
-1rpc.io/matic
 2x1.xyz
 316713-kraken.com
 32173-coinbase.com
@@ -28,27 +26,25 @@ a.52dsgame.xyz
 a2.xlopz.cn
 a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
-account-g00gle-docsign-views.com
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
-acct-goog1e.com
 activatepasskey.com
 add-tx2-kraken.com
 adeccohr-jobs.com
 adm.meet-google.vip
+admin.kucoinu.com
 admin.santandercitas.com
+adminapi.kucoinu.com
 adobegivesthanks.com
 adobeinthepalms.com
 ador.n3ws.net
 adorefashionaccessories.com
-afkmacro.com
 afsdsa.com
 agent.q1q1.cn
 ai021.openanthropic.com
 aiwuuw.com
 alibabamobaile.ir
-allegro-lokalnie.5946282.xyz
 allegro.525613.click
 allegro.mathtype.top
 allegro.order38131.shop
@@ -57,9 +53,11 @@ allegro.pl-offerta-72082-80280-80281-13312.sbs
 allegro.qgisai.cn
 allegro.support24h.app
 allegro.works
+allegrolokainie.order3194.shop
 allegrolokainie.order38131.shop
 allegrolokalne.1056804.com
 allegrolokalne.order38131.shop
+allegrolokalnie.order3194.shop
 allegrolokalnie.order38131.shop
 allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
 amazon-a.com
@@ -77,7 +75,6 @@ api.aavcareer.ink
 api.failproxy.space
 api.globalgamingplatform.com
 api.hotmail666.com
-api.icloudhelp.com
 api.nailproxy.space
 api.nvalt-manager.com
 api.rorun.org/v1/session
@@ -86,7 +83,7 @@ app-whatsapp-hl.com
 app.probref.com
 app.qoamxa.cam
 app81-facebook.blogspot.com
-apple-mac-support-repairs-upgrades-service.gr
+apple-icloudfind.info
 appleid-icloudmac.com
 appleid.icloudhelp.com
 applewallet.ddnss.de
@@ -168,17 +165,13 @@ coinbaseow.xyz
 coinbaseprotect.com
 coinbaserescue.com
 coinbases-support.vercel.app
-comcastflbulkmarketing.com
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
 connectw.com.au/Adobe/MyChart/
-copilot.m365cloud-microsoft.com
 correosncr.cc
 cp.ketts.online
-cpcontacts.icloudhelp.com
 crsimport2-455312475075.southamerica-east1.run.app
 crsimport3-455312475075.southamerica-east1.run.app
-cs18-ord.paypal-com-aspi-dll.us
 csis-scrs.ru
 csiscontact.ru
 ctl.it-bd.com
@@ -255,7 +248,6 @@ facebook-six-delta.vercel.app
 facebook-theta.vercel.app
 facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
-facebook.com.securedacess.group.zsoon.eu
 facebook1019key.blogspot.com/?m=1
 facebookaccountsmanager.blogspot.com/?m=1
 facebookctf.vercel.app
@@ -291,7 +283,6 @@ flippingscriptelaine.xyz
 florabrocuisine.com
 fnamazon.com
 for.get-main.link
-fort-google.live
 freescanonline.com
 fruit9.wiki
 fsbrf.org
@@ -303,7 +294,6 @@ g5k.xyz
 gamsterb.ink
 gerencia.bradesco-netempresa.digital
 gestorweb.cl
-get.icloud.edu.kg
 gfojh7pxbv33e3egmjzq.info
 ggzh-google.com.cn
 github.com/Thaeudt-11/t/raw/main/udt.bat
@@ -312,7 +302,6 @@ gls-protect.pro
 goaexplocation.com
 google-accountrecovery.bidimensionalstudios.com
 google-apk.com
-google-notifications.org
 google.am/share.google?q=aEJ6POE5LSpALGTwC
 google.drive03.com
 google1208.com
@@ -380,7 +369,6 @@ info.fifa-careerpath.com
 instagram-account-verify.vercel.app
 instagram-frontpage.vercel.app
 instagram-login-account.vercel.app
-instagram-login-page-navy.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
 instagram-seven-xi.vercel.app
@@ -434,7 +422,6 @@ lat.sodstreams.com
 leia-santander.vercel.app
 libgyjka.top
 licrafta.com
-link.m365cloud-microsoft.com
 litlesun.com
 liveghotbfg.top
 lloomify.com
@@ -443,7 +430,6 @@ location.pansy.pw
 login-dev.instagram-services.com
 login-facebookaccount.blogspot.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
-login.authorised-support.com/microsoft365/mfa/Ug8jcEOiaPr-fo9Rg_6l0RjLQo4YGn6c4VUE=3Ag==/phVeTb2DFiGmmIal1ukel8-4m4nhyDe0/
 login.m-microsoft.com
 login.microsoft.flyingnepal.com
 lolololololpopop.com
@@ -558,7 +544,6 @@ nzsiscontact.ru
 oa-binance.cn
 oauth-accounts-google.arbisoft.pk
 oddtoysstore.com
-office365.internal-alerts.com/i/d5b9af0d256f14c03ab8396a78d3687bf
 office365licensingsupport.com
 ojnfndv.com
 omnirbx.cc
@@ -574,7 +559,6 @@ overlord.milky1337.ru
 ovh.chatgptuser.cloud
 padmaelectricals.com
 page-instagram.vercel.app
-pagina-facebook.vercel.app
 paimon.alldata.cc
 passkeyhelpdesk.com
 passkeyportal.com
@@ -626,8 +610,6 @@ remboursement-confirmation-vinted.bolt.host
 remoto.painelst.com
 reserveringenavonturenboerderij.nl
 roblox-login.com
-roblox.com.gr/users/120177796806/profile
-roblox.com.sy/users/5307849914/profile
 rojuso.com
 romulti.app
 s666dt.com
@@ -650,7 +632,6 @@ securedsupport-coinbase.com
 securefileproof.date
 securesoftkeys.com
 security-google.my.id
-security.email-microsoft.com/diyc_smavt1av3ltaq
 security.internal.pallakatechno.co.id
 selusogrowh.com
 service-microsoft.info
@@ -662,8 +643,6 @@ seurivxl.com
 seurivxl.vip
 sfiegy.surf
 shaftgaft.click
-shop.ww6.icloudhelp.com
-signin.google-k12-alert.com
 signsafe.xyz
 silent-courier.ru
 silverbullet.icu
@@ -710,7 +689,6 @@ tefhvibe.com
 test.lbcdelivery.com
 top.service-host.icu
 topadi.com
-tpb-google.pages.dev
 travel-js-ns.beer
 trdenizmobilekayit.vercel.app
 trezo.shop
@@ -773,7 +751,6 @@ wellsfargopayments.com
 whats-web-whatsapp.com
 whatsapp-dp-images.in
 whatsapp11-cnj.pages.dev
-whatsappai.co.il
 whatsappcampaign.online
 whatsappsd.com
 whatsappseprint.shop
