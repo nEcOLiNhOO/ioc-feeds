@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-30 17:48:17 UTC
-# Total: 595 URLs
+# Última atualização: 2026-12-30 23:47:20 UTC
+# Total: 605 URLs
 0tx.bar
 13d.pw
 1f46k.sbs
@@ -33,11 +33,14 @@ ador.n3ws.net
 adorefashionaccessories.com
 afsdsa.com
 agent.q1q1.cn
+ai.stagging-server786.com/verqwnc/hqsgct1/esnfqgw/css./wellsfargo/
 aiwuuw.com
+allegro-lokalnie.sylwester-2026-89953.sbs
 allegro.mathtype.top
 allegro.order38131.shop
 allegro.pl-6435523432.shop
 allegro.pl-offerta-72082-80280-80281-13312.sbs
+allegro.sylwester-2026-89953.sbs
 allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
 amazon-a.com
 amazon-game-online.life
@@ -112,6 +115,7 @@ cloudvault-app.com/api/upload
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-beryl.vercel.app
+coinbase-official.vercel.app
 coinbaseassets.com
 coinbaseguard.com
 coinbasehelpmgmt.com
@@ -121,6 +125,7 @@ coinbaserescue.com
 coinbases-support.vercel.app
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
+content.notifice-google.pro
 correosncr.cc
 cp.ketts.online
 csis-scrs.ru
@@ -140,10 +145,10 @@ dhcp.pansy.pw
 dhl-express-dev.firebaseapp.com
 dist-cdn.net
 docs-ledgrr-eng.square.site
-dofpod.com
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
 dpd-norvexa.com
 dpd-polnexa.com
+dpd.fyqho.click/cz/cs/cekam-balik
 drive-google.org
 drivewindows.com
 dtefbcee.buttonapebaby.com
@@ -177,7 +182,6 @@ facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
 facebook-in.blogspot.com
 facebook-login-be.blogspot.com
-facebook-login-center.vercel.app
 facebook-login-pages.blogspot.com
 facebook-logo.blogspot.com/?m=1
 facebook-ng.blogspot.com
@@ -280,7 +284,6 @@ igszb.icu
 images--google.com
 info-facebook.blogspot.com
 instagram-account-verify.vercel.app
-instagram-login-account.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
 instagram-seven-xi.vercel.app
@@ -383,6 +386,7 @@ multiroblox.cc/runtime
 mundodafisica.com.br
 mx.google.xn--80ao21a
 my-coinbase.vercel.app
+myaccount.notifice-google.pro
 n3ws.net
 n3ws.net/coretax/
 nab.mail-verify-center.com
@@ -393,8 +397,8 @@ net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm
 netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dev.vercel.app/login?next=%2Fbrowse
+netflix-secure.online
 netflix-updatepayment.com
-netflix-verification.online
 netflix-web-site-three.vercel.app
 netflix.surf
 netflix.vpnuse.eu.org
@@ -432,6 +436,7 @@ pdcore01.com
 pir.rapidphonebuyer.co.uk
 play-amazon.site
 play-google.sk
+play.notifice-google.pro
 polabghyu56.shop
 politicsurvey.com
 portalpasskey.com
@@ -452,9 +457,9 @@ qxgenwjjs4mnxxvw7rgrjahqe40lmtba.lambda-url.ap-northeast-1.on.aws/SMBC
 qzmxui.com
 r2.supbox.net
 ratedbronzecrafts.com
-rbxprime.vip
 recover-paypal-p73809.com
 regionpost.com
+relay.malaria.wtf
 remoto.painelst.com
 reserveringenavonturenboerderij.nl
 rojuso.com
@@ -496,7 +501,9 @@ spotifycareerswebsite.com
 spotifypremium.sh
 sqhd1kytsqd32h735vu02.site
 sqwas.shapelie.com
+ssl.notifice-google.pro
 start-faq-trezr.pages.dev/robots.txt
+static.notifice-google.pro
 steamcommunity.ing
 steuerquimica.cl
 suarhprqy.com
@@ -546,6 +553,7 @@ v5.p9a.xyz
 var1ky.onl
 velmontriq.net
 ventuxe.biz
+verifica.notifice-google.pro
 verify.coinbase-invest.com
 version.ydns.eu
 viccp.top
@@ -557,6 +565,7 @@ voltolse.com
 vonuti.com
 w809.com
 wahat-ipp.sa-onedrive.com
+wap--whatsapp.com
 wap.by-binance.cn
 wapstatic--whatsapp.com
 webconnectdigital.com.br
@@ -594,6 +603,7 @@ yandex.pay.www.youla.paypal-caseid89.paypalmoneyfree.com
 yandex.pochtabank.www.sbermarket.www.sbermarket.ozon.paypal-caseid89.paypalmoneyfree.com
 yfcnamcdu.com
 ypnfeo.cc
+ytaccounts.notifice-google.pro
 ytopenai.eu.org
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 zdazs.com

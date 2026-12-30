@@ -2,8 +2,9 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-30 17:48:17 UTC
-# Total: 795 URLs
+# Última atualização: 2026-12-30 23:47:20 UTC
+# Total: 811 URLs
+064951-coinbase.com
 0tx.bar
 13d.pw
 1f46k.sbs
@@ -29,6 +30,7 @@ aawwf.hkg.bcebos.com/shiade/A03.bin
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
+accounts.notifice-google.pro
 activatepasskey.com
 add-tx2-kraken.com
 adeccohr-jobs.com
@@ -42,9 +44,11 @@ ador.n3ws.net
 adorefashionaccessories.com
 afsdsa.com
 agent.q1q1.cn
+ai.stagging-server786.com/verqwnc/hqsgct1/esnfqgw/css./wellsfargo/
 ai021.openanthropic.com
 aiwuuw.com
 alibabamobaile.ir
+allegro-lokalnie.sylwester-2026-89953.sbs
 allegro.525613.click
 allegro.mathtype.top
 allegro.order38131.shop
@@ -52,6 +56,7 @@ allegro.pl-6435523432.shop
 allegro.pl-offerta-72082-80280-80281-13312.sbs
 allegro.qgisai.cn
 allegro.support24h.app
+allegro.sylwester-2026-89953.sbs
 allegro.works
 allegrolokainie.order3194.shop
 allegrolokainie.order38131.shop
@@ -60,6 +65,7 @@ allegrolokalne.order38131.shop
 allegrolokalnie.order3194.shop
 allegrolokalnie.order38131.shop
 allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
+allegrolokalnie.sylwester-2026-89953.sbs
 amazon-a.com
 amazon-game-online.life
 amazon-order-service.us
@@ -78,6 +84,7 @@ api.hotmail666.com
 api.nailproxy.space
 api.nvalt-manager.com
 api.rorun.org/v1/session
+apis.notifice-google.pro
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app.probref.com
@@ -153,9 +160,11 @@ chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 ciagovform.ru
 cloflare-codes.beer
 cloudvault-app.com/api/upload
+cn.ico-binance.com.cn
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-beryl.vercel.app
+coinbase-official.vercel.app
 coinbase.am.in
 coinbase.securelinkvault.com
 coinbaseassets.com
@@ -168,6 +177,7 @@ coinbases-support.vercel.app
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
 connectw.com.au/Adobe/MyChart/
+content.notifice-google.pro
 correosncr.cc
 cp.ketts.online
 crsimport2-455312475075.southamerica-east1.run.app
@@ -192,12 +202,12 @@ dhl-express-dev.firebaseapp.com
 dist-cdn.net
 docs-ledgrr-eng.square.site
 docusign.com.myfolder.secure-docusign.preview.smallflyingarts.net
-dofpod.com
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
 dpd-polnexa.com
+dpd.fyqho.click/cz/cs/cekam-balik
 drive-google.org
 drivewindows.com
 dropboxpdf.com
@@ -234,7 +244,6 @@ facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
 facebook-in.blogspot.com
 facebook-login-be.blogspot.com
-facebook-login-center.vercel.app
 facebook-login-pages.blogspot.com
 facebook-logo.blogspot.com/?m=1
 facebook-ng.blogspot.com
@@ -354,7 +363,6 @@ i.vietnam852.com
 i.zhzy999.net/sys/iis.exe
 icloud-a-in.com
 icloud-finm.com
-icloud-imaps.center
 icloud.map-findmy-signin.live
 icloudfindmy.click
 idfind-icloud.com
@@ -368,7 +376,6 @@ info-facebook.blogspot.com
 info.fifa-careerpath.com
 instagram-account-verify.vercel.app
 instagram-frontpage.vercel.app
-instagram-login-account.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
 instagram-seven-xi.vercel.app
@@ -409,6 +416,7 @@ ksaco.com.br
 kuc0inlgin2.gitbook.io
 kucoinapp.pages.dev/index.html/
 kucoindeep.com
+kucoinloginab.gitbook.io/account?_rsc=NYy2kNHS3ekStb3l
 kucoinprologin.gitbook.io/us
 kucoinspro.com
 kunden-revolut.online
@@ -504,6 +512,7 @@ mundodafisica.com.br
 mx.google.xn--80ao21a
 my-coinbase.vercel.app
 my-kraken.com
+myaccount.notifice-google.pro
 mydhlapp.com
 n3ws.net
 n3ws.net/coretax/
@@ -517,10 +526,11 @@ netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dashboard-login.8-219-97-148.cpanel.site
 netflix-dev.vercel.app/login?next=%2Fbrowse
+netflix-secure.online
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
+netflix-support-customer.com
 netflix-updateinfo.com
 netflix-updatepayment.com
-netflix-verification.online
 netflix-web-site-three.vercel.app
 netflix.surf
 netflix.vpnuse.eu.org
@@ -575,6 +585,7 @@ pir.rapidphonebuyer.co.uk
 platform-kraken.cc
 play-amazon.site
 play-google.sk
+play.notifice-google.pro
 playstore-google.click
 playstore-google.info
 polabghyu56.shop
@@ -602,10 +613,10 @@ qzmxui.com
 r-facebook.blogspot.com/?m=1
 r2.supbox.net
 ratedbronzecrafts.com
-rbxprime.vip
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 regionpost.com
+relay.malaria.wtf
 remboursement-confirmation-vinted.bolt.host
 remoto.painelst.com
 reserveringenavonturenboerderij.nl
@@ -620,6 +631,7 @@ salator.ru
 samplel-ks6yxvur5-instagramm.vercel.app
 saque-instagram.com
 satanderconsumers.ca
+scan-whatsapp.com.cn
 schubert-kamphausen.de/bankofamerica/?entity=28139406
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
@@ -660,7 +672,9 @@ spotifyzonepro-dl.fwh.is
 sqhd1kytsqd32h735vu02.site
 sqwas.shapelie.com
 ss-web.whatsappapk.org
+ssl.notifice-google.pro
 start-faq-trezr.pages.dev/robots.txt
+static.notifice-google.pro
 steamcommunity.ing
 steuerquimica.cl
 strong-whatsapp.hk.cn
@@ -723,6 +737,7 @@ v5.p9a.xyz
 var1ky.onl
 velmontriq.net
 ventuxe.biz
+verifica.notifice-google.pro
 verify.coinbase-invest.com
 version.ydns.eu
 viccp.top
@@ -791,6 +806,7 @@ yandex.pochtabank.www.sbermarket.www.sbermarket.ozon.paypal-caseid89.paypalmoney
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
 ypnfeo.cc
+ytaccounts.notifice-google.pro
 ytopenai.eu.org
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 z-facebook.blogspot.com

@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-30 17:48:17 UTC
-# Total: 2177 URLs
+# Última atualização: 2026-12-30 23:47:20 UTC
+# Total: 2172 URLs
 0602131.mactv10.xyz
 064951-coinbase.com
 08227786.kitamuravalves.com
@@ -163,7 +163,6 @@ alchemysounds.com/%E8%AB%8B%E6%B1%82%E6%9B%B8.zip
 alibabamobaile.ir
 allegro-lokalnie.7586743.lat
 allegro-lokalnie.sylwester-2026-89953.sbs
-allegro.2919200f93f.casa
 allegro.525613.click
 allegro.7586743.lat
 allegro.kfkfkfk.sbs
@@ -188,7 +187,6 @@ allegrolokalnie.o903221.sbs
 allegrolokalnie.o98041.sbs
 allegrolokalnie.order3194.shop
 allegrolokalnie.order38131.shop
-allegrolokalnie.pl-koszyk7213.icu
 allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
 allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
 allegrolokalnie.sylwester-2026-89953.sbs
@@ -245,6 +243,7 @@ app.wap-bianance.cn
 app81-facebook.blogspot.com
 appave.co/login
 apple-icloudfind.info
+apple-supporter.com
 apple.621uou-kaiyun.cyou/OQlZJoLK/
 appleid-icloudmac.com
 appleid.icloudhelp.com
@@ -410,7 +409,6 @@ buggergame.onl
 buhdoc.com
 burntout.top/login
 buscarmi-icloud.app
-buywineonlinecanada.ca
 bx.legal-setup.com
 by-binance.cn
 by7rsqdmnuerzvf6uqi.cfd
@@ -432,6 +430,7 @@ camper.com
 campingenfrance.fr
 canada.com-microsoft-onedrive.ca
 cancanshentouniubi.cancanst.cfd/login
+canvases.ink
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 careers-surveillance-jacob-grown.trycloudflare.com
@@ -613,7 +612,6 @@ dns.termius.net
 docs-ledgrr-eng.square.site
 docs.chenghuan.com
 docusign.com.myfolder.secure-docusign.preview.smallflyingarts.net
-dofpod.com
 doih6hyc.maxxkxk2.sbs
 domain-sendgrld.com
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
@@ -706,7 +704,6 @@ facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
 facebook-in.blogspot.com
 facebook-login-be.blogspot.com
-facebook-login-center.vercel.app
 facebook-login-pages.blogspot.com
 facebook-logo.blogspot.com/?m=1
 facebook-ng.blogspot.com
@@ -941,7 +938,6 @@ heaucts.click
 hello-skids.swdm.my.id
 help-ledger-live-login-wallet-suppo-two.vercel.app/ledger%20form/verify.html
 help-sgportallogin.com
-help-team.zendesk.com/attachments/token/087aNIuvCcG7uvtXHiO3fbGFL/?name=CFD_261211_762.pdf.7z
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
 helpdeskus01.com
@@ -999,7 +995,6 @@ ianttlselcteeo.com
 icfande.com
 icloud-a-in.com
 icloud-finm.com
-icloud-imaps.center
 icloud-locted.us
 icloud.map-findmy-signin.live
 icloudfindmy.click
@@ -1028,7 +1023,6 @@ ingresa.firmdigital.site
 insidebidensbasement.org
 instagram-account-verify.vercel.app
 instagram-frontpage.vercel.app
-instagram-login-account.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
 instagram-seven-xi.vercel.app
@@ -1042,6 +1036,7 @@ intentba.com
 internalservices.icu
 intesa365erix.net
 intesa365erixai.com
+invoice.microsoftonline-sharepoint.online
 io-binance.cn
 io-trezostarts.pages.dev/robots.txt/
 io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion
@@ -1158,7 +1153,6 @@ legioncommandergoal.live
 leia-santander.vercel.app
 letempsetlepain.fr
 lib.so
-libertyshoppe.com
 libgyjka.top
 lichamhomnay.edu.vn
 licrafta.com
@@ -1279,6 +1273,7 @@ microsoft365businessbasic.com
 microsoft365updates.com
 microsoftjk.eu.org
 microsoftonlinesecurity.com
+microsoftonlinesecurity.com/api/download/WindowsSecurity.exe
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
 midwesttacticale.com
@@ -1359,7 +1354,6 @@ netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-support-customer.com
 netflix-updateinfo.com
 netflix-updatepayment.com
-netflix-verification.online
 netflix-web-site-three.vercel.app
 netflix.surf
 netflix.vpnuse.eu.org
@@ -1473,7 +1467,6 @@ passkeyhelpdesk.com
 passkeyportal.com
 patient-recipe-e9ce.wertooo174.workers.dev
 paulhastings.secureappsettings.com
-pay.hub.la/rf7auoQ3VdMcKMNSaGnx
 payment-verify-amazon.com
 paypal-security-center.com.christchapel.org.ng
 paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com
@@ -1577,7 +1570,6 @@ ratescope.top
 ratescope.vip
 rauv9hrokxzhjo-ve6.live
 raw.githubusercontent.com/mrxps4/scen/main/WorkspaceClientSetup.msi
-rbxprime.vip
 rcarqdecor.com.br
 rcx38wltshq2gbdz.lofy.cloud
 recover-paypal-p73809.com
@@ -1602,7 +1594,9 @@ rnicrosoft--365.com
 rnicrosoftonline-auth.com
 robbyxs.duckdns.org/login
 roblox-login.com
+roboard.net
 rodcdavis.com
+rojotoolss.lol
 rojuso.com
 romulti.app
 rqhheoe2iw5ppth3vjuk2glrdq0gptys.lambda-url.ap-northeast-3.on.aws/7NOW
@@ -1676,7 +1670,6 @@ seed2.xyzandthehomebois.com:7777
 seed3.xyzandthehomebois.com:7777
 seizesie.com
 selusogrowh.com
-seputaewisata.com
 sertanocakci.com.tr
 service-microsoft.info
 setativve.com
@@ -1749,19 +1742,20 @@ starsinternet.top
 start-faq-trezr.pages.dev/robots.txt
 static.bscdnweb.com
 static.notifice-google.pro
+staticpkg-cdn.net
 stats.umami.help
 stealer.xyz
 steamcommunity.ing
 sterlingarchitecturegroup.cc/files/Newfile.iso
 steuerquimica.cl
 stickforgeconnect1245.site:8080
+storage-whatsapp.hk.cn
 stpataoliet.com/P1.html
 strong-whatsapp.hk.cn
 strunges.biz
 suarhprqy.com
 sub.tail8ce757.ts.net
 subwayman82.duckdns.org
-subwayman82.duckdns.org:8030
 sue-wellsfargo.com
 sugage.com
 sumkbags.com
@@ -1770,7 +1764,6 @@ sunnyinspaco.com
 sunyreel.com
 superaredu.com
 support-coinbase-help.vercel.app
-support-konto-netflix.com/antibot/captcha.php
 support-netflix-konto.com
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support-wallet-ledger-live-logincdn.vercel.app
@@ -1880,6 +1873,7 @@ udupafoundation.com
 ujs.cx
 ukrineis.great-site.net
 undauntedscholars.com
+unionfootballo.com
 update-your-paypal.com.gruposuplidores.com
 update-zoom.com
 update.cavaservice.net/update/check?v=WtpK4HVyioQym94u34dLwA&r=SAMO
@@ -1902,7 +1896,6 @@ v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
 v3.p9a.xyz
 v5.p9a.xyz
-vamosplas.skin/?gad_source=1&amp;gad_campaignid=24621692083&amp;gbraid=0AAAABFYopPRFCspQhiicHSflt7VYWblhv&amp;gclid=EAIaIQobChM
 vanguard-lite-cdn.vg-a121530d.workers.dev
 var1ky.onl
 vbhrensvm.dwydh888.cc
@@ -2117,8 +2110,11 @@ www.ydsysm.com
 www.yjyjt.net
 www.youyacao.cn
 wy.rxs8.cn
+wyfilingnotices.com
 x.trustx.cc/sys/iis.exe
 x1emfaoqjzfcyyu8mhg3ln5.site
+x3u.eu
+x3u.eu/rs
 xasmhg.com
 xauditor.tower369.com
 xcorp6y4jbk7jc6gfsczja7m5zts6p5or65davaiqq2rctmxdolzvhqd.onion
@@ -2170,7 +2166,6 @@ zephyraircon.com
 zeta-facebook.blogspot.com
 zh-google-chrome.com
 zh.cnw-binance.com.cn
-zinsmehrmorketse.net
 zjxqav.com
 zk2rhwtyjrpkhwur65q0.info
 zoom.us-us05web-id2721.workers.dev/x.msi
