@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-30 01:59:46 UTC
-# Total: 2292 URLs
+# Última atualização: 2026-12-30 09:36:00 UTC
+# Total: 2206 URLs
 02-facebook-login-page.vercel.app
 0602131.mactv10.xyz
 08227786.kitamuravalves.com
@@ -53,7 +53,6 @@
 504e1aea.host.njalla.net:8080/CoreServices.apk
 5111111.xyz
 54165.360p3.cn
-543221-kraken.com
 5748077163.shenma.my
 578w5.com
 5aijn2ej4g67rhb3kiu6m5iiihmyqhq3b6s72q6or6fiunul2c3oyvad.onion
@@ -128,10 +127,11 @@ admin.ayxpg.com:8443
 admin.baijia.party
 admin.dragoonxx.top
 admin.dragoonxx.top/static/js/index-DB9LhgQL.js
+admin.kucoinu.com
 admin.mcbo.live
 admin.santandercitas.com
 admin.secportal.cyou
-adobe-exfndolrfplilqrrgojnxurf.pages.dev
+adminapi.kucoinu.com
 adobefileshare.cc.cd
 adobegivesthanks.com
 adobeinthepalms.com
@@ -148,7 +148,6 @@ afkmacro.com
 afsdsa.com
 agenciagrowupdigital.com.br
 agent.q1q1.cn
-agent.tethertunnel.eu.cc
 agt.901235.xyz
 ai.cypherx.cn/login
 ai.lofy.cloud
@@ -161,78 +160,38 @@ akalabar.com.br/securedocs/open.adobe.html
 akingump.secureappsettings.com
 alchemysounds.com/%E8%AB%8B%E6%B1%82%E6%9B%B8.zip
 alibabamobaile.ir
-allegro-lokalnie.1168906824ff96a05e4650fdaf659124.xyz
 allegro-lokalnie.5946282.xyz
 allegro-lokalnie.66393078.cc
-allegro-lokalnie.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz
 allegro-lokalnie.7586743.lat
-allegro-lokalnie.9a678cbb6baddc8bb2f4276210096237.xyz
-allegro-lokalnie.ddb8e5391574e0b8b71553daca17115d.xyz
-allegro-lokalnie.e8054a405f430c1555cde7650923c00c.xyz
-allegro-lokalnie.f467fd6147dae91ca3e438c1286556a0.xyz
-allegro-lokalnie.f492b3607ab6314f11cf982dc60019d0.xyz
-allegro.1168906824ff96a05e4650fdaf659124.xyz
 allegro.2919200f93f.casa
 allegro.525613.click
-allegro.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz
 allegro.7586743.lat
-allegro.9a678cbb6baddc8bb2f4276210096237.xyz
-allegro.ddb8e5391574e0b8b71553daca17115d.xyz
-allegro.f467fd6147dae91ca3e438c1286556a0.xyz
-allegro.f492b3607ab6314f11cf982dc60019d0.xyz
 allegro.kfkfkfk.sbs
-allegro.kup271.click
 allegro.lunanews.xyz
 allegro.mathtype.top
 allegro.ofert89423.sbs
-allegro.oferta09232.click
-allegro.oferta83921.click
 allegro.order38131.shop
 allegro.pl-6435523432.shop
 allegro.pl-offerta-72082-80280-80281-13312.sbs
 allegro.pl-offerta-83083-80389-90223.sbs
-allegro.potrdilo-o-placilu-narocila-order3456.shop
 allegro.qgisai.cn
 allegro.support24h.app
 allegro.works
-allegrolokainie.1168906824ff96a05e4650fdaf659124.xyz
-allegrolokainie.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz
-allegrolokainie.9a678cbb6baddc8bb2f4276210096237.xyz
-allegrolokainie.ddb8e5391574e0b8b71553daca17115d.xyz
-allegrolokainie.e8054a405f430c1555cde7650923c00c.xyz
-allegrolokainie.f467fd6147dae91ca3e438c1286556a0.xyz
+allegrolokainie.order3194.shop
 allegrolokainie.order38131.shop
 allegrolokalne.1056804.com
-allegrolokalne.1168906824ff96a05e4650fdaf659124.xyz
-allegrolokalne.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz
-allegrolokalne.9a678cbb6baddc8bb2f4276210096237.xyz
-allegrolokalne.ddb8e5391574e0b8b71553daca17115d.xyz
-allegrolokalne.f467fd6147dae91ca3e438c1286556a0.xyz
-allegrolokalne.f492b3607ab6314f11cf982dc60019d0.xyz
 allegrolokalne.order38131.shop
-allegrolokalne.potrdilo-o-placilu-narocila-order3456.shop
-allegrolokalnie.1168906824ff96a05e4650fdaf659124.xyz
-allegrolokalnie.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz
 allegrolokalnie.7586743.lat
 allegrolokalnie.8785342.lat
-allegrolokalnie.9a678cbb6baddc8bb2f4276210096237.xyz
 allegrolokalnie.allegro-lokalni3843734831.sbs
-allegrolokalnie.e8054a405f430c1555cde7650923c00c.xyz
-allegrolokalnie.f467fd6147dae91ca3e438c1286556a0.xyz
-allegrolokalnie.f492b3607ab6314f11cf982dc60019d0.xyz
-allegrolokalnie.kup271.click
 allegrolokalnie.o903221.sbs
 allegrolokalnie.o98041.sbs
-allegrolokalnie.oferta-5849027492.icu/oferta/wieza-technics-hi-fi/20717
-allegrolokalnie.oferta09232.click
-allegrolokalnie.oferta83921.click
+allegrolokalnie.order3194.shop
 allegrolokalnie.order38131.shop
-allegrolokalnie.pi-ogloszenie92452.top/oferta/telefon-iphone-17-pro-max-srebrny-tvp8xbbpjq4upltk35ba3noxrs3efax4ybc5eoy07t3mpuzhe1zwe578zhjuinnf-9w7-7nx
 allegrolokalnie.pl-koszyk7213.icu
 allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
 allegrolokalnie.pl-offerta-83083-80389-90223.sbs
 allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
-allegrolokalnie.zimowe-5232801-2026.sbs
 altadevelopment.de:8041
 alukit.fr
 amazingtravel.com.my
@@ -242,7 +201,6 @@ amazon-order-service.us
 amazon-prime-remboursements.com
 amazon-promo.one
 amazon-section-opal.vercel.app
-amazon-slots.buzz
 amazon-slots.digital
 amazon-us-1k.netlify.app
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
@@ -286,13 +244,12 @@ app.qoamxa.cam
 app.wap-bianance.cn
 app81-facebook.blogspot.com
 appave.co/login
+apple-icloudfind.info
 apple-mac-support-repairs-upgrades-service.gr
 apple.621uou-kaiyun.cyou/OQlZJoLK/
 appleid-icloudmac.com
 appleid.icloudhelp.com
 applewallet.ddnss.de
-apprefreq.com
-appweb-wetransfer-assurances.world
 aqexypartg4ce3t9.s3.ap-northeast-3.amazonaws.com/7NOW.apk
 aqua04.tattoo
 aquagib-piscines.fr
@@ -393,7 +350,6 @@ backgrounddownload.com
 backup.hamon-security.nl
 baincapital.legal-setup.com
 bankofamericatreasury.info
-barclayshelpdeskchat.com
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
@@ -432,7 +388,6 @@ blackon.rest
 blackstone.legal-setup.com
 blackxppq2jvqyg4slyg3sbszv7ib2avaaycvhff5qipgdoepqi57xyd.onion
 bleakmidnight.com
-bllunstore.shop/fd19d4258c570975f0f336c9
 blndl4kr.wuaixkw2.sbs
 blockchannel.airrates.net
 blocksoffs.org
@@ -538,7 +493,6 @@ citrusfor.icu/neodumpster/opd.html
 clarityws.org
 claude.platform-hiring.com
 client.gob.rest
-client.gob.rest/file/WinDirSvc.exe
 clip-forge.info/ClipForge-Review.zip
 cloflare-codes.beer
 cloud.tonsoft.tech/controluaresetpassword/one_time_password_reset.slk
@@ -550,7 +504,6 @@ cloudvault-app.com/api/upload
 clwjt88.com
 cmcmarketsinvast.com/click
 cn2ru.com
-cnhrhh.com
 cnpj-sistema-sim.mywire.org
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
@@ -570,7 +523,6 @@ collectormalli.com/P1.html
 comcastflbulkmarketing.com
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
-connecthelpdesksupport.com
 connectionbg.to
 connectw.com.au/Adobe/MyChart/
 console.suisei.de/login
@@ -641,8 +593,6 @@ demo.opengist.io/cloudflare/v2/raw/HEAD/install.ps1
 demo.opengist.io/onepiece/v7/raw/HEAD/install.ps1
 dentalcremer.com.br
 dentalspeed.com
-deploy-passkey.com
-deploy-passkey.icu
 destarterwebsim.com/Torvex/Torvex.zip
 destcry.lat
 deutz-diagnose.de
@@ -674,9 +624,6 @@ dng.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe
 dns.termius.net
 docs-ledgrr-eng.square.site
 docs.chenghuan.com
-docusign-server-stat-6k6a.bolt.host
-docusign-server-stat-ge40.bolt.host
-docusign-server-stat-pzaw.bolt.host
 docusign.com.myfolder.secure-docusign.preview.smallflyingarts.net
 dofpod.com
 doih6hyc.maxxkxk2.sbs
@@ -902,10 +849,6 @@ ganeny.site
 gartex.kavilxsec.online/login
 gateway.m2003.xyz
 gc2djqf4hpk3qe3f6qt3uhzdz4lkiec3537c42kz6unheglhfwcr4oad.onion
-gearstechlow.blob.core.windows.net/authentication-defenderupdate/DefenderUpdate.msi
-gearstechlow.blob.core.windows.net/cache-wmbupd/wmbupd.msi
-gearstechlow.blob.core.windows.net/ram-defenderupdate/DefenderUpdate.msi
-gearstechlow.blob.core.windows.net/scalability-defenderupdate/DefenderUpdate.msi
 gentle-dew-e922.avsecurity.workers.dev
 gerencia.bradesco-netempresa.digital
 gestorweb.cl
@@ -970,7 +913,6 @@ google-accountrecovery.bidimensionalstudios.com
 google-accounts-support.com
 google-apk.com
 google-notifications.org
-google-passkeycare.com
 google.am/share.google?q=aEJ6POE5LSpALGTwC
 google.drive03.com
 google1208.com
@@ -994,11 +936,13 @@ googleplaiby.com
 googleplaydown.com
 googleplsky.com
 googleyahooaol.com
+gordanmedusa.top
 gp3qt-1dq-8.ertooo174-riseup-net-5-c00e-b0c6bca5.workers.dev
 green-hill-f815.litle1750.workers.dev
 green-hill-f815.rinacampbell96-sippotrans-com-5f1628e8.workers.dev
 greyfeatherfarm.com
 gskill.cfd
+gtechsol.eu.cc
 gufitu.com
 guygufytjgyudtrd564646ghfdfrtsdr.cfolks.pl/wp-conte
 h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com/7NOW.apk
@@ -1022,11 +966,6 @@ help-ledger-live-login-wallet-suppo-two.vercel.app/ledger%20form/verify.html
 help-team.zendesk.com/attachments/token/087aNIuvCcG7uvtXHiO3fbGFL/?name=CFD_261211_762.pdf.7z
 help-trezo-en-docs.pages.dev/robots.txt/
 help.kraken-tor.co.com
-helpdesk-coinbase.com
-helpdesk-safepal.com
-helpdeskregisterkey.com
-helpdesksso.com
-helpdesksynckey.com
 helpdeskus01.com
 hesenexinvest.com
 hgnklghtu.top
@@ -1141,7 +1080,6 @@ itau.granometrics.io
 itauuy.vercel.app
 itliuyun.com
 iwantesluts.win
-j7track.xyz
 jakeve.com
 japan-ja.gwingspassaic.com/landing_1.html
 japan.camwhoreslut.com/landing_2.html
@@ -1154,12 +1092,10 @@ jfrszvm.cfd/auth/
 jhuwhka.zhanhong.xyz
 jiancai008.com
 jihiha.com
-jinankaitai.com
 jkom.jushihui.net
 jmtarrio.com.br
 jobson-whatsapp.com
 jp.mocwyl.com/landing_4.html
-jp.ntago-jp.cyou/landing_5.html
 jp.videoyyy.com
 jpgviewsgst.com/login
 jpjp.gwingspassaic.com/landing_1.html
@@ -1185,6 +1121,8 @@ kcfntc.com
 kcucoin-login.gitbook.io/kucoin
 keep.yunruix.com
 kefu.n3ws.net
+keirihowa.com
+keirihowa.com/output.zip
 keissgroup.com/files?C=M;O=D
 key-release.sbs
 kidscollage128.live
@@ -1214,6 +1152,7 @@ kucoinspro.com
 kuhl.bigbullmarketing.com
 kunden-revolut.online
 kunkingpay.cc
+kyokai.ccwu.cc/P1.html
 l2gqvzowsmqrs9oq.online
 l9t.xyz
 lab.aetherkey.pro
@@ -1232,10 +1171,9 @@ lat.sodstreams.com
 latam-oab.cd-brasil.com/entrar/?volta=%2F&gm_stay=1
 lavazza.ch
 lazarusc.cn
-ld-me.sbs
 leaked.cx
-ledgerlivehelpdesk.com
 legal-setup.com
+legioncommandergoal.live
 leia-santander.vercel.app
 letempsetlepain.fr
 libertyshoppe.com
@@ -1244,6 +1182,7 @@ lichamhomnay.edu.vn
 licrafta.com
 lifestylevaluepoint.info
 lin.europe.9.a.pinggy.click
+linazeusrurbo.pro
 line-oa.duckdns.org/login
 link.m365cloud-microsoft.com
 links.githubsecure.com
@@ -1256,7 +1195,6 @@ litlesun.com
 liveghotbfg.top
 lk7fq.dzjiuxu.com
 lloomify.com
-lloydsbank-passkeys.com
 lmomimro.barclaysea.com
 loanfairfield.com
 location.pansy.pw
@@ -1269,7 +1207,6 @@ login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&f
 login.authorised-support.com/microsoft365/mfa/Ug8jcEOiaPr-fo9Rg_6l0RjLQo4YGn6c4VUE=3Ag==/phVeTb2DFiGmmIal1ukel8-4m4nhyDe0/
 login.m-microsoft.com
 login.microsoft.flyingnepal.com
-login.microsoftonline.com.tlmco.org
 login.pral-com-pk-483.workers.dev/api/login
 loginmicrosoft-nation.sfo3.digitaloceanspaces.com
 lolololololpopop.com
@@ -1321,6 +1258,7 @@ manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 manlivep.org
 map.hopkinstrusted-onedrive.com
 maps-gstatic.com
+marenozeus.pro
 margi.com.br
 marinadev168.duckdns.org
 marinadev168.duckdns.org/$A
@@ -1345,15 +1283,12 @@ metamaskemailverification.com
 metamaskextensionnn.gitbook.io/us
 metamasksdiohrome.gitbook.io/es
 mfa-access-vm1lfrev.marktpleinen.com/YSZSGf4x6W/Xh8V09qiIvRxuURXJF4fMZ4IZ5xlyg
-mfaregistration.com
 mfgcschedule.com
 mgajajw7zqj-14f.11dortooll22-a30.workers.dev
 mi-santander.com
 mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
-micniwth.com
 microsoft-online.gr
 microsoft-pakistan.ptcl-gov-pk.workers.dev
-microsoft-telemetry.at
 microsoft.a.pinggy.link
 microsoft.enterprisesupportcenter.com/?k=pQTn2VZ
 microsoft.updata.net.cn
@@ -1408,12 +1343,10 @@ my-kraken.com
 my-uz-soliq.com
 my.1password-support.at
 my.password-support.co
-myaccntfxremb.com
 myartex.nimaalizadehm.com
 mydhlapp.com
 myios.com.cn
 mymobilephysio.com.au
-mypasskeyenroll.com
 n3b1a769bec.ygw6.cn
 n3ws.net
 n3ws.net/coretax/
@@ -1510,11 +1443,9 @@ okpay05.com
 ol475.com
 olandokiw.com
 omnirbx.cc
-onboardingpasskeys.com
 onceuponatime1381.com
 onedrive-microsoft.1lets3.com/?rid=SVSWeZn
 onixone.com.co/UPDATE/
-onlinehelpdeskanz.com
 onlyfiles.com/dl/1798443696.0d4493a702b3fcc9/wuw2wpEHHsNG/personaverifyclient-0.1.44-windows-amd64.zip
 onlyfiles.com/dl/1798443758.685c985592e47e12/wjwcwNEHHOpD/personaverifyclient-0.1.44-windows-arm64.zip
 onlyfiles.com/wuw2wpEHHsNG/personaverifyclient-0.1.44-windows-amd64.zip
@@ -1522,7 +1453,6 @@ ooe.myserver.com.bd
 open-wp.qinlinyun.cn
 openanthropic.com
 opencode-vm.tailbe7223.ts.net
-openseadeals.shop
 opoad.com
 optonline50.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi
 orientethanol.com/htlm/linkedin.html
@@ -1530,8 +1460,8 @@ origin.108038.cc
 osmalldocu.top
 outlook-cloud-microsoft.sfo3.digitaloceanspaces.com
 outlook-notifications.com
-outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-ce86e8d0d81a
 outlookmails.de
+output.zip
 overlord.gobusiness.sbs
 overlord.gobusiness.sbs:5173
 overlord.milky1337.ru
@@ -1554,8 +1484,6 @@ panweb.lifire.cloud
 paperelay.shares.zrok.io
 paradise-automobile.fr
 party.hk.com
-passkey-enroll.com
-passkeycare.com
 passkeyhelpdesk.com
 passkeyportal.com
 patient-recipe-e9ce.wertooo174.workers.dev
@@ -1568,7 +1496,6 @@ paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu
 paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com
 paypal.com.cgi-bin.cmd.login-submit.dispatch.5885d80a13c0db1f8e263663d3faee8db2b24fervtvtb45n7b84f.rodjagalli.com
 paypalbusterguanwangrukou.com.cn
-paypall.shop
 pc.66111w5.com
 pcupdate.click
 pdcore01.com
@@ -1589,7 +1516,6 @@ play-amazon.site
 play-google.sk
 playstore-google.click
 playstore-google.info
-pncpinaclehelpdesk.com
 pointreader-pdf.online
 polabghyu56.shop
 politicsurvey.com
@@ -1631,18 +1557,15 @@ pub-4b98e0053fc04072acd20c5dacb111ad.r2.dev/Acrobat_installer.vbs
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/ScreenConnect.ClientSetup.msi
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
 public.bscdnweb.com
-puerto-rico-post-usps.site
 puhomu.com
 pyn.cnbmhousing.com
 pyn.zs-catch.com
-pznhwdk.cfd/comportal/
 qconcursos.com
 qczpay.com
 qdyzkj.com/open.co.jp/eecrfl
 qi.jisuyun.ca
 qjvuxi.com
 qnvid.icu
-qomirel.shop/ric/index.html
 qqqtan.com
 qvwkg.shop
 qvzxen.com
@@ -1683,20 +1606,18 @@ recreate-instagrampage.vercel.app
 redirect-ee-com.ccwu.cc
 regionpost.com
 regiontoday.com
-registermypasskey.com
 relay-main-r2611-d61e.suichao.workers.dev
 relay.malaria.wtf
+relay.payby.top
 relay.payby.top:8041
 remboursement-confirmation-vinted.bolt.host
 remoto.painelst.com
-requestfundwin.xyz
 reserveringenavonturenboerderij.nl
 resourcer.club/DJMDesigns/
 rest.caihongwai.com
 rewkzc.com/login
 rhp.wmcrhk.asia
 ripe-finals-elliott-quantum.trycloudflare.com
-rkm-20261215-5700.zip
 rnicrosoft--365.com
 rnicrosoftonline-auth.com
 robbyxs.duckdns.org/login
@@ -1706,7 +1627,6 @@ roblox.com.sy/users/5307849914/profile
 rodcdavis.com
 rojuso.com
 romulti.app
-rosamujzs7nmgesuhdijcky3rksc5f7y5mlq6p7nv6cinse432vex3yd.onion
 rqhheoe2iw5ppth3vjuk2glrdq0gptys.lambda-url.ap-northeast-3.on.aws/7NOW
 rt-english.com
 rxj5war7k8-viv80a.live
@@ -1844,7 +1764,6 @@ spotifyzonepro-dl.fwh.is
 sqhd1kytsqd32h735vu02.site
 sqwas.shapelie.com
 srv1497481.hstgr.cloud
-srv7-coinbase.com
 ss-web.whatsappapk.org
 sso.ytcs076.cc
 sss.didinew6.com
@@ -1876,7 +1795,6 @@ sunkes.info
 sunnyinspaco.com
 sunyreel.com
 superaredu.com
-support-apple.xyz
 support-coinbase-help.vercel.app
 support-konto-netflix.com/antibot/captcha.php
 support-netflix-konto.com
@@ -1901,6 +1819,7 @@ syncm.eu.cc/Microsoft-account-locked-ja.html
 sys1.deb8.smoki.mk/login
 syzymt.com
 szd-psi.vercel.app/iMIS_Mobile_Verification_Approval_Issues_Details(.)iso
+szh517.com
 t4-kraken.com
 taiyan8866jituan.com
 takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion
@@ -1996,12 +1915,8 @@ update.cavaservice.net/update/check?v=WtpK4HVyioQym94u34dLwA&r=SAMO
 updatemy-subscription.com/captcha
 updpkg.net
 upgettyto.info
-upgrade-passkey.com
 us-trezr-start.pages.dev/robots.txt/
 us.yunrui0928.xyz
-us86zoom.us
-us88zoom.us
-us90zoom.us
 usaidexposed.org
 usdt.hotmail666.com
 userway-static.s3.amazonaws.com
@@ -2032,9 +1947,6 @@ vietnam852.com
 view-google.com
 vijaysales.com
 vinoswisss.com
-vinted.kup271.click/jura-e8-ekspres-do-kawy-jak-nowy/bityil9u3ies
-vinted.oferta09232.click
-vinted.oferta83921.click
 vinted.pl-offerta-72082-80280-80281-13312.sbs
 vinted.pl-offerta-83083-80389-90223.sbs
 vitalvitamins.com.br
@@ -2102,7 +2014,7 @@ winterproof.center
 winword-file.com
 wirasec.devopsec.online
 wise-transfer.com
-withpasskey.com
+wjchobbys.com/order/SbtZp4zp
 wkxppshj-qx.global.ssl.fastly.net
 wlsam.com
 wmal.com
@@ -2141,6 +2053,7 @@ www.bestronggong.com
 www.bijingzhilu.com
 www.bj20.cn
 www.brightandswift.com
+www.byghelp.top
 www.cdn-gitserver.cc
 www.cdn-giuwin.net
 www.cdnjsver.com
@@ -2174,6 +2087,8 @@ www.haoyunlai.pw
 www.hostidc.cloud
 www.ihunong.com
 www.ivd3xb.com
+www.kmiye.top
+www.kyeei.top
 www.line-oa.duckdns.org/login
 www.longlake.com.au
 www.lzfzzs.com
@@ -2260,7 +2175,6 @@ yahoo888.xyz
 yamada.51aaa.net/login
 yandex.pay.www.youla.paypal-caseid89.paypalmoneyfree.com
 yandex.pochtabank.www.sbermarket.www.sbermarket.ozon.paypal-caseid89.paypalmoneyfree.com
-yandex.www.sbermegamarket.www.yandex.www.youla.paypal-caseid89.paypalmoneyfree.com
 ybssha2bsu5xbiizu2j1pz6.live
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
@@ -2276,7 +2190,7 @@ yvkmrdz.cfd/trade/
 ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion
 yyvba849btj77xe.top
 z-facebook.blogspot.com
-zaqdaaca.ccwu.cc/1566df6c
+zalegroobost.info
 zdazs.com
 zdumc49zs.1500dl-ltzy.xyz
 zefqywfresghjkgvgtezsa.abifeedsa.com

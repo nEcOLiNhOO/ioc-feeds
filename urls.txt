@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-30 01:59:46 UTC
-# Total: 842 URLs
+# Última atualização: 2026-12-30 09:36:00 UTC
+# Total: 818 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
@@ -49,42 +49,26 @@ ai021.openanthropic.com
 aiwuuw.com
 alibabamobaile.ir
 allegro-lokalnie.5946282.xyz
-allegro-lokalnie.e8054a405f430c1555cde7650923c00c.xyz
-allegro-lokalnie.f467fd6147dae91ca3e438c1286556a0.xyz
 allegro.525613.click
-allegro.f467fd6147dae91ca3e438c1286556a0.xyz
-allegro.kup271.click
 allegro.mathtype.top
-allegro.oferta09232.click
 allegro.order38131.shop
 allegro.pl-6435523432.shop
 allegro.pl-offerta-72082-80280-80281-13312.sbs
-allegro.potrdilo-o-placilu-narocila-order3456.shop
 allegro.qgisai.cn
 allegro.support24h.app
 allegro.works
-allegrolokainie.e8054a405f430c1555cde7650923c00c.xyz
-allegrolokainie.f467fd6147dae91ca3e438c1286556a0.xyz
 allegrolokainie.order38131.shop
 allegrolokalne.1056804.com
-allegrolokalne.f467fd6147dae91ca3e438c1286556a0.xyz
 allegrolokalne.order38131.shop
-allegrolokalne.potrdilo-o-placilu-narocila-order3456.shop
-allegrolokalnie.e8054a405f430c1555cde7650923c00c.xyz
-allegrolokalnie.f467fd6147dae91ca3e438c1286556a0.xyz
-allegrolokalnie.kup271.click
-allegrolokalnie.oferta09232.click
 allegrolokalnie.order38131.shop
-allegrolokalnie.pi-ogloszenie92452.top/oferta/telefon-iphone-17-pro-max-srebrny-tvp8xbbpjq4upltk35ba3noxrs3efax4ybc5eoy07t3mpuzhe1zwe578zhjuinnf-9w7-7nx
 allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
-allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
 amazon-a.com
 amazon-game-online.life
 amazon-order-service.us
 amazon-promo.one
 amazon-section-opal.vercel.app
-amazon-slots.buzz
 amazon-slots.digital
+amazon-us-1k.netlify.app
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 americanexpresstransportation.com
@@ -106,7 +90,6 @@ apple-mac-support-repairs-upgrades-service.gr
 appleid-icloudmac.com
 appleid.icloudhelp.com
 applewallet.ddnss.de
-appweb-wetransfer-assurances.world
 aqua04.tattoo
 aramazon.yachts
 artex.anj.ccwu.cc
@@ -154,6 +137,7 @@ bridgertonvalley.com
 buggergame.onl
 buscarmi-icloud.app
 by-binance.cn
+cafevulcan.icu
 canada.com-microsoft-onedrive.ca
 capcha-cloudflareflash.com
 capcha-cloudflash.com
@@ -163,6 +147,7 @@ cashapp-account-security-check.165-154-255-254.cpanel.site
 cazar.cc
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
+cfucking.lol
 chalx.live
 chatgpt-vwas-us.com
 chatgpt.secure-inbox.com
@@ -204,7 +189,6 @@ cyberleakgta6.net
 daili.n3ws.net
 de-paypal-sec.com
 deck-luck.com
-delivery-js-static.com
 demo.opengist.io/cloudflare/v2/raw/HEAD/install.ps1
 demo.opengist.io/onepiece/v7/raw/HEAD/install.ps1
 deutz-diagnose.de
@@ -238,6 +222,7 @@ en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
 eng-starts-trezor-io.pages.dev/robots.txt/
 epicgenetics.com
 epicgtx.com
+erp.bradescoempresa.pro
 estudioballester.com
 eu-facebook.blogspot.com
 facebook--br.blogspot.com/?m=1
@@ -300,6 +285,7 @@ fightwa.biz
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/vtinsw.bin
 files.catbox.moe/zzfqc1.msi
+findiphone-icloud.com
 fl4vour.onl
 flippingscriptelaine.xyz
 florabrocuisine.com
@@ -421,7 +407,6 @@ jobson-whatsapp.com
 jp.videoyyy.com
 jpgviewsgst.com/login
 jqzwex.com
-js-staticdelivery.com
 jszjissd.ph-whatsapp.com
 justsendtext.xyz
 kcucoin-login.gitbook.io/kucoin
@@ -446,7 +431,6 @@ larasel5.com
 larases.com
 laswoo.com
 lat.sodstreams.com
-ld-me.sbs
 leia-santander.vercel.app
 libgyjka.top
 licrafta.com
@@ -462,7 +446,6 @@ login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&f
 login.authorised-support.com/microsoft365/mfa/Ug8jcEOiaPr-fo9Rg_6l0RjLQo4YGn6c4VUE=3Ag==/phVeTb2DFiGmmIal1ukel8-4m4nhyDe0/
 login.m-microsoft.com
 login.microsoft.flyingnepal.com
-login.microsoftonline.com.tlmco.org
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
@@ -513,7 +496,6 @@ mfgcschedule.com
 mi-santander.com
 mi6govukbfxe5pzxqw3otzd2t4nhi7v6x4dljwba3jmsczozcolx2vqd.top
 microsoft-online.gr
-microsoft-telemetry.at
 microsoft.updata.net.cn
 microsoft365businessbasic.com
 microsoft365updates.com
@@ -583,11 +565,9 @@ omnirbx.cc
 onedrive-microsoft.1lets3.com/?rid=SVSWeZn
 ooe.myserver.com.bd
 openanthropic.com
-openseadeals.shop
 opoad.com
 orientethanol.com/htlm/linkedin.html
 outlook-notifications.com
-outlook.webaccess-alert.com/s/63bzgfsvbwsfcdx7y9/584dd8/90eab167-7429-489f-99f6-ce86e8d0d81a
 outlookmails.de
 overlord.gobusiness.sbs
 overlord.milky1337.ru
@@ -605,7 +585,6 @@ paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu
 paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com
 paypal.com.cgi-bin.cmd.login-submit.dispatch.5885d80a13c0db1f8e263663d3faee8db2b24fervtvtb45n7b84f.rodjagalli.com
 paypalbusterguanwangrukou.com.cn
-paypall.shop
 pcupdate.click
 pdcore01.com
 pir.rapidphonebuyer.co.uk
@@ -627,7 +606,6 @@ pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/ScreenConnect.ClientSetup.msi
 pub-cb179cd018c041348be41cd19c82bf40.r2.dev
-puerto-rico-post-usps.site
 puhomu.com
 qi.jisuyun.ca
 qjvuxi.com
@@ -647,6 +625,7 @@ regionpost.com
 remboursement-confirmation-vinted.bolt.host
 remoto.painelst.com
 reserveringenavonturenboerderij.nl
+roblox-login.com
 roblox.com.gr/users/120177796806/profile
 roblox.com.sy/users/5307849914/profile
 rojuso.com
@@ -663,7 +642,10 @@ schubert-kamphausen.de/bankofamerica/?entity=28139406
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 searchtag.top
+secure-account-paypal.update.informations.shugarts-lawn-garden.com
+secure-account-paypalsecinfo.update.information.shugarts-lawn-garden.com
 secure-bot.club
+secure-my-account-paypalsecupdateinformation.shugarts-lawn-garden.com
 securedsupport-coinbase.com
 securefileproof.date
 securesoftkeys.com
@@ -698,7 +680,6 @@ spotifypremium.sh
 spotifyzonepro-dl.fwh.is
 sqhd1kytsqd32h735vu02.site
 sqwas.shapelie.com
-srv7-coinbase.com
 ss-web.whatsappapk.org
 start-faq-trezr.pages.dev/robots.txt
 steamcommunity.ing
@@ -708,7 +689,6 @@ suarhprqy.com
 subwayman82.duckdns.org
 sue-wellsfargo.com
 sugage.com
-support-apple.xyz
 support-coinbase-help.vercel.app
 support-netflix-konto.com
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
@@ -743,6 +723,8 @@ tronecan.io
 truegamefishing.com
 trustwallet.com-acc.cc
 trustwallet.com-security.vip
+trustwallet.com-token.cc
+trustwallet.com-web3.cc
 trustwallet.vaultforlegacy.com
 trx9527.eu.cc
 tunishopia.tn
@@ -752,9 +734,6 @@ ukrineis.great-site.net
 update-your-paypal.com.gruposuplidores.com
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
-us86zoom.us
-us88zoom.us
-us90zoom.us
 usdt.hotmail666.com
 userway-static.s3.amazonaws.com
 uspstamps.top
@@ -771,8 +750,6 @@ version.ydns.eu
 viccp.top
 vietnam852.com
 view-google.com
-vinted.kup271.click/jura-e8-ekspres-do-kawy-jak-nowy/bityil9u3ies
-vinted.oferta09232.click
 vinted.pl-offerta-72082-80280-80281-13312.sbs
 vitalvitamins.com.br
 voltolse.com
@@ -834,7 +811,6 @@ xyzandthehomebois.com
 yahoo888.xyz
 yandex.pay.www.youla.paypal-caseid89.paypalmoneyfree.com
 yandex.pochtabank.www.sbermarket.www.sbermarket.ozon.paypal-caseid89.paypalmoneyfree.com
-yandex.www.sbermegamarket.www.yandex.www.youla.paypal-caseid89.paypalmoneyfree.com
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
 ypnfeo.cc

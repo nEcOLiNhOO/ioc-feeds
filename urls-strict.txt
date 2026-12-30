@@ -2,7 +2,7 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-30 01:59:46 UTC
+# Última atualização: 2026-12-30 09:36:00 UTC
 # Total: 604 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
@@ -39,14 +39,15 @@ aiwuuw.com
 allegro.mathtype.top
 allegro.order38131.shop
 allegro.pl-6435523432.shop
-allegro.potrdilo-o-placilu-narocila-order3456.shop
-allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
+allegro.pl-offerta-72082-80280-80281-13312.sbs
+allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
 amazon-a.com
 amazon-game-online.life
 amazon-order-service.us
 amazon-promo.one
 amazon-section-opal.vercel.app
 amazon-slots.digital
+amazon-us-1k.netlify.app
 americanexpresstransportation.com
 anakpan.tech
 api.aavcareer.ink
@@ -63,7 +64,6 @@ app81-facebook.blogspot.com
 apple-mac-support-repairs-upgrades-service.gr
 appleid-icloudmac.com
 applewallet.ddnss.de
-appweb-wetransfer-assurances.world
 aqua04.tattoo
 artex.anj.ccwu.cc
 artex.baldrailers.com
@@ -97,6 +97,7 @@ bradescodigital-american.express
 bridgertonvalley.com
 buggergame.onl
 by-binance.cn
+cafevulcan.icu
 canada.com-microsoft-onedrive.ca
 capcha-cloudflareflash.com
 capcha-cloudflash.com
@@ -104,6 +105,7 @@ carrieronboardpack.com
 cazar.cc
 cbsnews.date
 cdn.coredelivr.com/smpackage.js
+cfucking.lol
 chalx.live
 chidianfan.si
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
@@ -133,7 +135,6 @@ customernew.pivotino.com
 cyberleakgta6.net
 daili.n3ws.net
 deck-luck.com
-delivery-js-static.com
 demo.opengist.io/cloudflare/v2/raw/HEAD/install.ps1
 demo.opengist.io/onepiece/v7/raw/HEAD/install.ps1
 deutz-diagnose.de
@@ -162,6 +163,7 @@ en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
 eng-starts-trezor-io.pages.dev/robots.txt/
 epicgenetics.com
 epicgtx.com
+erp.bradescoempresa.pro
 estudioballester.com
 eu-facebook.blogspot.com
 facebook--br.blogspot.com/?m=1
@@ -241,6 +243,7 @@ google-accountrecovery.bidimensionalstudios.com
 google-apk.com
 google-notifications.org
 google.am/share.google?q=aEJ6POE5LSpALGTwC
+googleapps.lk
 googleepkay.com
 googleeppay.com
 googleeptay.com
@@ -306,7 +309,6 @@ jobson-whatsapp.com
 jp.videoyyy.com
 jpgviewsgst.com/login
 jqzwex.com
-js-staticdelivery.com
 justsendtext.xyz
 kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
@@ -327,7 +329,6 @@ larasel5.com
 larases.com
 laswoo.com
 lat.sodstreams.com
-ld-me.sbs
 leia-santander.vercel.app
 libgyjka.top
 licrafta.com
@@ -424,7 +425,6 @@ ojnfndv.com
 omnirbx.cc
 onedrive-microsoft.1lets3.com/?rid=SVSWeZn
 ooe.myserver.com.bd
-openseadeals.shop
 opoad.com
 outlookmails.de
 overlord.gobusiness.sbs
@@ -436,7 +436,6 @@ passkeyportal.com
 paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com
 paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com
 paypalbusterguanwangrukou.com.cn
-paypall.shop
 pcupdate.click
 pdcore01.com
 pir.rapidphonebuyer.co.uk
@@ -480,7 +479,10 @@ schubert-kamphausen.de/bankofamerica/?entity=28139406
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 searchtag.top
+secure-account-paypal.update.informations.shugarts-lawn-garden.com
+secure-account-paypalsecinfo.update.information.shugarts-lawn-garden.com
 secure-bot.club
+secure-my-account-paypalsecupdateinformation.shugarts-lawn-garden.com
 securefileproof.date
 securesoftkeys.com
 security.internal.pallakatechno.co.id
@@ -509,9 +511,7 @@ steamcommunity.ing
 steuerquimica.cl
 suarhprqy.com
 subwayman82.duckdns.org
-sue-wellsfargo.com
 sugage.com
-support-apple.xyz
 support-coinbase-help.vercel.app
 support-wallet-ledger-live-login-cd-lyart.vercel.app/ledger%20form/index.html
 support-wallet-ledger-live-logincdn.vercel.app
@@ -558,12 +558,13 @@ verify.coinbase-invest.com
 version.ydns.eu
 viccp.top
 vietnam852.com
+view-google.com
+vinted.pl-offerta-72082-80280-80281-13312.sbs
 vitalvitamins.com.br
 voltolse.com
 vonuti.com
 w809.com
 wahat-ipp.sa-onedrive.com
-wap--whatsapp.com
 wap.by-binance.cn
 wapstatic--whatsapp.com
 webconnectdigital.com.br
@@ -600,7 +601,6 @@ xyzandthehomebois.com
 yahoo888.xyz
 yandex.pay.www.youla.paypal-caseid89.paypalmoneyfree.com
 yandex.pochtabank.www.sbermarket.www.sbermarket.ozon.paypal-caseid89.paypalmoneyfree.com
-yandex.www.sbermegamarket.www.yandex.www.youla.paypal-caseid89.paypalmoneyfree.com
 yfcnamcdu.com
 ypnfeo.cc
 ytopenai.eu.org
