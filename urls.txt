@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-29 21:21:41 UTC
-# Total: 840 URLs
+# Última atualização: 2026-12-30 01:59:46 UTC
+# Total: 842 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
@@ -58,6 +58,7 @@ allegro.mathtype.top
 allegro.oferta09232.click
 allegro.order38131.shop
 allegro.pl-6435523432.shop
+allegro.pl-offerta-72082-80280-80281-13312.sbs
 allegro.potrdilo-o-placilu-narocila-order3456.shop
 allegro.qgisai.cn
 allegro.support24h.app
@@ -75,13 +76,13 @@ allegrolokalnie.kup271.click
 allegrolokalnie.oferta09232.click
 allegrolokalnie.order38131.shop
 allegrolokalnie.pi-ogloszenie92452.top/oferta/telefon-iphone-17-pro-max-srebrny-tvp8xbbpjq4upltk35ba3noxrs3efax4ybc5eoy07t3mpuzhe1zwe578zhjuinnf-9w7-7nx
+allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
 allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
 amazon-a.com
 amazon-game-online.life
 amazon-order-service.us
 amazon-promo.one
 amazon-section-opal.vercel.app
-amazon-slot.live
 amazon-slots.buzz
 amazon-slots.digital
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
@@ -129,6 +130,7 @@ bankofamericatreasury.info
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
+bbva-online.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
 bigbullmarketing.com
@@ -172,8 +174,6 @@ cloudvault-app.com/api/upload
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-beryl.vercel.app
-coinbase-help.onrender.com
-coinbase-vault.onrender.com/register.html
 coinbase.am.in
 coinbase.securelinkvault.com
 coinbaseassets.com
@@ -183,7 +183,6 @@ coinbaseow.xyz
 coinbaseprotect.com
 coinbaserescue.com
 coinbases-support.vercel.app
-coinbasevault.onrender.com/register.html
 comcastflbulkmarketing.com
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
@@ -213,7 +212,6 @@ devpse.wiki
 dfa.tg56789.com
 dhcp.pansy.pw
 dhl-express-dev.firebaseapp.com
-dhl-paketstatus.de/e/09788242efe64dee
 dist-cdn.net
 docs-ledgrr-eng.square.site
 docusign.com.myfolder.secure-docusign.preview.smallflyingarts.net
@@ -415,9 +413,11 @@ ipfly.supbox.xyz
 itau-cassino.com
 itau-snowy.vercel.app
 itau.granometrics.io
+itauuy.vercel.app
 iwantesluts.win
 jakeve.com
 jiancai008.com
+jobson-whatsapp.com
 jp.videoyyy.com
 jpgviewsgst.com/login
 jqzwex.com
@@ -446,7 +446,6 @@ larasel5.com
 larases.com
 laswoo.com
 lat.sodstreams.com
-ld-me.cfd
 ld-me.sbs
 leia-santander.vercel.app
 libgyjka.top
@@ -677,6 +676,8 @@ setativve.com
 setupsso.com
 seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
+seurivxl.com
+seurivxl.vip
 sfiegy.surf
 shaftgaft.click
 shop.ww6.icloudhelp.com
@@ -692,7 +693,6 @@ solidgatedomain.com
 solidity-foundry-kit.surge.sh/.well-known/skills/tailwind-migration-guide/skill.zip
 speakfun.openanthropic.com
 spellmarketplace.club
-spotify.open-login.io
 spotifycareerswebsite.com
 spotifypremium.sh
 spotifyzonepro-dl.fwh.is
@@ -773,6 +773,7 @@ vietnam852.com
 view-google.com
 vinted.kup271.click/jura-e8-ekspres-do-kawy-jak-nowy/bityil9u3ies
 vinted.oferta09232.click
+vinted.pl-offerta-72082-80280-80281-13312.sbs
 vitalvitamins.com.br
 voltolse.com
 vonuti.com
@@ -837,6 +838,7 @@ yandex.www.sbermegamarket.www.yandex.www.youla.paypal-caseid89.paypalmoneyfree.c
 yfcnamcdu.com
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
 ypnfeo.cc
+ytopenai.eu.org
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 z-facebook.blogspot.com
 zdazs.com

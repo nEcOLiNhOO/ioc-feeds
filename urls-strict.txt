@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-29 21:21:41 UTC
-# Total: 602 URLs
+# Última atualização: 2026-12-30 01:59:46 UTC
+# Total: 604 URLs
 02-facebook-login-page.vercel.app
 0tx.bar
 13d.pw
@@ -83,6 +83,7 @@ backup.hamon-security.nl
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
+bbva-online.com
 bigbullmarketing.com
 bl4ckyhills.com
 blackon.rest
@@ -112,7 +113,6 @@ cloudvault-app.com/api/upload
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev/en-ca/price/xrp/
 coinbase-beryl.vercel.app
-coinbase-help.onrender.com
 coinbaseassets.com
 coinbaseguard.com
 coinbasehelpmgmt.com
@@ -141,7 +141,6 @@ devpse.wiki
 dfa.tg56789.com
 dhcp.pansy.pw
 dhl-express-dev.firebaseapp.com
-dhl-paketstatus.de/e/09788242efe64dee
 dist-cdn.net
 docs-ledgrr-eng.square.site
 dofpod.com
@@ -299,9 +298,11 @@ iot.pansy.pw
 ipfly.supbox.xyz
 itau-cassino.com
 itau-snowy.vercel.app
+itauuy.vercel.app
 iwantesluts.win
 jakeve.com
 jiancai008.com
+jobson-whatsapp.com
 jp.videoyyy.com
 jpgviewsgst.com/login
 jqzwex.com
@@ -326,7 +327,6 @@ larasel5.com
 larases.com
 laswoo.com
 lat.sodstreams.com
-ld-me.cfd
 ld-me.sbs
 leia-santander.vercel.app
 libgyjka.top
@@ -487,6 +487,8 @@ security.internal.pallakatechno.co.id
 selusogrowh.com
 setativve.com
 setupsso.com
+seurivxl.com
+seurivxl.vip
 sfiegy.surf
 shaftgaft.click
 signin.google-k12-alert.com
@@ -498,7 +500,6 @@ smallyu.us.ci
 solidgatedomain.com
 solidity-foundry-kit.surge.sh/.well-known/skills/tailwind-migration-guide/skill.zip
 spellmarketplace.club
-spotify.open-login.io
 spotifycareerswebsite.com
 spotifypremium.sh
 sqhd1kytsqd32h735vu02.site
@@ -602,6 +603,7 @@ yandex.pochtabank.www.sbermarket.www.sbermarket.ozon.paypal-caseid89.paypalmoney
 yandex.www.sbermegamarket.www.yandex.www.youla.paypal-caseid89.paypalmoneyfree.com
 yfcnamcdu.com
 ypnfeo.cc
+ytopenai.eu.org
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 zdazs.com
 zeta-facebook.blogspot.com
