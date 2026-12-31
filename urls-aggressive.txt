@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-31 15:29:21 UTC
-# Total: 2147 URLs
+# Última atualização: 2026-12-31 21:58:36 UTC
+# Total: 2162 URLs
 0602131.mactv10.xyz
 064951-coinbase.com
 08227786.kitamuravalves.com
@@ -45,7 +45,6 @@
 3us1oxqexdc1fh9p41lxp.app
 3z4.xyz
 43.163.92.32.sslip.io/login
-432199-coinbase.com
 47compliance.org
 4ad.pw
 504e1aea.host.njalla.net
@@ -133,7 +132,6 @@ admin.kucoinu.com
 admin.mcbo.live
 admin.santandercitas.com
 admin.secportal.cyou
-admin.spotifydedup.com
 adminapi.kucoinu.com
 adobefileshare.cc.cd
 adobegivesthanks.com
@@ -163,12 +161,13 @@ aiwuuw.com
 akalabar.com.br/securedocs/open.adobe.html
 alchemysounds.com/%E8%AB%8B%E6%B1%82%E6%9B%B8.zip
 alibabamobaile.ir
+allegro-lokalnie.611912.cc
 allegro-lokalnie.sylwester-2026-89953.sbs
 allegro.7586743.lat
 allegro.lunanews.xyz
-allegro.ofert89423.sbs
 allegro.order38131.shop
 allegro.pl-6435523432.shop
+allegro.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/gjnt50k9mrz7
 allegro.pl-offerta-72082-80280-80281-13312.sbs
 allegro.support24h.app
 allegro.sylwester-2026-89953.sbs
@@ -178,12 +177,12 @@ allegrolokainie.order38131.shop
 allegrolokalne.1056804.com
 allegrolokalne.order38131.shop
 allegrolokalnie.8785342.lat
-allegrolokalnie.o903221.sbs
 allegrolokalnie.order3194.shop
 allegrolokalnie.order38131.shop
 allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
 allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
 allegrolokalnie.sylwester-2026-89953.sbs
+allegrolokalnie.zakupy.click/oferta/id-vzkfv-nowa-konsola-nintendo-switch-2
 altadevelopment.de:8041
 alukit.fr
 amazingtravel.com.my
@@ -192,6 +191,7 @@ amazon-game-online.life
 amazon-order-service.us
 amazon-prime-remboursements.com
 amazon-promo.one
+amazon-promocode.com
 amazon-section-opal.vercel.app
 amazon-slots.digital
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
@@ -210,6 +210,7 @@ anguard.driveprotect.online/updates/VanguardClient.jar
 aniv.dlnnbbz.cn/ap/signin
 anti-miners.dev
 antifox.bugledger.tech
+ants.gouv.fr
 api.aavcareer.ink
 api.destcry.lat
 api.destcry.lat/api/client-json
@@ -381,6 +382,7 @@ blocksoffs.org
 blog.ww6.icloudhelp.com
 bluebeam.us.com
 bnbcpa.com
+bncric.top/PaymentCollectionAccount
 bncs.co.mz/Adobe_R.html
 boklcwfoafl456qqe.cfd
 bold-surf-424f.abdullahscofield34.workers.dev
@@ -433,7 +435,6 @@ cart-registration-payment-6267786202.asarico21.com
 cart-registration-payment-6793916890.asarico21.com
 cart-registration-payment-7123009692.asarico21.com
 cart-registration-payment-7324872436.asarico21.com
-cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cassol.com.br
 cazar.cc
@@ -460,6 +461,7 @@ cgpnocome6afiz7a47mj3zc32t4i4th6lhwqai5iikz52bbftupdryyd.onion
 cgworld.jp
 chalengercable.com/XO7A8J
 chalx.live
+chatgpt-8kg.pages.dev
 chatgpt-vwas-us.com
 chatgpt.secure-inbox.com
 chefnicolasserra.fr
@@ -603,7 +605,10 @@ domain-sendgrld.com
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
 doneduodoc.top
 dontcry.lat
+download-docs.net
 downloading-pdf-file.com/images/rump.jpg
+dpd-ie-pack.ink
+dpd-ie-pack.xin
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
@@ -669,6 +674,7 @@ estudioballester.com
 ethbeat.org/privacy/bn254-flows
 eu-facebook.blogspot.com
 ex0tqccmfg2qwv8.icu
+exciting-phrase-insertion-increasing.trycloudflare.com
 exphoriajames.com:3333/3334
 extraneetloglnsys.com
 f.devtool.uk/d/GnmbZWhFUJBsVmoufPmDwJZG/personaverifyclient-0.1.44-windows-arm64.zip
@@ -700,6 +706,7 @@ facebook-rus.blogspot.com
 facebook-services-login.blogspot.com/?m=1
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
+facebook-support-189876.de
 facebook-theta.vercel.app
 facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
@@ -779,6 +786,7 @@ filetoshare.xyz
 finals-nelson-eval-rounds.trycloudflare.com
 findinmg-forthelove-ofcamelot.sfo3.digitaloceanspaces.com
 findiphone-icloud.com
+findmysystem-icloud.site
 fl4vour.onl
 flippingscriptelaine.xyz
 florabrocuisine.com
@@ -829,7 +837,6 @@ github.com/m1-ud1210/1/raw/main/udm.bat
 github.com/pd26-hub/dm/raw/main/PD.zip
 github.com/search?q=%22Open+PowerShell+%28Win%2BX%22+%22paste+this%22&type=issues
 githublabs.com
-githubsecure.com
 gls-protect.pro
 glyphsrc.net
 gna.91wenwen.net
@@ -980,10 +987,8 @@ ianttlselcteeo.com
 icfande.com
 icloud-a-in.com
 icloud-finm.com
-icloud-locted.us
 icloud.map-findmy-signin.live
 icloudfindmy.click
-icloudsdevice.us
 idfind-icloud.com
 iescamp.com.br
 ig-gaming.mom
@@ -1001,7 +1006,7 @@ indexanetwork.com.br
 indianplayzone.com
 inference.cyberdefforge.com/login
 info-facebook.blogspot.com
-info.fifa-careerpath.com
+infrwin.cc
 infrwin.ink
 infrwin.ink/v2
 ingresa.firmdigital.site
@@ -1017,6 +1022,7 @@ instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
 instant-metrics-787x.tech6156.workers.dev
 intentba.com
+interior-gov-pk.download-docs.net/71922418/MSFT_CLD_Font.rtf
 internalservices.icu
 intesa365erix.net
 intesa365erixai.com
@@ -1033,6 +1039,7 @@ isg-hope.fr
 itau-cassino.com
 itau-snowy.vercel.app
 itau.granometrics.io
+itauempresa.com
 itauuy.vercel.app
 itliuyun.com
 iwantesluts.win
@@ -1096,6 +1103,7 @@ kodot75oc47rngrtmv3ogty4ry2o27qtd26htegm2lraci3szfjdxeyd.onion
 kodotu64qla5kva3f4z7t4scpyqxbvhslffrp5ogzjsn74ytwwui43ad.onion
 kodotvnmhreb2idxb44mbtgbeydyccsumw4ri63avahrtqhriryufhyd.onion
 kodotzknxqvpdoysapkaubmaotcrzy5p5ll5dqoo6cbkg7hmuua4jqid.onion
+kolbicr.cc
 konfdsv.com
 korasocial.org
 kr.mornlaser.com
@@ -1141,7 +1149,6 @@ lifestylevaluepoint.info
 lin.europe.9.a.pinggy.click
 linazeusrurbo.pro
 line-oa.duckdns.org/login
-links.githubsecure.com
 linmabanshufang.com
 liquityv2.app
 lite-relay.polished-lab.workers.dev
@@ -1687,6 +1694,8 @@ slabmarketx.com
 slankom.com
 smallboothnb.hpowdercoating.com
 smallyu.us.ci
+software-expert.cv
+software-expert.cv/download_
 soleilcaraibes.com
 solidgatedomain.com
 solidity-foundry-kit.surge.sh/.well-known/skills/tailwind-migration-guide/skill.zip
@@ -1761,6 +1770,7 @@ t.me/Kodot1
 t4-kraken.com
 taiyan8866jituan.com
 takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion
+tangible-drink.surge.sh/configx.txt
 tangxinvlogplus.wiki
 tara-facebook.blogspot.com/?m=1
 tb-facebook.blogspot.com
@@ -1885,6 +1895,7 @@ vietnam852.com
 view-google.com
 vijaysales.com
 vinoswisss.com
+vinted.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/gjnt50k9mrz7
 vinted.pl-offerta-72082-80280-80281-13312.sbs
 vitalvitamins.com.br
 viverpddf.cfd
@@ -2012,6 +2023,7 @@ www.dragoonxx.top//v3/rce_loader.js
 www.dropbox.com/scl/fi/hc9dy85xljopg5k0cqcjt/Thong-tin-sai-sot-ke-khai-thong-tin.iso?rlkey=6n8vlnmp2nxkgl0btvdlla9af&st=olohzjcf&dl=1
 www.dytp.com
 www.edgecdnstatic.com/start-view.html
+www.ehay.item.dis-labs.com
 www.fczst.com:61199
 www.findvauwry.xyz
 www.freebiebingo.com
@@ -2054,6 +2066,7 @@ www.salcg.cn
 www.scaqas.com/RB/
 www.scaqas.com/RB1/
 www.secportal.cyou
+www.security-chu.com/2026/12/ransomware-ammit-reclama-robo-de-59GB-en-Chile.html
 www.sitioniemeyer.com.br
 www.t52j093vfcgq3gi4fgi1iu.site
 www.termius.net
@@ -2083,6 +2096,8 @@ www.y637.cc
 www.ydsysm.com
 www.yjyjt.net
 www.youyacao.cn
+www01.blob.core.windows.net
+www01.blob.core.windows.net/wer/da.msi
 wy.rxs8.cn
 wyfilingnotices.com
 x.trustx.cc/sys/iis.exe

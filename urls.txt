@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-31 15:29:21 UTC
-# Total: 808 URLs
+# Última atualização: 2026-12-31 21:58:36 UTC
+# Total: 819 URLs
 064951-coinbase.com
 0tx.bar
 13d.pw
@@ -113,6 +113,7 @@ b52vn.fun
 b5ido-8qg3j96fsd1.lol
 backup.hamon-security.nl
 bankofamericatreasury.info
+base-filter.com
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
@@ -142,7 +143,6 @@ canada.com-microsoft-onedrive.ca
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 carrieronboardpack.com
-cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cazar.cc
 cbsnews.date
@@ -172,7 +172,6 @@ coinbaserescue.com
 coinbases-support.vercel.app
 confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
-connectw.com.au/Adobe/MyChart/
 content.notifice-google.pro
 correosncr.cc
 cp.ketts.online
@@ -295,6 +294,7 @@ fsbrf.org/sal/
 ftp.jiancai008.com
 ftp.vietnam852.com
 fvbonk.buzz
+g1ha.lol
 g5k.xyz
 gamsterb.ink
 gerencia.bradesco-netempresa.digital
@@ -328,6 +328,7 @@ googleplaiby.com
 googleplaydown.com
 googleplsky.com
 googleyahooaol.com
+gordanmedusa.top
 gskill.cfd
 gufitu.com
 h5.io-binance.cn
@@ -369,7 +370,6 @@ igszb.icu
 images--google.com
 img.yahool.com.cn
 info-facebook.blogspot.com
-info.fifa-careerpath.com
 instagram-account-verify.vercel.app
 instagram-frontpage.vercel.app
 instagram-login-pi-seven.vercel.app
@@ -423,9 +423,12 @@ larasel5.com
 larases.com
 laswoo.com
 lat.sodstreams.com
+latestversion.online
+legioncommandergoal.live
 leia-santander.vercel.app
 libgyjka.top
 licrafta.com
+linazeusrurbo.pro
 litlesun.com
 liveghotbfg.top
 lloomify.com
@@ -467,6 +470,7 @@ mailgoogle.app
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 manlivep.org
 map.hopkinstrusted-onedrive.com
+marenozeus.pro
 marinadev168.duckdns.org
 mb-facebook.blogspot.com
 meet-google.vip
@@ -477,6 +481,7 @@ meet.atlanticcouncil.co
 meet.googlereuniao.com.br
 meraksoul.com/docv/Adobe_Installer.html
 mercadonagpt-pt.fyi
+merkuramazon.best
 metamask-walent.gitbook.io
 metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
@@ -565,6 +570,7 @@ ovh.chatgptuser.cloud
 padmaelectricals.com
 page-instagram.vercel.app
 paimon.alldata.cc
+pakmofa.com
 passkeyhelpdesk.com
 passkeyportal.com
 payment-verify-amazon.com
@@ -590,6 +596,7 @@ powerful-whatsapp.hk.cn
 pre.hifive.net.au
 premio-instagram.com
 privatel11ayer.com
+pro-rms.com
 proxy-gateway.pages.dev/https://accounts.google.com/signup
 psy.flise-mesteren.dk
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
@@ -720,6 +727,8 @@ turfchokehold.info
 twitterkk.com
 ukrineis.great-site.net
 update-your-paypal.com.gruposuplidores.com
+updateversion.online
+updateversion.site
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 usdt.hotmail666.com
@@ -791,6 +800,7 @@ www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 x.trustx.cc/sys/iis.exe
+x3u.eu
 xauditor.tower369.com
 xifununozerarepine.online
 xp-amazon.com
@@ -807,6 +817,7 @@ ytaccounts.notifice-google.pro
 ytopenai.eu.org
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
 z-facebook.blogspot.com
+zalegroobost.info
 zdazs.com
 zeta-facebook.blogspot.com
 zh-google-chrome.com

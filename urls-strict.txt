@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-31 15:29:21 UTC
-# Total: 604 URLs
+# Última atualização: 2026-12-31 21:58:36 UTC
+# Total: 615 URLs
 0tx.bar
 13d.pw
 1f46k.sbs
@@ -82,6 +82,7 @@ b.000445.com
 b52vn.fun
 b5ido-8qg3j96fsd1.lol
 backup.hamon-security.nl
+base-filter.com
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
@@ -231,6 +232,7 @@ fsbrf.org/sal/
 ftp.jiancai008.com
 ftp.vietnam852.com
 fvbonk.buzz
+g1ha.lol
 g5k.xyz
 gamsterb.ink
 gerencia.bradesco-netempresa.digital
@@ -248,6 +250,7 @@ googleepway.com
 googlelikenadav.com
 googlemeets.live
 googleyahooaol.com
+gordanmedusa.top
 gskill.cfd
 gufitu.com
 h5.io-binance.cn
@@ -324,9 +327,12 @@ larasel5.com
 larases.com
 laswoo.com
 lat.sodstreams.com
+latestversion.online
+legioncommandergoal.live
 leia-santander.vercel.app
 libgyjka.top
 licrafta.com
+linazeusrurbo.pro
 litlesun.com
 liveghotbfg.top
 lloomify.com
@@ -354,6 +360,7 @@ mail.epicgtx.com
 mail.outlookmails.de
 mailgoogle.app
 manlivep.org
+marenozeus.pro
 marinadev168.duckdns.org
 mb-facebook.blogspot.com
 meet-google.vip
@@ -425,6 +432,7 @@ outlookmails.de
 overlord.gobusiness.sbs
 overlord.milky1337.ru
 paimon.alldata.cc
+pakmofa.com
 passkeyhelpdesk.com
 passkeyportal.com
 paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com
@@ -441,6 +449,7 @@ politicsurvey.com
 portalpasskey.com
 pre.hifive.net.au
 privatel11ayer.com
+pro-rms.com
 psy.flise-mesteren.dk
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/ScreenConnect.ClientSetup.msi
@@ -514,8 +523,6 @@ support-wallet-ledger-live-logincdn.vercel.app
 support.google.com.search.er.in
 support.microsoftonline-sharepoint.online
 support.mobassistance.com
-support.zoom.us.trojan.d165.dpdns.org
-support.zoom.us.vless.d165.dpdns.org
 t4-kraken.com
 taiyan8866jituan.com
 tara-facebook.blogspot.com/?m=1
@@ -540,6 +547,8 @@ trx9527.eu.cc
 turfchokehold.info
 twitterkk.com
 ukrineis.great-site.net
+updateversion.online
+updateversion.site
 updpkg.net
 us-trezr-start.pages.dev/robots.txt/
 userway-static.s3.amazonaws.com
@@ -594,6 +603,7 @@ wruser.org/sa1at/
 wwodaghjhg.com
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
 x.trustx.cc/sys/iis.exe
+x3u.eu
 xauditor.tower369.com
 xifununozerarepine.online
 xyzandthehomebois.com
@@ -605,6 +615,7 @@ ypnfeo.cc
 ytaccounts.notifice-google.pro
 ytopenai.eu.org
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
+zalegroobost.info
 zdazs.com
 zeta-facebook.blogspot.com
 zjxqav.com
