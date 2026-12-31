@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-30 23:47:20 UTC
-# Total: 2172 URLs
+# Última atualização: 2026-12-31 06:53:22 UTC
+# Total: 2159 URLs
 0602131.mactv10.xyz
 064951-coinbase.com
 08227786.kitamuravalves.com
@@ -41,7 +41,6 @@
 3dforce.aiv.com.tw
 3dw.com.br/?gad_source=1&amp;gad_campaignid=24587882385&amp;gbraid=0AAAABFVgPPVdf7ElIJsZoBvDT7Nbu-tE3&amp;gclid=EAIaIQobChMInt_a3t_LmAMVdjIIBR3n2S5nEA
 3gi8r.sbs
-3l6udyjwn7oixuozl4j4m73r7dv4tnlonnwwwztnnfotzfpknyzbioqd.onion
 3us1oxqexdc1fh9p41lxp.app
 3z4.xyz
 43.163.92.32.sslip.io/login
@@ -114,6 +113,7 @@ accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
 accounts.notifice-google.pro
 accounts.usnbweb.blue
+accountverification-amazon.com
 activatepasskey.com
 actuarylife.com
 add-tx2-kraken.com
@@ -136,6 +136,7 @@ adminapi.kucoinu.com
 adobefileshare.cc.cd
 adobegivesthanks.com
 adobeinthepalms.com
+adobevariesfilepreviewfromteam.s3.us-central-1.ionoscloud.com/pdfstemailnick.html
 ador.n3ws.net
 adorefashionaccessories.com
 adtargett.com
@@ -161,11 +162,8 @@ akalabar.com.br/securedocs/open.adobe.html
 akingump.secureappsettings.com
 alchemysounds.com/%E8%AB%8B%E6%B1%82%E6%9B%B8.zip
 alibabamobaile.ir
-allegro-lokalnie.7586743.lat
 allegro-lokalnie.sylwester-2026-89953.sbs
-allegro.525613.click
 allegro.7586743.lat
-allegro.kfkfkfk.sbs
 allegro.lunanews.xyz
 allegro.mathtype.top
 allegro.ofert89423.sbs
@@ -180,9 +178,7 @@ allegrolokainie.order3194.shop
 allegrolokainie.order38131.shop
 allegrolokalne.1056804.com
 allegrolokalne.order38131.shop
-allegrolokalnie.7586743.lat
 allegrolokalnie.8785342.lat
-allegrolokalnie.allegro-lokalni3843734831.sbs
 allegrolokalnie.o903221.sbs
 allegrolokalnie.o98041.sbs
 allegrolokalnie.order3194.shop
@@ -349,7 +345,6 @@ bankofamericatreasury.info
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
-bbva-online.com
 bbvalues.uk
 belle-3n9.pages.dev
 berbagi-facebook.blogspot.com
@@ -445,7 +440,6 @@ cart-registration-payment-6267786202.asarico21.com
 cart-registration-payment-6793916890.asarico21.com
 cart-registration-payment-7123009692.asarico21.com
 cart-registration-payment-7324872436.asarico21.com
-casdqadca.ccwu.cc/1566df6c
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cassol.com.br
@@ -456,7 +450,6 @@ cbeaneaan.com/P1.html?xc=bf46e97767b60bdc.c157b2d1b6ca2c4a1d28744a764468c3b91ba3
 cbsnews.date
 cbumshop.com
 ccbjodhpur.bank.in
-cdn-gmail.com
 cdn.adtargett.com
 cdn.bootcss.com
 cdn.coredelivr.com/smpackage.js
@@ -485,7 +478,6 @@ cifrcore.com/open.co.jp/kKFgcRsfBRmDZ
 citrusfor.icu/neodumpster/opd.html
 clarityws.org
 claude.platform-hiring.com
-client.gob.rest
 clip-forge.info/ClipForge-Review.zip
 cloflare-codes.beer
 cloud.tonsoft.tech/controluaresetpassword/one_time_password_reset.slk
@@ -574,7 +566,6 @@ ddnchecf36.cc/p?t=45960e41a21e6b260d51250284d053b9_2b5e325b17761c759e1865c2405b6
 ddnchecf36.cc/p?t=83da129a854b27a3ddabc519146e8563_8ad21f3812319d061c7d926c8a13b58ac2443b54
 de-paypal-sec.com
 dearskyyler.com/%E8%AB%8B%E6%B1%82%E6%9B%B8%E7%A2%BA%E8%AA%8D.zip
-debt-concern.com
 deck-luck.com
 deep-seek-welcome.kozow.com
 deep-seek-welcome.kozow.com:8001/login
@@ -618,7 +609,6 @@ domain.onedrive-live-shared-folder-attachment-microsoft365.com
 doneduodoc.top
 dontcry.lat
 downloading-pdf-file.com/images/rump.jpg
-downloads-outlook.com
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
@@ -927,6 +917,8 @@ haiyu2006.com
 hallo.jiaoyang677.sbs
 hans-beaver-bars-mariah.trycloudflare.com
 harder-smoke-transparent-index.trycloudflare.com
+hasanjamali.ir/invitee/
+hasanjamali.ir/invitee/download.html
 hawaiiprize.com/akpbel/
 hawkinsinc.microsoft-alerts.org
 hcsysy.com/?lang=ja&page=KoIJTOMT
@@ -1025,7 +1017,6 @@ instagram-account-verify.vercel.app
 instagram-frontpage.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
-instagram-seven-xi.vercel.app
 instagram-teal.vercel.app
 instagramaccount.info
 instagramfollowersfake.blogspot.com
@@ -1060,17 +1051,14 @@ japangov.japanese.biz.id/landing.html
 jardinmarket.fr
 javediqbal788.nayatel.net
 jcs-wbt.com.au
-jfrszvm.cfd/auth/
 jhuwhka.zhanhong.xyz
 jiancai008.com
 jihiha.com
 jkom.jushihui.net
 jmtarrio.com.br
 jobson-whatsapp.com
-jp.mocwyl.com/landing_4.html
 jp.videoyyy.com
 jpgviewsgst.com/login
-jpjp.gwingspassaic.com/landing_1.html
 jqchinatea.com
 jqzwex.com
 js-staticdelivery.com
@@ -1116,7 +1104,6 @@ kodotvnmhreb2idxb44mbtgbeydyccsumw4ri63avahrtqhriryufhyd.onion
 kodotzknxqvpdoysapkaubmaotcrzy5p5ll5dqoo6cbkg7hmuua4jqid.onion
 konfdsv.com
 korasocial.org
-kqbxsapxab55zxvxg5rlsb463tiudfxion722xl2jd4sxgi5lbueplqd.onion
 kr.mornlaser.com
 kraken.plat-forme.com/api/auth/google/callback
 ksaco.com.br
@@ -1185,6 +1172,7 @@ login.microsoft.flyingnepal.com
 login.pral-com-pk-483.workers.dev/api/login
 loginmicrosoft-nation.sfo3.digitaloceanspaces.com
 logins-sendgrld.com
+lolipop-jp.servisnaya-lavka.ru
 lolololololpopop.com
 longg-domain-extendedd.xxxxxxxxxxxxxxx.login.secures.documents.drives.google.com.hellzing.my.id
 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
@@ -1245,6 +1233,7 @@ martinsdelivery.com.br
 mb-facebook.blogspot.com
 mdd9.cc
 medvyplaty.com
+medzapisi.click
 meet-google.vip
 meet-google.xyz
 meet-googlee46347975696.pages.dev
@@ -1301,7 +1290,6 @@ monespacevideos.com
 moneta365.sbs
 monjaro-amazon.com
 monrenouvellement-assurances.com/captcha
-moonstream-instagram-com.vercel.app
 morganlewis.legal-setup.com
 morkovka.cn
 motorola.com.br
@@ -1327,6 +1315,7 @@ myartex.nimaalizadehm.com
 mydhlapp.com
 myios.com.cn
 mymobilephysio.com.au
+mythicalsgames.com/b/fPR53adwyjNv
 n3b1a769bec.ygw6.cn
 n3ws.net
 n3ws.net/coretax/
@@ -1518,7 +1507,6 @@ prettyjson.ink
 preventivecompass.com
 prims-facturations.com
 private.api-connect.workers.dev
-privatebanking-hsbc.cc
 privatel11ayer.com
 productfeedbace.com/P1.html
 promosfa.it
@@ -1590,8 +1578,6 @@ rest.caihongwai.com
 rewkzc.com/login
 rhp.wmcrhk.asia
 ripe-finals-elliott-quantum.trycloudflare.com
-rnicrosoft--365.com
-rnicrosoftonline-auth.com
 robbyxs.duckdns.org/login
 roblox-login.com
 roboard.net
@@ -1644,6 +1630,7 @@ scopeweaver.34.62.150.159.sslip.io/login
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
 scudoappwebas.com
+sdc3xmlcg3ujxmfgfsora3bm2z7ofjmyj37eeao3mbzgvepcpcnp3cad.onion
 sdccomps.co.uk
 sdfbgfdsiuyter6345.eu.cc
 sdk.51.la/js-sdk-pro.min.js
@@ -1669,6 +1656,7 @@ seed1.xyzandthehomebois.com:7777
 seed2.xyzandthehomebois.com:7777
 seed3.xyzandthehomebois.com:7777
 seizesie.com
+sell-roblox-accounts-for-robux-discord.pages.dev
 selusogrowh.com
 sertanocakci.com.tr
 service-microsoft.info
@@ -1683,7 +1671,6 @@ sfiegy.surf
 sfo3.digitaloceanspaces.com/ma5315/fz5315
 sfunawngswtg.com
 shaftgaft.click
-shandongdongzhi.com
 shareddocs405.pages.dev
 shareddocs409.pages.dev
 shareddocs445.pages.dev
@@ -1941,6 +1928,7 @@ wbap.com
 wblezhi.com
 wbt.com.au
 wbtools.com.au
+wdxiaoquan.com
 weaveportlabs.com
 web.y65v.com
 web3.outlook1.cc
@@ -1971,6 +1959,7 @@ whatsjsme.com
 whcltjkyl.com
 whisperingjessie.com/ftx
 whoowc.com
+wide-whatsapp.hk.cn
 wiki.awscloud.vip
 winoo.lol
 winterproof.center
@@ -2075,8 +2064,6 @@ www.pp98.cc
 www.rared.cn
 www.s686.cc
 www.salcg.cn
-www.scaacsnet.com/RB/
-www.scaacsnet.com/RB/%E7%A8%8E%E5%8B%99%E7%95%B0%E5%B8%B8%E9%80%9A%E7%9F%A5%E6%9B%B81.zip
 www.scaqas.com/RB/
 www.scaqas.com/RB1/
 www.secportal.cyou

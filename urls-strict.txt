@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-30 23:47:20 UTC
-# Total: 605 URLs
+# Última atualização: 2026-12-31 06:53:22 UTC
+# Total: 606 URLs
 0tx.bar
 13d.pw
 1f46k.sbs
@@ -25,6 +25,7 @@ a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.search.er.in
+accounts.notifice-google.pro
 activatepasskey.com
 adeccohr-jobs.com
 admin.santandercitas.com
@@ -57,6 +58,7 @@ api.globalgamingplatform.com
 api.nailproxy.space
 api.nvalt-manager.com
 api.rorun.org/v1/session
+apis.notifice-google.pro
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app.probref.com
@@ -83,7 +85,6 @@ backup.hamon-security.nl
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
-bbva-online.com
 bigbullmarketing.com
 bl4ckyhills.com
 blackon.rest
@@ -286,11 +287,11 @@ info-facebook.blogspot.com
 instagram-account-verify.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
-instagram-seven-xi.vercel.app
 instagram-teal.vercel.app
 instagramfollowersfake.blogspot.com
 instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
+invoice.microsoftonline-sharepoint.online
 io-binance.cn
 ios.yunmeng999.store
 iot.pansy.pw
@@ -375,7 +376,6 @@ microsoftsignin.azurewebsites.net
 mmdsgn.com
 moggydaytrainer.com
 monjaro-amazon.com
-moonstream-instagram-com.vercel.app
 morkovka.cn
 msi.swadeshcomputer.com
 mta-sts.google-alerter.com
@@ -398,6 +398,7 @@ netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dev.vercel.app/login?next=%2Fbrowse
 netflix-secure.online
+netflix-support-customer.com
 netflix-updatepayment.com
 netflix-web-site-three.vercel.app
 netflix.surf

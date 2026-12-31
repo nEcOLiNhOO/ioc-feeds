@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-30 23:47:20 UTC
-# Total: 811 URLs
+# Última atualização: 2026-12-31 06:53:22 UTC
+# Total: 810 URLs
 064951-coinbase.com
 0tx.bar
 13d.pw
@@ -49,7 +49,6 @@ ai021.openanthropic.com
 aiwuuw.com
 alibabamobaile.ir
 allegro-lokalnie.sylwester-2026-89953.sbs
-allegro.525613.click
 allegro.mathtype.top
 allegro.order38131.shop
 allegro.pl-6435523432.shop
@@ -91,6 +90,7 @@ app.probref.com
 app.qoamxa.cam
 app81-facebook.blogspot.com
 apple-icloudfind.info
+apple-supporter.com
 appleid-icloudmac.com
 appleid.icloudhelp.com
 applewallet.ddnss.de
@@ -117,7 +117,6 @@ bankofamericatreasury.info
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
-bbva-online.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
 bigbullmarketing.com
@@ -378,7 +377,6 @@ instagram-account-verify.vercel.app
 instagram-frontpage.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
-instagram-seven-xi.vercel.app
 instagram-teal.vercel.app
 instagramaccount.info
 instagramfollowersfake.blogspot.com
@@ -386,6 +384,7 @@ instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
 intesa365erix.net
 intesa365erixai.com
+invoice.microsoftonline-sharepoint.online
 io-binance.cn
 io-trezostarts.pages.dev/robots.txt/
 ios.yunmeng999.store
@@ -500,7 +499,6 @@ microsoftsignin.azurewebsites.net
 mmdsgn.com
 moggydaytrainer.com
 monjaro-amazon.com
-moonstream-instagram-com.vercel.app
 morkovka.cn
 msi.swadeshcomputer.com
 mta-sts.google-alerter.com
@@ -677,6 +675,7 @@ start-faq-trezr.pages.dev/robots.txt
 static.notifice-google.pro
 steamcommunity.ing
 steuerquimica.cl
+storage-whatsapp.hk.cn
 strong-whatsapp.hk.cn
 suarhprqy.com
 subwayman82.duckdns.org
