@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-31 06:53:22 UTC
-# Total: 810 URLs
+# Última atualização: 2026-12-31 15:29:21 UTC
+# Total: 808 URLs
 064951-coinbase.com
 0tx.bar
 13d.pw
@@ -31,6 +31,7 @@ accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
 accounts.notifice-google.pro
+accountverification-amazon.com
 activatepasskey.com
 add-tx2-kraken.com
 adeccohr-jobs.com
@@ -40,6 +41,7 @@ admin.santandercitas.com
 adminapi.kucoinu.com
 adobegivesthanks.com
 adobeinthepalms.com
+adobevariesfilepreviewfromteam.s3.us-central-1.ionoscloud.com/pdfstemailnick.html
 ador.n3ws.net
 adorefashionaccessories.com
 afsdsa.com
@@ -49,11 +51,9 @@ ai021.openanthropic.com
 aiwuuw.com
 alibabamobaile.ir
 allegro-lokalnie.sylwester-2026-89953.sbs
-allegro.mathtype.top
 allegro.order38131.shop
 allegro.pl-6435523432.shop
 allegro.pl-offerta-72082-80280-80281-13312.sbs
-allegro.qgisai.cn
 allegro.support24h.app
 allegro.sylwester-2026-89953.sbs
 allegro.works
@@ -71,7 +71,6 @@ amazon-order-service.us
 amazon-promo.one
 amazon-section-opal.vercel.app
 amazon-slots.digital
-amazon-us-1k.netlify.app
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 americanexpresstransportation.com
@@ -133,8 +132,6 @@ blog.ww6.icloudhelp.com
 bold-surf-424f.abdullahscofield34.workers.dev
 boost-coinbase-verify.web.app
 botijaeventos.com.br
-bradesco-conviteprincipal.com
-bradesco-principalconvite.world
 bradescodigital-american.express
 bridgertonvalley.com
 buggergame.onl
@@ -772,6 +769,7 @@ whatsappzen.com
 whatsjsme.com
 whcltjkyl.com
 whoowc.com
+wide-whatsapp.hk.cn
 wise-transfer.com
 wo-dzwdozw.rest
 wocdj.com

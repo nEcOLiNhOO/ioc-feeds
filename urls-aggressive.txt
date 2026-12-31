@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-31 06:53:22 UTC
-# Total: 2159 URLs
+# Última atualização: 2026-12-31 15:29:21 UTC
+# Total: 2147 URLs
 0602131.mactv10.xyz
 064951-coinbase.com
 08227786.kitamuravalves.com
@@ -26,6 +26,7 @@
 2026-12-20.zip
 2026-12-22.zip
 2026.12.22.zip
+2026.12.24.zip
 222415.cc
 23-137-251-169.nip.io/nmgo/assets/js/group.html?p=SITE001
 24357.6skw.com:24357
@@ -98,6 +99,7 @@ a2.xlopz.cn
 a2d.pw
 a33.zaqxsw.online
 aa.3mt0a.com
+aaassssss9999999884472.tos-cn-shanghai.volces.com/tianxiasetup.zip
 aac1.hao25-39313.sbs/login
 aakss.org.uk
 aawwf.hkg.bcebos.com/shiade/A03.bin
@@ -159,18 +161,15 @@ ai2.0neclaw.com
 airconalgarve.com/ftx
 aiwuuw.com
 akalabar.com.br/securedocs/open.adobe.html
-akingump.secureappsettings.com
 alchemysounds.com/%E8%AB%8B%E6%B1%82%E6%9B%B8.zip
 alibabamobaile.ir
 allegro-lokalnie.sylwester-2026-89953.sbs
 allegro.7586743.lat
 allegro.lunanews.xyz
-allegro.mathtype.top
 allegro.ofert89423.sbs
 allegro.order38131.shop
 allegro.pl-6435523432.shop
 allegro.pl-offerta-72082-80280-80281-13312.sbs
-allegro.qgisai.cn
 allegro.support24h.app
 allegro.sylwester-2026-89953.sbs
 allegro.works
@@ -180,7 +179,6 @@ allegrolokalne.1056804.com
 allegrolokalne.order38131.shop
 allegrolokalnie.8785342.lat
 allegrolokalnie.o903221.sbs
-allegrolokalnie.o98041.sbs
 allegrolokalnie.order3194.shop
 allegrolokalnie.order38131.shop
 allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
@@ -196,7 +194,6 @@ amazon-prime-remboursements.com
 amazon-promo.one
 amazon-section-opal.vercel.app
 amazon-slots.digital
-amazon-us-1k.netlify.app
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 ambiancerealtu.com
@@ -211,6 +208,7 @@ analsissecu.com
 anguard.driveprotect.online
 anguard.driveprotect.online/updates/VanguardClient.jar
 aniv.dlnnbbz.cn/ap/signin
+anti-miners.dev
 antifox.bugledger.tech
 api.aavcareer.ink
 api.destcry.lat
@@ -230,7 +228,6 @@ api.telegram.org/bot8964982616:AAFdDNGsdH6-dD5t473iR21B5FkEotwH2Wo/sendMessage
 api.telegram.org/bot9017977822:AAFTBxTZSyjHRYoIpdYWk5ZD4HWIYOXHFE4/sendMessage
 api.zfighterhub.com
 apis.notifice-google.pro
-apollo.legal-setup.com
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app.probref.com
@@ -307,6 +304,7 @@ ask.shurimaster.com
 aspenpoint60.vercel.app/zenith1793.msi
 assetmaplewood.com
 at.5gshangwang.cn
+atlantianpress.com/?gad_source=1&gad_campaignid=23182792784&gbraid=0AAAABB2801gsBApqSaLr8nxJ2XMVaL7YN&gclid=EAIaIQ
 att-mail-108282.square.site
 attainhealtha.com
 atx.ailoot.ai.id
@@ -329,9 +327,7 @@ authmail8781.net
 auto.c3pool.org
 auto.chatgptown.cn
 av18o.top
-avciemlak.net/dhl/login.htm
 avolut-google.sso-auth-login.net
-axinn.secureappsettings.com
 ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo
 b.000445.com
 b.cmnm.cc
@@ -339,9 +335,10 @@ b52vn.fun
 b5ido-8qg3j96fsd1.lol
 backend-asdjfasdfhadshf.com
 backgrounddownload.com
+backgrounddownload.com/tax/
 backup.hamon-security.nl
-baincapital.legal-setup.com
 bankofamericatreasury.info
+base-filter.com
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7-mu.vercel.app/ledger%20form/
 battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/
@@ -376,7 +373,6 @@ bizmonit.com
 bki-soft.com
 bl4ckyhills.com
 blackon.rest
-blackstone.legal-setup.com
 blackxppq2jvqyg4slyg3sbszv7ib2avaaycvhff5qipgdoepqi57xyd.onion
 bleakmidnight.com
 blndl4kr.wuaixkw2.sbs
@@ -392,19 +388,17 @@ boost-coinbase-verify.web.app
 bootstrapcdn.org
 botijaeventos.com.br
 bounce-zem.centrallms.com
-bradesco-conviteprincipal.com
-bradesco-principalconvite.world
 bradescodigital-american.express
 braine.live
 bratha.co.za
 bratha.co.za/ndgohs/3415201.png
 bridgertonvalley.com
+brunchwithviv.com
 bteyvwhukqa.a.pinggy.link/msi
 buggergame.onl
 buhdoc.com
 burntout.top/login
 buscarmi-icloud.app
-bx.legal-setup.com
 by-binance.cn
 by7rsqdmnuerzvf6uqi.cfd
 c.0tx.bar
@@ -429,7 +423,6 @@ canvases.ink
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 careers-surveillance-jacob-grown.trycloudflare.com
-carltonfields.secureappsettings.com
 carrieronboardpack.com
 cart-registration-payment-1492725479.asarico21.com
 cart-registration-payment-1645396614.asarico21.com
@@ -450,6 +443,8 @@ cbeaneaan.com/P1.html?xc=bf46e97767b60bdc.c157b2d1b6ca2c4a1d28744a764468c3b91ba3
 cbsnews.date
 cbumshop.com
 ccbjodhpur.bank.in
+cdn-gitserver.cc
+cdn-giuwin.net
 cdn.adtargett.com
 cdn.bootcss.com
 cdn.coredelivr.com/smpackage.js
@@ -477,6 +472,7 @@ ciagovform.ru
 cifrcore.com/open.co.jp/kKFgcRsfBRmDZ
 citrusfor.icu/neodumpster/opd.html
 clarityws.org
+classificationboard.com
 claude.platform-hiring.com
 clip-forge.info/ClipForge-Review.zip
 cloflare-codes.beer
@@ -520,7 +516,6 @@ corp-sendgrld.com
 correosncr.cc
 coruna.fuqianpay.top
 cp.ketts.online
-cravath.secureappsettings.com
 crocs.com.br
 crsimport2-455312475075.southamerica-east1.run.app
 crsimport3-455312475075.southamerica-east1.run.app
@@ -555,8 +550,6 @@ dafavin.com
 daili.n3ws.net
 damasio.com.br
 damcilarmobilya.com
-darkforums.ru/Forum-Ransomware-as-a-service
-darkforums.ru/Thread-New-Section-%E2%80%94-Ransomware-as-a-service
 ddjbbu.cc
 ddnchecf36.cc/cdn/sync/traffic?r=e726
 ddnchecf36.cc/hvnc/hex
@@ -595,6 +588,7 @@ digitaldegreu.com
 dineroalinstante.solicitarcreditoperu.sbs/web-credito/beneficio/
 dir-001-2.tail8621ed.ts.net
 discord.com/api/webhooks/1584917689355473016/UYtxtFMB_aaZTfjhFaX4_6Cp1-YhGGOgKo2F4HQ0Hd4uhwAWobSuwuafcNKO1vFHhrxI
+discord.com/api/webhooks/1586755904471048372/UnI7RYXbypy0Ec1fsPmiawn39HMpzYQBFBPX07EuH7of7tiHJWQgZA3nnFEzOL7ImKyD
 dist-cdn.net
 distribuidoramarket.com.br
 dl.pdnx.fr
@@ -602,6 +596,7 @@ dng.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe
 dns.termius.net
 docs-ledgrr-eng.square.site
 docs.chenghuan.com
+doctoratecenter.com
 docusign.com.myfolder.secure-docusign.preview.smallflyingarts.net
 doih6hyc.maxxkxk2.sbs
 domain-sendgrld.com
@@ -671,6 +666,7 @@ erp.bradescoempresa.pro
 es.mornlaser.com
 espacolivestetica.com.br
 estudioballester.com
+ethbeat.org/privacy/bn254-flows
 eu-facebook.blogspot.com
 ex0tqccmfg2qwv8.icu
 exphoriajames.com:3333/3334
@@ -727,7 +723,6 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fakerat.site
 fatalpoint.didns.ru
-fbtgibbons.secureappsettings.com
 fc65.top
 fc85.top
 fcdnbovres.cc
@@ -789,7 +784,6 @@ flippingscriptelaine.xyz
 florabrocuisine.com
 florida-yes.com/download.php?id=ab5e94b3c160f1c1b646b34e7c85d79f
 fnamazon.com
-foley.secureappsettings.com
 for.get-main.link
 fqn2t3mjt62j3sofi6rzyr7nxi6suckn64jcnijpytrkjrucqi2vx7qd.onion
 france-registre.com
@@ -910,7 +904,6 @@ gskill.cfd
 gtechsol.eu.cc
 gufitu.com
 guygufytjgyudtrd564646ghfdfrtsdr.cfolks.pl/wp-conte
-h3bpzlp89qino.s3.ap-northeast-3.amazonaws.com/7NOW.apk
 h5.io-binance.cn
 h5.oa-binance.cn
 haiyu2006.com
@@ -1047,6 +1040,7 @@ jakeve.com
 japan-ja.gwingspassaic.com/landing_1.html
 japan.camwhoreslut.com/landing_2.html
 japan.gwingspassaic.com/landing_1.html
+japanese.biz.id/landing.html
 japangov.japanese.biz.id/landing.html
 jardinmarket.fr
 javediqbal788.nayatel.net
@@ -1133,9 +1127,9 @@ larases.com
 laswoo.com
 lat.sodstreams.com
 latam-oab.cd-brasil.com/entrar/?volta=%2F&gm_stay=1
+latestversion.online
 lavazza.ch
 lazarusc.cn
-legal-setup.com
 legioncommandergoal.live
 leia-santander.vercel.app
 letempsetlepain.fr
@@ -1182,9 +1176,7 @@ loomvibez.com
 loucosporculturapop.com.br
 lovefive-facebook.blogspot.com/?m=1
 lovelybake.googlecloudservices.com
-lrzbmsk.cfd/auth/
 lubodomdlya.com
-lvdgksb.cfd/auth/
 lx66tb0m.wutingfangw10.sbs
 m--whatsapp.com
 m-facebookk.com.vn
@@ -1200,7 +1192,6 @@ m.zgzjhgkz.com
 m1xed.onl
 m474.cc
 ma-amazon.com
-maddyseaproom.com
 magnetdrive.com
 mail-dir.com
 mail-fbr-gov-pk.surge.sh
@@ -1244,6 +1235,7 @@ memefx.top
 meraksoul.com/docv/Adobe_Installer.html
 mercadonagpt-pt.fyi
 mercadopago.ccldeleted.com/web/
+merkuramazon.best
 metamask-walent.gitbook.io
 metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
@@ -1290,7 +1282,6 @@ monespacevideos.com
 moneta365.sbs
 monjaro-amazon.com
 monrenouvellement-assurances.com/captcha
-morganlewis.legal-setup.com
 morkovka.cn
 motorola.com.br
 mouvementfrancelibre.fr
@@ -1408,7 +1399,6 @@ office365licensingsupport.com
 ogey.hoc.cn
 ojnfndv.com
 okiedokie.b-cdn.net/ScreenConnect.ClientSetup.msi
-okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion
 okpay05.com
 oktshippinq.online/xNNTyUhI/MSI_MPG_with_markers.jpg
 ol475.com
@@ -1446,6 +1436,7 @@ padmaelectricals.com/ftx
 page-instagram.vercel.app
 pahjl.uu51a.xyz
 paimon.alldata.cc
+pakmofa.com
 panel.251875.cc
 panel.sourcekit.su
 panweb.lifire.cloud
@@ -1455,7 +1446,6 @@ party.hk.com
 passkeyhelpdesk.com
 passkeyportal.com
 patient-recipe-e9ce.wertooo174.workers.dev
-paulhastings.secureappsettings.com
 payment-verify-amazon.com
 paypal-security-center.com.christchapel.org.ng
 paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com
@@ -1467,7 +1457,6 @@ pc.66111w5.com
 pcupdate.click
 pdcore01.com
 peinturesprovencales.fr
-pennmutual.secureappsettings.com
 pentest.abdulmanap.my.id
 pentest.horusoc.com
 perfetto.dev
@@ -1508,13 +1497,13 @@ preventivecompass.com
 prims-facturations.com
 private.api-connect.workers.dev
 privatel11ayer.com
+pro-rms.com
 productfeedbace.com/P1.html
 promosfa.it
 prostartfinancialconsulting.com
 protect47.org
 proxy-gateway.pages.dev/https://accounts.google.com/signup
 psy.flise-mesteren.dk
-pt-relay.himatinoorcikiw.workers.dev
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
 pub-38c23020e9a6408d9621b63410ce4736.r2.dev/vjyZgKdZaaxsMQY.pdf
 pub-438fd3e4cac34ec2a42d78b3819f70bc.r2.dev
@@ -1527,7 +1516,6 @@ pyn.cnbmhousing.com
 pyn.zs-catch.com
 qconcursos.com
 qczpay.com
-qdyzkj.com/open.co.jp/eecrfl
 qi.jisuyun.ca
 qjvuxi.com
 qnvid.icu
@@ -1644,7 +1632,6 @@ secure-account-paypalsecinfo.update.information.shugarts-lawn-garden.com
 secure-bot.club
 secure-my-account-paypalsecupdateinformation.shugarts-lawn-garden.com
 secure.afilio.com.br/mastertag.php
-secureappsettings.com
 securedocumentaccess.sfo3.digitaloceanspaces.com
 securedsupport-coinbase.com
 securefileproof.date
@@ -1683,9 +1670,7 @@ shop.beefeaterbbq.com.au
 shop.electrolux.com.au
 shop.uniluxaccessories.com.au
 shop.westinghouse.com.au
-shumaker.secureappsettings.com
 shwdll.eu.cc
-sidley.secureappsettings.com
 siga.ufpso.edu.co
 signsafe.xyz
 silent-courier.ru
@@ -1702,7 +1687,7 @@ slabmarketx.com
 slankom.com
 smallboothnb.hpowdercoating.com
 smallyu.us.ci
-snake.hkg.bcebos.com/a3.bin
+soleilcaraibes.com
 solidgatedomain.com
 solidity-foundry-kit.surge.sh/.well-known/skills/tailwind-migration-guide/skill.zip
 sourcekit.su
@@ -1765,7 +1750,6 @@ support.zoom.us.vless.d165.dpdns.org
 surveillance-online.com
 survey.treasury.gov.kh
 suvcceepdffiles.cfd
-swatantradisha.com/xxx/xfinity/
 sye4l43kbe8oj5xf.store
 sync.windowupdatersync.org
 syncjob4080.com
@@ -1791,7 +1775,6 @@ tefhvibe.com
 teines.info
 tejidossenlana.com
 telkomm.id/login
-tempestransom.com
 tennis.tppwb.be
 test.lbcdelivery.com
 testmacher.de
@@ -1865,6 +1848,8 @@ update-your-paypal.com.gruposuplidores.com
 update-zoom.com
 update.cavaservice.net/update/check?v=WtpK4HVyioQym94u34dLwA&r=SAMO
 updatemy-subscription.com/captcha
+updateversion.online
+updateversion.site
 updpkg.net
 upgettyto.info
 us-trezr-start.pages.dev/robots.txt/
@@ -1907,6 +1892,7 @@ vkywndhumm.al0yoga.com
 vma75-ckyvdz1.rotexweer-riseup-net-5-ffe3-eb2923.workers.dev
 vnwcou4.top
 voegol.com.br
+voieiqnv.app/?d=app-67c6b97f
 voltolse.com
 vonuti.com
 vpn.ileshua.com
@@ -1935,6 +1921,7 @@ web3.outlook1.cc
 web5.outlook1.cc
 webconnectdigital.com.br
 webmail.usps-delivery-service.duckdns.org
+webmails.priceindustreis.com/f.php?id=821b20412887598f/peace3d_crypted_71683.txt
 webpage-edge-start-trezo.pages.dev/robots.txt/
 webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 websalat.top
@@ -2148,6 +2135,7 @@ z-facebook.blogspot.com
 zalegroobost.info
 zdazs.com
 zdumc49zs.1500dl-ltzy.xyz
+zealousstraitcommit.com
 zefqywfresghjkgvgtezsa.abifeedsa.com
 zephyraircon.com
 zeta-facebook.blogspot.com

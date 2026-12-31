@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2026-12-31 06:53:22 UTC
-# Total: 606 URLs
+# Última atualização: 2026-12-31 15:29:21 UTC
+# Total: 604 URLs
 0tx.bar
 13d.pw
 1f46k.sbs
@@ -26,6 +26,7 @@ aawwf.hkg.bcebos.com/shiade/A03.bin
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.search.er.in
 accounts.notifice-google.pro
+accountverification-amazon.com
 activatepasskey.com
 adeccohr-jobs.com
 admin.santandercitas.com
@@ -37,7 +38,6 @@ agent.q1q1.cn
 ai.stagging-server786.com/verqwnc/hqsgct1/esnfqgw/css./wellsfargo/
 aiwuuw.com
 allegro-lokalnie.sylwester-2026-89953.sbs
-allegro.mathtype.top
 allegro.order38131.shop
 allegro.pl-6435523432.shop
 allegro.pl-offerta-72082-80280-80281-13312.sbs
@@ -49,7 +49,6 @@ amazon-order-service.us
 amazon-promo.one
 amazon-section-opal.vercel.app
 amazon-slots.digital
-amazon-us-1k.netlify.app
 americanexpresstransportation.com
 anakpan.tech
 api.aavcareer.ink
@@ -64,6 +63,7 @@ app-whatsapp-hl.com
 app.probref.com
 app.qoamxa.cam
 app81-facebook.blogspot.com
+apple-supporter.com
 appleid-icloudmac.com
 applewallet.ddnss.de
 aqua04.tattoo
@@ -92,8 +92,6 @@ bleakmidnight.com
 blocksoffs.org
 bold-surf-424f.abdullahscofield34.workers.dev
 botijaeventos.com.br
-bradesco-conviteprincipal.com
-bradesco-principalconvite.world
 bradescodigital-american.express
 bridgertonvalley.com
 buggergame.onl
