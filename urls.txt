@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-01 02:54:49 UTC
-# Total: 781 URLs
+# Última atualização: 2027-01-01 11:28:26 UTC
+# Total: 784 URLs
 064951-coinbase.com
 0tx.bar
 13d.pw
@@ -48,10 +48,8 @@ ai.stagging-server786.com/verqwnc/hqsgct1/esnfqgw/css./wellsfargo/
 ai021.openanthropic.com
 aiwuuw.com
 alibabamobaile.ir
-allegro.order38131.shop
 allegro.pl-6435523432.shop
 allegro.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/gjnt50k9mrz7
-allegro.pl-offerta-72082-80280-80281-13312.sbs
 allegro.support24h.app
 allegro.works
 allegrolokainie.order3194.shop
@@ -60,7 +58,8 @@ allegrolokalne.1056804.com
 allegrolokalne.order38131.shop
 allegrolokalnie.order3194.shop
 allegrolokalnie.order38131.shop
-allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
+allegrolokalnie.pi-ogioszenie152063.top/oferta/vr-meta-quest-3-512gb-ozqksu2xlcbpwdzahiovirqzt8wq1k421duszsctmx03wrvffosgxki5eyicamju-fwz-vyr
+allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs
 amazon-a.com
 amazon-game-online.life
 amazon-order-service.us
@@ -79,6 +78,7 @@ api.nailproxy.space
 api.nvalt-manager.com
 api.rorun.org/v1/session
 apis.notifice-google.pro
+apk-binance.cc
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app.probref.com
@@ -110,6 +110,7 @@ bankofamericatreasury.info
 base-filter.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
+bian.ios-binance.cc
 bigbullmarketing.com
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
@@ -124,7 +125,6 @@ blog.ww6.icloudhelp.com
 bold-surf-424f.abdullahscofield34.workers.dev
 boost-coinbase-verify.web.app
 botijaeventos.com.br
-bradescodigital-american.express
 bridgertonvalley.com
 buggergame.onl
 buscarmi-icloud.app
@@ -219,6 +219,7 @@ facebook-eu.blogspot.com/?m=1
 facebook-fansdanssapage.blogspot.com/?m=1
 facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
+facebook-images.eu
 facebook-in.blogspot.com
 facebook-login-be.blogspot.com
 facebook-login-pages.blogspot.com
@@ -313,6 +314,7 @@ gordanmedusa.top
 gskill.cfd
 gufitu.com
 h5.io-binance.cn
+h5.ios-binance.cc
 h5.oa-binance.cn
 hawkinsinc.microsoft-alerts.org
 heaucts.click
@@ -325,6 +327,7 @@ hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
+home.homezh-binance.com.cn/zh-cn/web/download
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -364,6 +367,7 @@ intesa365erixai.com
 invoice.microsoftonline-sharepoint.online
 io-binance.cn
 io-trezostarts.pages.dev/robots.txt/
+ios-binance.cc
 ios.yunmeng999.store
 iot.pansy.pw
 itau-cassino.com
@@ -427,6 +431,7 @@ m--whatsapp.com
 m-facebookk.com.vn
 m.by-binance.cn
 m.io-binance.cn
+m.ios-binance.cc
 m.oa-binance.cn
 m1xed.onl
 ma-amazon.com
@@ -457,6 +462,7 @@ meet.googlereuniao.com.br
 meraksoul.com/docv/Adobe_Installer.html
 mercadonagpt-pt.fyi
 merkuramazon.best
+meta-facebook-security.site
 metamask-walent.gitbook.io
 metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
@@ -469,7 +475,6 @@ microsoft.updata.net.cn
 microsoft365businessbasic.com
 microsoft365updates.com
 microsoftjk.eu.org
-microsoftonlinesecurity.com
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
 mmdsgn.com
@@ -496,6 +501,7 @@ nbnb.fadada.me/load.exe
 neda-facebook.blogspot.com
 net.zongkun.cc
 net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm
+netflix-2.vercel.app
 netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dashboard-login.8-219-97-148.cpanel.site
@@ -523,6 +529,7 @@ nhis.wuaze.com
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
 noreply-icloud.app
+oa-binance.cc
 oa-binance.cn
 oauth-accounts-google.arbisoft.pk
 oddtoysstore.com
@@ -680,9 +687,6 @@ trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com
-trustwallet.com-acc.cc
-trustwallet.com-token.cc
-trustwallet.com-web3.cc
 trustwallet.vaultforlegacy.com
 trx9527.eu.cc
 tunishopia.tn
@@ -712,7 +716,6 @@ viccp.top
 vietnam852.com
 view-google.com
 vinted.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/gjnt50k9mrz7
-vinted.pl-offerta-72082-80280-80281-13312.sbs
 vitalvitamins.com.br
 voltolse.com
 vonuti.com

@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-01 02:54:49 UTC
-# Total: 580 URLs
+# Última atualização: 2027-01-01 11:28:26 UTC
+# Total: 579 URLs
 0tx.bar
 13d.pw
 1f46k.sbs
@@ -35,11 +35,9 @@ afsdsa.com
 agent.q1q1.cn
 ai.stagging-server786.com/verqwnc/hqsgct1/esnfqgw/css./wellsfargo/
 aiwuuw.com
-allegro.order38131.shop
 allegro.pl-6435523432.shop
 allegro.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/gjnt50k9mrz7
-allegro.pl-offerta-72082-80280-80281-13312.sbs
-allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
+allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs
 amazon-a.com
 amazon-game-online.life
 amazon-order-service.us
@@ -55,6 +53,7 @@ api.nailproxy.space
 api.nvalt-manager.com
 api.rorun.org/v1/session
 apis.notifice-google.pro
+apk-binance.cc
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app.probref.com
@@ -79,6 +78,7 @@ b52vn.fun
 b5ido-8qg3j96fsd1.lol
 backup.hamon-security.nl
 base-filter.com
+bian.ios-binance.cc
 bigbullmarketing.com
 bl4ckyhills.com
 blackon.rest
@@ -86,7 +86,6 @@ bleakmidnight.com
 blocksoffs.org
 bold-surf-424f.abdullahscofield34.workers.dev
 botijaeventos.com.br
-bradescodigital-american.express
 bridgertonvalley.com
 buggergame.onl
 by-binance.cn
@@ -164,6 +163,7 @@ facebook-eu.blogspot.com/?m=1
 facebook-fansdanssapage.blogspot.com/?m=1
 facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
+facebook-images.eu
 facebook-in.blogspot.com
 facebook-login-be.blogspot.com
 facebook-login-pages.blogspot.com
@@ -236,6 +236,7 @@ gordanmedusa.top
 gskill.cfd
 gufitu.com
 h5.io-binance.cn
+h5.ios-binance.cc
 h5.oa-binance.cn
 heaucts.click
 help-trezo-en-docs.pages.dev/robots.txt/
@@ -275,6 +276,7 @@ instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
 invoice.microsoftonline-sharepoint.online
 io-binance.cn
+ios-binance.cc
 ios.yunmeng999.store
 iot.pansy.pw
 itau-cassino.com
@@ -329,6 +331,7 @@ lubodomdlya.com
 m--whatsapp.com
 m.by-binance.cn
 m.io-binance.cn
+m.ios-binance.cc
 m.oa-binance.cn
 m1xed.onl
 mail-verify-center.com
@@ -351,7 +354,6 @@ metamasksdiohrome.gitbook.io/es
 mfgcschedule.com
 microsoft.updata.net.cn
 microsoftjk.eu.org
-microsoftonlinesecurity.com
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
 mmdsgn.com
@@ -395,6 +397,7 @@ nfhz6f2pl1izzr6.icu
 nhis.wuaze.com
 node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
+oa-binance.cc
 oa-binance.cn
 oddtoysstore.com
 ojnfndv.com
@@ -505,9 +508,6 @@ trezor-bridge--sso.pages.dev/appeals/submit-appeal-form/return
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com
-trustwallet.com-acc.cc
-trustwallet.com-token.cc
-trustwallet.com-web3.cc
 trx9527.eu.cc
 turfchokehold.info
 twitterkk.com
@@ -533,7 +533,6 @@ viccp.top
 vietnam852.com
 view-google.com
 vinted.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/gjnt50k9mrz7
-vinted.pl-offerta-72082-80280-80281-13312.sbs
 vitalvitamins.com.br
 voltolse.com
 vonuti.com

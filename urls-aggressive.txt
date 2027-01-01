@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-01 02:54:49 UTC
-# Total: 2122 URLs
+# Última atualização: 2027-01-01 11:28:26 UTC
+# Total: 2089 URLs
 0602131.mactv10.xyz
 064951-coinbase.com
 08227786.kitamuravalves.com
@@ -88,8 +88,6 @@
 98828.co
 995657.cc
 9hnf-auhe6up6gzj5-fnli3.net
-a-zpoliticsurvey.com/edr
-a-zpoliticsurvey.com/edr/pathG/
 a.52dsgame.xyz
 a.openbi.us/login
 a.peptalkapp.com
@@ -149,7 +147,6 @@ agenciagrowupdigital.com.br
 agent.q1q1.cn
 agt.901235.xyz
 ai.cypherx.cn/login
-ai.lofy.cloud
 ai.stagging-server786.com/verqwnc/hqsgct1/esnfqgw/css./wellsfargo/
 ai.xktool.top
 ai021.openanthropic.com
@@ -163,10 +160,8 @@ allegro-lokalnie.611912.cc
 allegro.7586743.lat
 allegro.8i49032f023f-0d129.forum
 allegro.lunanews.xyz
-allegro.order38131.shop
 allegro.pl-6435523432.shop
 allegro.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/gjnt50k9mrz7
-allegro.pl-offerta-72082-80280-80281-13312.sbs
 allegro.support24h.app
 allegro.works
 allegrolokainie.order3194.shop
@@ -179,7 +174,6 @@ allegrolokalnie.order38131.shop
 allegrolokalnie.pi-ogioszenie152063.top/oferta/vr-meta-quest-3-512gb-ozqksu2xlcbpwdzahiovirqzt8wq1k421duszsctmx03wrvffosgxki5eyicamju-fwz-vyr
 allegrolokalnie.pl-oferta914896.cfd/oferta/montazownica-do-opon-hofmann-automatyczna/93920
 allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs
-allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
 allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
 allegrolokalnie.zakupy.click/oferta/id-vzkfv-nowa-konsola-nintendo-switch-2
 altadevelopment.de:8041
@@ -215,7 +209,6 @@ api.destcry.lat
 api.destcry.lat/api/client-json
 api.destcry.lat/xc
 api.destcry.lat/xz
-api.e-tax-nta-go.live
 api.failproxy.space
 api.hotmail666.com
 api.malinoisec.com
@@ -383,7 +376,6 @@ boost-coinbase-verify.web.app
 bootstrapcdn.org
 botijaeventos.com.br
 bounce-zem.centrallms.com
-bradescodigital-american.express
 braine.live
 bratha.co.za
 bratha.co.za/ndgohs/3415201.png
@@ -400,7 +392,6 @@ c.0tx.bar
 c.0tx.bar/coruna/launch.html?c=AG00042
 c2.0tx.bar
 c2.portelink.net
-c2.rcx38wltshq2gbdz.lofy.cloud
 c21.xhwlkj.icu
 c2c.mcbo.live
 cabinet-comptable-egin.fr
@@ -452,7 +443,6 @@ cfghvbjknmk.com
 cfucking.lol
 cgpnocome6afiz7a47mj3zc32t4i4th6lhwqai5iikz52bbftupdryyd.onion
 cgworld.jp
-chalengercable.com/XO7A8J
 chalx.live
 chatgpt-8kg.pages.dev
 chatgpt-vwas-us.com
@@ -743,6 +733,7 @@ fdxtkonline.hair
 fdxtkonline.icu
 fdxtkonline.top
 fedexairline.shop
+fedexcoin.com
 fedexlabelcheck.site
 fedextrackinc.vercel.app
 feedbuzzly.com
@@ -763,7 +754,6 @@ files.catbox.moe/zzfqc1.msi
 files.gobusiness.sbs:5173/api/file-share/d997473e-d226-4fe0-8829-c9ea5523d55c/download
 filetoshare.xyz
 finals-nelson-eval-rounds.trycloudflare.com
-findinmg-forthelove-ofcamelot.sfo3.digitaloceanspaces.com
 findiphone-icloud.com
 findmysystem-icloud.site
 fl4vour.onl
@@ -926,7 +916,7 @@ hiddencryptogem.store
 hiddencryptogem.top
 hiddencryptogem.vip
 hiddencryptogem.xyz
-highview-partners.com
+hispeedmail00.flazio.com
 hitchinson6.com
 hjtcw.cn
 hk-whatsapp-live.com
@@ -943,6 +933,7 @@ hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
 hornetax-go-kr.wuaze.com//xc885/xd569/xbd80/xb3d9/xc0b0/xc138
+hotters24.com
 hounded.internet-money.xyz
 hsbc-sec.com
 huge-whatsapp.hk.cn
@@ -997,6 +988,7 @@ instagramaccount.info
 instagramfollowersfake.blogspot.com
 instagramlogin08.blogspot.com
 instagramsupporte.vercel.app
+installflie.com/e/mmKJqKLzqrXkTVXPb6tKevXq.msi
 instant-metrics-787x.tech6156.workers.dev
 intentba.com
 interior-gov-pk.download-docs.net/71922418/MSFT_CLD_Font.rtf
@@ -1035,7 +1027,6 @@ jkom.jushihui.net
 jmtarrio.com.br
 jobson-whatsapp.com
 jpgviewsgst.com/login
-jqchinatea.com
 jqzwex.com
 js-staticdelivery.com
 js.apiforxwork.com
@@ -1089,7 +1080,6 @@ kucoinapp.pages.dev/index.html/
 kucoindeep.com
 kucoinprologin.gitbook.io/us
 kucoinspro.com
-kuhl.bigbullmarketing.com
 kunden-revolut.online
 kunkingpay.cc
 kyokai.ccwu.cc/P1.html
@@ -1135,7 +1125,6 @@ lk7fq.dzjiuxu.com
 lloomify.com
 lmomimro.barclaysea.com
 loanfairfield.com
-lofy.cloud
 log.zzfxzjx.com
 login-dev.instagram-services.com
 login-facebookaccount.blogspot.com
@@ -1145,7 +1134,6 @@ login.linkedin.in.knoxcloud.tech
 login.m-microsoft.com
 login.microsoft.flyingnepal.com
 login.pral-com-pk-483.workers.dev/api/login
-loginmicrosoft-nation.sfo3.digitaloceanspaces.com
 logins-sendgrld.com
 lolipop-jp.servisnaya-lavka.ru
 lolololololpopop.com
@@ -1191,6 +1179,7 @@ mail.outlookmails.de
 mail.sabineriverbook.com
 mail.swift-hsbc.com
 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
+mailcookies.net
 mailgoogle.app
 main-sendgrld.com
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
@@ -1332,7 +1321,6 @@ netflixzap.com
 nevzerbaked.com
 new-netflix-eight.vercel.app
 newimaceformen.com
-newocean.sfo3.digitaloceanspaces.com
 nexs.my
 nexs.my/api/
 nexs.my/api/bridge/push
@@ -1372,6 +1360,7 @@ nt171.js333.me
 nullsetmdwgetgxikfpxxqz63hxqdr6w5hf6ggkzdt2qalsacikmlxqd.onion
 oa-binance.cc
 oa-binance.cn
+oa-binance.com
 oasis.621vow-kaiyun.cyou/xpvlbDwy/
 oauth-accounts-google.arbisoft.pk
 obs.vc1.ltd
@@ -1401,7 +1390,6 @@ optonline50.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi
 orientethanol.com/htlm/linkedin.html
 origin.108038.cc
 osmalldocu.top
-outlook-cloud-microsoft.sfo3.digitaloceanspaces.com
 outlook-notifications.com
 outlookmails.de
 output.zip
@@ -1475,7 +1463,6 @@ pre.hifive.net.au
 premio-instagram.com
 premium-soldier-eur-paperback.trycloudflare.com
 prettyjson.ink
-prims-facturations.com
 private.api-connect.workers.dev
 privatel11ayer.com
 pro-rms.com
@@ -1524,7 +1511,6 @@ ratescope.vip
 rauv9hrokxzhjo-ve6.live
 raw.githubusercontent.com/mrxps4/scen/main/WorkspaceClientSetup.msi
 rcarqdecor.com.br
-rcx38wltshq2gbdz.lofy.cloud
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 redirect-ee-com.ccwu.cc
@@ -1550,8 +1536,6 @@ rojotoolss.lol
 rojuso.com
 romulti.app
 rxj5war7k8-viv80a.live
-s3.sa-east-1.amazonaws.com/taalijlesfukah.co/
-s3.us-east-1.amazonaws.com/quietbase.westspring.canyon/
 s666dt.com
 sa.mornlaser.com
 sa1atik.cn
@@ -1582,7 +1566,6 @@ samuraifvfvuxuch5ps2kdt3symnqjcqx5fylux5halwzpnel5in4fyd.onion
 saque-instagram.com
 satanderconsumers.ca
 sberbank.wtf/login
-scaacsnet.com/RB/
 scabogota.org
 scan-whatsapp.com.cn
 scan.ohno.my.id
@@ -1606,7 +1589,6 @@ secure-account-paypalsecinfo.update.information.shugarts-lawn-garden.com
 secure-bot.club
 secure-my-account-paypalsecupdateinformation.shugarts-lawn-garden.com
 secure.afilio.com.br/mastertag.php
-securedocumentaccess.sfo3.digitaloceanspaces.com
 securedsupport-coinbase.com
 securefileproof.date
 securesoftkeys.com
@@ -1617,7 +1599,6 @@ seed1.xyzandthehomebois.com:7777
 seed2.xyzandthehomebois.com:7777
 seed3.xyzandthehomebois.com:7777
 seizesie.com
-sell-roblox-accounts-for-robux-discord.pages.dev
 selusogrowh.com
 sertanocakci.com.tr
 service-microsoft.info
@@ -1638,7 +1619,6 @@ shareddocs445.pages.dev
 shareddocs487.pages.dev
 shengjianapk.pics
 shinko-print-th.co
-shoeshowmega.bigbullmarketing.com
 shop.aegaustralia.com.au
 shop.beefeaterbbq.com.au
 shop.electrolux.com.au
@@ -1724,7 +1704,6 @@ suvcceepdffiles.cfd
 sye4l43kbe8oj5xf.store
 sync.windowupdatersync.org
 syncjob4080.com
-syncm.eu.cc/Microsoft-account-locked-ja.html
 sys1.deb8.smoki.mk/login
 syzymt.com
 szh517.com
@@ -1795,9 +1774,6 @@ trigger.translatevv.com
 tronecan.io
 tronsanc.org
 truegamefishing.com
-trustwallet.com-acc.cc
-trustwallet.com-token.cc
-trustwallet.com-web3.cc
 trustwallet.vaultforlegacy.com
 trx1.lol
 trx9527.eu.cc
@@ -1818,7 +1794,6 @@ undauntedscholars.com
 unionfootballo.com
 update-your-paypal.com.gruposuplidores.com
 update-zoom.com
-update.cavaservice.net/update/check?v=WtpK4HVyioQym94u34dLwA&r=SAMO
 updatemy-subscription.com/captcha
 updateversion.online
 updateversion.site
@@ -1852,16 +1827,13 @@ verify.coinbase-invest.com
 version.ydns.eu
 viasmonline.com
 viccp.top
-vidzzzsbmg.starplayland.com
 vietnam852.com
 view-google.com
 vijaysales.com
 vinoswisss.com
 vinted.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/gjnt50k9mrz7
-vinted.pl-offerta-72082-80280-80281-13312.sbs
 vitalvitamins.com.br
 viverpddf.cfd
-vkywndhumm.al0yoga.com
 vma75-ckyvdz1.rotexweer-riseup-net-5-ffe3-eb2923.workers.dev
 vnwcou4.top
 voegol.com.br
@@ -1877,7 +1849,6 @@ vvapi.googlemapp.com
 w809.com
 wahat-ipp.sa-onedrive.com
 walletalert.app
-walletconnect.cxkoda.xyz
 wap--whatsapp.com
 wap.by-binance.cn
 wapstatic--whatsapp.com
@@ -1900,10 +1871,6 @@ webproxy.goku8.workers.dev/http://www.wellsfargo.com/checking/premier/
 websalat.top
 webupdate6281.net
 webzoom.us
-wecail.com/download/taxaudit-2026-12-17-13f55987-fec
-wecail.com/download/taxaudit-2026-12-17-c5d6476f-260
-wecail.com/download/taxledger-2026-12-17-7f4d1bd9-3f3
-wecail.com/download/taxreceipt-2026-12-17-52dd2aa2-385
 wellsfargo-finance.com
 wellsfargobanking.app
 wellsfargopayments.com
@@ -1944,6 +1911,7 @@ wvvw-cliente.asesoriaenlinea-web.click/informe/web-credito/beneficio/
 ww.4551495684540239975514956845402399.djdhd.cn
 ww2.hallmanlindsay.com
 wwodaghjhg.com
+www-app-google.com
 www.186802.xyz
 www.310d.cc
 www.351s.cc
@@ -2074,7 +2042,6 @@ xgsx04ybegycq5ykth18.cfd
 xiaosanhao.eu.cc
 xifununozerarepine.online
 xmxdh.com
-xn--2hv4tb725chty8us.pdf.zip
 xn--2hv5t20kmpurrp.pdf.zip
 xn--grianasesoria-kkb.com
 xn--rovq1j9s5a.zip
@@ -2095,11 +2062,11 @@ ybssha2bsu5xbiizu2j1pz6.live
 yfcnamcdu.com
 yintak.cam/pkBjRsjy/payload_061044.png
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art
+ylxlp.com
 ynyihexinyong.com/qkjl/open.co.jp
 yoicinema.shop
 yonataxi.at/ftx
 yongde.zhchz.com
-yorkyokrk.sfo3.digitaloceanspaces.com
 ypnfeo.cc
 ytaccounts.notifice-google.pro
 ytopenai.eu.org
