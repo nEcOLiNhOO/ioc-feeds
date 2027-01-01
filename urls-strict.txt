@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-01 11:28:26 UTC
-# Total: 579 URLs
+# Última atualização: 2027-01-01 20:07:15 UTC
+# Total: 581 URLs
 0tx.bar
 13d.pw
 1f46k.sbs
@@ -40,7 +40,6 @@ allegro.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/g
 allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs
 amazon-a.com
 amazon-game-online.life
-amazon-order-service.us
 amazon-promo.one
 amazon-promocode.com
 amazon-section-opal.vercel.app
@@ -147,7 +146,6 @@ en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor
 eng-starts-trezor-io.pages.dev/robots.txt/
 epicgenetics.com
 epicgtx.com
-erp.bradescoempresa.pro
 estudioballester.com
 eu-facebook.blogspot.com
 facebook--br.blogspot.com/?m=1
@@ -197,6 +195,7 @@ facebookpageslinkk.blogspot.com
 facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fcdnbovres.cc
+fedexcoin.com
 fedexlabelcheck.site
 fedextrackinc.vercel.app
 feedbuzzly.com
@@ -248,6 +247,7 @@ hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
+home.homezh-binance.com.cn/zh-cn/web/download
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
@@ -377,6 +377,7 @@ nailproxy.space
 nbnb.fadada.me/load.exe
 net.zongkun.cc
 net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm
+netflix-2.vercel.app
 netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dev.vercel.app/login?next=%2Fbrowse
@@ -399,6 +400,7 @@ node.elloryai.com
 node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a596e0c7b765f0/download
 oa-binance.cc
 oa-binance.cn
+oa-binance.com
 oddtoysstore.com
 ojnfndv.com
 omnirbx.cc
@@ -487,6 +489,7 @@ steamcommunity.ing
 steuerquimica.cl
 suarhprqy.com
 subwayman82.duckdns.org
+sue-wellsfargo.com
 sugage.com
 support.google.com.search.er.in
 support.microsoftonline-sharepoint.online
@@ -531,7 +534,6 @@ verify.coinbase-invest.com
 version.ydns.eu
 viccp.top
 vietnam852.com
-view-google.com
 vinted.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/gjnt50k9mrz7
 vitalvitamins.com.br
 voltolse.com

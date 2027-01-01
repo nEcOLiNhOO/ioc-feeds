@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-01 11:28:26 UTC
-# Total: 784 URLs
+# Última atualização: 2027-01-01 20:07:15 UTC
+# Total: 785 URLs
 064951-coinbase.com
 0tx.bar
 13d.pw
@@ -62,7 +62,6 @@ allegrolokalnie.pi-ogioszenie152063.top/oferta/vr-meta-quest-3-512gb-ozqksu2xlcb
 allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs
 amazon-a.com
 amazon-game-online.life
-amazon-order-service.us
 amazon-promo.one
 amazon-promocode.com
 amazon-section-opal.vercel.app
@@ -163,7 +162,6 @@ confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
 content.notifice-google.pro
 correosncr.cc
-crsimport2-455312475075.southamerica-east1.run.app
 crsimport3-455312475075.southamerica-east1.run.app
 ctl.it-bd.com
 culpablecommuting.info
@@ -256,6 +254,7 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fcdnbovres.cc
 fedexairline.shop
+fedexcoin.com
 fedexlabelcheck.site
 fedextrackinc.vercel.app
 feedbuzzly.com
@@ -331,6 +330,7 @@ home.homezh-binance.com.cn/zh-cn/web/download
 hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
+hotters24.com
 hsbc-sec.com
 huge-whatsapp.hk.cn
 hunkoufer.com
@@ -531,6 +531,7 @@ node.elloryai.com/api/v1/installer/e85352a1-1063-48cd-9675-d05a118e622e/468a24a5
 noreply-icloud.app
 oa-binance.cc
 oa-binance.cn
+oa-binance.com
 oauth-accounts-google.arbisoft.pk
 oddtoysstore.com
 office365licensingsupport.com
@@ -714,7 +715,6 @@ verify.coinbase-invest.com
 version.ydns.eu
 viccp.top
 vietnam852.com
-view-google.com
 vinted.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/gjnt50k9mrz7
 vitalvitamins.com.br
 voltolse.com
@@ -756,6 +756,7 @@ wrat.in
 wruser.org
 wruser.org/sa1at/
 wwodaghjhg.com
+www-app-google.com
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
 www.netflix-dashboard-login.03-022-22-000.cpanel.site
