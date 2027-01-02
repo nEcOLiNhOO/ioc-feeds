@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-02 01:20:03 UTC
-# Total: 766 URLs
+# Última atualização: 2027-01-02 07:55:05 UTC
+# Total: 768 URLs
 064951-coinbase.com
 0tx.bar
 32173-coinbase.com
@@ -126,6 +126,7 @@ buscarmi-icloud.app
 by-binance.cn
 cafevulcan.icu
 canada.com-microsoft-onedrive.ca
+canvas.chatgptuser.cloud
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 carrieronboardpack.com
@@ -188,6 +189,7 @@ drivewindows.com
 dropboxpdf.com
 dude-understand-oem-its.trycloudflare.com
 dxsw.cc
+ebaydess.com
 ebayoverseaonline.shop
 elwqelwqele.duckdns.org
 employeecapture.com
@@ -224,7 +226,6 @@ facebook-rus.blogspot.com
 facebook-services-login.blogspot.com/?m=1
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
-facebook-support-189876.de
 facebook-theta.vercel.app
 facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
@@ -249,7 +250,6 @@ failproxy.space
 fcdnbovres.cc
 fedexairline.shop
 fedexcoin.com
-fedexlabelcheck.site
 fedextrackinc.vercel.app
 feedbuzzly.com
 fforket.shop
@@ -428,6 +428,7 @@ mail.amazon-publishers.co
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
+mail.chatgptuser.cloud
 mail.coinbaseguard.com
 mail.com-onedrive-folder.com
 mail.epicgtx.com
@@ -526,6 +527,7 @@ office365licensingsupport.com
 ojnfndv.com
 omnirbx.cc
 onedrive-microsoft.1lets3.com/?rid=SVSWeZn
+openai.chatgptuser.cloud
 openanthropic.com
 opoad.com
 orientethanol.com/htlm/linkedin.html

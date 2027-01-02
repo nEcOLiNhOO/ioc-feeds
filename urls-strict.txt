@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-02 01:20:03 UTC
-# Total: 559 URLs
+# Última atualização: 2027-01-02 07:55:05 UTC
+# Total: 561 URLs
 0tx.bar
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3dforce.aiv.com.tw
@@ -83,6 +83,7 @@ buggergame.onl
 by-binance.cn
 cafevulcan.icu
 canada.com-microsoft-onedrive.ca
+canvas.chatgptuser.cloud
 capcha-cloudflareflash.com
 capcha-cloudflash.com
 carrieronboardpack.com
@@ -121,7 +122,6 @@ devpse.wiki
 dhcp.pansy.pw
 dhl-express-dev.firebaseapp.com
 dist-cdn.net
-docs-ledgrr-eng.square.site
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
 dpd-ie-pack.ink
 dpd-ie-pack.xin
@@ -165,7 +165,6 @@ facebook-rus.blogspot.com
 facebook-services-login.blogspot.com/?m=1
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
-facebook-support-189876.de
 facebook-theta.vercel.app
 facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
@@ -188,7 +187,6 @@ facebookwebsite9.blogspot.com/?m=1
 failproxy.space
 fcdnbovres.cc
 fedexcoin.com
-fedexlabelcheck.site
 fedextrackinc.vercel.app
 feedbuzzly.com
 fforket.shop
@@ -303,6 +301,7 @@ liveghotbfg.top
 lloomify.com
 lmomimro.barclaysea.com
 login-dev.instagram-services.com
+login-zoom.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.m-microsoft.com
 lolololololpopop.com
@@ -320,6 +319,7 @@ m.ios-binance.cc
 m.oa-binance.cn
 m1xed.onl
 mail-verify-center.com
+mail.chatgptuser.cloud
 mail.coinbaseguard.com
 mail.epicgtx.com
 mail.outlookmails.de
@@ -390,10 +390,12 @@ oddtoysstore.com
 ojnfndv.com
 omnirbx.cc
 onedrive-microsoft.1lets3.com/?rid=SVSWeZn
+openai.chatgptuser.cloud
 opoad.com
 outlookmails.de
 overlord.gobusiness.sbs
 overlord.milky1337.ru
+ovh.chatgptuser.cloud
 pakmofa.com
 passkeyhelpdesk.com
 passkeyportal.com

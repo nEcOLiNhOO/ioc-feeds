@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-02 01:20:03 UTC
-# Total: 2097 URLs
+# Última atualização: 2027-01-02 07:55:05 UTC
+# Total: 2062 URLs
 0602131.mactv10.xyz
 064951-coinbase.com
 08227786.kitamuravalves.com
@@ -71,7 +71,6 @@
 8h7k482tcsooqc8o9hvoy2ye.icu
 8mq7nedrtbkpwv227n.laowangaichidafeiyunishuozenmban.sbs/login
 8skw.com
-8x232fd.com
 9.69bm.top/login
 94-26-0-117.sslip.io/api/ds/log
 94.fnylw.com
@@ -125,6 +124,7 @@ adobegivesthanks.com
 adobeinthepalms.com
 adobeofficial-update.com
 adobevariesfilepreviewfromteam.s3.us-central-1.ionoscloud.com/pdfstemailnick.html
+adobfilish.online
 ador.n3ws.net
 adorefashionaccessories.com
 adtargett.com
@@ -144,22 +144,20 @@ ai.stagging-server786.com/verqwnc/hqsgct1/esnfqgw/css./wellsfargo/
 ai.xktool.top
 ai021.openanthropic.com
 ai2.0neclaw.com
-airconalgarve.com/ftx
 aiwuuw.com
-akalabar.com.br/securedocs/open.adobe.html
 alchemysounds.com/%E8%AB%8B%E6%B1%82%E6%9B%B8.zip
 alibabamobaile.ir
 allegro-lokalnie.611912.cc
 allegro-lokalnie.80a58208d44f1782407e2a4521629661.xyz
 allegro.7586743.lat
 allegro.80a58208d44f1782407e2a4521629661.xyz
-allegro.8i49032f023f-0d129.forum
 allegro.lunanews.xyz
 allegro.pl-6435523432.shop
 allegro.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/gjnt50k9mrz7
 allegro.support24h.app
 allegro.works
 allegrolokainie.80a58208d44f1782407e2a4521629661.xyz
+allegrolokainie.order28498.shop
 allegrolokainie.order3194.shop
 allegrolokainie.order38131.shop
 allegrolokalne.1056804.com
@@ -187,7 +185,6 @@ amazon-slots.digital
 amazon.signin-myspace.com/clan?sftts942251=5745883c4d36f787ad76cc23f7d6853cc531f96009a22a77156ccf8972ba436e
 amazon.support24h.app
 ambiancerealtu.com
-amepiequipamentos.com.br/ftx
 america2iceland.com
 americanexpresstransportation.com
 amhhubweta.com/zXYsb3ICTf.ascx
@@ -202,10 +199,6 @@ anti-miners.dev
 antifox.bugledger.tech
 ants.gouv.fr
 api.aavcareer.ink
-api.destcry.lat
-api.destcry.lat/api/client-json
-api.destcry.lat/xc
-api.destcry.lat/xz
 api.failproxy.space
 api.hotmail666.com
 api.malinoisec.com
@@ -221,6 +214,8 @@ apis.notifice-google.pro
 apk-binance.cc
 app-facebook.vercel.app
 app-whatsapp-hl.com
+app.apk-binance.cc
+app.oa-binance.com
 app.probref.com
 app.qoamxa.cam
 app.wap-bianance.cn
@@ -228,7 +223,6 @@ app81-facebook.blogspot.com
 appave.co/login
 apple-icloudfind.info
 apple-supporter.com
-apple.621uou-kaiyun.cyou/OQlZJoLK/
 appleid-icloudmac.com
 applewallet.ddnss.de
 aprod.paypalmoneyfree.com
@@ -368,7 +362,6 @@ blog.ww6.icloudhelp.com
 bluebeam.us.com
 bnbcpa.com
 bncric.top/PaymentCollectionAccount
-bncs.co.mz/Adobe_R.html
 boklcwfoafl456qqe.cfd
 bold-surf-424f.abdullahscofield34.workers.dev
 bookpeninsulacabs.com.au/younhgjtscc/
@@ -379,6 +372,7 @@ bounce-zem.centrallms.com
 braine.live
 bratha.co.za
 bratha.co.za/ndgohs/3415201.png
+braze-okta.com
 bridgertonvalley.com
 brunchwithviv.com
 bteyvwhukqa.a.pinggy.link/msi
@@ -454,7 +448,6 @@ chiefdemolition.com
 chk5549-20261214-11530.zip
 chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip
 chzcgj.com/out/wvxq
-citrusfor.icu/neodumpster/opd.html
 clarityws.org
 classificationboard.com
 claude.platform-hiring.com
@@ -501,9 +494,7 @@ coruna.fuqianpay.top
 crocs.com.br
 crsimport3-455312475075.southamerica-east1.run.app
 crut.kasiringkas.tech
-cry.lat
 cry.wyl1.cc.cd
-crycrycry.lat
 crypto-pluse.cc
 crypto007.sbs
 cryptopluse.co
@@ -550,7 +541,6 @@ dentalcremer.com.br
 dentalspeed.com
 desaperu.com/Add/
 destarterwebsim.com/Torvex/Torvex.zip
-destcry.lat
 deutz-diagnose.de
 devpse.wiki
 dfdhas3dasg.eu.cc
@@ -579,7 +569,6 @@ doih6hyc.maxxkxk2.sbs
 domain-sendgrld.com
 domain.onedrive-live-shared-folder-attachment-microsoft365.com
 doneduodoc.top
-dontcry.lat
 download-docs.net
 downloading-pdf-file.com/images/rump.jpg
 dpd-ie-pack.ink
@@ -592,6 +581,7 @@ dpd.fyqho.click/cz/cs/cekam-balik
 dragoonxx.top
 drive-google.org
 drivewindows.com
+drkjyl.com
 dropbox.com/scl/fi/8a58a58n1ngqmw39ais26/PDF_Account_Statement_-PC_Version-A-2-0-26-3175-8472-1213.zip
 dropbox.com/scl/fi/ag6ta0ic9ve8y6g2ryg4d/PDF_Account_Statement_-PC_Version-A-2-0-26-3175-8472-1214.zip
 dropbox.com/scl/fi/vhpggg47fqnjkcpicyxhe/PDF_Account_Statement_-PC_Version-A-2-0-26-384675-843172-12118.zip
@@ -600,7 +590,6 @@ ds.qavrix.vip
 dsbj7kt9v2.sheaptickets.com
 dsbj7kt9v2.sheaptickets.com/?cid=1sf1j4r.33.1g3ns3&bk=1
 dude-understand-oem-its.trycloudflare.com
-dv188.services
 dxsw.cc
 dynander.com
 dz-hengda.com/pzscRgdr/?ts=1797854064&sig=80c0b16bc7106b547d3943857707f6aa08919d7d831ee569c1782cfd2ec8003b
@@ -615,7 +604,6 @@ edenred.it
 edoc.treasury.gov.kh
 edrlg.sbs
 edrlg.sbs/6zalaho
-eghgferr.eu.cc
 eight.zendesk.com/sc/attachments/v2/01M9Y00REDHZGG3DGXN6XR3G01/18.txt
 eigobooks.com
 eigobooks.com/d/n1wtjl2
@@ -675,7 +663,6 @@ facebook-rus.blogspot.com
 facebook-services-login.blogspot.com/?m=1
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
-facebook-support-189876.de
 facebook-theta.vercel.app
 facebook-three-xi.vercel.app
 facebook-vn-com.blogspot.com/?m=1
@@ -697,7 +684,6 @@ facebookpageslinkk.blogspot.com
 facebookshops.best
 facebookwebsite9.blogspot.com/?m=1
 failproxy.space
-fakerat.site
 fc65.top
 fc85.top
 fcdnbovres.cc
@@ -733,10 +719,10 @@ fdxtkonline.icu
 fdxtkonline.top
 fedexairline.shop
 fedexcoin.com
-fedexlabelcheck.site
 fedextrackinc.vercel.app
 feedbuzzly.com
 feiralargodaordem.com.br
+fengshuimirror.com
 fentanylfacta.com
 fentonphoto.com
 ferrofazestruturas.com.br/wp-content/esign/esign/secureshare.html
@@ -797,7 +783,6 @@ getuwu.lol
 gfojh7pxbv33e3egmjzq.info
 gglads.top
 ggzh-google.com.cn
-gigarush.com/ftx
 github.com/Addmminnn/New/releases/download/v2.0.0/ScreenConnect.ClientSetup.msi
 github.com/Phantom-C2
 github.com/armasterscorp/window/releases/download/V.01/BluetraitAgent4665.msi
@@ -871,6 +856,7 @@ googlemeets.live
 googleplaiby.com
 googleplaydown.com
 googleplsky.com
+googlettp.shop
 googleyahooaol.com
 gordanmedusa.top
 gp3qt-1dq-8.ertooo174-riseup-net-5-c00e-b0c6bca5.workers.dev
@@ -933,9 +919,10 @@ hnruosen.com/secure/access/rmkr
 home-suite-trezor-io.pages.dev/robots.txt/
 home.homezh-binance.com.cn/zh-cn/web/download
 home.syyxin.eu.org
+homedesk.live
+homedesk.space
 horizonlauncher.net
 horizonlauncher.net/install.ps1
-hornetax-go-kr.wuaze.com//xc885/xd569/xbd80/xb3d9/xc0b0/xc138
 hotters24.com
 hounded.internet-money.xyz
 hsbc-sec.com
@@ -1008,6 +995,7 @@ iot.pansy.pw
 iplaybundle.com
 isg-hope.fr
 itau-cassino.com
+itau-personnalite.org
 itau-snowy.vercel.app
 itau.granometrics.io
 itauempresa.com
@@ -1015,8 +1003,6 @@ itliuyun.com
 iwantesluts.win
 jakeve.com
 japan-ja.gwingspassaic.com/landing_1.html
-japan.camwhoreslut.com/landing_2.html
-japan.gwingspassaic.com/landing_1.html
 japanese.biz.id/landing.html
 japangov.japanese.biz.id/landing.html
 jardinmarket.fr
@@ -1136,10 +1122,8 @@ login-facebookaccount.blogspot.com
 login-zoom.com
 login.8800a.cc
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
-login.linkedin.in.knoxcloud.tech
 login.m-microsoft.com
 login.microsoft.flyingnepal.com
-login.pral-com-pk-483.workers.dev/api/login
 logins-sendgrld.com
 lolipop-jp.servisnaya-lavka.ru
 lolololololpopop.com
@@ -1155,6 +1139,7 @@ lubodomdlya.com
 lx66tb0m.wutingfangw10.sbs
 m--whatsapp.com
 m-facebookk.com.vn
+m.apk-binance.cc
 m.by-binance.cn
 m.ccmpay.com
 m.huludao.me:8787
@@ -1163,6 +1148,7 @@ m.ios-binance.cc
 m.ios-binance.cn
 m.jsyaolan.com
 m.oa-binance.cn
+m.oa-binance.com
 m.tbzftw.com
 m.zgzjhgkz.com
 m1xed.onl
@@ -1170,7 +1156,6 @@ m474.cc
 ma-amazon.com
 magnetdrive.com
 mail-dir.com
-mail-fbr-gov-pk.surge.sh
 mail-modp-gov-pk-view.netlify.app/error.html
 mail-verify-center.com
 mail.amazon-publishers.co
@@ -1214,7 +1199,6 @@ mega-whatsapp.hk.cn
 memefx.top
 meraksoul.com/docv/Adobe_Installer.html
 mercadonagpt-pt.fyi
-mercadopago.ccldeleted.com/web/
 merkuramazon.best
 meta-facebook-security.site
 metamask-walent.gitbook.io
@@ -1251,12 +1235,9 @@ mlnprism.store
 mlnprism.top
 mlnprism.xyz
 mmdsgn.com
-mncacompany.com/ftx
 mnn63tu50l8kfz4.icu
 moggydaytrainer.com
 mon.id.lv/login
-monespacesvideos.com/captcha
-monespacevideos.com
 moneta365.sbs
 monjaro-amazon.com
 monrenouvellement-assurances.com/captcha
@@ -1299,7 +1280,6 @@ necessarily-starts-descending-black.trycloudflare.com
 neda-facebook.blogspot.com
 needle.483rm5yr.cyou/zpcFfKue/
 nenadic.net/secure.wm-no.glb.mail/comcast.net
-neodumpsters.sfo3.digitaloceanspaces.com/ScreenConnect.ClientSetup.msi
 nespresso.com/br/pt
 net.zongkun.cc
 net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm
@@ -1324,7 +1304,6 @@ netflixmedia.com
 netflixsupport.help
 netflixvpn.asia
 netflixzap.com
-nevzerbaked.com
 new-netflix-eight.vercel.app
 newimaceformen.com
 nexs.my
@@ -1367,7 +1346,6 @@ nullsetmdwgetgxikfpxxqz63hxqdr6w5hf6ggkzdt2qalsacikmlxqd.onion
 oa-binance.cc
 oa-binance.cn
 oa-binance.com
-oasis.621vow-kaiyun.cyou/xpvlbDwy/
 oauth-accounts-google.arbisoft.pk
 obs.vc1.ltd
 oddtoysstore.com
@@ -1395,7 +1373,6 @@ openai.chatgptuser.cloud
 openanthropic.com
 opencode-vm.tailbe7223.ts.net
 opoad.com
-optonline50.screenconnect.com/Bin/ScreenConnect.ClientSetup.msi
 orientethanol.com/htlm/linkedin.html
 origin.108038.cc
 osmalldocu.top
@@ -1411,7 +1388,6 @@ package.system-update.org
 package.system-update.org/ekgcb65u/app.appinstaller
 pacloudc.cfd/review/1tXaFLZl
 padmaelectricals.com
-padmaelectricals.com/ftx
 page-instagram.vercel.app
 pahjl.uu51a.xyz
 paintop.live
@@ -1443,7 +1419,6 @@ perfetto.dev
 performancemaleaustralia.com/OYkOXPAv/
 pfeeaa.com
 philetodeco.fr
-php-intesasanpaolo-assistenza.wasmer.app
 pixeldrain.com/api/file/bAcGK9bY?download
 platform-kraken.cc
 play-amazon.site
@@ -1470,7 +1445,6 @@ powerful-whatsapp.hk.cn
 pp.hiyog.vip
 pradazone-us.northcentralus.cloudapp.azure.com/files/prdFO25k
 premio-instagram.com
-premium-soldier-eur-paperback.trycloudflare.com
 prettyjson.ink
 private.api-connect.workers.dev
 privatel11ayer.com
@@ -1552,7 +1526,6 @@ sa1atik.cn
 sabineriverbook.com
 sabineriverbook.wesferguson.net
 sabis.net
-saddestcry.lat
 safefile-edocu.innovaagencia.com.co
 sagawa-exp1jj7m.club
 sagawa-exp8whpr.club
@@ -1669,7 +1642,6 @@ sss.didinew6.com
 sss.didinew6.com/api/vm-hit
 sss.didinew6.com/tools/agent.exe
 sss.didinew6.com/tools/sd-seat-v2.exe
-starbucksfans.lol
 starfishtech.social
 starsinternet.top
 static.bscdnweb.com
@@ -1680,7 +1652,6 @@ stealer.xyz
 steamcommunity.ing
 sterlingarchitecturegroup.cc/files/Newfile.iso
 steuerquimica.cl
-stickforgeconnect1245.site:8080
 storage-whatsapp.hk.cn
 stpataoliet.com/P1.html
 strong-whatsapp.hk.cn
@@ -1715,7 +1686,6 @@ syzymt.com
 szh517.com
 t.me/Kodot1
 t4-kraken.com
-takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion
 tangible-drink.surge.sh/configx.txt
 tangxinvlogplus.wiki
 tara-facebook.blogspot.com/?m=1
@@ -1750,8 +1720,6 @@ thrift.ww17.jorgazsb.scotiabank-secure.info
 thrillerstream.com
 tikok.cfd
 tinyurl.com/dcmbaek
-tinyurl.com/pdx68
-tinyurl.com/udm121026
 tinyurl.com/upbab5
 tmpfiles.org/dl/1798443667.f04a934c8723ac17/wQAq8j7H90Yr/personaverifyclient-0.1.44-windows-amd64.zip
 tmpfiles.org/dl/1798443728.ee828917da8541c1/wLAK8O7IIh64/personaverifyclient-0.1.44-windows-arm64.zip
@@ -1782,6 +1750,7 @@ trigger.translatevv.com
 tronecan.io
 tronsanc.org
 truegamefishing.com
+trustwallet.com-wallet.cc
 trustwallet.vaultforlegacy.com
 trx1.lol
 trx9527.eu.cc
@@ -1883,6 +1852,7 @@ wellsfargopayments.com
 westwoodonesports.com
 whats-web-whatsapp.com
 whatsapp-dp-images.in
+whatsapp-message-queue.pages.dev
 whatsapp11-cnj.pages.dev
 whatsappcampaign.online
 whatsappsd.com
@@ -1890,7 +1860,6 @@ whatsappseprint.shop
 whatsappzen.com
 whatsjsme.com
 whcltjkyl.com
-whisperingjessie.com/ftx
 whoowc.com
 wide-whatsapp.hk.cn
 wiki.awscloud.vip
@@ -2072,13 +2041,11 @@ ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token
 ylxlp.com
 ynyihexinyong.com/qkjl/open.co.jp
 yoicinema.shop
-yonataxi.at/ftx
 yongde.zhchz.com
 ypnfeo.cc
 ytaccounts.notifice-google.pro
 ytopenai.eu.org
 yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com/SMBC.apk
-yvkmrdz.cfd/trade/
 ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion
 yyvba849btj77xe.top
 z-facebook.blogspot.com
@@ -2095,9 +2062,7 @@ zjxqav.com
 zk2rhwtyjrpkhwur65q0.info
 zoom.us-us05web-id2721.workers.dev/x.msi
 zoomcalls.live
-zsder56y0okdv98.atwebpages.com/setting.php?aaaaaa=DESKTOP-ET51AJO&bbbbbb=Bruno&cccccc=alpha
 zsjr1022.com
-zsvvverty.site:4782
 zsvvverty.store
 zsvvvverty.work:4782
 zynpc.com
