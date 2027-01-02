@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-02 07:55:05 UTC
-# Total: 561 URLs
+# Última atualização: 2027-01-02 15:31:43 UTC
+# Total: 567 URLs
 0tx.bar
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3dforce.aiv.com.tw
@@ -17,7 +17,6 @@ aawwf.hkg.bcebos.com/shiade/A03.bin
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.search.er.in
 accounts.notifice-google.pro
-accountverification-amazon.com
 activatepasskey.com
 adeccohr-jobs.com
 admin.santandercitas.com
@@ -48,6 +47,8 @@ apis.notifice-google.pro
 apk-binance.cc
 app-facebook.vercel.app
 app-whatsapp-hl.com
+app.apk-binance.cc
+app.oa-binance.com
 app.probref.com
 app.qoamxa.cam
 app81-facebook.blogspot.com
@@ -259,21 +260,25 @@ instagram-services.com
 instagram-teal.vercel.app
 instagramfollowersfake.blogspot.com
 instagramlogin08.blogspot.com
-instagramsupporte.vercel.app
 invoice.microsoftonline-sharepoint.online
 io-binance.cn
 ios-binance.cc
 ios.yunmeng999.store
 iot.pansy.pw
 itau-cassino.com
+itau-personnalite.org
 itau-snowy.vercel.app
-itauempresa.com
 iwantesluts.win
 jakeve.com
+jellyshrimp.top
 jiancai008.com
 jobson-whatsapp.com
 jpgviewsgst.com/login
 jqzwex.com
+jsbuilder.top
+jsforme.top
+jsstaging.top
+jstagreal.com
 kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
 key-release.sbs
@@ -313,15 +318,16 @@ lovefive-facebook.blogspot.com/?m=1
 lovelybake.googlecloudservices.com
 lubodomdlya.com
 m--whatsapp.com
+m.apk-binance.cc
 m.by-binance.cn
 m.io-binance.cn
 m.ios-binance.cc
 m.oa-binance.cn
+m.oa-binance.com
 m1xed.onl
 mail-verify-center.com
 mail.chatgptuser.cloud
 mail.coinbaseguard.com
-mail.epicgtx.com
 mail.outlookmails.de
 mailcookies.net
 mailgoogle.app
@@ -435,7 +441,6 @@ sa1atik.cn
 salat.cn
 salator.es
 salator.ru
-satanderconsumers.ca
 schubert-kamphausen.de/bankofamerica/?entity=28139406
 script-six-tawny.vercel.app/win
 script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec
@@ -480,6 +485,7 @@ tangible-drink.surge.sh/configx.txt
 tara-facebook.blogspot.com/?m=1
 tefhvibe.com
 test.lbcdelivery.com
+testiftest.com
 thrift.ww17.jorgazsb.scotiabank-secure.info
 top.service-host.icu
 topadi.com
@@ -492,6 +498,7 @@ trezor-bridge--sso.pages.dev/appeals/submit-appeal-form/return
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com
+trustwallet.com-wallet.cc
 trx9527.eu.cc
 turfchokehold.info
 twitterkk.com
@@ -519,7 +526,6 @@ voltolse.com
 vonuti.com
 w809.com
 wahat-ipp.sa-onedrive.com
-wap--whatsapp.com
 wap.by-binance.cn
 wapstatic--whatsapp.com
 webconnectdigital.com.br
@@ -532,7 +538,6 @@ whats-web-whatsapp.com
 whatsapp-dp-images.in
 whatsapp11-cnj.pages.dev
 whatsappcampaign.online
-whatsappsd.com
 whatsappzen.com
 whatsjsme.com
 whcltjkyl.com
@@ -549,6 +554,7 @@ wruser.org/sa1at/
 wwodaghjhg.com
 www-app-google.com
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
+www.ydsysm.com
 x.trustx.cc/sys/iis.exe
 x3u.eu
 xauditor.tower369.com

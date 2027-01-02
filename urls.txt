@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-02 07:55:05 UTC
-# Total: 768 URLs
+# Última atualização: 2027-01-02 15:31:43 UTC
+# Total: 773 URLs
 064951-coinbase.com
 0tx.bar
 32173-coinbase.com
@@ -21,7 +21,6 @@ accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
 accounts.notifice-google.pro
-accountverification-amazon.com
 activatepasskey.com
 add-tx2-kraken.com
 adeccohr-jobs.com
@@ -55,7 +54,6 @@ allegrolokalne.order38131.shop
 allegrolokalnie.80a58208d44f1782407e2a4521629661.xyz
 allegrolokalnie.order3194.shop
 allegrolokalnie.order38131.shop
-allegrolokalnie.pi-ogioszenie152063.top/oferta/vr-meta-quest-3-512gb-ozqksu2xlcbpwdzahiovirqzt8wq1k421duszsctmx03wrvffosgxki5eyicamju-fwz-vyr
 allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs
 amazon-a.com
 amazon-game-online.life
@@ -77,6 +75,8 @@ apis.notifice-google.pro
 apk-binance.cc
 app-facebook.vercel.app
 app-whatsapp-hl.com
+app.apk-binance.cc
+app.oa-binance.com
 app.probref.com
 app.qoamxa.cam
 app81-facebook.blogspot.com
@@ -276,7 +276,6 @@ gerencia.bradesco-netempresa.digital
 gestorweb.cl
 gfojh7pxbv33e3egmjzq.info
 ggzh-google.com.cn
-gls-protect.pro
 goaexplocation.com
 google-accountrecovery.bidimensionalstudios.com
 google-apk.com
@@ -300,6 +299,7 @@ googlemeets.live
 googleplaiby.com
 googleplaydown.com
 googleplsky.com
+googlettp.shop
 googleyahooaol.com
 gordanmedusa.top
 gskill.cfd
@@ -335,7 +335,6 @@ i.zhzy999.net/sys/iis.exe
 icloud-a-in.com
 icloud-finm.com
 icloud.map-findmy-signin.live
-icloudfindmy.click
 idfind-icloud.com
 iescamp.com.br
 ig-gaming.mom
@@ -351,7 +350,6 @@ instagram-teal.vercel.app
 instagramaccount.info
 instagramfollowersfake.blogspot.com
 instagramlogin08.blogspot.com
-instagramsupporte.vercel.app
 intesa365erix.net
 intesa365erixai.com
 invoice.microsoftonline-sharepoint.online
@@ -361,15 +359,20 @@ ios-binance.cc
 ios.yunmeng999.store
 iot.pansy.pw
 itau-cassino.com
+itau-personnalite.org
 itau-snowy.vercel.app
 itau.granometrics.io
-itauempresa.com
 iwantesluts.win
 jakeve.com
+jellyshrimp.top
 jiancai008.com
 jobson-whatsapp.com
 jpgviewsgst.com/login
 jqzwex.com
+jsbuilder.top
+jsforme.top
+jsstaging.top
+jstagreal.com
 jszjissd.ph-whatsapp.com
 kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
@@ -417,10 +420,12 @@ lovelybake.googlecloudservices.com
 lubodomdlya.com
 m--whatsapp.com
 m-facebookk.com.vn
+m.apk-binance.cc
 m.by-binance.cn
 m.io-binance.cn
 m.ios-binance.cc
 m.oa-binance.cn
+m.oa-binance.com
 m1xed.onl
 ma-amazon.com
 mail-verify-center.com
@@ -431,7 +436,6 @@ mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 mail.chatgptuser.cloud
 mail.coinbaseguard.com
 mail.com-onedrive-folder.com
-mail.epicgtx.com
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.outlookmails.de
 mail.swift-hsbc.com
@@ -498,7 +502,6 @@ netflix-dashboard-login.8-219-97-148.cpanel.site
 netflix-dev.vercel.app/login?next=%2Fbrowse
 netflix-secure.online
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
-netflix-updateinfo.com
 netflix-updatepayment.com
 netflix-web-site-three.vercel.app
 netflix.surf
@@ -660,6 +663,7 @@ tb-facebook.blogspot.com
 teams-google.com
 tefhvibe.com
 test.lbcdelivery.com
+testiftest.com
 thrift.ww17.jorgazsb.scotiabank-secure.info
 top.service-host.icu
 topadi.com
@@ -673,6 +677,7 @@ trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev/robots.txt/
 tronecan.io
 truegamefishing.com
+trustwallet.com-wallet.cc
 trustwallet.vaultforlegacy.com
 trx9527.eu.cc
 tunishopia.tn
@@ -722,7 +727,6 @@ whats-web-whatsapp.com
 whatsapp-dp-images.in
 whatsapp11-cnj.pages.dev
 whatsappcampaign.online
-whatsappsd.com
 whatsappseprint.shop
 whatsappzen.com
 whatsjsme.com
@@ -750,6 +754,7 @@ www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
+www.ydsysm.com
 x.trustx.cc/sys/iis.exe
 x3u.eu
 xauditor.tower369.com

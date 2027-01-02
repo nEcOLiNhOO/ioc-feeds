@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-02 07:55:05 UTC
-# Total: 2062 URLs
+# Última atualização: 2027-01-02 15:31:43 UTC
+# Total: 2053 URLs
 0602131.mactv10.xyz
 064951-coinbase.com
 08227786.kitamuravalves.com
@@ -19,7 +19,6 @@
 10wu75x8.wangzhizxk6.sbs
 12-25.zip
 136imail.com
-1egrbt.com
 1wmdkd.life/uk/?gaid=&bnm_cid=dcl2f0r7mlec73dupra0&afp1=dcl2f0r7mlec73dupra0&skak=01a29caa-5e83-7af4-8d7a-600231d4edea&sub_id_10=01
 2026-12-20.zip
 2026-12-22.zip
@@ -99,7 +98,6 @@ accounts.google.com.asso-entrautres.fr
 accounts.google.com.search.er.in
 accounts.notifice-google.pro
 accounts.usnbweb.blue
-accountverification-amazon.com
 activatepasskey.com
 actuarylife.com
 add-tx2-kraken.com
@@ -145,6 +143,9 @@ ai.xktool.top
 ai021.openanthropic.com
 ai2.0neclaw.com
 aiwuuw.com
+aj.scriptcachehub.com/next-chain/config.js
+aj.scriptcachehub.com/next-chain/frame.html
+aj.scriptcachehub.com/next-chain/rce_loader.js
 alchemysounds.com/%E8%AB%8B%E6%B1%82%E6%9B%B8.zip
 alibabamobaile.ir
 allegro-lokalnie.611912.cc
@@ -167,10 +168,11 @@ allegrolokalnie.80a58208d44f1782407e2a4521629661.xyz
 allegrolokalnie.8785342.lat
 allegrolokalnie.order3194.shop
 allegrolokalnie.order38131.shop
-allegrolokalnie.pi-ogioszenie152063.top/oferta/vr-meta-quest-3-512gb-ozqksu2xlcbpwdzahiovirqzt8wq1k421duszsctmx03wrvffosgxki5eyicamju-fwz-vyr
 allegrolokalnie.pl-oferta914896.cfd/oferta/montazownica-do-opon-hofmann-automatyczna/93920
+allegrolokalnie.pl-oferta9575424.sbs/gainward-rtx-5060-ti-python-iii/l6l6wl5y1tiz
 allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs
 allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
+allegrolokalnie.rok-73294-2027.sbs
 alt1.gmr-smtp-in.l.g0ogle.com
 altadevelopment.de:8041
 alukit.fr
@@ -289,6 +291,7 @@ at.5gshangwang.cn
 atlantianpress.com/?gad_source=1&gad_campaignid=23182792784&gbraid=0AAAABB2801gsBApqSaLr8nxJ2XMVaL7YN&gclid=EAIaIQ
 att-mail-108282.square.site
 attainhealtha.com
+attendance.region11.nia.gov.ph
 atx.ailoot.ai.id
 aurumgolds.biz
 aurumgolds.cc
@@ -350,7 +353,6 @@ bitcurrent.site
 bito.li
 bitter-snowflake-5d40.ptcl-gov-pk.workers.dev
 bizmonit.com
-bki-soft.com
 bl4ckyhills.com
 blackon.rest
 blackxppq2jvqyg4slyg3sbszv7ib2avaaycvhff5qipgdoepqi57xyd.onion
@@ -376,8 +378,8 @@ braze-okta.com
 bridgertonvalley.com
 brunchwithviv.com
 bteyvwhukqa.a.pinggy.link/msi
+budgetoffice.gov.ng
 buggergame.onl
-buhdoc.com
 burntout.top/login
 buscarmi-icloud.app
 by-binance.cn
@@ -435,7 +437,6 @@ cedarbrook.space
 cemp-international.it
 centrallms.com
 ceshiadmin.dogb.shop
-cfghvbjknmk.com
 cfucking.lol
 cgpnocome6afiz7a47mj3zc32t4i4th6lhwqai5iikz52bbftupdryyd.onion
 cgworld.jp
@@ -508,7 +509,6 @@ culpablecommuting.info
 customernew.pivotino.com
 customersupport-bankofamerica.com
 cyberleakgta6.net
-czcaaacca.ccwu.cc/dbe2baf2
 czyhmn.com
 d0wnloadpdf.lat/files
 d2ce2gk9c44c73fcuo6g.onrender.com
@@ -533,7 +533,6 @@ deep-seek-welcome.kozow.com:8001/login
 defacd.eu.cc
 defenderupdatefixer.org
 defenderupdatefixer.org/c2
-delivery-js-static.com
 demizzy.com
 demo.opengist.io/cloudflare/v2/raw/HEAD/install.ps1
 demo.opengist.io/onepiece/v7/raw/HEAD/install.ps1
@@ -633,7 +632,6 @@ ethbeat.org/privacy/bn254-flows
 eu-facebook.blogspot.com
 ex0tqccmfg2qwv8.icu
 exciting-phrase-insertion-increasing.trycloudflare.com
-extraneetloglnsys.com
 f.devtool.uk/d/GnmbZWhFUJBsVmoufPmDwJZG/personaverifyclient-0.1.44-windows-arm64.zip
 f.devtool.uk/d/QlxYDudj8ROP1xmAhofZoXgI/personaverifyclient-0.1.44-windows-amd64.zip
 f150e212-d25a-4582-beac-fcd8e34a9297.d33qo33a.shumu-24k.buzz
@@ -737,7 +735,6 @@ files.catbox.moe/2s3wna.bin
 files.catbox.moe/5nnco0.zip
 files.catbox.moe/vtinsw.bin
 files.gobusiness.sbs:5173/api/file-share/d997473e-d226-4fe0-8829-c9ea5523d55c/download
-filetoshare.xyz
 finals-nelson-eval-rounds.trycloudflare.com
 findiphone-icloud.com
 findmysystem-icloud.site
@@ -771,7 +768,6 @@ g281.cc
 gambale.com.br
 gamefortresi.com
 gamsterb.ink
-ganeny.site
 gartex.kavilxsec.online/login
 gateway.m2003.xyz
 gc2djqf4hpk3qe3f6qt3uhzdz4lkiec3537c42kz6unheglhfwcr4oad.onion
@@ -784,7 +780,6 @@ gfojh7pxbv33e3egmjzq.info
 gglads.top
 ggzh-google.com.cn
 github.com/Addmminnn/New/releases/download/v2.0.0/ScreenConnect.ClientSetup.msi
-github.com/Phantom-C2
 github.com/armasterscorp/window/releases/download/V.01/BluetraitAgent4665.msi
 github.com/enidbetsy200058-hash/hyper/releases/download/v1.0.0/HYPERSBI2.exe
 github.com/laszczblanka/dcm/raw/main/Document.zip
@@ -792,7 +787,6 @@ github.com/laszczblanka/ud/raw/main/update.bat
 github.com/m1-ud1210/1/raw/main/udm.bat
 github.com/pd26-hub/dm/raw/main/PD.zip
 github.com/search?q=%22Open+PowerShell+%28Win%2BX%22+%22paste+this%22&type=issues
-gls-protect.pro
 glyphsrc.net
 gna.91wenwen.net
 goaexplocation.com
@@ -947,7 +941,7 @@ icfande.com
 icloud-a-in.com
 icloud-finm.com
 icloud.map-findmy-signin.live
-icloudfindmy.click
+icloud.soporte-gps.com/aU3VJ0FMPL6
 idfind-icloud.com
 iescamp.com.br
 ig-gaming.mom
@@ -971,12 +965,12 @@ infrwin.ink/v2
 ingresa.firmdigital.site
 instagram-frontpage.vercel.app
 instagram-login-pi-seven.vercel.app
+instagram-paginas.github.io/instagram/
 instagram-services.com
 instagram-teal.vercel.app
 instagramaccount.info
 instagramfollowersfake.blogspot.com
 instagramlogin08.blogspot.com
-instagramsupporte.vercel.app
 installflie.com/e/mmKJqKLzqrXkTVXPb6tKevXq.msi
 instant-metrics-787x.tech6156.workers.dev
 intentba.com
@@ -998,7 +992,6 @@ itau-cassino.com
 itau-personnalite.org
 itau-snowy.vercel.app
 itau.granometrics.io
-itauempresa.com
 itliuyun.com
 iwantesluts.win
 jakeve.com
@@ -1018,7 +1011,6 @@ jobson-whatsapp.com
 johndeere-okta.com
 jpgviewsgst.com/login
 jqzwex.com
-js-staticdelivery.com
 js.apiforxwork.com
 jsbuilder.top
 jsforme.top
@@ -1075,6 +1067,7 @@ kucoinspro.com
 kunden-revolut.online
 kunkingpay.cc
 kyokai.ccwu.cc/P1.html
+kyokaikenpo.ccwu.cc/P1.html
 l2gqvzowsmqrs9oq.online
 lab.aetherkey.pro
 lacasarossa.net:8041
@@ -1100,10 +1093,10 @@ lib.so
 libgyjka.top
 lichamhomnay.edu.vn
 licrafta.com
-lifestylevaluepoint.info
 lin.europe.9.a.pinggy.click
 linazeusrurbo.pro
 line-oa.duckdns.org/login
+linkk.ing/JyXeK
 linmabanshufang.com
 liquityv2.app
 lite-relay.polished-lab.workers.dev
@@ -1115,7 +1108,6 @@ liveghotbfg.top
 lk7fq.dzjiuxu.com
 lloomify.com
 lmomimro.barclaysea.com
-loanfairfield.com
 log.zzfxzjx.com
 login-dev.instagram-services.com
 login-facebookaccount.blogspot.com
@@ -1165,7 +1157,6 @@ mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 mail.chatgptuser.cloud
 mail.coinbaseguard.com
 mail.com-onedrive-folder.com
-mail.epicgtx.com
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.outlookmails.de
 mail.sabineriverbook.com
@@ -1187,7 +1178,6 @@ marklevinshow.com
 martinsdelivery.com.br
 mb-facebook.blogspot.com
 mdd9.cc
-medvyplaty.com
 medzapisi.click
 meet-google.vip
 meet-google.xyz
@@ -1210,6 +1200,7 @@ mfa-access-vm1lfrev.marktpleinen.com/YSZSGf4x6W/Xh8V09qiIvRxuURXJF4fMZ4IZ5xlyg
 mfgcschedule.com
 mgajajw7zqj-14f.11dortooll22-a30.workers.dev
 mi-santander.com
+micb.md
 microsoft-online.gr
 microsoft-pakistan.ptcl-gov-pk.workers.dev
 microsoft.a.pinggy.link
@@ -1246,7 +1237,6 @@ morkovka.cn
 motorola.com.br
 mouvementfrancelibre.fr
 mrhntjspdz-yj11rldnocyq7xt7z51s7ypp3h.vpghq.cn:3401
-mrmoney-docs.com
 mrsparky-nassau.com
 mta-sts.google-alerter.com
 multirbx.at
@@ -1288,9 +1278,9 @@ netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dashboard-login.8-219-97-148.cpanel.site
 netflix-dev.vercel.app/login?next=%2Fbrowse
+netflix-log-in-page.vercel.app
 netflix-secure.online
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
-netflix-updateinfo.com
 netflix-updatepayment.com
 netflix-web-site-three.vercel.app
 netflix.surf
@@ -1360,7 +1350,6 @@ okta-migrate.com
 okta-migration.com
 oktshippinq.online/xNNTyUhI/MSI_MPG_with_markers.jpg
 ol475.com
-olandokiw.com
 omnirbx.cc
 onceuponatime1381.com
 onedrive-microsoft.1lets3.com/?rid=SVSWeZn
@@ -1465,6 +1454,9 @@ pyn.cnbmhousing.com
 pyn.zs-catch.com
 qconcursos.com
 qczpay.com
+qd.scriptcachehub.com/channel/Z.M.LI/weifile/index.js
+qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html
+qd.typescripthub.com/channel/G.W.IR/weifile/weifile.html
 qi.jisuyun.ca
 qjvuxi.com
 qnvid.icu
@@ -1538,7 +1530,6 @@ sagawa-expf2uo5.club
 sagawa-expom4z5.club
 sagawa-expxkbcj.club
 sagawa-expyzngz.club
-salarisanatate.com
 salat.cn
 salator.es
 salator.ru
@@ -1613,10 +1604,10 @@ site.com-microsoftonline-ondrive.ca
 site.com-onedrive-folder.com
 site.freezee.site/login
 site.jiancai008.com
+sites.google.com/view/adria-custodia-753
 skjgquhjla.cn
 skytiles.net
 slabmarketx.com
-slankom.com
 smallboothnb.hpowdercoating.com
 smallyu.us.ci
 software-expert.cv
@@ -1644,6 +1635,7 @@ sss.didinew6.com/tools/agent.exe
 sss.didinew6.com/tools/sd-seat-v2.exe
 starfishtech.social
 starsinternet.top
+startio-trexxors.systeme.io/start
 static.bscdnweb.com
 static.notifice-google.pro
 staticpkg-cdn.net
@@ -1750,6 +1742,7 @@ trigger.translatevv.com
 tronecan.io
 tronsanc.org
 truegamefishing.com
+trustwallet.com-s.cc
 trustwallet.com-wallet.cc
 trustwallet.vaultforlegacy.com
 trx1.lol
@@ -1834,7 +1827,6 @@ wblezhi.com
 wbt.com.au
 wbtools.com.au
 wdxiaoquan.com
-weaveportlabs.com
 web.y65v.com
 web3.outlook1.cc
 web5.outlook1.cc
@@ -1855,7 +1847,6 @@ whatsapp-dp-images.in
 whatsapp-message-queue.pages.dev
 whatsapp11-cnj.pages.dev
 whatsappcampaign.online
-whatsappsd.com
 whatsappseprint.shop
 whatsappzen.com
 whatsjsme.com
@@ -1864,7 +1855,6 @@ whoowc.com
 wide-whatsapp.hk.cn
 wiki.awscloud.vip
 winoo.lol
-winterproof.center
 winword-file.com
 wirasec.devopsec.online
 wise-transfer.com
@@ -2031,6 +2021,7 @@ xxcnb009.alibabacn.cn
 xznxadieow.com
 y1eimmmhi20j2lksq9cjj9.live
 yahoo888.xyz
+yahooinbox-bolu.onrender.com
 yamada.51aaa.net/login
 yandex.pay.www.youla.paypal-caseid89.paypalmoneyfree.com
 yandex.pochtabank.www.sbermarket.www.sbermarket.ozon.paypal-caseid89.paypalmoneyfree.com
