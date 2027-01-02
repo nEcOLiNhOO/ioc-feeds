@@ -2,28 +2,20 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa, ou veredicto ≥ alto sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-01 20:07:15 UTC
-# Total: 785 URLs
+# Última atualização: 2027-01-02 01:20:03 UTC
+# Total: 766 URLs
 064951-coinbase.com
 0tx.bar
-13d.pw
-1f46k.sbs
-2x1.xyz
 32173-coinbase.com
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3dforce.aiv.com.tw
-3gi8r.sbs
-3z4.xyz
-4ad.pw
 799g.net.br
 838328-coinbase.com
 888317.xyz
 89fj.com
 8h7k482tcsooqc8o9hvoy2ye.icu
 8skw.com
-95921-kraken.com
 a.52dsgame.xyz
-a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.asso-entrautres.fr
@@ -48,14 +40,19 @@ ai.stagging-server786.com/verqwnc/hqsgct1/esnfqgw/css./wellsfargo/
 ai021.openanthropic.com
 aiwuuw.com
 alibabamobaile.ir
+allegro-lokalnie.80a58208d44f1782407e2a4521629661.xyz
+allegro.80a58208d44f1782407e2a4521629661.xyz
 allegro.pl-6435523432.shop
 allegro.pl-offerta-59215-47011-23317-30858.sbs/playstation-pro-2tb-dysk-gta-vi/gjnt50k9mrz7
 allegro.support24h.app
 allegro.works
+allegrolokainie.80a58208d44f1782407e2a4521629661.xyz
 allegrolokainie.order3194.shop
 allegrolokainie.order38131.shop
 allegrolokalne.1056804.com
+allegrolokalne.80a58208d44f1782407e2a4521629661.xyz
 allegrolokalne.order38131.shop
+allegrolokalnie.80a58208d44f1782407e2a4521629661.xyz
 allegrolokalnie.order3194.shop
 allegrolokalnie.order38131.shop
 allegrolokalnie.pi-ogioszenie152063.top/oferta/vr-meta-quest-3-512gb-ozqksu2xlcbpwdzahiovirqzt8wq1k421duszsctmx03wrvffosgxki5eyicamju-fwz-vyr
@@ -86,8 +83,8 @@ app81-facebook.blogspot.com
 apple-icloudfind.info
 apple-supporter.com
 appleid-icloudmac.com
-appleid.icloudhelp.com
 applewallet.ddnss.de
+aprod.paypalmoneyfree.com
 aqua04.tattoo
 aramazon.yachts
 artex.anj.ccwu.cc
@@ -95,7 +92,6 @@ artex.baldrailers.com
 artex.yuy.us.ci
 artexchecker.asia
 artexko.com
-ask.shurimaster.com
 att-mail-108282.square.site
 authaccess-control.com
 auto.chatgptown.cn
@@ -163,7 +159,6 @@ connect-trezorr-io-start-us.pages.dev/robots.txt/
 content.notifice-google.pro
 correosncr.cc
 crsimport3-455312475075.southamerica-east1.run.app
-ctl.it-bd.com
 culpablecommuting.info
 customernew.pivotino.com
 customersupport-bankofamerica.com
@@ -204,7 +199,6 @@ erp.bradescoempresa.pro
 estudioballester.com
 eu-facebook.blogspot.com
 facebook--br.blogspot.com/?m=1
-facebook-2-0-dun.vercel.app
 facebook-5645464.blogspot.com/?m=1
 facebook-account-login-page.blogspot.com
 facebook-alpha.blogspot.com
@@ -262,7 +256,6 @@ fforket.shop
 fightwa.biz
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/vtinsw.bin
-files.catbox.moe/zzfqc1.msi
 findiphone-icloud.com
 findmysystem-icloud.site
 fl4vour.onl
@@ -278,7 +271,6 @@ ftp.jiancai008.com
 ftp.vietnam852.com
 fvbonk.buzz
 g1ha.lol
-g5k.xyz
 gamsterb.ink
 gerencia.bradesco-netempresa.digital
 gestorweb.cl
@@ -327,7 +319,6 @@ hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
 home.homezh-binance.com.cn/zh-cn/web/download
-hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
 hotters24.com
@@ -353,7 +344,6 @@ igszb.icu
 images--google.com
 img.yahool.com.cn
 info-facebook.blogspot.com
-instagram-account-verify.vercel.app
 instagram-frontpage.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
@@ -381,7 +371,6 @@ jobson-whatsapp.com
 jpgviewsgst.com/login
 jqzwex.com
 jszjissd.ph-whatsapp.com
-justsendtext.xyz
 kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
 key-release.sbs
@@ -396,13 +385,11 @@ kucoindeep.com
 kucoinprologin.gitbook.io/us
 kucoinspro.com
 kunden-revolut.online
-l9t.xyz
 lalaks.com
 land.k8n8.shop
 larasel5.com
 larases.com
 laswoo.com
-lat.sodstreams.com
 latestversion.online
 legioncommandergoal.live
 leia-santander.vercel.app
@@ -415,6 +402,7 @@ lloomify.com
 lmomimro.barclaysea.com
 login-dev.instagram-services.com
 login-facebookaccount.blogspot.com
+login-zoom.com
 login.agentforce.cc/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S337416861:1794848044596426
 login.m-microsoft.com
 login.microsoft.flyingnepal.com
@@ -446,6 +434,7 @@ mail.epicgtx.com
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.outlookmails.de
 mail.swift-hsbc.com
+mailcookies.net
 mailgoogle.app
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 manlivep.org
@@ -459,6 +448,7 @@ meet-googlee46347975696.pages.dev
 meet-googlee7823629056.pages.dev
 meet.atlanticcouncil.co
 meet.googlereuniao.com.br
+mega-whatsapp.hk.cn
 meraksoul.com/docv/Adobe_Installer.html
 mercadonagpt-pt.fyi
 merkuramazon.best
@@ -481,7 +471,6 @@ mmdsgn.com
 moggydaytrainer.com
 monjaro-amazon.com
 morkovka.cn
-msi.swadeshcomputer.com
 mta-sts.google-alerter.com
 multirbx.at
 multiroblox.cc
@@ -508,7 +497,6 @@ netflix-dashboard-login.8-219-97-148.cpanel.site
 netflix-dev.vercel.app/login?next=%2Fbrowse
 netflix-secure.online
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
-netflix-support-customer.com
 netflix-updateinfo.com
 netflix-updatepayment.com
 netflix-web-site-three.vercel.app
@@ -538,7 +526,6 @@ office365licensingsupport.com
 ojnfndv.com
 omnirbx.cc
 onedrive-microsoft.1lets3.com/?rid=SVSWeZn
-ooe.myserver.com.bd
 openanthropic.com
 opoad.com
 orientethanol.com/htlm/linkedin.html
@@ -561,7 +548,6 @@ paypal.com.cgi-bin.cmd.login-submit.dispatch.5885d80a13c0db1f8e263663d3faee8db2b
 paypalbusterguanwangrukou.com.cn
 pcupdate.click
 pdcore01.com
-pir.rapidphonebuyer.co.uk
 platform-kraken.cc
 play-amazon.site
 play-google.sk
@@ -572,12 +558,10 @@ polabghyu56.shop
 politicsurvey.com
 portalpasskey.com
 powerful-whatsapp.hk.cn
-pre.hifive.net.au
 premio-instagram.com
 privatel11ayer.com
 pro-rms.com
 proxy-gateway.pages.dev/https://accounts.google.com/signup
-psy.flise-mesteren.dk
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/ScreenConnect.ClientSetup.msi
 puhomu.com
@@ -615,7 +599,6 @@ script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjP
 searchtag.top
 secure-account-paypal.update.informations.shugarts-lawn-garden.com
 secure-account-paypalsecinfo.update.information.shugarts-lawn-garden.com
-secure-bot.club
 secure-my-account-paypalsecupdateinformation.shugarts-lawn-garden.com
 securedsupport-coinbase.com
 securefileproof.date
@@ -632,6 +615,7 @@ seurivxl.com
 seurivxl.vip
 sfiegy.surf
 shaftgaft.click
+signin.icloudhelp.com
 signsafe.xyz
 silverbullet.icu
 site.com-microsoftonline-ondrive.ca
@@ -649,7 +633,6 @@ sqhd1kytsqd32h735vu02.site
 sqwas.shapelie.com
 ss-web.whatsappapk.org
 ssl.notifice-google.pro
-start-faq-trezr.pages.dev/robots.txt
 static.notifice-google.pro
 steamcommunity.ing
 steuerquimica.cl
@@ -669,13 +652,13 @@ support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
 t4-kraken.com
-taiyan8866jituan.com
 tangible-drink.surge.sh/configx.txt
 tara-facebook.blogspot.com/?m=1
 tb-facebook.blogspot.com
 teams-google.com
 tefhvibe.com
 test.lbcdelivery.com
+thrift.ww17.jorgazsb.scotiabank-secure.info
 top.service-host.icu
 topadi.com
 travel-js-ns.beer
@@ -694,6 +677,7 @@ tunishopia.tn
 turfchokehold.info
 twitterkk.com
 ukrineis.great-site.net
+university.ww17.jorgazsb.scotiabank-secure.info
 update-your-paypal.com.gruposuplidores.com
 updateversion.online
 updateversion.site
@@ -703,10 +687,7 @@ usdt.hotmail666.com
 userway-static.s3.amazonaws.com
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
-v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
-v3.p9a.xyz
-v5.p9a.xyz
 var1ky.onl
 velmontriq.net
 ventuxe.biz

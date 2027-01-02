@@ -2,24 +2,17 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: Phishunt com confirmação externa (Google Safe Browsing/PhishTank/urlscan/TweetFeed) e veredicto ≥ médio sem OpenPhish, ou TweetFeed corroborado; persistência 2 execuções; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-01 20:07:15 UTC
-# Total: 581 URLs
+# Última atualização: 2027-01-02 01:20:03 UTC
+# Total: 559 URLs
 0tx.bar
-13d.pw
-1f46k.sbs
-2x1.xyz
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3dforce.aiv.com.tw
-3gi8r.sbs
-3z4.xyz
-4ad.pw
 799g.net.br
 888317.xyz
 89fj.com
 8h7k482tcsooqc8o9hvoy2ye.icu
 8skw.com
 a.52dsgame.xyz
-a2d.pw
 aawwf.hkg.bcebos.com/shiade/A03.bin
 accounts.binanceuz.co/ru/login/password
 accounts.google.com.search.er.in
@@ -62,13 +55,13 @@ apple-icloudfind.info
 apple-supporter.com
 appleid-icloudmac.com
 applewallet.ddnss.de
+aprod.paypalmoneyfree.com
 aqua04.tattoo
 artex.anj.ccwu.cc
 artex.baldrailers.com
 artex.yuy.us.ci
 artexchecker.asia
 artexko.com
-ask.shurimaster.com
 att-mail-108282.square.site
 authaccess-control.com
 ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo
@@ -116,7 +109,6 @@ confluence.coinbaseweb3wallet.com
 connect-trezorr-io-start-us.pages.dev/robots.txt/
 content.notifice-google.pro
 correosncr.cc
-ctl.it-bd.com
 culpablecommuting.info
 customernew.pivotino.com
 cyberleakgta6.net
@@ -203,7 +195,6 @@ fforket.shop
 fightwa.biz
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 files.catbox.moe/vtinsw.bin
-files.catbox.moe/zzfqc1.msi
 fl4vour.onl
 flippingscriptelaine.xyz
 florabrocuisine.com
@@ -216,7 +207,6 @@ ftp.jiancai008.com
 ftp.vietnam852.com
 fvbonk.buzz
 g1ha.lol
-g5k.xyz
 gamsterb.ink
 gerencia.bradesco-netempresa.digital
 gfojh7pxbv33e3egmjzq.info
@@ -248,7 +238,6 @@ hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev/robots.txt/
 home.homezh-binance.com.cn/zh-cn/web/download
-hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
 hsbc-sec.com
@@ -267,7 +256,6 @@ igorrehbein.com.br
 igszb.icu
 images--google.com
 info-facebook.blogspot.com
-instagram-account-verify.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
 instagram-teal.vercel.app
@@ -288,7 +276,6 @@ jiancai008.com
 jobson-whatsapp.com
 jpgviewsgst.com/login
 jqzwex.com
-justsendtext.xyz
 kcucoin-login.gitbook.io/kucoin
 kefu.n3ws.net
 key-release.sbs
@@ -300,13 +287,11 @@ kraken.plat-forme.com/api/auth/google/callback
 ksaco.com.br
 kucoinprologin.gitbook.io/us
 kucoinspro.com
-l9t.xyz
 lalaks.com
 land.k8n8.shop
 larasel5.com
 larases.com
 laswoo.com
-lat.sodstreams.com
 latestversion.online
 legioncommandergoal.live
 leia-santander.vercel.app
@@ -338,6 +323,7 @@ mail-verify-center.com
 mail.coinbaseguard.com
 mail.epicgtx.com
 mail.outlookmails.de
+mailcookies.net
 mailgoogle.app
 manlivep.org
 marenozeus.pro
@@ -352,6 +338,7 @@ metamask-walent.gitbook.io
 metamaskemailverification.com
 metamasksdiohrome.gitbook.io/es
 mfgcschedule.com
+microsoft-online.gr
 microsoft.updata.net.cn
 microsoftjk.eu.org
 microsoftsafety.com
@@ -360,7 +347,6 @@ mmdsgn.com
 moggydaytrainer.com
 monjaro-amazon.com
 morkovka.cn
-msi.swadeshcomputer.com
 mta-sts.google-alerter.com
 multirbx.at
 multiroblox.cc
@@ -382,7 +368,6 @@ netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-dev.vercel.app/login?next=%2Fbrowse
 netflix-secure.online
-netflix-support-customer.com
 netflix-updatepayment.com
 netflix-web-site-three.vercel.app
 netflix.surf
@@ -405,7 +390,6 @@ oddtoysstore.com
 ojnfndv.com
 omnirbx.cc
 onedrive-microsoft.1lets3.com/?rid=SVSWeZn
-ooe.myserver.com.bd
 opoad.com
 outlookmails.de
 overlord.gobusiness.sbs
@@ -418,17 +402,14 @@ paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3fa
 paypalbusterguanwangrukou.com.cn
 pcupdate.click
 pdcore01.com
-pir.rapidphonebuyer.co.uk
 play-amazon.site
 play-google.sk
 play.notifice-google.pro
 polabghyu56.shop
 politicsurvey.com
 portalpasskey.com
-pre.hifive.net.au
 privatel11ayer.com
 pro-rms.com
-psy.flise-mesteren.dk
 pub-b81e92de7da34b9481a54a85d25b70d2.r2.dev/ojim/ScreenConnect.ClientSetup.msi
 puhomu.com
 qi.jisuyun.ca
@@ -459,7 +440,6 @@ script.google.com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjP
 searchtag.top
 secure-account-paypal.update.informations.shugarts-lawn-garden.com
 secure-account-paypalsecinfo.update.information.shugarts-lawn-garden.com
-secure-bot.club
 secure-my-account-paypalsecupdateinformation.shugarts-lawn-garden.com
 securefileproof.date
 securesoftkeys.com
@@ -483,7 +463,6 @@ spotifypremium.sh
 sqhd1kytsqd32h735vu02.site
 sqwas.shapelie.com
 ssl.notifice-google.pro
-start-faq-trezr.pages.dev/robots.txt
 static.notifice-google.pro
 steamcommunity.ing
 steuerquimica.cl
@@ -495,11 +474,11 @@ support.google.com.search.er.in
 support.microsoftonline-sharepoint.online
 support.mobassistance.com
 t4-kraken.com
-taiyan8866jituan.com
 tangible-drink.surge.sh/configx.txt
 tara-facebook.blogspot.com/?m=1
 tefhvibe.com
 test.lbcdelivery.com
+thrift.ww17.jorgazsb.scotiabank-secure.info
 top.service-host.icu
 topadi.com
 travel-js-ns.beer
@@ -515,6 +494,7 @@ trx9527.eu.cc
 turfchokehold.info
 twitterkk.com
 ukrineis.great-site.net
+university.ww17.jorgazsb.scotiabank-secure.info
 updateversion.online
 updateversion.site
 updpkg.net
@@ -522,10 +502,7 @@ us-trezr-start.pages.dev/robots.txt/
 userway-static.s3.amazonaws.com
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
-v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
-v3.p9a.xyz
-v5.p9a.xyz
 var1ky.onl
 velmontriq.net
 ventuxe.biz
@@ -568,6 +545,7 @@ wrat.in
 wruser.org
 wruser.org/sa1at/
 wwodaghjhg.com
+www-app-google.com
 www.gglchrome.com.cn/ChromeSetup-bz64.32.zip
 x.trustx.cc/sys/iis.exe
 x3u.eu

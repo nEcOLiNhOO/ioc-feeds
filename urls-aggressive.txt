@@ -2,8 +2,8 @@
 # Fontes: phishunt (CC0), tweetfeed (CC0), tweetfeed-corroborated (CC0)
 # Formato: um URL por linha, sem esquema (sem http:// nem https://): host[:porta][/caminho][?query]
 # Validação: todo o Phishunt exceto 'noise' e só-OpenPhish, mais todo o TweetFeed dos últimos 14 dias; sem persistência; URLs em sites populares/partilhados só como URL exato
-# Última atualização: 2027-01-01 20:07:15 UTC
-# Total: 2112 URLs
+# Última atualização: 2027-01-02 01:20:03 UTC
+# Total: 2097 URLs
 0602131.mactv10.xyz
 064951-coinbase.com
 08227786.kitamuravalves.com
@@ -19,9 +19,7 @@
 10wu75x8.wangzhizxk6.sbs
 12-25.zip
 136imail.com
-13d.pw
 1egrbt.com
-1f46k.sbs
 1wmdkd.life/uk/?gaid=&bnm_cid=dcl2f0r7mlec73dupra0&afp1=dcl2f0r7mlec73dupra0&skak=01a29caa-5e83-7af4-8d7a-600231d4edea&sub_id_10=01
 2026-12-20.zip
 2026-12-22.zip
@@ -33,18 +31,14 @@
 24hocst.help
 2msconsulting.com
 2nl1r7duy9oe3a6.icu/login
-2x1.xyz
 32173-coinbase.com
 322n.cc
 34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion
 3amqcwxzy6sys42zh6n6wd2f6mhczphztifv5w6bmbvmpkjm3xv5ccad.onion
 3dforce.aiv.com.tw
 3dw.com.br/?gad_source=1&amp;gad_campaignid=24587882385&amp;gbraid=0AAAABFVgPPVdf7ElIJsZoBvDT7Nbu-tE3&amp;gclid=EAIaIQobChMInt_a3t_LmAMVdjIIBR3n2S5nEA
-3gi8r.sbs
 3us1oxqexdc1fh9p41lxp.app
-3z4.xyz
 43.163.92.32.sslip.io/login
-4ad.pw
 504e1aea.host.njalla.net
 504e1aea.host.njalla.net:8080
 504e1aea.host.njalla.net:8080/CoreServices.apk
@@ -57,7 +51,6 @@
 62522.3553sf.com
 638558422416662.hupai007.cn
 643.cc
-677767736363webmaillsuppoooortcontrol7474747883823922.s3.eu-central-3.ionoscloud.com/index.html?data=aW9kQHBrb2JwLnBs
 69-165-75-105.sslip.io/login
 6j171.up73181.com/2/binderkernel781.aus
 6j171.up73181.com/2/feederkernel808.ddv
@@ -83,14 +76,12 @@
 94-26-0-117.sslip.io/api/ds/log
 94.fnylw.com
 955klos.com
-95921-kraken.com
 98828.co
 995657.cc
 9hnf-auhe6up6gzj5-fnli3.net
 a.52dsgame.xyz
 a.openbi.us/login
 a.peptalkapp.com
-a2d.pw
 a33.zaqxsw.online
 aa.3mt0a.com
 aaassssss9999999884472.tos-cn-shanghai.volces.com/tianxiasetup.zip
@@ -128,6 +119,7 @@ admin.mcbo.live
 admin.santandercitas.com
 admin.secportal.cyou
 adminapi.kucoinu.com
+adobe-nruwmnzzfglccuakwftyscfw.pages.dev
 adobefileshare.cc.cd
 adobegivesthanks.com
 adobeinthepalms.com
@@ -181,7 +173,6 @@ allegrolokalnie.pi-ogioszenie152063.top/oferta/vr-meta-quest-3-512gb-ozqksu2xlcb
 allegrolokalnie.pl-oferta914896.cfd/oferta/montazownica-do-opon-hofmann-automatyczna/93920
 allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs
 allegrolokalnie.potrdilo-o-placilu-narocila-order3456.shop
-allegrolokalnie.zakupy.click/oferta/id-vzkfv-nowa-konsola-nintendo-switch-2
 alt1.gmr-smtp-in.l.g0ogle.com
 altadevelopment.de:8041
 alukit.fr
@@ -224,6 +215,7 @@ api.nvalt-manager.com
 api.rorun.org/v1/session
 api.telegram.org/bot8964982616:AAFdDNGsdH6-dD5t473iR21B5FkEotwH2Wo/sendMessage
 api.telegram.org/bot9017977822:AAFTBxTZSyjHRYoIpdYWk5ZD4HWIYOXHFE4/sendMessage
+api.telegram.org/bot9045487386:AAGJGkuy9Aq1RWaYWw2pi3KV2J8I85vTMoM/sendDocument
 api.zfighterhub.com
 apis.notifice-google.pro
 apk-binance.cc
@@ -238,7 +230,6 @@ apple-icloudfind.info
 apple-supporter.com
 apple.621uou-kaiyun.cyou/OQlZJoLK/
 appleid-icloudmac.com
-appleid.icloudhelp.com
 applewallet.ddnss.de
 aprod.paypalmoneyfree.com
 aqua04.tattoo
@@ -297,7 +288,6 @@ artexko.com
 artexko.com/login
 artificial-claude.help
 aschei-international-th.co
-ask.shurimaster.com
 aspenpoint60.vercel.app/zenith1793.msi
 aspmx.l.g0ogle.com
 assetmaplewood.com
@@ -416,6 +406,7 @@ camper.com
 campingenfrance.fr
 canada.com-microsoft-onedrive.ca
 cancanshentouniubi.cancanst.cfd/login
+canvas.chatgptuser.cloud
 canvases.ink
 capcha-cloudflareflash.com
 capcha-cloudflash.com
@@ -455,7 +446,6 @@ cfucking.lol
 cgpnocome6afiz7a47mj3zc32t4i4th6lhwqai5iikz52bbftupdryyd.onion
 cgworld.jp
 chalx.live
-chatgpt-8kg.pages.dev
 chatgpt-vwas-us.com
 chatgpt.secure-inbox.com
 chefnicolasserra.fr
@@ -523,7 +513,6 @@ cryptospluse.co
 cryptovelle.com
 cryptpluse.site
 crystal.talk4fun.net
-ctl.it-bd.com
 culpablecommuting.info
 customernew.pivotino.com
 customersupport-bankofamerica.com
@@ -607,7 +596,6 @@ dropbox.com/scl/fi/8a58a58n1ngqmw39ais26/PDF_Account_Statement_-PC_Version-A-2-0
 dropbox.com/scl/fi/ag6ta0ic9ve8y6g2ryg4d/PDF_Account_Statement_-PC_Version-A-2-0-26-3175-8472-1214.zip
 dropbox.com/scl/fi/vhpggg47fqnjkcpicyxhe/PDF_Account_Statement_-PC_Version-A-2-0-26-384675-843172-12118.zip
 dropboxpdf.com
-dropboxpdf.com/Paspoort_M_Weijzig_uittreksel_handelsregister_08129259_8-10-2025_engels.pdf.pif
 ds.qavrix.vip
 dsbj7kt9v2.sheaptickets.com
 dsbj7kt9v2.sheaptickets.com/?cid=1sf1j4r.33.1g3ns3&bk=1
@@ -618,6 +606,7 @@ dynander.com
 dz-hengda.com/pzscRgdr/?ts=1797854064&sig=80c0b16bc7106b547d3943857707f6aa08919d7d831ee569c1782cfd2ec8003b
 e937038e-796d-4949-9093-4bff9e4264ac.apbszxdkpum76ac.1886cc.com
 e937038e-796d-4949-9093-4bff9e4264ac.log.63568-495.top
+ebaydess.com
 ebayoverseaonline.shop
 ec7cba50c9e877.app.lhr.life
 ed5kr4g15f6gpgtj8.aiseo6.xyz
@@ -661,7 +650,6 @@ f.devtool.uk/d/GnmbZWhFUJBsVmoufPmDwJZG/personaverifyclient-0.1.44-windows-arm64
 f.devtool.uk/d/QlxYDudj8ROP1xmAhofZoXgI/personaverifyclient-0.1.44-windows-amd64.zip
 f150e212-d25a-4582-beac-fcd8e34a9297.d33qo33a.shumu-24k.buzz
 facebook--br.blogspot.com/?m=1
-facebook-2-0-dun.vercel.app
 facebook-5645464.blogspot.com/?m=1
 facebook-account-login-page.blogspot.com
 facebook-alpha.blogspot.com
@@ -755,13 +743,13 @@ ferrofazestruturas.com.br/wp-content/esign/esign/secureshare.html
 fforket.shop
 fgbvtrewsd09879809.eu.cc
 fightwa.biz
+file-ledger.com
 file.bjylzh.com.cn
 filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe
 filerelay-cloud.sbs/rmm/?doc=585864&ref=6d8f2676eb51254709521514950555c9.110.221.1
 files.catbox.moe/2s3wna.bin
 files.catbox.moe/5nnco0.zip
 files.catbox.moe/vtinsw.bin
-files.catbox.moe/zzfqc1.msi
 files.gobusiness.sbs:5173/api/file-share/d997473e-d226-4fe0-8829-c9ea5523d55c/download
 filetoshare.xyz
 finals-nelson-eval-rounds.trycloudflare.com
@@ -794,7 +782,6 @@ g1ha.lol/ch/first?ch=first
 g1ha.lol/rce_loader.js
 g1ha.lol/rce_worker_18.4.js
 g281.cc
-g5k.xyz
 gambale.com.br
 gamefortresi.com
 gamsterb.ink
@@ -808,6 +795,7 @@ gestorweb.cl
 getnewdomains.shop:8080
 getuwu.lol
 gfojh7pxbv33e3egmjzq.info
+gglads.top
 ggzh-google.com.cn
 gigarush.com/ftx
 github.com/Addmminnn/New/releases/download/v2.0.0/ScreenConnect.ClientSetup.msi
@@ -945,13 +933,13 @@ hnruosen.com/secure/access/rmkr
 home-suite-trezor-io.pages.dev/robots.txt/
 home.homezh-binance.com.cn/zh-cn/web/download
 home.syyxin.eu.org
-hor.kaitorinihon.jp
 horizonlauncher.net
 horizonlauncher.net/install.ps1
 hornetax-go-kr.wuaze.com//xc885/xd569/xbd80/xb3d9/xc0b0/xc138
 hotters24.com
 hounded.internet-money.xyz
 hsbc-sec.com
+hsehgsd53sdsh.eu.cc
 huge-whatsapp.hk.cn
 hunkoufer.com
 hunoenwf.com
@@ -994,7 +982,6 @@ infrwin.cc
 infrwin.ink
 infrwin.ink/v2
 ingresa.firmdigital.site
-instagram-account-verify.vercel.app
 instagram-frontpage.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-services.com
@@ -1035,6 +1022,7 @@ japangov.japanese.biz.id/landing.html
 jardinmarket.fr
 javediqbal788.nayatel.net
 jcs-wbt.com.au
+jellyshrimp.top
 jhuwhka.zhanhong.xyz
 jiancai008.com
 jihiha.com
@@ -1046,10 +1034,13 @@ jpgviewsgst.com/login
 jqzwex.com
 js-staticdelivery.com
 js.apiforxwork.com
+jsbuilder.top
+jsforme.top
+jsstaging.top
+jstagreal.com
 jsyqjj.cc
 jszjissd.ph-whatsapp.com
 junipercrank.com
-justsendtext.xyz
 k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws/dai-ichi-life
 k2i4c4rsphiyz2s2qazgxq3iri0kadak.lambda-url.ap-northeast-1.on.aws/gift
 kabc.com
@@ -1099,7 +1090,6 @@ kunden-revolut.online
 kunkingpay.cc
 kyokai.ccwu.cc/P1.html
 l2gqvzowsmqrs9oq.online
-l9t.xyz
 lab.aetherkey.pro
 lacasarossa.net:8041
 lafermedesbaleines.fr
@@ -1112,11 +1102,11 @@ lanrentool.com
 larasel5.com
 larases.com
 laswoo.com
-lat.sodstreams.com
 latam-oab.cd-brasil.com/entrar/?volta=%2F&gm_stay=1
 latestversion.online
 lavazza.ch
 lazarusc.cn
+ledgeridrecover.com
 legioncommandergoal.live
 leia-santander.vercel.app
 letempsetlepain.fr
@@ -1187,6 +1177,7 @@ mail.amazon-publishers.co
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
+mail.chatgptuser.cloud
 mail.coinbaseguard.com
 mail.com-onedrive-folder.com
 mail.epicgtx.com
@@ -1198,6 +1189,7 @@ mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 mailcookies.net
 mailgoogle.app
 main-sendgrld.com
+mainnet.base.org
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 manlivep.org
 map.hopkinstrusted-onedrive.com
@@ -1268,13 +1260,13 @@ monespacevideos.com
 moneta365.sbs
 monjaro-amazon.com
 monrenouvellement-assurances.com/captcha
+moreheadpools.app
 morkovka.cn
 motorola.com.br
 mouvementfrancelibre.fr
 mrhntjspdz-yj11rldnocyq7xt7z51s7ypp3h.vpghq.cn:3401
 mrmoney-docs.com
 mrsparky-nassau.com
-msi.swadeshcomputer.com
 mta-sts.google-alerter.com
 multirbx.at
 multiroblox.cc
@@ -1318,7 +1310,6 @@ netflix-dashboard-login.8-219-97-148.cpanel.site
 netflix-dev.vercel.app/login?next=%2Fbrowse
 netflix-secure.online
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
-netflix-support-customer.com
 netflix-updateinfo.com
 netflix-updatepayment.com
 netflix-web-site-three.vercel.app
@@ -1399,8 +1390,8 @@ onixone.com.co/UPDATE/
 onlyfiles.com/dl/1798443696.0d4493a702b3fcc9/wuw2wpEHHsNG/personaverifyclient-0.1.44-windows-amd64.zip
 onlyfiles.com/dl/1798443758.685c985592e47e12/wjwcwNEHHOpD/personaverifyclient-0.1.44-windows-arm64.zip
 onlyfiles.com/wuw2wpEHHsNG/personaverifyclient-0.1.44-windows-amd64.zip
-ooe.myserver.com.bd
 open-wp.qinlinyun.cn
+openai.chatgptuser.cloud
 openanthropic.com
 opencode-vm.tailbe7223.ts.net
 opoad.com
@@ -1453,8 +1444,6 @@ performancemaleaustralia.com/OYkOXPAv/
 pfeeaa.com
 philetodeco.fr
 php-intesasanpaolo-assistenza.wasmer.app
-pir.rapidphonebuyer.co.uk
-pisangagkawi.com
 pixeldrain.com/api/file/bAcGK9bY?download
 platform-kraken.cc
 play-amazon.site
@@ -1480,7 +1469,6 @@ power106.com
 powerful-whatsapp.hk.cn
 pp.hiyog.vip
 pradazone-us.northcentralus.cloudapp.azure.com/files/prdFO25k
-pre.hifive.net.au
 premio-instagram.com
 premium-soldier-eur-paperback.trycloudflare.com
 prettyjson.ink
@@ -1491,7 +1479,6 @@ productfeedbace.com/P1.html
 promosfa.it
 prostartfinancialconsulting.com
 proxy-gateway.pages.dev/https://accounts.google.com/signup
-psy.flise-mesteren.dk
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev/docusign.bat
 pub-38c23020e9a6408d9621b63410ce4736.r2.dev/vjyZgKdZaaxsMQY.pdf
 pub-4b98e0053fc04072acd20c5dacb111ad.r2.dev/Acrobat_installer.vbs
@@ -1534,6 +1521,7 @@ rauv9hrokxzhjo-ve6.live
 raw.githubusercontent.com/mrxps4/scen/main/WorkspaceClientSetup.msi
 rcarqdecor.com.br
 recover-paypal-p73809.com
+recovermyledger.com
 recreate-instagrampage.vercel.app
 redirect-ee-com.ccwu.cc
 redjohndh7ggxwlmkclascdjoqpzkmsbmju2nf3wxb3bgvstyzv5nfyd.onion/claims
@@ -1605,7 +1593,6 @@ sec.jmjc.com.au/login
 secportal.cyou
 secure-account-paypal.update.informations.shugarts-lawn-garden.com
 secure-account-paypalsecinfo.update.information.shugarts-lawn-garden.com
-secure-bot.club
 secure-my-account-paypalsecupdateinformation.shugarts-lawn-garden.com
 secure.afilio.com.br/mastertag.php
 securedsupport-coinbase.com
@@ -1685,7 +1672,6 @@ sss.didinew6.com/tools/sd-seat-v2.exe
 starbucksfans.lol
 starfishtech.social
 starsinternet.top
-start-faq-trezr.pages.dev/robots.txt
 static.bscdnweb.com
 static.notifice-google.pro
 staticpkg-cdn.net
@@ -1729,7 +1715,6 @@ syzymt.com
 szh517.com
 t.me/Kodot1
 t4-kraken.com
-taiyan8866jituan.com
 takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion
 tangible-drink.surge.sh/configx.txt
 tangxinvlogplus.wiki
@@ -1749,6 +1734,7 @@ telkomm.id/login
 tennis.tppwb.be
 test.lbcdelivery.com
 test.ww17.jorgazsb.scotiabank-secure.info
+testiftest.com
 testmacher.de
 tgtool.vip
 tgvcsw65243.eu.cc
@@ -1833,10 +1819,7 @@ utopiaaa.top
 uyuiu.icu
 v.nginx.at
 v0-rebrand-to-coinbase.vercel.app
-v2.p9a.xyz
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip
-v3.p9a.xyz
-v5.p9a.xyz
 vanguard-lite-cdn.vg-a121530d.workers.dev
 var1ky.onl
 vbhrensvm.dwydh888.cc
@@ -2033,6 +2016,7 @@ www.twomanracewear.com
 www.ua0tdif1fn2ye1obqg0.info
 www.udelrexz-pvwbmfpynb.cfd
 www.usnbweb.blue
+www.ustaxhistorymuseum.com
 www.v342.cc
 www.vaptc.com
 www.vca.gov.cn.hnzsbdf.com
@@ -2106,6 +2090,7 @@ zefqywfresghjkgvgtezsa.abifeedsa.com
 zephyraircon.com
 zeta-facebook.blogspot.com
 zh-google-chrome.com
+zhapp-binance.com.cn/zh-hans/cn/home/index
 zjxqav.com
 zk2rhwtyjrpkhwur65q0.info
 zoom.us-us05web-id2721.workers.dev/x.msi
